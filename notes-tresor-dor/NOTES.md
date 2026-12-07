@@ -443,3 +443,18 @@ L'utilisateur a retrouvé le livre de 1854 (PDF, 105 pages) :
 - Vu aussi sur la photo : Sollières-Sardières avec « Endroit » et « Sollières-Envers » (endroit = versant au soleil,
   envers = versant à l'ombre), Le Verney, Monolithe ★ (Sardières), Mont Froid, Le Châtel, L. Blanc ★★ (Lac Blanc),
   Pointe de l'Observatoire, Dent Parrachée, Le Bourget, La Norma.
+
+## 24. Tracé exact de la flèche et visuel d'En pleine terre (7 déc.)
+
+- Lieux traversés par la flèche, de Fourneaux vers Grésy (relevé de l'utilisateur) : Le Mollard des Bœufs, Pointe du Mont du Fuz,
+  Saint-François-Longchamp, Le Grand Mas, Le Pontet, Villard-Léger, Champ-Laurent, Châteauneuf, Saint-Jean-de-la-Porte,
+  Saint-Pierre-d'Albigny, …, Pugny-Chatenod, Grésy-sur-Aix.
+- Visuel d'En pleine terre (regardé en grand) : un chevron à angle droit, et dessous un point noir traversé d'un petit trait
+  horizontal = une note posée sur une ligne supplémentaire. En clé de sol, la note sur la ligne supplémentaire sous la portée
+  est le DO, « C » en notation anglaise → « De C… ».
+- Hypothèse : la flèche est la ligne supplémentaire du do. La 1ʳᵉ ligne de la portée (mi) est un interligne plus loin :
+  Miolans est à 2 cm de la flèche → interligne = 2 cm (3 km). Lignes de la portée à 2, 4, 6, 8 et 10 cm de la flèche,
+  côté nord-est : mi, sol, si, ré, fa.
+- « À un pas et à mi-chemin » : à un interligne (la ligne du MI). MIOLANS = MI + SOL + AN (anagramme) ; Jeu dit « non pas depuis un an ».
+- À tester : ce que touchent les parallèles à 4, 6, 8 et 10 cm (châteaux ? « les quatre châteaux » de l'IS 12).
+- Remarque : Le Mollard des Bœufs est sur la flèche (« va au sommet de la colline », Pas à pas ? mollard = butte).
