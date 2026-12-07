@@ -982,3 +982,20 @@ ligne 3 si, ligne 4 ré, ligne 5 fa ; interlignes fa / la / do / mi. t = distanc
 - Saint-Jean-de-Maurienne à 30,0 km pile de la flèche, à t = 51,4 km (« la cinquantaine »).
 - Les quatre résidences des comtes : Le Bourget = si (7) ; Chambéry = do (1) ; Charbonnières = la (6) ; Montmélian = do ou ré. D'ouest en est : si, do, do/ré, la.
   73412 commence par 7 (si) = Le Bourget, le plus à l'ouest ; la suite ne correspond pas.
+
+## 62. Tous les châteaux de Savoie sur la portée (≈ 150 sites, coordonnées Wikipédia / Wikidata), 7 déc.
+
+Sur une LIGNE à moins de 0,6 km (vrais châteaux, hors forts) :
+- ligne 1 (mi) : Collonges (0,2), Chantemerle (0,4), Chevron (0,6) ;
+- ligne 2 (sol, la flèche) : **château de Grésy (0,1)**, **château de Briançon, La Léchère (0,1 ; à 47 km du départ)** ;
+- ligne 3 (si) : Le Bourget (0,4), Ameysin (0,4 ; détruit), la Dragonnière (0,5), Bettonnet (0,6) ;
+- ligne 4 (ré) : **Les Marches (0,0)**, La Rochette (0,4) ;
+- ligne 5 (fa) : tour de la Correrie à Saint-Jean-de-Maurienne (0,3), Saint-Béron (0,5) ;
+- ligne supplémentaire du do (au nord-est) : Crest-Cherel (0,5), Ugine (0,6).
+Au centre d'un interligne : Charbonnières (la, 0,1), Miolans (la, 0,3), Roche du Roi (la, 0,1), Bergin (la, 0,1), Tournon (fa, 0,5), comtes de Challes (do, 0,1)…
+
+**Mise en garde statistique** : avec des lignes tous les 10 km et une tolérance de ± 0,6 km, 12 % des sites tombent sur une ligne par hasard,
+soit ≈ 18 sur 150. On en observe une quinzaine : ce relevé ne prouve rien à lui seul et ne permet pas de choisir « les quatre châteaux ».
+
+**Point à revoir** : Wikidata place un « château de Mandrin » (Rochefort) à n = −21,4 km, soit 1,4 km de la ligne 4 (≈ 9 mm sur la carte),
+alors que l'utilisateur l'a jugé « dessus ». Coordonnée ou identification à vérifier ; cela touche l'argument « hors de portée ».
