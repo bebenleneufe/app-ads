@@ -1508,3 +1508,12 @@ Vérifié dans la table du vocabulaire de 1854 :
 - Panorama : de gauche à droite, stèle, plateforme d'envol en planches collée à la stèle, vue sur le Rhône et une colline arrondie en face, rocher, cabane à toit de tuiles, ligne électrique. Dans le pré : poteau, poste électrique tagué.
 - Conséquence : la piste d'envol n'est PAS à droite du rocher ; ma lecture gauche-droite du §103 (stèle, pierres, rocher, aire d'envol) est fausse pour le 4e symbole.
 - Boucle possible : énigme 2 = Christophe Colomb (Amérique, « deux océans »), site final = antenne « entendue en Amérique ». « Harpe » = fil musical.
+
+## 105. Fin de Droit au but = renvois ; lecture « dans l'autre sens » (7 déc.)
+
+- « Sois rusé » ↔ « Si, rusé, il s'était caché » (Mandrin) ; « sois le premier » ↔ « le premier a laissé sa trace » (Chappe) ; « le tour est joué » ↔ Jeu (plus fragile). « rusé » et « le premier » n'apparaissent qu'à ces endroits.
+- Code télégraphique relu à l'envers (paires permutées, chiffres retournés, les deux, décalage) : aucun message.
+- Acrostiches, télestiches, diagonales, premiers et derniers mots, vers pris en ordre inverse, sur toutes les énigmes (dont Mandrin, Prélude, En pleine terre) : rien de lisible.
+- **Trouvaille : 21.53 dans l'autre sens de la grille 5 × 5.** Grille NEBRU / LESPA / SENCO / RETES / AILES. Lu ligne-colonne : 21 = L, 53 = L (« tes L.L », erratum « en deuxième lecture »). Lu colonne-ligne (ou chiffres retournés 12.35) : **E, O = est, ouest**. ANTLIA lu dans l'autre sens ne donne rien (INCEAI) : seul 21.53 a un sens dans les deux lectures.
+  Concorde avec les deux flèches du Prélude (→ au-dessus de ←) et avec « dans un sens comme dans l'autre ». Hasard estimé ≈ 1 % pour E puis O exactement, ≈ 10-15 % pour un couple de points cardinaux quelconque (la grille est riche en E, S, N). Confiance ≈ 55 % que ce soit voulu.
+  La distance reste inconnue. Pistes : L = 50 en chiffres romains (L.L = 50.50) ; demi-pas ; 21,53.
