@@ -1324,3 +1324,12 @@ Interligne = écart de Miolans à la flèche = 5,35 km (≈ demi-pas) ; un degr�
   Probabilité par hasard d'obtenir do-ré-mi-fa-sol dans l'ordre : de l'ordre de 1 sur 2 000, à pondérer par les essais déjà faits.
 - Piste liée : « l'hymne retentissant » = le chant des Allobroges, hymne de la Savoie (« Je te salue, ô terre hospitalière… » ; refrain sur la Liberté) :
   « En pleine TERRE », « fais ta SALUTation », « rends-lui sa… liberté ». À vérifier (paroles et mélodie).
+
+## 89. Chant des Allobroges : partition fournie par l'utilisateur (7 déc. soir)
+
+- Fiche : « Les Allobroges », paroles Joseph Dessaix, musique attribuée à Giuseppe Conterno ; fa majeur, 2/4 ; **« Note de départ : Do (C) »**.
+- Début lu sur la partition : do – la – do | fa . mi | fa – do – la – do | fa … puis fa mi fa fa♯ | sol … (lecture d'image, à recouper).
+  → ne ressemble PAS à la suite du parcours (sol sol do do ré mi mi fa sol). La « mélodie du parcours » n'est pas cet hymne.
+- Paroles (premiers vers des trois couplets) : « Je te salue, ô terre hospitalière… d'un peuple libre… » ; « Au cri d'appel… Sourds à ma voix ces esclaves sans armes… » ;
+  « Un mot d'espoir à la belle Italie… ». Échos avec le livre : salutation, terre, liberté ; voix ; esclaves (oreille percée de l'esclave ?) ; espoir (« Plein d'espoir »).
+- « L'hymne retentissant » = chant des Allobroges : bon candidat thématique (hymne de la Savoie, titre d'origine « La Liberté »). Le « De C » pourrait aussi rappeler sa note de départ dans cette édition (fragile : dépend de la tonalité).
