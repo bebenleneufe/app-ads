@@ -672,3 +672,17 @@ Source : https://fr.wikipedia.org/wiki/Liste_des_ch%C3%A2teaux_de_la_Savoie (les
 - Rai tracé par l'étoile de Miolans : passe 2,7 cm au nord du château du Bourget-du-Lac, 1,5 cm au sud du fort de Montperché (Aiguebelle),
   ≈ 1 cm au sud du château de Bourdeau (petit rectangle sur la carte) → aucun château dessus. Lecture « quatre châteaux sur le rai » non confirmée.
 - Molard Noir : symbole de table d'orientation, à côté de la Dent du Chat (1390). À refaire avec le vrai symbole de Miolans.
+
+## 40. Mesures refaites sur les vrais symboles (7 déc.)
+
+- Du km 50 de la flèche, à l'équerre : l'Arc à ≈ 19 cm, **centre de Saint-Jean-de-Maurienne à 20 cm pile** → pas = 10 km confirmé.
+- Rai Grande Casse → Miolans : l'étoile et le symbole du château sont tous deux sur le trait → **le rai aboutit bien au Molard Noir**.
+- Symbole du château de Miolans → flèche, à l'équerre : **3,66 cm** (5,5 km ; un demi-pas ferait 3,33 cm).
+
+### Acquis à ce stade
+Ordre des énigmes ; Grésy-sur-Aix (bateau) ; pas de géant 80 km, PETIT pas de géant 78 km, pas 10 km ; soleil = Grande Casse ;
+flèche Grésy → Grande Casse (Grand Arc dessus) ; Saint-Jean-de-Maurienne à trois pas à l'équerre du km 50 ;
+La Féclaz à un pas de Grésy, point de vue du Mont Saint-Michel à deux pas ; rai Grande Casse → Miolans → Molard Noir ;
+château de Chevron à un pas de la flèche ; message télégraphique décodé ; Miolans (143 jours).
+### Ouvert
+Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ; les pantins ; l'arbre ; énigmes 9 et 10 ; super solution ; 73412.
