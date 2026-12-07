@@ -877,3 +877,20 @@ Aucune contradiction franche. Détail :
 - Lecture géométrique (déjà mesurée) : au km 50 de la flèche, à l'équerre (« ex-quadra »), Saint-Jean-de-Maurienne et l'Arc sont à 30 km = trois pas.
 - Les deux lectures donnent 10 km, en accord avec La Féclaz (6,6 cm), Chevron (6,5 cm) et Rochefort sur la 4ᵉ ligne.
 - « Ex-quadra » a aussi un sens courant : un ancien quadragénaire, donc quelqu'un qui a « la cinquantaine ».
+
+## 55. Relecture des 116 questions de la FAQ face à l'état actuel (7 déc.)
+
+Aucune contradiction. Points confirmés : soleil unique, sur la carte, but de la flèche (Grande Casse) ; flèche rectiligne, traversée du département sans en sortir ;
+PETIT pas via la page de gauche et le signe moins ; pas précis, plus petit que le PETIT, utile à la portée ; trière « perdue pour toujours », C / trière / extrêmes alignés ;
+rai partant du soleil, A / B / X alignés ; rocher réel, personnage (Sade), 143 jours, lumière = soleil ; arc réel ; route finale visible sur la carte ;
+châteaux = vrais châteaux ou ruines ; tracés sur un seul côté de la carte ; « fil conducteur » ; repères près de la cache.
+
+Ce que la FAQ dit et qu'on n'a pas encore exploité :
+- **La liste des constellations sert à PLUSIEURS énigmes** (Q26, Q29). On ne l'a utilisée qu'une fois (Antlia, rang 2 en latin → 80 − 2 = 78).
+  → « trente-huit » pourrait être un rang : en latin, 38 = Gemini (les Gémeaux ; « le premier » = Castor ?) ; en français, 38 = la Grande Ourse.
+  → « Pars de la petite ou de la grande » (Pas à pas) = Petite / Grande Ourse ? (Plan de l'Ours : télégraphe Chappe restauré à Saint-André.)
+- **Les pantins existent physiquement** (Q55) : compatible avec un télégraphe Chappe restauré ; la 5ᵉ ligne de la portée (Saint-Jean-de-Maurienne, Orelle) file vers Saint-André / Fourneaux.
+- **Les deux océans existent réellement** (Q67) : toujours inexpliqué (Colomb n'a traversé que l'Atlantique).
+- **Super solution** : pas la 10ᵉ énigme ; exige les dix énigmes ; pas besoin de la carte ; l'ordre du livre sert ; visuel de la page 16 ; une énigme en particulier aide.
+- Q38 : « du haut des cimes » doit être décrypté (→ duodecim, par le son).
+- Q74 : pas de chiffres romains ; Q92 : aucun déplacement vers un lieu de culte.
