@@ -705,3 +705,12 @@ Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ;
   De mémoire : Saint-Maurice-de-Rotherens abrite le radio-musée Galletti (station de TSF de 1912) — écho possible à « Des paroles en l'air ».
 - Toute cette fin repose sur l'hypothèse Mandrin / Rochefort pour l'énigme 9, non prouvée. La super solution reste à trouver
   (FAQ : indispensable avant de se déplacer ; boussole et mesure sur place ; repères près de la cache).
+
+## 43. Bout de la route au Borgey et visuel de Droit au but (7 déc.)
+
+- Photo : la route s'arrête juste au nord du Borgey (Saint-Maurice-de-Rotherens), sur le cercle du demi-pas. À côté, sur la carte :
+  un symbole de point de vue, un symbole « ∪ » (carrière, d'après la légende) près de « Leschaux », le Mont Tournier (876), la cote 788, le Rhône en contrebas, GR 9 / GR 65.
+- Visuel de Droit au but (regardé en grand), quatre formes de gauche à droite :
+  1) un rectangle avec une arche dedans (pont, tunnel, buse) ; 2) une butte arrondie ; 3) un bloc polygonal (rocher, pierre) ;
+  4) un trait horizontal avec un creux en U au milieu — ressemble au symbole « ∪ » de la carte, ou à un fossé / un gué.
+- Lecture probable : quatre repères de terrain à suivre à pied depuis le bout de la route (comme le croquis final de la chasse de Haute-Savoie).
