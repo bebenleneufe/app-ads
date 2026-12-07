@@ -495,3 +495,47 @@ Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances su
 - « Décrypter entièrement les énigmes dans un sens comme dans l'autre » : annonce d'une super solution.
   Testé sans succès : le Nᵉ mot de chaque énigme (N = 1 à 44), depuis le début et depuis la fin, ordre du livre et ordre de résolution.
 - Mots en capitales dans le livre (indices possibles, comme LA / LE en Haute-Savoie) : C, PETIT, MIEN, Ailes. Visuel « 73412 » non décodé.
+
+## 27. BILAN après relecture complète des IS et de la FAQ (116 questions), 7 déc.
+
+### Ce que la FAQ apporte et qu'on avait manqué
+1. **La flèche mesure le PETIT pas de géant**, pas le pas de géant (Q48). On passe de l'un à l'autre avec la page de gauche
+   du Feu sous la glace (Q43), et le signe devant le code est un **signe moins** (Q21) → PETIT = pas de géant − quelque chose
+   tiré d'ANTLIA (rang 2 dans la liste latine ? → 80 − 2 = 78 km ; rang 52 en français → 28 km).
+2. **La flèche part en direction du soleil et arrive au soleil** (Q50, Q76). Un seul soleil, un lieu présent sur la carte (Q44, 46, 72, 101).
+   Icare : « prendre un maximum d'altitude pour atteindre le soleil » (Q64). IS 16 : « Le soleil est au zénith. »
+3. **La trière est « perdue pour toujours »** (Q104) → sans doute le bateau d'Inventa. C, la trière et les extrêmes mélangés sont alignés (Q115) ;
+   les extrêmes mélangés sont en un seul endroit, « à un pas et à mi-chemin » (Q103).
+4. **Les quatre châteaux** sont de vrais châteaux ou ruines, ni forts ni abbayes (Q100), tous en Savoie, trouvés dans une même énigme (Q107-108).
+   Du blanc au vert : les quatre éléments des quatre premières phrases sont de même nature (Q82). En pleine terre : les quatre victoires aussi (Q109).
+5. Du blanc au vert : A, B et X sont alignés (Q111) ; le rai part du soleil (Q102) ; « mon tout » = « tout » (Q113).
+6. Le pas : mesure précise (Q61), plus petit que le PETIT pas de géant (Q106), sert à tracer la portée (Q116). Pas de géant en km (Q110).
+7. Jeu : rocher réel (Q36), un personnage (Q86), « elle » = l'oreille percée (Q96), la lumière vient du soleil (Q80).
+8. Pas à pas : l'arc et les pantins existent physiquement (Q53, Q55).
+9. Droit au but : la route qui s'arrête est visible sur la carte (Q83).
+10. Super solution : obligatoire avant de se déplacer (Q27) ; le visuel de la page 16 (deux flèches opposées) sert à l'appréhender (Q33) ;
+    une énigme en particulier aide à la trouver (Q81) ; l'ordre du livre compte (Q105) ; la carte n'est pas nécessaire (Q77).
+11. Tracés : relier des points précis (Q85) ; tout tient sur un seul côté de la carte (Q94) ; pas de pentagramme à tracer (Q84) ;
+    pas de chiffres romains (Q74) ; pas de morse (Q90).
+12. Tous les éléments ne concernent pas la Savoie (Q1). IS 5 dit « le numéro » (pas « le nombre ») → numéro atomique.
+
+### Sûr
+- Ordre des énigmes (IS 15, anagramme L'ÉPERDU).
+- IS 4 = 12.10.1492 ; steamer « Christophe Colomb », Grésy-sur-Aix (critères Q15, 31, 39, 40 remplis).
+- Grille 5 × 5 → ANTLIA ; 21.53 = L.L.
+- Des paroles en l'air : message complet (vocabulaire de 1854).
+- Jeu : Miolans (143 jours de Sade).
+
+### Probable
+- Pas de géant = 80 (mercure : élément, planète, numéro atomique ; « recrue M » = anagramme de MERCURE).
+- Pantins = télégraphe Chappe (existent physiquement : poste restauré du Plan de l'Ours).
+- Saint-Jean-de-la-Porte sur la droite Grésy → Fourneaux ; col du Frêne sur cette droite (à confirmer).
+
+### Remis en cause par la FAQ
+- « Flèche de 80 km jusqu'à Fourneaux » : la flèche vaut le PETIT pas de géant et vise le soleil. À retester avec 78 km.
+  Candidat : la Grande Casse (point culminant de la Savoie, ≈ 78 km de Grésy d'après des coordonnées de mémoire).
+- « Les forts de l'Esseillon = les quatre châteaux » : exclu (Q100).
+- Portée à interligne de 2 cm : dépend de la valeur du pas, inconnue.
+
+### Inconnu
+- Le soleil ; le pas ; l'arbre ; « le premier trente-huit » ; les quatre châteaux ; la super solution ; 73412.
