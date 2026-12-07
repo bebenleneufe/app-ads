@@ -914,3 +914,15 @@ Ce que la FAQ dit et qu'on n'a pas encore exploité :
   interligne do ; ligne 4 ré ; interligne mi ; ligne 5 fa. Do et ré existent aussi au-delà de la ligne 1 (ligne supplémentaire et espace).
 - Premier essai sur coordonnées approximatives, d'ouest en est : Terrosière / Châtelard (ligne 3, si) → Chevron (ligne 1, mi) → Saint-Jean-de-Maurienne (ligne 5, fa) :
   les trois premières notes dans l'ordre. Il resterait à trouver, plus à l'est, un château pour do puis un pour ré. À vérifier sur la carte.
+
+## 58. Lecture « partition » avec les châteaux : test négatif ; autre lecture de la charade (7 déc.)
+
+- Aucun château trouvé à l'est de Saint-Jean-de-Maurienne pour porter do puis ré (ni entre les lignes, ni au-delà de la ligne 1).
+  → la lecture « si – mi – fa – do – ré = cinq châteaux d'ouest en est » n'est pas confirmée.
+- Autre lecture : chaque vers de la charade désigne un LIEU posé sur la ligne de sa note (73412 = si, mi, fa, do, ré) :
+  - si (ligne 3) : « a perdu sa dent » → le Mont du Chat / Molard Noir, à côté de la **Dent du Chat** (d'après des coordonnées approximatives,
+    le Molard Noir serait sur la ligne 3 ; à vérifier) ;
+  - mi (ligne 1) : « est le MIEN » → ? (ligne de Chevron / Mercury, Aime, Val-d'Isère) ;
+  - fa (ligne 5) : « est un prénom » → Saint-**Jean**-de-Maurienne (sur la ligne 5, mesuré) ;
+  - do : « lui a donné sa voix » → ? (do = ut, première syllabe de l'hymne à saint Jean ; point C du Mont Saint-Michel ?) ;
+  - ré : le « rai ».
