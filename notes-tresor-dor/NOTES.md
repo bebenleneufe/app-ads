@@ -1186,3 +1186,13 @@ où ils servaient à caler la position d'un mot : un schéma « Nᵉ mot » rest
 - Page 4 du PDF : une étoile blanche pleine à cinq branches dans un disque noir (pas un pentagramme tracé). Couverture : pentagramme dans un cercle.
   Remarque : le contour d'une étoile pleine est une boucle fermée passant par 10 sommets, comme la permutation des énigmes (un seul cycle de 10).
   Les 4ᵉ de couverture et pages liminaires ne contiennent pas d'autre symbole.
+
+## 78. Droit au but et Prélude décortiqués pour la super solution (7 déc.)
+
+- Testé sans résultat : 143ᵉ lettre (et 73ᵉ, 41ᵉ, 38ᵉ, 12ᵉ, 80ᵉ, 78ᵉ, 10ᵉ, 50ᵉ) de chaque énigme, début et fin ; 73412 suivi de 21437 (dix rangs, un par énigme)
+  appliqué aux mots, aux vers et aux lettres, ordre du livre et ordre de résolution ; idem avec l'ordre et son inverse comme rangs.
+- **Prélude, « Mon dixième est un chemin de lianes et une carte aux trésors »** : la 10ᵉ énigme (Droit au but) mène au **Belvédère des Fils** —
+  lianes = fils / cordes ; « carte aux trésors » = le croquis des quatre formes. Appui supplémentaire pour la zone finale.
+- Vers de Droit au but sans rôle dans le trajet : « Sois rusé, sois discret / Et surtout, sois le premier » ; « Ce n'est pas un chemin compliqué. /
+  Un peu d'astuce, de sagacité et le tour est joué. » Échos : « rusé » (énigme 9), « le premier » (message, Prélude), « sagacité » (introduction), « tour » (Inventa).
+- Les deux flèches ⇄ : symbole d'échange / d'aller-retour. « Mon tout commence et finit en Savoie ».
