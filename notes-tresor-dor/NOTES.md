@@ -1127,3 +1127,15 @@ soleil = Grande Casse, flèche 78,0 km · message télégraphique complet · Mio
   Rochefort est plein ouest de Miolans (cap ≈ 271°). Distance ≈ 36 km.
 - « Remonte le temps » : de Sade (1772-1773) à Mandrin (1755) ; « cherche dans le pays » : l'Avant-Pays savoyard ? À vérifier sur la carte :
   l'horizontale passant par Miolans tombe-t-elle sur le symbole de Rochefort ?
+
+## 72. Recherche de A et B sur le rai (7 déc.)
+
+- Rappel du visuel : droite orientée comme le rai (haut-gauche → bas-droite) ; X au bout ouest, B tout près de X, A plus loin, le trait continue après A (vers le soleil).
+  FAQ : A, B, X alignés ; aucune mesure à faire sur les illustrations.
+- Miolans : confiance ≈ 85 % (143 jours). « Validation mutuelle » avec le Molard Noir : indice convenable (≈ 1 chance sur 10 par hasard, dix lieux « noir »), rai ≈ 70 %.
+- Candidats calculés (écart au rai Grande Casse → Miolans prolongé) :
+  - X : Molard Noir (0,6 km) ;
+  - B, près de X : **lac du Bourget / commune du Bourget-du-Lac** (le rai traverse le lac à Charpignat et aux Catons, hameaux du Bourget) ; château de Bourdeau (1,5 km) ;
+  - A, plus loin : **Aiton** (fort à 0,3 km du rai), **Aiguebelle** / Charbonnières (0,9 km), la rivière **Arc** (franchie vers Aiton).
+- Lecture possible : en venant du soleil, le rai passe par A = Aiguebelle (Charbonnières, berceau d'Humbert aux BLANCHES Mains), puis B = Le Bourget, puis X = l'ombre.
+  « Du blanc au vert » : de A à B ? (lien du Bourget avec le « vert » non établi).
