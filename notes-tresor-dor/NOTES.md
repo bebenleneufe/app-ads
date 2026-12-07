@@ -652,3 +652,13 @@ Source : https://fr.wikipedia.org/wiki/Liste_des_ch%C3%A2teaux_de_la_Savoie (les
   quatre châteaux qui sont aussi quatre notes. MIEN = mi (Miolans) ; « lui a donné sa voix » = LA (donner le la) ;
   « a perdu sa dent » = SI (scie) ? ; prénom = SOL ou DO ? Tout = un mot en notes (do-mi-si-la = « domicile » ↔ « illustre maison » ?).
 - À relever : tout ce que croise le rai entre la Grande Casse et le Molard Noir (châteaux : Bourdeau, Le Bourget-du-Lac ?).
+
+## 38. Ce que croise le rai Grande Casse → Molard Noir (7 déc.)
+
+- Relevé de l'utilisateur, d'est en ouest : Becca Motta, Croix de Feissons, Le Torchet, **Aiguebelle**, Randens, **Aiton**,
+  un château près du Bourget / Fréterive (probablement Miolans), Mont Pelat, Mont de la Croix, Méry, Charpignat, Les Catons, Molard Noir.
+- Visuel de Du blanc au vert (regardé en grand) : une droite qui descend de gauche à droite, donc orientée ouest-nord-ouest → est-sud-est
+  comme le rai ; **X à l'extrémité ouest, B tout près de X, A beaucoup plus loin**, et le trait continue après A.
+- Lecture : X = le bout du rai (Molard Noir, l'ombre) ; B = Le Bourget-du-Lac (Charpignat et Les Catons en sont des hameaux ;
+  château de Thomas II) ; A = Aiguebelle (château de Charbonnières, berceau de la Maison de Savoie) ou Aiton ; puis le soleil.
+- Châteaux sur le rai : Charbonnières (Aiguebelle), Miolans, Le Bourget-du-Lac (à confirmer). Thomas = « un prénom ».
