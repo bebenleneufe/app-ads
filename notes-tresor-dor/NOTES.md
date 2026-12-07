@@ -761,3 +761,23 @@ Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ;
   En clé de sol, les lignes de la portée sont mi, sol, si, ré, fa, et le do se pose sur une ligne supplémentaire (visuel d'En pleine terre).
   73412 contient mi, si, ré, fa (quatre lignes) + do ; il manque sol. IS 14 : l'oreille percée (Miolans) est un château ET une note (mi ?).
   Les quatre châteaux = quatre notes ? À creuser avec la portée (interligne lié au pas, FAQ).
+
+## 48. Le pentagramme = les cinq éléments chinois (Wu Xing) ? (7 déc.)
+
+Le pentagramme est le schéma classique des cinq éléments chinois. Correspondances traditionnelles (citées de mémoire, à vérifier) :
+
+| Élément | Couleur | Planète | Direction |
+|---|---|---|---|
+| Bois | vert | Jupiter | est |
+| Feu | rouge | Mars | sud |
+| Terre | jaune | Saturne | centre |
+| Métal | blanc | Vénus | ouest |
+| Eau | noir | Mercure | nord |
+
+Ce que ça expliquerait :
+- **« L'arbre » non végétal = l'élément Bois.** « 4.5.6. choisis l'arbre adéquat » : Mars, Jupiter, Saturne sont les 4ᵉ, 5ᵉ et 6ᵉ planètes
+  (Feu, Bois, Terre) → choisir le Bois = Jupiter, dont la révolution dure 12 ans (**duodecim**).
+- IS 5 : « cherche l'élément, la planète et le numéro » : Eau / Mercure (puis mercure, n° 80).
+- Titres : Le FEU sous la glace (eau), En pleine TERRE, Du BLANC (métal, ouest) au VERT (bois, est) ; Molard NOIR (eau, nord, l'ombre).
+- Les directions pourraient servir à l'étape finale (boussole).
+Non expliqué : comment le Bois / Jupiter « mène sans détour » au bateau ; le lien avec les quatre châteaux et la charade.
