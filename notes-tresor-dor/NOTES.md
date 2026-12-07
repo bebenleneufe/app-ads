@@ -639,3 +639,16 @@ Source : https://fr.wikipedia.org/wiki/Liste_des_ch%C3%A2teaux_de_la_Savoie (les
 - Châteaux sur les lignes : Chevron (+1) ; Thomas II au Bourget et Montendry (−1) ; Apremont et Les Marches (−2).
 - La flèche prolongée vers l'ouest passe par Hautecombe, nécropole de la Maison de Savoie (« son illustre maison » ?).
 - Miolans : position par rapport aux lignes non relevée.
+
+## 37. Le rai vers l'ombre : Grande Casse → Miolans → Molard Noir (7 déc.)
+
+- Miolans est à ≈ 3,8 cm de la flèche : ni sur une ligne ni au milieu d'un interligne de la portée « à un pas ». Portée non confirmée.
+- **Le trait Grande Casse → Miolans, prolongé vers l'ouest, arrive au Molard Noir**, point de vue face à la Dent du Chat (relevé de l'utilisateur).
+- Lecture de Du blanc au vert : « Trace un rai vers l'ombre » (le rai part du soleil, FAQ) = Grande Casse → **Molard NOIR** (l'ombre).
+  « Du blanc » = les glaciers / la lumière ; Miolans (« le MIEN ») est sur le rai ; « a perdu sa dent » ↔ la **Dent du Chat**.
+  Jeu : « regarde vers la lumière… trouver l'oreille percée » = du Molard Noir, regarder vers le soleil : Miolans est sur la ligne.
+- Pas à pas : « va au sommet de la colline. Admire la vue » ↔ un molard (butte) avec point de vue ?
+- Idée pour la charade (FAQ : quatre éléments de même nature ; IS 12 quatre châteaux ; IS 14 château + note) :
+  quatre châteaux qui sont aussi quatre notes. MIEN = mi (Miolans) ; « lui a donné sa voix » = LA (donner le la) ;
+  « a perdu sa dent » = SI (scie) ? ; prénom = SOL ou DO ? Tout = un mot en notes (do-mi-si-la = « domicile » ↔ « illustre maison » ?).
+- À relever : tout ce que croise le rai entre la Grande Casse et le Molard Noir (châteaux : Bourdeau, Le Bourget-du-Lac ?).
