@@ -340,3 +340,21 @@ Il manque deux mots : il faut le vocabulaire complet de 1854 (99 × 99) pour les
 - La perpendiculaire tracée depuis Fourneaux arrivait « vers Val d'Isère » : l'angle droit (ex-quadra) redevient plausible.
   À mesurer : distance Fourneaux → Val-d'Isère / sources de l'Isère, pour tester « trois pas ».
 - Arbres par ligne du carroyage : col du Frêne J 4, Les Boisses O 5 (ou Le Bois M 5), Freney M 6.
+
+## 16. Des paroles en l'air — vérification avec le second décodeur (7 déc.)
+
+- Le programme telegraphe.exe (second décodeur) contient la même table que dCode : 8 016 entrées, limitées à 92 × 92,
+  avec 448 cases vides. Lecture du fichier sans l'exécuter.
+- 27-03 est une de ces cases vides. 96-75 et 64-97 sont hors table : introuvables avec les deux outils.
+- Tout le reste du décodage est confirmé (ici / le premier / trente-huit / laisser / sa / trace / trouver (futur) / le /
+  et / ne / le / quitter (futur) / lui / et / son).
+- « Isère » existe dans le vocabulaire (78-79) : si l'auteur a écrit « trente-huit », c'est volontaire.
+- « ne pas » existe aussi (30-11) ; l'auteur a pris « ne » (18-27) puis 27-03.
+- Mots absents de la table numérisée (donc candidats possibles pour les cases manquantes) : pas, premier, cours, jumeau,
+  double, confluent, fils, route, fidèle, cadet, propre.
+- Mots présents, donc exclus pour 96-75 / 64-97 : affluent 35-19, ombre 6-25, frère 46-75, voisin 64-55, compagnon 84-71,
+  ami 85-10, suite 89-80, nom 43-14, château 48-41, tour 11-69, lit 76-43, eau 85-90, rivière 40-20, source 53-28,
+  suivant 63-9, second 31-87, trente-neuf 57-57.
+- Autre lecture à garder en tête : dans le système Chappe, les signaux 93 à 98 sont des signaux de service, pas des mots.
+  La dernière ligne pourrait alors se découper autrement (25-72 « son », 96, 75-64 « à qui », 97) — peu convaincant.
+- Pour conclure il faut le vrai livre de 1854 (99 × 99) : pages 96 ligne 75, 64 ligne 97, 27 ligne 3.
