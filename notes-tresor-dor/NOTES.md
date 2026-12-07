@@ -1219,3 +1219,15 @@ rai 60 % · point C / La Féclaz 25-30 % (La Féclaz à ≈ 9 mm du trait Grésy
 « 9 heures = ouest » 35 % (3,4 mm par le calcul, 1 mm mesuré) · Belvédère des Fils 15-20 % au global (direction nord-nord-ouest, 5,1 à 5,8 km) → ne pas se déplacer en l'état.
 Contraintes officielles non satisfaites : constellations utilisées une seule fois ; quatre châteaux ; charade ; En pleine terre ; arbre / 4.5.6 / deux océans ; portée ; super solution.
 Tests proposés : règle Grande Casse → Dent du Chat (Miolans dessus ?) ; châteaux frôlés par le rai (Chambuet, Choisel, La Forest vers Yenne) ; tous les bouts de route sur le cercle du demi-pas.
+
+## 80. Le rai et la charade (7 déc., soir)
+
+- Légende de la Dent du Chat (vérifiée en ligne) : un chat monstrueux (un petit chat NOIR dans une version) est tué ; il n'en reste qu'une canine, la Dent du Chat.
+  → « Mon premier a perdu sa dent » = le Chat (Mont du Chat) ; « l'ombre » = Molard Noir, même crête. Le rai est fixé par l'énigme 6 seule (≈ 85 %).
+  Aucun éboulement du sommet trouvé dans les sources (celui de 1248 concerne le mont Granier).
+- Lieux proches du rai, de Miolans à la Grande Casse (relevé de l'utilisateur) : Le Villard, l'Isère, Aiton, Randens, Aiguebelle, Le Torchet, sommet 2339,
+  Villard-Soffray, **Villard-Benoît**, La Léchère, Doucy, Bellecombe, **Aigueblanche**, Grégny, Salins-Fontaine, Croix de Feissons, sommet 1942, La Chenal, Tincave,
+  Le Villard, Forêt Noire, Becca Motta, Aiguille de l'Épéna, Grande Casse.
+- Candidats pour la charade, dans l'ordre le long du rai (ombre → soleil) : 1 le Chat · 2 Miolans (MIEN) · 3 **Villard-Benoît** (seul prénom du relevé) · 4 ?
+  Pistes pour le 4ᵉ (« lui a donné sa voix ») : Aigueblanche (« voix blanche » ; « Du BLANC… »), Doucy (DO), Aiton (« ton »). Non tranché.
+- À noter : Randens contient « dens » (dent en latin) ; Forêt Noire près de la Grande Casse (un « noir » côté soleil, donc pas « vers l'ombre »).
