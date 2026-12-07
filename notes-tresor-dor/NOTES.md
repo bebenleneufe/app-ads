@@ -1037,3 +1037,23 @@ Mont Saint-Michel 12,7° · Chambéry 13,0° · Rochefort 13,7° · Les Marches 
 - Conclusion : la coïncidence « Belvédère des Fils = double de l'angle flèche–rai » ne tient pas à la précision demandée (3-4 mm). Le rayon est une construction
   personnelle, non demandée par le livre : ne pas s'appuyer dessus. Le Belvédère garde ses appuis propres (demi-pas au nord de Rochefort, « fils conducteurs », TSF).
 - À noter quand même : une ruine de château (« Tour ») et une route interrompue vers La Lattaz / Mont Chaffaron, dans le même secteur.
+
+## 66. Portée « à l'endroit » : la flèche est la ligne du haut, et 73412 lu à l'envers donne le parcours (7 déc.)
+
+- Le chemin interrompu près de la Tour / La Lattaz est nettement à l'intérieur du cercle du demi-pas → écarté. Le Borgey reste seul candidat.
+- Nouvelle attribution des notes, portée dans le sens normal (aigu vers le nord-est) : **la flèche = ligne du haut (FA)**, puis quatre lignes au sud-ouest, une par pas :
+  | Position (pas depuis la flèche) | Note | Lieu |
+  |---|---|---|
+  | 0 (ligne 5) | FA | la flèche : Grésy (la trière), Hautecombe, Grande Casse |
+  | −0,5 (interligne) | MI | **Miolans** (−0,53) ; Charbonnières |
+  | −1 (ligne 4) | RÉ | Le Bourget (−0,96) ; Molard Noir, bout du rai (−0,88) |
+  | −1,5 (interligne) | DO | **point C, Mont Saint-Michel** (−1,46) |
+  | −2 (ligne 3) | SI | **Rochefort** (≈ −2,1) ; Les Marches (−2,00) ; La Rochette |
+  | −2,5 (interligne) | LA | — |
+  | −3 (ligne 2) | SOL | **Saint-Jean-de-Maurienne** (−3,00) |
+  | −4 (ligne 1) | MI | à explorer (40 km au sud-ouest de la flèche) |
+- Avec cette attribution, Miolans = MI (« le MIEN », IS 14 : un château et une note) et C = DO, sans passer par le tableau des éléments.
+- **73412 lu de droite à gauche (les deux flèches du Prélude) = 2-1-4-3-7 = ré, do, fa, mi, si = les étapes dans l'ordre, de l'énigme 6 à l'énigme 9 :**
+  ré = le « rai » (Du blanc au vert) → do = C (En pleine terre) → fa = la trière, Grésy, sur la flèche (« regarde vers la trière ») → mi = Miolans (Jeu)
+  → si = Rochefort (énigme 9, « hors de portée »).
+- L'ancienne attribution (flèche = sol, portée renversée) est abandonnée : elle donnait la même position au do mais n'expliquait pas 73412.
