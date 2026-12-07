@@ -695,3 +695,13 @@ Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ;
   Aussi : Le Mollard, Mont Chaffaron (854, panorama), Mont Tournier (876), col de la Crusille, col du Banchet, Verel-de-Montbel, Dullin, lac d'Aiguebelette.
 - Au moins quatre châteaux ou ruines dans ce petit secteur (les « quatre châteaux » ?). À relever précisément.
 - À faire : cercle de 3,3 cm (demi-pas, 5 km) autour du château de Rochefort ; repérer les routes qui s'y arrêtent.
+
+## 42. Énigme 10 — demi-pas autour du château de Rochefort (7 déc.)
+
+- Cercle de 3,3 cm (5 km) tracé par l'utilisateur autour du symbole de ruines « Chau » de Rochefort.
+- **Au nord (« lève la tête »), une route s'arrête au niveau du Borgey**, au-dessus de Saint-Maurice-de-Rotherens, sur le cercle.
+  À proximité : Le Bornet, un symbole de point de vue, Leschaux, Mont Tournier (876), « Tour » (ruines) vers Gresin.
+- Candidat pour la zone finale : le bout de cette route, commune de Saint-Maurice-de-Rotherens (à confirmer).
+  De mémoire : Saint-Maurice-de-Rotherens abrite le radio-musée Galletti (station de TSF de 1912) — écho possible à « Des paroles en l'air ».
+- Toute cette fin repose sur l'hypothèse Mandrin / Rochefort pour l'énigme 9, non prouvée. La super solution reste à trouver
+  (FAQ : indispensable avant de se déplacer ; boussole et mesure sur place ; repères près de la cache).
