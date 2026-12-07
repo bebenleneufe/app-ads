@@ -894,3 +894,13 @@ Ce que la FAQ dit et qu'on n'a pas encore exploité :
 - **Super solution** : pas la 10ᵉ énigme ; exige les dix énigmes ; pas besoin de la carte ; l'ordre du livre sert ; visuel de la page 16 ; une énigme en particulier aide.
 - Q38 : « du haut des cimes » doit être décrypté (→ duodecim, par le son).
 - Q74 : pas de chiffres romains ; Q92 : aucun déplacement vers un lieu de culte.
+
+## 56. La 5ᵉ ligne passe à côté de Saint-André (7 déc.)
+
+- Confirmé par l'utilisateur. La 5ᵉ ligne de la portée relie donc Saint-Jean-de-Maurienne (fin de la 1ʳᵉ strophe de Pas à pas) au secteur des
+  télégraphes Chappe : Plan de l'Ours (Saint-André), Courberon (Avrieux), Mollard Fleury (Sardières) — postes vérifiés en ligne plus tôt.
+- Lecture de la 2ᵉ strophe de Pas à pas : « Non loin de toi, les pantins t'attendent » = les télégraphes (ils « existent physiquement », FAQ) ;
+  « Pars de la petite ou de la grande » = l'Ourse → Plan de l'Ours ; « va au sommet de la colline » = Mollard Fleury (mollard = butte) ;
+  « garde le contrôle » = signaux de contrôle du télégraphe.
+- Enchaînement avec Des paroles en l'air (message en code télégraphique) : « Ici » = ce secteur ; « le premier trente-huit… lui et son illustre maison »
+  = fort Victor-Emmanuel et les autres forts de l'Esseillon (noms de la famille royale), ou un rang de constellation (38 = Gemini en latin). Non tranché.
