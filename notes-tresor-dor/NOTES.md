@@ -1261,3 +1261,10 @@ Tests proposés : règle Grande Casse → Dent du Chat (Miolans dessus ?) ; châ
   Le symbole « Chau » de la carte est très probablement ce château (cohérent avec les coordonnées).
 - Bilan : demi-pas respecté à 1-2 mm près depuis le « Chau », pas « pile » ; pas de route concurrente ; « lève la tête » ≠ plein nord (plutôt « regarde en haut » : belvédère en haut de falaise).
   Zone finale : plausible (≈ 50 %), non confirmée.
+
+## 84. Quatre châteaux par « déplacement de tour » depuis L 6 : test négatif (7 déc., soir)
+
+- Hypothèse testée : carte = échiquier (lettre + chiffre), Saint-Jean-de-Maurienne en L 6, tour d'échecs → châteaux de la colonne L ou de la ligne 6.
+- Relevé de l'utilisateur : colonne L = fort du Télégraphe, fort du Mont, château de Mercury (Chevron) ; ligne 6 = fort du Télégraphe, fort d'Avrieux, forts du Sapey.
+  Presque uniquement des forts (exclus par la FAQ) → hypothèse écartée. Relevé peut-être incomplet (symboles petits et variés).
+- Vu sur la photo de Saint-Jean-de-Maurienne : symbole de ruines à côté du Châtel / Hermillon (tour du Châtel ? lieu traditionnel de la mort d'Humbert), à confirmer.
