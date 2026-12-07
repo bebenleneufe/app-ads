@@ -839,3 +839,18 @@ Lecture proposée de la charade (quatre éléments « de même nature » = quatr
   - ligne −3 (Saint-Jean-de-Maurienne) = FA ;
   - DO = ligne supplémentaire, un pas au-delà de la ligne de Chevron.
 - 73412 = si, mi, fa, do, ré : cinq hauteurs à repérer sur cette portée ?
+
+## 52. Châteaux sur les cinq lignes de la portée (relevé de l'utilisateur, 7 déc.)
+
+Lignes parallèles à la flèche, espacées d'un pas (6,67 cm), du nord-est au sud-ouest :
+1. (mi) : ruines de Biorges, **château de Chevron (Mercury)**, un château près de La Daille, « pile » Val-d'Isère.
+2. (sol = la flèche) : un château près de **Hautecour**.
+3. (si) : **château de la Terrosière**, le château voisin du Grand Filon, Crève-Tête (?).
+4. (ré) : **le château de Rochefort** (capture de Mandrin).
+5. (fa) : Saint-Jean-de-Maurienne, Grand Châtelard.
+
+- **Rochefort est sur une ligne de la portée.** Énigme 9 : « Si, rusé, il s'était caché HORS DE PORTÉE, jamais il ne se serait arrêté » :
+  Mandrin, pris dans un château posé sur la portée. Recoupement entre la portée (interligne d'un pas, flèche = sol) et la piste Mandrin.
+- Le Belvédère des Fils est à un demi-pas au nord de Rochefort, donc dans l'interligne entre la 4ᵉ et la 3ᵉ ligne (ré – si), qui porte le DO
+  en clé de sol (do = Terre dans le tableau des éléments ; « En pleine terre »). Observation, non démontrée.
+- Candidats pour « les quatre châteaux » : un par ligne (Chevron, Hautecour, la Terrosière ou celui du Grand Filon, Rochefort) ? À préciser.
