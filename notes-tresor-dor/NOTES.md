@@ -686,3 +686,12 @@ La Féclaz à un pas de Grésy, point de vue du Mont Saint-Michel à deux pas ; 
 château de Chevron à un pas de la flèche ; message télégraphique décodé ; Miolans (143 jours).
 ### Ouvert
 Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ; les pantins ; l'arbre ; énigmes 9 et 10 ; super solution ; 73412.
+
+## 41. Énigme 9 — secteur de Rochefort (photo de carte, 7 déc.)
+
+- Piste Mandrin renforcée par le visuel : cercle + point central = une roue (Mandrin roué vif à Valence, 26 mai 1755 ; capturé au château de Rochefort).
+- Autour de Rochefort sur la carte : « Chau » + symbole de ruines juste au nord (vers Sainte-Marie-d'Alvey), **Chau de Montbel** (ruines, panorama),
+  **Tour** (ruines) vers Saint-Maurice-de-Rotherens / Gresin, **Montfleury** (rectangle = château) à Avressieux, rectangle à L'Épine (Novalaise).
+  Aussi : Le Mollard, Mont Chaffaron (854, panorama), Mont Tournier (876), col de la Crusille, col du Banchet, Verel-de-Montbel, Dullin, lac d'Aiguebelette.
+- Au moins quatre châteaux ou ruines dans ce petit secteur (les « quatre châteaux » ?). À relever précisément.
+- À faire : cercle de 3,3 cm (demi-pas, 5 km) autour du château de Rochefort ; repérer les routes qui s'y arrêtent.
