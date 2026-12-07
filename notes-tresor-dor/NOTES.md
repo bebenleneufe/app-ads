@@ -269,3 +269,16 @@ Sommet « La Belle Étoile » (1841) juste au-dessus de Mercury : candidat pour 
 - À vérifier à la règle sur la carte. Positions calculées, pas lues.
 - Liste latine (88) utile : 2 Antlia, 24 Columba, 37 Fornax, 38 Gemini, 40 Hercules, 50 Lupus, 53 Mensa,
   57 Norma, 71 Sagitta, 72 Sagittarius, 83 Ursa Major, 84 Ursa Minor.
+
+## 12. Pas à pas — mesures à l'équerre (7 déc.)
+
+- « ex-quadra » : le mot « équerre » vient du latin populaire *exquadra* ; en latin, équerre se dit aussi *norma*.
+- Mesures de l'utilisateur sur la flèche Grésy → Fourneaux :
+  - à 33,3 cm (km 50), on est près du Lac du Loup (sans le traverser) ;
+  - perpendiculaire vers le sud-ouest depuis ce point : l'Arc est à ≈ 4,5 cm (≈ 6,75 km) → pas de division nette par trois ;
+  - perpendiculaire vers le nord-est depuis Fourneaux : arrive vers Val d'Isère, rien qui s'appelle « arc ».
+- Lecture retenue : « ex-quadra » = Norma = La Norma (destination, pas un virage).
+  Du km 50 (Lac du Loup / Lupus, 50ᵉ constellation) on file tout droit vers La Norma : 30 km = trois pas → pas = 10 km.
+  « Retrouve ton arc » = l'Arc à Modane. « Déplace le séparateur » : 80 km = 8,0 pas.
+- Confiance moyenne. Non expliqués : PETIT pas de géant, « garde le contrôle, sois le maître absolu ».
+- IS 8 : « recrue M » est l'anagramme de MERCURE.
