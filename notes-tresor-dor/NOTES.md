@@ -589,3 +589,13 @@ Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances su
   ce trait passerait près d'Aillon-le-Jeune puis à moins de 2 km de Miolans (Jeu : « regarde vers la lumière »).
 - Autour de Saint-Jean-de-Maurienne (2ᵉ photo) : Saint-Colomban-des-Villards, col du Glandon, col de la Croix de Fer ★★,
   Saint-Jean-d'Arves, Combe Genin. Pantins toujours non identifiés.
+
+## 32. En pleine terre — mesures précises (7 déc.)
+
+- Convention Michelin : le nom se rattache au petit rond blanc (ou à la zone orange pour une ville) ; point rouge = repère de distance.
+- Rond de Grésy-sur-Aix → rond de La Féclaz : **6,6 cm** (≈ 1 pas de 10 km).
+- En prolongeant de 6,6 cm : on tombe sur le **symbole de panorama (point de vue)** juste au-dessus du Mont Saint-Michel ★,
+  entre Curienne et Arvey — pas dans Challes-les-Eaux. → Challes abandonné.
+- Lecture : « De C, regarde… » = depuis un point de vue (« regarde ») sur la commune de **Curienne** (C ?), au Mont Saint-Michel ★.
+  La Féclaz reste « à un pas et à mi-chemin » de Grésy (la trière) et de ce point.
+- À côté : © de La Ravoire, « Tour » + ruines à Chignin (tours de Chignin : ruines de châteaux), © de Montmélian.
