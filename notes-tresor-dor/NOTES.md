@@ -1196,3 +1196,26 @@ où ils servaient à caler la position d'un mot : un schéma « Nᵉ mot » rest
 - Vers de Droit au but sans rôle dans le trajet : « Sois rusé, sois discret / Et surtout, sois le premier » ; « Ce n'est pas un chemin compliqué. /
   Un peu d'astuce, de sagacité et le tour est joué. » Échos : « rusé » (énigme 9), « le premier » (message, Prélude), « sagacité » (introduction), « tour » (Inventa).
 - Les deux flèches ⇄ : symbole d'échange / d'aller-retour. « Mon tout commence et finit en Savoie ».
+
+## 79. Synthèse des quatre agents (cryptanalyste, musicien, jeux de mots, relecteur sceptique), 7 déc.
+
+### Trouvailles
+- **73412 appliqué aux lettres de MIOLANS (M1 I2 O3 L4 A5 N6 S7) = S-O-L-M-I = « SOL MI » ; restent A-N = « AN » (« non pas depuis un an »).** Vérifié à la main.
+  Hasard ≈ 0,08 %. Miolans ≈ 99 % ; IS 14 (« un château et une note ») expliquée ; l'ancienne lecture « 73412 à l'envers = étapes » est abandonnée.
+- **Le rai Grande Casse → Miolans prolongé passe à ≈ 30-150 m de la Dent du Chat (1390)**, plus près que du Molard Noir (0,4-0,5 km) ; « a perdu sa dent ».
+- Charade lue en syllabes : F (un E qui a perdu une dent) = FA ; « le MIEN » = MI ; « pRÉnom » = RÉ ; « lui a DOnné » = DO → fa, mi, ré, do, finissant sur do = C (« De C »). Plausible (35-55 %).
+- « rusé » ↔ « roué » (Mandrin, la roue) ; « sa belle liberté » ↔ « se faire la belle » (évasion) ; oreille percée = l'esclave de l'Exode (renonce à sa liberté).
+- Cachots de Miolans : Enfer, Purgatoire, Trésor, Espérance, Petite Espérance, Paradis (« Plein d'espoir »).
+- FAQ, texte exact : « une énigme en particulier vous aide à trouver, entre autres, la super solution. Il faut ensuite décrypter cette super solution. » → deux étapes ; l'objet trouvé peut être un code.
+- Les quatre châteaux : peut-être dans Des paroles en l'air (5ᵉ sur 10 ; tour d'échecs = quatre tours).
+
+### Résultats négatifs
+- Super solution : Nᵉ mot (N ≤ 75), rangs variables, vers inversés, texte concaténé, lettres (N ≤ 330), code de l'énigme 2 relu à l'envers : rien. Le schéma « un mot par énigme » est très improbable.
+- Portée à 10 km : aucun appui statistique (24 châteaux sur 99 sur une ligne ou un interligne, 24 attendus) → ≈ 15 %.
+
+### Avis du relecteur sceptique (probabilités)
+Ordre 99 % · Grésy 95 % · 80/78/Grande Casse 85 % · pas 10 km et Saint-Jean 70 % (l'équerre du km 50 tombe à ≈ 1 cm de la cathédrale) · message 99 % · Humbert 75 % ·
+rai 60 % · point C / La Féclaz 25-30 % (La Féclaz à ≈ 9 mm du trait Grésy–Mont Saint-Michel d'après les coordonnées) · Mandrin/Rochefort 60 % ·
+« 9 heures = ouest » 35 % (3,4 mm par le calcul, 1 mm mesuré) · Belvédère des Fils 15-20 % au global (direction nord-nord-ouest, 5,1 à 5,8 km) → ne pas se déplacer en l'état.
+Contraintes officielles non satisfaites : constellations utilisées une seule fois ; quatre châteaux ; charade ; En pleine terre ; arbre / 4.5.6 / deux océans ; portée ; super solution.
+Tests proposés : règle Grande Casse → Dent du Chat (Miolans dessus ?) ; châteaux frôlés par le rai (Chambuet, Choisel, La Forest vers Yenne) ; tous les bouts de route sur le cercle du demi-pas.
