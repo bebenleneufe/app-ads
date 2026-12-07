@@ -1548,3 +1548,13 @@ Confiance ≈ 45 % que la cache soit sur ce parcours plutôt qu'au belvédère m
 - 1er symbole = rectangle ouvert en bas avec une voûte. Recherches web : aucun inventaire des lieux-dits (Les Sérus, L'Échalou/Échelou, Le Vernay, La Boissière : simples noms de rues). Overpass/OSM injoignable.
 - Éléments relevés dans des récits : « four à pain » (photo sans lieu, Altituderando 2017) ; aux Rives : croix-oratoire pierre et métal, puits en pierre, four ; au sommet du Mont Tournier : ancienne borne géodésique (CAF Meythet 2019, page disparue) ; Pierre qui Vire : rigoles (« sang des sacrifices »), monolithe en équilibre sur une petite barre rocheuse ; grotte de Jean Gonet et Trou de la Mule sous le belvédère (hors sentier, exposé).
 - Candidats 1er symbole, par ordre : puits couvert ou four à pain d'un hameau traversé (Au Fay, Les Sérus) ; croix-oratoire ; entrée de grotte (peu probable, dangereux). Non vérifié : à contrôler sur Street View (la route va jusqu'aux Sérus).
+
+## 109. Sommet du Mont Tournier, Pierre Chapeautée : photos et positions (7 déc.)
+
+Source : sentier-nature.com (G. Barré), billets 2007 et 17 déc. 2023, photos avec GPS.
+- Sommet (877 m) : pas de borne en pierre mais un **signal géodésique métallique** (trépied à pieds rouge et blanc, deux plaques en haut) posé sur un rocher arrondi, en lisière de bois, vue sur le Rhône. (Un blog parle de « grande borne géodésique » : c'est le même objet.)
+- **Pierre Chapeautée** (835 m, sur le GR 9 / GR 65 au nord du sommet) : petite pierre moussue en forme de dôme, coiffée d'un cairn, « centre d'une ancienne plateforme de charbonnage » ; un poteau de balisage à côté. Très proche du 2e symbole (dôme aplati).
+- Pierre Vire : monolithe en équilibre, au sud-ouest du sommet, domine le nord du plateau (photo 2007).
+- Coordonnées : Chapeautée 45.64222 N 5.70583 E (GPS photo) ; signal 45.64025 N 5.70508 E (GPS photo) ; Pierre Vire 45.63916 N 5.70362 E (OSM) ; Croix de la Dronière 45.63531 N 5.70294 E ; col 45.63377 N 5.70941 E ; belvédère 45.63262 N 5.68813 E.
+- Distances / caps : Chapeautée → signal 227 m, cap 195° ; signal → Pierre Vire 166 m, cap 223° ; Pierre Vire → Croix 432 m, cap 187° ; belvédère → Chapeautée 1 742 m, cap **52,2°** (à comparer à « 53 » de 21.53 ; incertitude ≈ 1°, coïncidence possible ≈ 2-5 %) ; belvédère → Pierre Vire 1 407 m, cap 59°.
+- Lecture possible du dessin dans le sens nord → sud du GR 65 : ? (1er symbole) → Pierre Chapeautée (dôme) → Pierre Vire (bloc) → Croix de la Dronière / col (creux). Le 1er symbole serait alors au nord de la Chapeautée, ou resterait la stèle.
