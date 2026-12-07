@@ -1333,3 +1333,32 @@ Interligne = écart de Miolans à la flèche = 5,35 km (≈ demi-pas) ; un degr�
 - Paroles (premiers vers des trois couplets) : « Je te salue, ô terre hospitalière… d'un peuple libre… » ; « Au cri d'appel… Sourds à ma voix ces esclaves sans armes… » ;
   « Un mot d'espoir à la belle Italie… ». Échos avec le livre : salutation, terre, liberté ; voix ; esclaves (oreille percée de l'esclave ?) ; espoir (« Plein d'espoir »).
 - « L'hymne retentissant » = chant des Allobroges : bon candidat thématique (hymne de la Savoie, titre d'origine « La Liberté »). Le « De C » pourrait aussi rappeler sa note de départ dans cette édition (fragile : dépend de la tonalité).
+
+## 90. Chant des Allobroges — paroles complètes (partition TTA 107 fournie par l'utilisateur) et échos avec le livre (7 déc. soir)
+
+Couplet 1 : Je te salue, ô terre hospitalière / Où le malheur trouva protection / D'un peuple libre arborant la bannière / Je viens chercher la constitution. /
+Je t'ai quitté, berceau de mon enfance / Pour m'abriter sous un climat plus doux / Mais au foyer j'ai laissé l'espérance / En attendant je m'arrête chez vous.
+Couplet 2 : Au cri d'appel des peuples en alarme / J'ai répondu par un cri de réveil / Sourds à ma voix ces esclaves sans armes / Restèrent tous dans un profond sommeil. /
+Relève-toi, ô ma France héroïque / Car pour t'aider je m'avance à grand pas / Secoue enfin ton sommeil léthargique / Et sois-en sûre, tu ne périras pas.
+Couplet 3 : Un mot d'espoir à la belle Italie / Courage à vous, Lombards, je reviendrai / Que chaque peuple à mon cri se rallie / Forte avec tous et je triompherai. /
+En attendant le jour de délivrance / Priant les dieux d'écarter leur courroux / Pour faire luire un rayon d'espérance / Bons Savoisiens, je resterai chez vous.
+Refrain : Allobroges vaillants, dans vos vertes campagnes / Accordez-moi toujours asile et sûreté / Car j'aime à respirer l'air pur de vos montagnes / Je suis la Liberté !
+
+| Hymne | Livre |
+|---|---|
+| Je te salue, ô terre | « En pleine terre », « fais ta salutation » |
+| vos vertes campagnes | « Du blanc au vert » |
+| l'air pur de vos montagnes | « Des paroles en l'air » |
+| je m'avance à grand pas | « pas de géant », « Pas à pas » |
+| un rayon d'espérance ; l'espérance ; un mot d'espoir | « Trace un rai » ; « Plein d'espoir » (× 2) |
+| Sourds à ma voix ; esclaves | « lui a donné sa voix » ; l'oreille percée |
+| je m'arrête chez vous | « jamais il ne se serait arrêté », « la route s'arrête » |
+| Relève-toi | « Lève la tête » |
+| Courage à vous | « Ne te décourage pas » |
+| je triompherai | « les quatre victoires » |
+| le jour de délivrance | « un jour viendra » |
+| Je suis la Liberté | « rends-lui sa belle et précieuse liberté » (« elle » ?) |
+| Savoisiens | « commence et finit en Savoie » |
+
+→ « l'hymne retentissant » = le chant des Allobroges (≈ 90 %). L'hymne semble avoir nourri le vocabulaire de tout le livre : candidat sérieux pour servir de clé à la super solution
+(IS 11 solfège ; IS 13 « note tes trouvailles sur la carte » ; IS 17 portée). À explorer : paroles ou notes de l'hymne comme clé.
