@@ -1,0 +1,206 @@
+# Le Trésor d'or en Savoie — notes de recherche
+
+Dernière mise à jour : 7 décembre 2026. Carte de référence : Michelin 333 Savoie-Isère.
+
+## 1. Sources officielles
+
+- Livre (PDF) : 10 énigmes, chacune = titre + texte (page de droite) + visuel (page de gauche).
+- IS (indications supplémentaires) : https://www.letresordor.com/copie-de-indications
+- FAQ : https://www.letresordor.com/copie-de-faq
+- Solutions de la chasse sœur (Haute-Savoie, trouvée le 11/07/2026) :
+  https://www.letresordor.com/_files/ugd/04d91f_f34d10b76cf849ef9208eeb8a837c7f7.pdf
+
+### IS utiles
+- IS 2 : texte et visuel se décodent ensemble ; respecter l'ordre.
+- IS 3 : ordre grâce à « L'ÉPERDU » (= anagramme de PRÉLUDE). Chercher le lieu de départ,
+  le steamer perdu en Savoie, en s'aidant du ciel étoilé. « Tout devient possible avec
+  l'arbre du haut des cimes » (la FAQ dit : à décoder = « arbre duodecim »).
+- IS 4 : INVENTA 92.14.1012
+- IS 5 : le pentagramme est un fil conducteur ; il mène au pas de géant : l'élément, la planète, le nombre.
+- IS 6 : pour trouver le soleil, se fier à Mercure et Icare.
+- IS 7 : mesure du pas de géant, puis du PETIT pas de géant ; du lieu de départ, lancer une flèche, trouver le soleil.
+- IS 8 : pas de géant de la recrue M ; compter son argent liquide.
+- IS 9 : le latin aidera.
+- IS 10 : une fois l'ordre établi, trois énigmes se suivent (pas de géant de Mercure / PETIT pas / mesure du pas).
+- IS 11 : le solfège est un fil conducteur.
+- IS 12 : à mi-parcours, trouver les quatre châteaux.
+- IS 13 : noter les trouvailles sur la carte.
+- IS 14 : l'oreille percée est à la fois un château et une note.
+- IS 15 : « Faites régner l'ordre ! » 5.4.6.10.2.9.1.7.8.3
+- IS 16 : le soleil est au zénith.
+- IS 17 : à partir de la troisième énigme, commencer à tracer la portée.
+- Erratum Feu sous la glace : « Ne brules pas encore tes Ailes » / « tes L.L 21.53 ».
+
+### FAQ utile (Inventa)
+- L'arbre n'est pas végétal ; le mot n'a pas son sens usuel ; c'est le même que « l'arbre du haut des cimes ».
+- Ciel étoilé + arbre + « 4.5.6 » mènent au steamer, donc au lieu de départ.
+- On peut trouver le bateau sans l'arbre grâce à l'IS 4. Une fois l'arbre décodé, « 4.5.6 » ne sert plus.
+- Le steamer était un vrai bateau à vapeur ; on ne peut plus monter à bord ; retenir sa commune.
+- Les deux océans existent réellement. Au moins un personnage à identifier.
+- Élément, planète, nombre sont à trouver dans Inventa. Il reste d'autres choses après le bateau.
+- Pas de carte du ciel ; une liste des constellations « dans la bonne langue » peut servir (plusieurs énigmes).
+- Un seul soleil, situé sur la carte. Le pas de géant est une mesure en km.
+
+## 2. Ordre des énigmes (solide)
+
+Ordre du livre : 1 En pleine terre, 2 Des paroles en l'air, 3 Droit au but, 4 Inventa, 5 Prélude,
+6 Le feu sous la glace, 7 Jeu, 8 Poursuis cette étonnante aventure…, 9 Du blanc au vert, 10 Pas à pas.
+
+Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles en l'air,
+Du blanc au vert, En pleine terre, Jeu, Poursuis…, Droit au but.
+
+## 3. Inventa — état
+
+| Élément | État |
+|---|---|
+| IS 4 : 92.14.10.12 lu à l'envers par paires = 12.10.1492 (Colomb) | solide |
+| Steamer = « Le Christophe Colomb », gorges du Sierroz, Grésy-sur-Aix (I 3) | solide |
+| Arbre = col du Frêne (J 4) ; la D 911 mène du col aux gorges du Sierroz | bonne piste |
+| « 4.5.6 » = lignes 4, 5, 6 du carroyage | piste (règle du choix inconnue) |
+| « duodecim » | non expliqué (voir colonne L ci-dessous) |
+| « Deux océans » = Pont du Diable ★ + Pont de l'Abîme ★ ? | piste moyenne |
+| Élément / planète / nombre | non résolus (Mercury est une commune, L 3) |
+
+Trajet D 911 vu sur la carte : Saint-Pierre-d'Albigny (Miolans ★) → col du Frêne 950 → Sainte-Reine →
+École → Le Châtelard → La Motte-en-Bauges → Lescheraines → Pont du Diable ★ → Pont de l'Abîme ★ →
+Cusy → gorges du Sierroz → Grésy-sur-Aix. Grand Colombier (2043) à côté d'École.
+
+Étoiles Michelin relevées : Miolans ★, Pont du Diable ★, Pont de l'Abîme ★, Mont Saint-Michel ★,
+Vallon de Bellevaux ★, Croix du Nivolet ★★, Aix-les-Bains ★★, Hautecombe ★★, La Chambotte ★★,
+Le Revard ★★★. (★★ = « mérite un détour » ; « sans détour » ?)
+
+Pistes abandonnées : Magellan, La Pérouse, l'Aigle/Altaïr, L'Abeille, L'Isly (Chanaz), Couronne de Savoie
+(Annecy, hors département), « USINE », DEC/décembre, méridien, arolle.
+Pistes en réserve : note SOL (saule ; fa-sol-la = 4.5.6 ; douzième de do = sol), arbres alchimiques
+(Mars/Jupiter/Saturne = 4ᵉ/5ᵉ/6ᵉ planètes), 12 constellations « Bayer » de l'hémisphère sud.
+
+## 4. Autres énigmes — trouvailles
+
+- JEU : château de Miolans (K 4). Sade y est enfermé du 9/12/1772 au 30/04/1773 = 143 jours
+  (dates à revérifier). Miolans = note MI ? (IS 14 : château + note). « Oreille percée » non expliquée.
+- Pentagramme : en italien, la portée musicale = « pentagramma ». Portée à tracer sur la carte (IS 17).
+- Méthodes de l'auteur (solutions Haute-Savoie) : dates cachées lues dans un sens puis dans l'autre,
+  code A=1…Z=26 avec décalage César, jeux LE/LA, comptage de mots, cercles et rayons sur la carte,
+  « super solution » = Nᵉ mot de chaque énigme, noms de lieux lus sur la carte (Treize Arbres, La Vernaz = aulne).
+- Codes du livre non résolus : 55.08.15.79 / 26.26.57.84.10.73.33.58 / 37.31.41.08 /
+  59.75.18.27.41.08.80.55.27.03 / 76.27.59.75 / 25.72.96.75.64.97 (Des paroles en l'air) ;
+  25.33.43.21.52.25 (visuel du Feu sous la glace) ; 73412 (visuel de Jeu) ; 21.53.
+
+## 5. Observations sur l'index (à exploiter)
+
+- Colonne L = 12ᵉ lettre (duodecim ?). On y trouve : Montsapey L 4 (mont + sapey = sapin),
+  Montvernier L 6 (mont + verne = aulne), Mercury L 3, Thénésol L 3.
+  « Arbre du haut des cimes » = Mont + arbre ? Rien d'évident en L 5.
+- Noms d'arbres : Frêne (Col du) J 4, Freney M 6, Épine (Col de l') H 4, Le Noyer J 3, La Biolle I 3
+  (bouleau), Le Bois M 5, Les Boisses O 5, Pugny-Chatenod I 3 (châtaignier), Le Verneil K ? (aulne),
+  Montsapey L 4, Montvernier L 6, Verel-Pragondran I ?.
+- Noms « Colomb / Marie / Christophe » : Saint-Colomban-des-Villards K 6, Saint-Christophe-la-Grotte H 5,
+  Sainte-Marie-d'Alvey H 4, Sainte-Marie-de-Cuines K 5.
+- Noms de constellations : La Table K 5, Fourneaux M 6, La Norma N 6, Le Corbier K 6.
+- Orelle M 6 (« oreille » ?).
+- Cases clés : Grésy-sur-Aix I 3, Aix-les-Bains I 3, Miolans K 4, Saint-Pierre-d'Albigny J 4,
+  Sainte-Reine J 4, École K 4, Le Châtelard J 3, Lescheraines J 3, Chanaz H 3, Mercury L 3.
+
+## 6. Index Savoie (73) de la carte Michelin 333 — transcription des photos
+
+« ? » = case coupée sur la photo.
+
+**A** Aiguebelette-le-Lac H4 · Aiguebelle K4 · Aigueblanche M4 · Aillon-le-Jeune J4 · Aillon-le-Vieux J4 ·
+Aime-la-Plagne M4 · Aiton K4 · Aix-les-Bains I3 · Albens I3 · Albertville L3 · Albiez-le-Jeune L6 ·
+Albiez-le-Vieux L6 · Allondaz L3 · Les Allues M5 · Ansigny I3 · Apremont I4 · Arbin J4 · Arc 1800 N4 ·
+Les Arcs N4 · Arêches M3 · Argentine K5 · Arith J3 · Arvillard J5 · Attignat-Oncin H4 · Aussois N6 ·
+Les Avanchers-Valmorel L5 · Avressieux H4 · Avrieux N6 · Ayn H4
+
+**B** La Balme H3 · Barberaz I4 · Barby I4 · Bassens I4 · La Bâthie L4 · La Bauche H5 · Beaufort M3 ·
+Beaune L6 · Bellecombe L4 · Bellecombe-en-Bauges J3 · Bellentre N4 · Les Belleville M5 ·
+Belmont-Tramonet H4 · Bessans O6 · Betton-Bettonet K4 · Billième H3 · La Biolle I3 ·
+Bisanne (Signal de) M3 · Le Bois M5 · Les Boisses O5 · Bonneval L4 · Bonneval-sur-Arc P5 ·
+Bonvillard K4 · Bonvillaret K4 · Boudin M3 · Bourdeau I3 · Bourg-Saint-Maurice N4 ·
+Le Bourget-du-Lac I4 · Bourget-en-Huile K5 · Bourgneuf K4 · Bozel M5 · Bramans N6 ·
+Brides-les-Bains M5 · La Bridoire H4 · Brison I3 · Brison-Saint-Innocent I3
+
+**C** Les Catons I4 · Celliers L5 · Césarches L3 · Cessens I3 · Cevins L4 · Challes-les-Eaux I4 ·
+Chambéry I4 · Chambéry-le-Vieux I4 · La Chambotte I3 · La Chambre K5 · Chamousset K4 ·
+Chamoux-sur-Gelon K4 · Champ-Laurent K4 · Champagneux G4 · Champagny-en-Vanoise N5 · Chanaz H3 ·
+La Chapelle K5 · La Chapelle-Blanche J5 · La Chapelle-du-Mont-du-Chat I3 · La Chapelle-Saint-Martin H4 ·
+Les Chapelles N4 · Les Chapieux N3 · Les Charmettes I4 · Châteauneuf K4 · Le Châtel L6 ·
+Le Châtelard J3 · La Chavanne J5 · Les Chavannes-en-Maurienne K5 · Chignin J4 · Chindrieux I3 ·
+Cléry K4 · Cognin I4 · Cohennoz L3 · Coise-Saint-Jean-Pied-Gauthier J4 · La Compôte J3 · Conjux H3 ·
+Corbel H5 · Le Corbier K6 · Cormet de Roselend N3 · La Côte-d'Aime N4 · Courchevel M5 ·
+Crest-Voland M3 · La Croix-de-Fer (Col de) K6 · La Croix-de-la-Rochette J5 ·
+Croix-Haute (Col de la) (26) H9 · Cruet J4 · Curienne J4
+
+**D** Les Déserts J4 · Détrier J5 · Domessin H4 · Doucy L4 · Doucy-en-Bauges K3 ·
+Drumettaz-Clarafond I4 · Dullin H4
+
+**E** Les Échelles H5 · École K4 · Entrelacs I3 · Entremont-le-Vieux I5 · Épersy I3 · Épierre K5 ·
+Épine (Col de l') H4 · Esserts-Blay L4 · Étable J5
+
+**F** La Féclaz I4 · Feissons-sur-Isère L4 · Feissons-sur-Salins M5 · Flumet M3 ·
+Fontaine-le-Puits M5 · Fontcouverte-la-Toussuire K6 · Fourneaux M6 · Francin J4 ·
+Fréjus (Tunnel du) N6 · Frêne (Col du) J4 · Freney M6 · Fréterive K4 · Frontenex K4
+
+**G** Gerbaix H4 · La Giettaz L2 · Gilly-sur-Isère L4 · Glandon (Col du) K6 · Granier M4 ·
+Granier (Col du) I5 · Gresin H4 · Grésy-sur-Aix I3 · Grésy-sur-Isère K4 · Grignon L4
+
+**H-I** Hautecombe (Abbaye de) I3 · Hautecour M4 · Hauteluce M3 · Hauteville K4 ·
+Hauteville-Gondon N4 · Hermillon L6 · Iseran (Col de l') P5
+
+**J-K** Jacob-Bellecombette I4 · Jarrier K6 · Jarsy K4 · Jongieux H3 · Les Karellis L6
+
+**L** Laissaud J5 · Landry N4 · Lanslebourg-Mont-Cenis O6 · Lanslevillard O6 · La Léchère L4 ·
+Lépin-le-Lac H4 · Lescheraines J3 · Loisieux H4 · Longchamp L5 · Longefoy M4 · Lucey H3
+
+**M** Mâcot-la-Plagne N4 · Madeleine (Col de la) L5 · Les Marches I5 · Marcieux H4 · Marthod L3 ·
+Les Menuires M6 · Mercury L3 · Méribel M5 · Méribel-Mottaret M5 · Méry I4 · Meyrieux-Trouet H4 ·
+Miolans (Château de) K4 · Modane N6 · Mognard I3 · Mollard (Col du) L6 · Les Mollettes J5 ·
+Mont-Cenis (Col du) O6 · Mont du Chat H4 · Montagnole I4 · Montagny M5 · Montailleur K4 ·
+Montaimont L5 · Le Montcel I3 · Montchavin N4 · Montendry K4 · Montgellafrey K5 · Montgilbert K4 ·
+Montgirod M4 · Monthion L4 · Montmélian J4 · Montpascal L5 · Montricher-Albanne L6 · Montrond K6 ·
+Montsapey L4 · Montvalezan O4 · Montvernier L6 · Moriond M5 · La Motte-en-Bauges J3 ·
+La Motte-Servolex I4 · Motz I2 · Moûtiers M5 · Mouxy I3 · Myans I4
+
+**N** Nances H4 · Naves M4 · La Norma N6 · Notre-Dame-de-Bellecombe M3 · Notre-Dame-de-Briançon L4 ·
+Notre-Dame-des-Millières L4 · Notre-Dame-du-Cruet K5 · Notre-Dame-du-Pré M4 · Novalaise H4 · Le Noyer J3
+
+**O** Ontex H3 · Orelle M6
+
+**P-Q** Pallud L3 · Peisey-Nancroix N4 · La Perrière M5 · Petit-Cœur L4 · Petit Saint-Bernard (Col du) O3 ·
+La Plagne N4 · La Plagne Tarentaise N4 · Plainpalais (Col de) J4 · Planaise J4 · Planay N5 ·
+Plancherine K4 · Le Pont-de-Beauvoisin H4 · Pontamafrey L6 · Le Pontet K5 · Pralognan-la-Vanoise N5 ·
+La Praz M6 · Le Praz M5 · Presle J5 · Pugny-Chatenod I3 · Pussy L4 · Puygros J4 · Queige L3
+
+**R** Randens K4 · La Ravoire I4 · Revard (Mont) I3 · Rochefort H4 · La Rochette J5 · Rognaix L4 ·
+Roselend (Barrage de) M3 · La Rosière-1850 O4 · Rotherens J5 · Ruffieux I2
+
+**S** Saint-Alban-de-Montbel H4 · Saint-Alban-d'Hurtières K5 · Saint-Alban-des-Villards K6 ·
+Saint-Alban-Leysse I4 · Saint-André M6 · Saint-Avre K5 · Saint Baldoph I4 · Saint-Béron H4 ·
+Saint-Bon-Tarentaise M5 · Saint-Cassin I4 · Saint-Christophe-la-Grotte H5 ·
+Saint-Colomban-des-Villards K6 · Saint-Étienne-de-Cuines K5 · Saint-Franc H5 ·
+Saint-François-de-Sales J3 · Saint-François-Longchamp L5 · Saint-Genix-sur-Guiers G4 ·
+Saint-Georges-d'Hurtières K4 · Saint-Germain-la-Chambotte I3 · Saint-Girod I3 · Saint-Jean-d'Arves K6 ·
+Saint-Jean-d'Arvey I4 · Saint-Jean-de-Belleville L5 · Saint-Jean-de-Chevelu H3 · Saint-Jean-de-Couz H5 ·
+Saint-Jean-de-la-Porte J4 · Saint-Jean-de-Maurienne L6 · Saint-Jeoire-Prieuré I4 ·
+Saint-Julien-Mont-Denis L6 · Saint-Laurent-de-la-Côte M5 · Saint-Léger K5 · Saint-Marcel M4 ·
+Saint-Martin-d'Arc L6 · Saint-Martin-de-Belleville M5 · Saint-Martin-de-la-Porte L6 ·
+Saint-Martin-sur-la-Chambre K5 · Saint-Maurice-de-Rotherens H4 · Saint-Michel-de-Maurienne L6 ·
+Saint-Nicolas-la-Chapelle L3 · Saint-Offenge J3 · Saint-Ours I3 · Saint-Oyen L4 · Saint-Pancrace K6 ·
+Saint-Paul-sur-Isère L4 · Saint-Paul-sur-Yenne H3 · Saint-Pierre-d'Albigny J4 · Saint-Pierre-d'Alvey H4 ·
+Saint-Pierre-de-Belleville K5 · Saint-Pierre-de-Curtille H3 · Saint-Pierre-de-Genebroz H5 ·
+Saint-Pierre-de-Soucy J5 · Saint-Pierre-d'Entremont I5 · Saint-Pierre-d'Extravache N6 ·
+Saint-Rémy-de-Maurienne K5 · Saint-Sorlin-d'Arves K6 · Saint-Sulpice I4 · Saint-Thibaud-de-Couz I4 ·
+Saint-Vital K4 · Sainte-Foy-Tarentaise O4 · Sainte-Hélène-du-Lac J5 · Sainte-Hélène-sur-Isère K4 ·
+Sainte-Marie-d'Alvey H4 · Sainte-Marie-de-Cuines K5 · Sainte-Reine J4 · Saisies (Col des) M3 ·
+Salins-Fontaine M5 · Séez N4 · Serrières-en-Chautagne I2 · Sollières-Sardières N6 · Sonnaz I4
+
+**T-U** La Table K5 · Tamié (Abbaye de) K3 · La Tania M5 · Tarentaise (Belvédère de la) P5 ·
+Télégraphe (Col du) L6 · Termignon N6 · Tessens M4 · Thénésol L3 · Thoiry J4 · La Thuile J4 · Thyl L6 ·
+Tignes O5 · Tignes (Barrage de) O5 · Tournon K4 · Tours-en-Savoie L4 · La Toussuire K6 · Traize H3 ·
+Tresserve I3 · Trévignin I3 · La Trinité J5 · Ugine L3
+
+**V-Y** (cases coupées sur la photo) Val-Claret O5 · Val-d'Isère O5 · Val-Thorens M6 · Valezan N4 ·
+Valfréjus M? · Vallée d'Avérole P? · Valloire L? · Valmeinier L? · Valmorel L? · Venthon L? ·
+Verel-de-Montbel H? · Verel-Pragondran I? · Le Verneil K? · Verrens-Arvey K? · Verthemex H? ·
+Villard-d'Héry J? · Villard-Léger K? · Villard-Sallet J? · Villard-sur-Doron M? · Villarembert K? ·
+Villargondran L? · Villarlurin M? · Villarodin-Bourget N? · Villaroger O? · Villaroux J? · Villette M? ·
+Vimines I? · Vions H? · Viviers-du-Lac I? · Voglans I? · Yenne H?
