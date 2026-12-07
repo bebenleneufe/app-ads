@@ -296,3 +296,34 @@ Sommet « La Belle Étoile » (1841) juste au-dessus de Mercury : candidat pour 
 - Pas à pas, complément : « la petite ou la grande » = signaux Chappe « petite activité / grande activité » ;
   « garde le contrôle » = signaux de contrôle ; « maître » = le régulateur ? (lecture Ourse → Plan de l'Ours moins sûre).
 - IS 12 : cette énigme est la 5ᵉ sur 10 (« mi-parcours ») et son visuel est une tour d'échecs = un château → les « quatre châteaux » ?
+
+## 14. Des paroles en l'air — DÉCODÉ avec dCode (vocabulaire de 1854), 7 déc.
+
+| Paire | Mot |
+|---|---|
+| 55-08 | ici |
+| 15-79 | le premier |
+| 26-26 | trente-huit |
+| 57-84 | laisser |
+| 10-73 | sa |
+| 33-58 | tracer / trace |
+| 37-31 | trouver (futur) |
+| 41-08 | le |
+| 59-75 | et |
+| 18-27 | ne |
+| 41-08 | le |
+| 80-55 | quitter (futur) |
+| 27-03 | (vide dans dCode — sans doute « pas ») |
+| 76-27 | lui |
+| 59-75 | et |
+| 25-72 | son |
+| 96-75 | ? (page 96 hors du décodeur dCode, limité à 92) |
+| 64-97 | ? (ligne 97 hors du décodeur) |
+
+Texte : « Ici le premier trente-huit laisse sa trace. / Tu le trouveras / et ne le quitteras [pas], / lui et / son [?] [?]. »
+
+Pistes pour « le premier trente-huit » :
+- 38 = numéro du département de l'Isère → la rivière Isère à sa naissance (Val d'Isère), à suivre avec « son [affluent ?] ».
+  Miolans domine l'Isère (énigme JEU plus loin).
+- 38 = rang des Gémeaux (Gemini) dans la liste latine des constellations → « le premier » = Castor ; « lui et son [frère jumeau ?] ».
+Il manque deux mots : il faut le vocabulaire complet de 1854 (99 × 99) pour les paires 96-75 et 64-97, et vérifier 27-03.
