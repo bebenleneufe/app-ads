@@ -358,3 +358,19 @@ Il manque deux mots : il faut le vocabulaire complet de 1854 (99 × 99) pour les
 - Autre lecture à garder en tête : dans le système Chappe, les signaux 93 à 98 sont des signaux de service, pas des mots.
   La dernière ligne pourrait alors se découper autrement (25-72 « son », 96, 75-64 « à qui », 97) — peu convaincant.
 - Pour conclure il faut le vrai livre de 1854 (99 × 99) : pages 96 ligne 75, 64 ligne 97, 27 ligne 3.
+
+## 17. Des paroles en l'air — MESSAGE COMPLET (7 déc.)
+
+L'utilisateur a retrouvé le livre de 1854 (PDF, 105 pages) :
+- page 96, ligne 75 = « illustre »
+- page 64, ligne 97 = « maison »
+- page 27, ligne 3 = « pas »
+
+**« Ici le premier trente-huit laisse sa trace. Tu le trouveras et ne le quitteras pas, lui et son illustre maison. »**
+
+- « Son illustre maison » : très probablement la Maison de Savoie.
+- « Le premier trente-huit » : à identifier. Piste : Gemini (les Gémeaux) = 38ᵉ constellation de la liste latine ;
+  Thomas signifie « jumeau » ; « le premier Thomas » = Thomas Iᵉʳ, comte de Savoie (il y a aussi un Thomas II, dont le
+  château est au Bourget-du-Lac). À vérifier.
+- Lien avec la suite : « Du blanc au vert » pourrait aller d'Humbert aux Blanches Mains au Comte Vert (Amédée VI).
+- IS 12 (les quatre châteaux à mi-parcours) : des châteaux de la Maison de Savoie ?
