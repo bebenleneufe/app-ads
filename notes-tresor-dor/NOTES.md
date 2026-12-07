@@ -539,3 +539,17 @@ Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances su
 
 ### Inconnu
 - Le soleil ; le pas ; l'arbre ; « le premier trente-huit » ; les quatre châteaux ; la super solution ; 73412.
+
+## 28. Le soleil = la Grande Casse ; nouvelle flèche (7 déc.)
+
+- **Mesure de l'utilisateur : Grésy-sur-Aix → Grande Casse = 52 cm = 78 km = 80 − 2.**
+  PETIT pas de géant = pas de géant (80, le mercure) − Antlia (2ᵉ de la liste latine, précédée d'un signe moins) = 78 km.
+  Le soleil = la Grande Casse, point culminant de la Savoie (Icare : « maximum d'altitude » ; IS 16 : « au zénith »).
+  « Le feu sous la glace » = le soleil sous les glaciers.
+- La flèche est donc la droite Grésy → Grande Casse (cap ≈ 117°), et non Grésy → Fourneaux.
+  Ce qui avait été bâti autour de Fourneaux (Fornax, La Norma, tunnel, Esseillon, Saint-Jean-de-la-Porte sur le trait) est à revoir.
+- Calcul (coordonnées approximatives) : la nouvelle flèche passerait près d'École, du Vallon de Bellevaux ★, de Grésy-sur-Isère,
+  du **Grand Arc** (vers le km 39), de Moûtiers et de Champagny-en-Vanoise.
+- Pas à pas, à tester : au km 50 de la nouvelle flèche (33,3 cm), la perpendiculaire vers le sud-sud-ouest atteindrait
+  **Saint-Jean-de-Maurienne et l'Arc à ≈ 30 km (20 cm)** → « en trois pas, retrouve ton arc » → **pas = 10 km** ;
+  « ex-quadra » = à l'équerre ; Saint-Jean = « l'hymne retentissant » d'En pleine terre (hymne à saint Jean-Baptiste, dont la ville garde des reliques).
