@@ -939,3 +939,16 @@ Ce que la FAQ dit et qu'on n'a pas encore exploité :
   Les « quatre châteaux » (IS 12, à mi-parcours) = quatre châteaux de la Maison de Savoie en Savoie ?
   Candidats : Charbonnières (Aiguebelle, berceau), Chambéry (château des ducs), Le Bourget-du-Lac (Thomas II), Montmélian.
 - Visuel de l'énigme : une tour d'échecs (= un château).
+
+## 60. Comtes de Savoie et châteaux (recherche du 7 déc.)
+
+Liste Wikipédia (« Liste des comtes et ducs de Savoie ») : 19 comtes avant le duché (1416). Relevés :
+1 Humbert Iᵉʳ aux Blanches Mains · 2 Amédée Iᵉʳ la Queue · 3 Othon Iᵉʳ · 4 Pierre Iᵉʳ · 5 Amédée II · 6 Humbert II le Renforcé · 8 Humbert III le Saint ·
+9 Thomas Iᵉʳ l'Ami des communes · 10 Amédée IV · 11 Boniface le Roland · 12 Pierre II Petit Charlemagne · 13 Philippe Iᵉʳ · 16 Aymon le Pacifique ·
+(17 Amédée VI le Comte Vert, de mémoire) · 19 Amédée VIII le Pacifique, devenu 1ᵉʳ duc.
+- « Du blanc au vert » = du 1ᵉʳ comte (Blanches Mains) au 17ᵉ (Comte Vert) ?
+- Deux « le Pacifique » dans la liste (Aymon, Amédée VIII) ↔ « Deux océans, tu traverseras » (Inventa) ? « Des têtes couronnées » ; l'arbre = arbre généalogique
+  (idée initiale de l'utilisateur) ? À creuser, non démontré.
+- Résidences successives des comtes (de mémoire, à vérifier) : **Charbonnières (Aiguebelle)** → **Montmélian** → **Le Bourget-du-Lac** (Thomas II, 1248)
+  → **Chambéry** (acheté par Amédée V en 1295 ; le Comte Vert y est né). Quatre châteaux, tous en Savoie : candidats pour l'IS 12.
+- Position estimée sur la portée (coordonnées approximatives) : Le Bourget ≈ ligne 3 ; Charbonnières ≈ interligne flèche–ligne 3 ; Chambéry et Montmélian ≈ interligne lignes 3–4.
