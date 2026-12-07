@@ -1242,3 +1242,12 @@ Tests proposés : règle Grande Casse → Dent du Chat (Miolans dessus ?) ; châ
   du visuel précédent (A … X), réunis en un seul nom (FAQ : « les extrêmes mélangés se trouvent à un seul endroit » ; C, trière, extrêmes alignés).
 - Reste : « fais ta salutation au soleil », « les quatre victoires sont déjà là » (la reine Victoria a séjourné plusieurs fois à Aix-les-Bains — de mémoire, à vérifier),
   « l'hymne retentissant ».
+
+## 82. « Salutation au soleil » : trait Aix → Grande Casse testé, rien (7 déc., soir)
+
+- Trait du milieu de C–Grésy (lettre X d'AIX) vers la Grande Casse : tombe entre la flèche et le rai (automatique : c'est la médiane), traverse le Revard sans passer par
+  son symbole, passe par le fort de Montperché (Aiguebelle), ne croise rien d'autre de notable. → « fais ta salutation au soleil » n'est sans doute pas un trait à tracer.
+- Reine Victoria : trois séjours à Aix (1885, 1887, 1890), pas quatre → piste écartée pour « les quatre victoires ».
+- Observations à garder : le trait C → Grésy passe par N.-D. de l'Étoile et le Grand Port ; « salutation » au sens religieux = l'Ave Maria (salutation angélique) ;
+  le chevron du visuel = un V renversé (victoire ?) ; une Victoire ailée se dresse sur une proue de navire (Samothrace) ↔ trière, « Ailes ».
+- État d'En pleine terre : 1ʳᵉ strophe bonne (C = Molard Noir, Grésy à un pas, AIX à mi-chemin) ; 2ᵉ strophe ouverte.
