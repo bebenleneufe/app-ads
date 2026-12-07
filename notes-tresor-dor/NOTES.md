@@ -1380,3 +1380,9 @@ Refrain : Allobroges vaillants, dans vos vertes campagnes / Accordez-moi toujour
   La suite exacte du parcours (do ré mi mi fa sol) n'y figure pas telle quelle.
 - Paroles légèrement différentes de la version TTA (« Je viens fêter la constitution », « Proscrite, hélas, un moment de la France », « Et maintenant je suis fière de vous »,
   « dans NOS vertes campagnes »).
+
+## 93. Positions de la, si, do sur la portée « sol = flèche, mi = Miolans » (calcul, 7 déc. soir)
+
+Ce sont des lignes entières (parallèles à la flèche, côté nord-est), pas des points : la = 2,7 km (1,8 cm) ; si = 5,3 km (3,6 cm) ; do = 8,0 km (5,3 cm).
+Sur « la » : château du Châtelard, La Compôte, château de Feissons (90 m), Sainte-Hélène-sur-Isère. Sur « si » : château de Tournon (120 m), Cevins, Château-Vieux / Château-Neuf (Chindrieux).
+Sur « do » : fort de Tamié, tour Gaillarde. Rien de décisif (densité de châteaux) ; sans règle d'avancement le long de la portée, on ne peut pas désigner un point.
