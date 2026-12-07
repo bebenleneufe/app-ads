@@ -1117,3 +1117,13 @@ soleil = Grande Casse, flèche 78,0 km · message télégraphique complet · Mio
 - Le rai reste donc Grande Casse → Molard Noir. Logique d'ordre : l'énigme 6 fixe le rai vers « l'ombre » ; l'énigme 8 (« regarde vers la lumière… trouver l'oreille percée »)
   demande ensuite de trouver Miolans sur ce rai, identifié de façon indépendante par les 143 jours. Parmi les lieux « noir » de la carte, le Molard Noir est le seul
   dont le trait vers la Grande Casse passe par Miolans (vérifié à la règle par l'utilisateur). À confirmer en testant les autres « noir ».
+
+## 71. Rai confirmé ; lien Miolans → Rochefort : « 9 heures » = plein ouest ? (7 déc.)
+
+- Aucun autre lieu « noir » de la carte n'est sur le trait Grande Casse – Miolans (vérifié par l'utilisateur) → le rai vers le Molard Noir est retenu comme solide.
+- Passage de l'énigme 8 à la 9 — hypothèse : le Prélude dit « mon neuvième donne l'heure » ; le visuel de l'énigme 9 est un cercle avec un point (cadran, et roue de Mandrin).
+  **Neuvième → 9 heures → sur un cadran, la gauche : plein ouest.** « Poursuis… sans hésitation » = tout droit.
+- Coordonnées : château de Miolans 45,5800° N ; « château de Mandrin » (Rochefort, Wikidata) ≈ 45,585° N. **Même latitude à ≈ 500 m près sur 36 km** :
+  Rochefort est plein ouest de Miolans (cap ≈ 271°). Distance ≈ 36 km.
+- « Remonte le temps » : de Sade (1772-1773) à Mandrin (1755) ; « cherche dans le pays » : l'Avant-Pays savoyard ? À vérifier sur la carte :
+  l'horizontale passant par Miolans tombe-t-elle sur le symbole de Rochefort ?
