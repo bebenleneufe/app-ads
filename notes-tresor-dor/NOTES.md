@@ -739,3 +739,15 @@ Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ;
 - Visuel de Droit au but, lecture possible : creux en U = la boucle du Rhône ; butte = la colline dans la boucle ; bloc polygonal = rocher ou plate-forme ;
   arche dans un rectangle = pont ou stèle. Non confirmé.
 - Sécurité : bord de falaise. Super solution toujours nécessaire pour le point exact.
+
+## 46. Super solution — essais du 7 déc. (sans résultat)
+
+- Visuel du Prélude (page 16) : deux flèches superposées, celle du haut vers la droite, celle du bas vers la gauche
+  (« dans un sens comme dans l'autre »).
+- Testé sans obtenir de phrase : le kᵉ mot de chaque énigme (k = 1 à 45), depuis le début, depuis la fin, en alternant début / fin
+  d'une énigme à l'autre (dans les deux sens), avec ou sans titres, apostrophes soudées ou non, ordre du livre et ordre de résolution ;
+  diagonales (nᵉ mot de la nᵉ énigme).
+- Observation : En pleine terre, première énigme du livre, compte exactement 38 mots (apostrophes soudées, hors titre).
+  « Le premier trente-huit » pourrait aussi désigner cela. Le 38ᵉ mot de chaque énigme ne donne rien de lisible.
+- Premiers mots dans l'ordre du livre : De / Ici / De / Pour / Mon / De / Il / Si / Mon / À. Trois énigmes commencent par « De » (« De là… »).
+- Pistes restantes : rôle de 73412 (visuel de Jeu, 7ᵉ énigme du livre) ; lecture en boustrophédon ; lettres plutôt que mots.
