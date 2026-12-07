@@ -402,3 +402,12 @@ L'utilisateur a retrouvé le livre de 1854 (PDF, 105 pages) :
 - Décompte Maison de Savoie : l'utilisateur trouve Victor-Emmanuel Iᵉʳ au 38ᵉ rang, pas Charles-Félix → piste Hautecombe non confirmée.
 - Le vocabulaire de 1854 contient Thomas, Amédée, Charles, Félix, Victor, Emmanuel, comte, Duc, roi, Chambéry :
   « trente-huit » est donc un choix délibéré de l'auteur. Sens toujours inconnu.
+
+## 20. Jeu — Miolans vérifié ; portée non confirmée (7 déc.)
+
+- Sade : enfermé à Miolans le 8 décembre 1772 (certaines sources : le 9), évadé le 30 avril 1773 → 143 jours. Lieu acquis.
+- Mesures de l'utilisateur : Miolans est à 2 cm (3 km) de la flèche, côté nord-est ; l'Arc à 4,5 cm (6,75 km) au km 50, côté sud-ouest.
+  → pas d'interligne régulier commun : l'hypothèse de portée du § 19 est fausse telle quelle.
+- Non expliqués dans Jeu : « l'oreille percée », le féminin (« elle », « descends-la »), le visuel 73412.
+- Ordre des énigmes (IS 15) : 5.4.6.10.2.9.1.7.8.3 = Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles en l'air,
+  Du blanc au vert, En pleine terre, Jeu, Poursuis…, Droit au but.
