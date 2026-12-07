@@ -1155,3 +1155,16 @@ soleil = Grande Casse, flèche 78,0 km · message télégraphique complet · Mio
 - Lecture : « mon neuvième donne l'heure » → 9 heures → la gauche → plein ouest depuis Miolans (énigme 8) jusqu'à Rochefort (énigme 9, Mandrin, la roue).
   Deux châteaux identifiés indépendamment (143 jours de Sade ; Mandrin) et alignés à 1 mm : lien 8 → 9 jugé bon (≈ 75-80 %).
   Réserve : l'alignement se lit sur les lignes bleues de la carte, pas sur le bord du papier.
+
+## 75. Super solution — deuxième série d'essais (7 déc.), sans résultat
+
+Avec le message corrigé (« a laissé »), longueurs des dix énigmes dans l'ordre du livre (apostrophes soudées, hors titres et hors codes) : 38, 20, 70, 54, 58, 35, 43, 47, 55, 67 mots.
+Testé sans obtenir de phrase :
+- le Nᵉ mot de chaque énigme, N = 1 à 39, depuis le début et depuis la fin, ordre du livre et ordre de résolution ;
+- mot de rang « numéro dans le livre » dans l'ordre de résolution, et l'inverse ; diagonales ;
+- mots n° 7-3-4-1-2, 2-1-4-3-7, 4-5-6, 6-5-4 de chaque énigme ; premiers et derniers mots des énigmes n° 7, 3, 4, 1, 2 ;
+- acrostiches et lettres finales des vers ;
+- paires des codes du livre lues comme (énigme, mot).
+Observations : premiers mots (ordre du livre) De / Ici / De / Pour / Mon / De / Il / Si / Mon / À ; derniers mots retentissant / maison / joué / toujours / Savoie / Ailes / gré / voie / s'éclaircira / là.
+Plusieurs énigmes contiennent des vers de remplissage (« Ne te décourage pas », « Mais n'abandonne pas », « Et n'oublie pas… ») comme dans la chasse de Haute-Savoie,
+où ils servaient à caler la position d'un mot : un schéma « Nᵉ mot » reste probable, mais la clé (le nombre, et la façon de compter) manque.
