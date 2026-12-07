@@ -999,3 +999,23 @@ soit ≈ 18 sur 150. On en observe une quinzaine : ce relevé ne prouve rien à 
 
 **Point à revoir** : Wikidata place un « château de Mandrin » (Rochefort) à n = −21,4 km, soit 1,4 km de la ligne 4 (≈ 9 mm sur la carte),
 alors que l'utilisateur l'a jugé « dessus ». Coordonnée ou identification à vérifier ; cela touche l'argument « hors de portée ».
+
+## 63. Confiance et inventaire des traits explicitement demandés par le livre (7 déc.)
+
+Confiance estimée : flèche ≈ 99 % (utilisateur) ; pas de géant 80 ≈ 90 % ; PETIT pas 78 ≈ 90 % (mesuré, 78,0 km) ; pas 10 ≈ 85 % ;
+portée « cinq parallèles à la flèche, tous les 10 km, flèche = sol » ≈ 60 % (construction non demandée telle quelle par le texte).
+
+Traits que les textes demandent, dans l'ordre de résolution :
+| N° | Énigme | Consigne | Trait | Cap | Longueur |
+|---|---|---|---|---|---|
+| a | 3 Le feu sous la glace | « lance une flèche… suis sa trajectoire » | Grésy → Grande Casse | 117° | 78 km (7,8 pas) |
+| b | 4 Pas à pas | « file tout droit ex-quadra… en trois pas » | km 50 de la flèche → Saint-Jean-de-Maurienne | 207° | 30 km (3 pas) |
+| c | 6 Du blanc au vert | « trace un rai vers l'ombre » (depuis le soleil) | Grande Casse → Miolans → Molard Noir | 291° | 53,6 km jusqu'à Miolans, ≈ 83 km jusqu'au Molard Noir |
+| d | 7 En pleine terre | « De C, regarde vers la trière » | Mont Saint-Michel → La Féclaz → Grésy | ≈ 345° | 20 km (2 pas) |
+| e | 7 En pleine terre | « fais ta salutation au soleil » | ? (un trait vers la Grande Casse) | — | — |
+| f | 10 Droit au but | « compte un demi-pas… la route s'arrête » | Rochefort → route du Borgey / Belvédère des Fils | nord | 5 km (0,5 pas) |
+Non tracés : Prélude, Inventa (un point), Des paroles en l'air, Jeu (un point sur c), énigme 9 (un point).
+
+Constats : aucun de ces traits n'est parallèle à un autre ; a et c partent du même point (le soleil) et s'écartent de ≈ 6° ; b est perpendiculaire à a ;
+d rejoint le départ de a. Le « rai » est littéralement un rayon du soleil. Idée non vérifiée : une portée en éventail depuis le soleil
+(cf. l'« antenne harpe » du Belvédère des Fils, dont les fils convergent en un point).
