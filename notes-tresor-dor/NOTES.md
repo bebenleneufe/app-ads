@@ -1462,3 +1462,14 @@ Calcul des caps vers Grésy / les gorges du Sierroz depuis les lieux voisins (br
   (c) une distance, 21,53 m ; (d) « L.L » = deux L, deux équerres (deux angles droits), ou « elle, elle ».
 - Autres candidats : SOL MI = sud-est (§ 94) ; le 7 de 73412 ; 143 ; 4.5.6 (5 h et 6 h jamais utilisées).
 - Sans connaître le repère de départ sur place, impossible de trancher.
+
+## 100. 21.53 lu avec le vocabulaire télégraphique (idée de l'utilisateur, 7 déc. soir)
+
+Vérifié dans la table du vocabulaire de 1854 :
+- **21-53 = « affaisser, affaissement »** ; lu dans l'autre sens, **53-21 = « arriver »**.
+- 21.53 a exactement la forme des codes de « Des paroles en l'air » (paires séparées par un point), et le livre le réserve pour plus tard (« pas ENCORE », erratum : « en deuxième lecture »).
+  « Dans un sens comme dans l'autre » (Droit au but) : affaissement / arriver.
+- Rapprochement : la 4ᵉ forme du visuel de Droit au but est un trait avec un creux en U = un affaissement de terrain (doline, cuvette — fréquentes sur un plateau calcaire comme celui du Mont Tournier).
+  Lecture possible de la super solution : on est « arrivé » à un affaissement ; ou la cache est repérée par rapport à un creux du terrain. Non démontré.
+- Autres nombres dans la même table : **14-3 = « dénouer, dénoûment »** (143 journées) ; 21-5 = « perpendiculaire » ; 7-34 = « journalier » ; 4-5 = Deux-Sèvres ; 5-6 = Nord (département) ; 92-14 = spacieux ; 10-12 = Russie.
+  Prudence : toute paire donne un mot (8 000 entrées), le risque de coïncidence est réel. Les plus parlants : affaissement / arriver, dénouement.
