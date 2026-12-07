@@ -1097,3 +1097,14 @@ soleil = Grande Casse, flèche 78,0 km · message télégraphique complet · Mio
 - Jeu : « oreille percée », « descends-la », « rends-lui sa liberté ».
 - Énigme 9 : « donne l'heure », « cherche dans le pays », passage de Miolans à Rochefort.
 - Super solution.
+
+## 69. Deux vérifications de l'audit (7 déc.)
+
+- **Rochefort : 16 cm de la flèche d'après l'utilisateur (= 24 km = 2,4 pas)**, et non 13,3 cm. Contredit le « on peut considérer qu'il est dessus » précédent
+  et les coordonnées (≈ 14 cm). À éclaircir : mesure à l'équerre sur la flèche prolongée à l'ouest de Grésy ? Tant que ce n'est pas réglé,
+  l'argument « hors de portée » et la note « si » de Rochefort ne sont PAS acquis.
+- Lieux « ombre / noir » relevés sur la carte par l'utilisateur : **Saint-Ombre**, Le Grand Roc Noir, Le Cheval Noir, l'Aiguille Noire, la Pointe de Roche Noire,
+  le Molard Noir, le lac Noir de Montsapey, le lac Noir de Sainte-Foy-Tarentaise, le Nant Noir, la Combe Noire, le Bois Noir.
+- **Saint-Ombre** (de mémoire : quartier de Chambéry-le-Vieux) est le seul « ombre » littéral. Précédent : dans la chasse de Haute-Savoie, l'auteur
+  a utilisé un lieu-dit nommé « Ombre ». → candidat prioritaire pour « Trace un rai vers l'ombre » : Grande Casse → Saint-Ombre.
+  D'après des coordonnées approximatives, ce rai-là passerait à ≈ 4 km de Miolans (donc pas dessus). À tracer et à relever (A, B, X).
