@@ -1541,3 +1541,10 @@ Dépliant officiel « Les Balcons de St-Maurice-de-Rotherens » (APST, 2015, PDF
 Échos avec le livre : « mon neuvième [donne] l'heure » ; « le tour est joué », « Pour un tour du monde » (pierre qui tourne, Mont TOURnier) ; « chemin de lianes » (10 fils, 10 énigmes) ; « Le feu… » ; « Lève la tête » (le Mont Tournier domine).
 Dessin : stèle (rectangle) → Mont Tournier (butte) → Pierre qui Vire (bloc) → col / Dronière (creux) : l'ordre colle avec le tracé Visorando, pas avec celui du dépliant (Pierre Vire avant le sommet).
 Confiance ≈ 45 % que la cache soit sur ce parcours plutôt qu'au belvédère même. À vérifier : forme réelle de la Pierre qui Vire, propriétaire du terrain.
+
+## 108. Pierre qui Vire = 3e symbole ? Recherche du 1er symbole (7 déc.)
+
+- Photo de la Pierre qui Vire (utilisateur) : bloc à facettes, penché, plus large en haut ; très proche du 3e symbole (bloc à pans, incliné). Piste randonnée ≈ 60 %.
+- 1er symbole = rectangle ouvert en bas avec une voûte. Recherches web : aucun inventaire des lieux-dits (Les Sérus, L'Échalou/Échelou, Le Vernay, La Boissière : simples noms de rues). Overpass/OSM injoignable.
+- Éléments relevés dans des récits : « four à pain » (photo sans lieu, Altituderando 2017) ; aux Rives : croix-oratoire pierre et métal, puits en pierre, four ; au sommet du Mont Tournier : ancienne borne géodésique (CAF Meythet 2019, page disparue) ; Pierre qui Vire : rigoles (« sang des sacrifices »), monolithe en équilibre sur une petite barre rocheuse ; grotte de Jean Gonet et Trou de la Mule sous le belvédère (hors sentier, exposé).
+- Candidats 1er symbole, par ordre : puits couvert ou four à pain d'un hameau traversé (Au Fay, Les Sérus) ; croix-oratoire ; entrée de grotte (peu probable, dangereux). Non vérifié : à contrôler sur Street View (la route va jusqu'aux Sérus).
