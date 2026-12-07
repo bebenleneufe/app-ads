@@ -1019,3 +1019,12 @@ Non tracés : Prélude, Inventa (un point), Des paroles en l'air, Jeu (un point 
 Constats : aucun de ces traits n'est parallèle à un autre ; a et c partent du même point (le soleil) et s'écartent de ≈ 6° ; b est perpendiculaire à a ;
 d rejoint le départ de a. Le « rai » est littéralement un rayon du soleil. Idée non vérifiée : une portée en éventail depuis le soleil
 (cf. l'« antenne harpe » du Belvédère des Fils, dont les fils convergent en un point).
+
+## 64. Éventail depuis la Grande Casse : angles calculés (7 déc.)
+
+Angle de chaque lieu vu de la Grande Casse, par rapport à la flèche (côté sud-ouest positif), d'après les coordonnées :
+flèche (Grésy) 0° · Hautecombe 0,5° · La Féclaz 5,0° · **Miolans 5,7°** · Molard Noir 6,1° · Le Bourget 6,9° · **Belvédère des Fils ≈ 11,4°** (coord. approx.) ·
+Mont Saint-Michel 12,7° · Chambéry 13,0° · Rochefort 13,7° · Les Marches 17,9° · Saint-Jean-de-Maurienne 48° · Chevron −11,2° (côté nord-est).
+- Avis de l'utilisateur : le rayon vers La Féclaz est trop proche du rai (0,7° d'écart) ; celui vers le Mont Saint-Michel a un écart plus crédible (7° du rai).
+- Observation : flèche 0°, rai 5,7°, et le Belvédère des Fils à ≈ 11,4° = deux fois l'écart flèche–rai (à ± 0,4° près, position du belvédère approximative).
+  tan 5,7° ≈ 0,1 : l'écart entre deux rayons vaut 1/10 de la distance au soleil. À tester sur la carte.
