@@ -256,3 +256,16 @@ Sommet « La Belle Étoile » (1841) juste au-dessus de Mercury : candidat pour 
 - Hypothèse de mesure : « À la cinquantaine… déplace le séparateur » = 50 → 5,0 : le pas vaudrait 5 km ;
   « en trois pas » = 15 km (≈ 10 cm sur la carte) pour « retrouver ton arc » (la rivière Arc ?). À mesurer.
 - Non expliqué : « garde le contrôle, sois le maître absolu », point de départ exact des trois pas.
+
+## 11. Pas à pas — mesure du pas : 10 km ? (7 déc.)
+
+- Test « pas = 5 km » : rien à 10 cm à l'est ni à l'ouest de Fourneaux → abandonné.
+- Nouvelle lecture, le long de la flèche Grésy → Fourneaux (80 km) :
+  - km 40 (26,7 cm) : la flèche croiserait l'Arc vers Épierre (« ex-quadra » = on sort de la quarantaine) ;
+  - km 50 (33,3 cm) : vers le Lac du Loup, entre Montgellafrey et Montaimont (« à la cinquantaine ») ;
+    Lupus (le Loup) est aussi la 50ᵉ constellation de la liste latine ;
+  - km 50 → km 80 = 30 km = « trois pas » pour « retrouver ton arc » (l'Arc à Fourneaux) → pas = 10 km ;
+  - « Déplace le séparateur » : 80 km = 8,0 pas.
+- À vérifier à la règle sur la carte. Positions calculées, pas lues.
+- Liste latine (88) utile : 2 Antlia, 24 Columba, 37 Fornax, 38 Gemini, 40 Hercules, 50 Lupus, 53 Mensa,
+  57 Norma, 71 Sagitta, 72 Sagittarius, 83 Ursa Major, 84 Ursa Minor.
