@@ -387,3 +387,18 @@ L'utilisateur a retrouvé le livre de 1854 (PDF, 105 pages) :
   (« lui a donné sa voix ») et le X du visuel ; « un prénom » = LI/Lee ? → F-É-LI-X = FÉLIX ? Le 2ᵉ (« est le MIEN ») non expliqué.
 - Visuel : une droite avec un X au bout, puis les repères B et A. « Trace un rai vers l'ombre ».
 - « Sois intègre / ne te laisse pas distraire / sois le plus malin » : vocabulaire de calcul (entier, soustraire, plus) ? Non exploité.
+
+## 19. La portée musicale (IS 17) — hypothèse à mesurer (7 déc.)
+
+- IS 17 : « Dès la troisième énigme, commence à tracer la portée musicale. » La 3ᵉ énigme est Le feu sous la glace :
+  la flèche Grésy → Fourneaux serait donc une ligne de la portée (5 lignes parallèles).
+- Coïncidence relevée dans les mesures déjà faites :
+  - au km 50, l'Arc est à ≈ 4,5 cm de la flèche côté sud-ouest (« en trois pas, retrouve ton arc » → 3 interlignes) ;
+  - Miolans serait à ≈ 2,4 km (≈ 1,6 cm) de la flèche côté nord-est, d'après un calcul sur coordonnées approximatives.
+  → interligne ≈ 1,5 cm (≈ 2,25 à 2,5 km) ; 3 interlignes d'un côté + 1 de l'autre = 4 interlignes = 5 lignes.
+- En clé de sol : 1ʳᵉ ligne = MI (Miolans ?), 2ᵉ ligne = SOL (la flèche, qui part de Grésy = clé de sol ?), puis SI, RÉ, FA.
+- À mesurer : distance perpendiculaire de Miolans à la flèche ; distance de l'Arc à la flèche au km 50 (remesure).
+- FAQ rappelée par l'utilisateur : le « rai vers l'ombre » (Du blanc au vert) part du soleil.
+- Décompte Maison de Savoie : l'utilisateur trouve Victor-Emmanuel Iᵉʳ au 38ᵉ rang, pas Charles-Félix → piste Hautecombe non confirmée.
+- Le vocabulaire de 1854 contient Thomas, Amédée, Charles, Félix, Victor, Emmanuel, comte, Duc, roi, Chambéry :
+  « trente-huit » est donc un choix délibéré de l'auteur. Sens toujours inconnu.
