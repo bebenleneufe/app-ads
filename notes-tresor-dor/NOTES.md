@@ -1571,3 +1571,10 @@ Source : sentier-nature.com (G. Barré), billets 2007 et 17 déc. 2023, photos a
 - La dalle est à quelques mètres de la pierre, sur le sentier d'accès, à côté du banc. Deux rigoles (texte Altituderando) ; celle photographiée est un canal rectiligne, profond d'une vingtaine de cm, long de plusieurs mètres, avec une cuvette latérale (herbe dedans). Légende : sang des sacrifices ; « Tourne ou vire » dit trois fois.
 - En coupe, la dalle plate + la rigole = un trait horizontal avec un creux en U : compatible avec le 4e symbole, et placée juste à côté du 3e (bloc penché). À faire valider par l'utilisateur.
 - Même album : photo légendée « Four à pain » = petit édicule de pierre (deux piliers, toit à deux pans, ouverture rectangulaire fleurie), lieu non précisé sur le plateau. Cadre rectangulaire mais pas de voûte.
+
+## 112. Clairière de la Pierre Vire : photos (7 déc.)
+
+Sources : Komoot (highlight 3909180), Altituderando, sentier-nature.com.
+- La pierre est posée au bord d'un petit ressaut rocheux, vue dégagée vers l'ouest / nord-ouest (Rhône, plateau). Devant elle : la dalle calcaire à rigoles, un sentier de terre, de l'herbe rase ; buissons des deux côtés ; un banc en bois en retrait. Espace restreint (confirmé par un récit). Aucune construction, aucune butte, aucun cadre à voûte visible.
+- Dans le panorama depuis ce secteur : une colline isolée, basse et dissymétrique, de l'autre côté du Rhône (probablement la Montagne d'Izieu, à confirmer). Forme proche du 2e symbole (butte plate à versants inégaux). La même colline est au centre du panorama pris au belvédère des Fils.
+- Trouvé au passage sur la même page Komoot : ruines du **Castel de Montbel** = pan de mur avec une brèche en forme de voûte donnant sur la plaine. Forme proche du 1er symbole, mais à une dizaine de km au sud (Chartreuse). Montbel figurait déjà parmi les châteaux candidats de l'IS 12.
