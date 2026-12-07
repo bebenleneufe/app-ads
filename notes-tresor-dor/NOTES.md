@@ -1501,3 +1501,10 @@ Vérifié dans la table du vocabulaire de 1854 :
 - Photo Google Maps de **mai 2021** (trois mois après l'enfouissement) fournie par l'utilisateur : sur l'aire d'envol, dalles alvéolées en plastique et une planche en demi-disque
   (bord droit en haut, arrondi dessous) qui rappelle la 4ᵉ forme du visuel (trait avec un creux). Objet mobile : indice fragile, mais contemporain de la cache.
 - Correspondances proposées pour le visuel de Droit au but : arche = poste EDF (parcelle 1576) ; butte = stèle ; bloc = rochers du bord ; creux = aire d'envol / planche / ancrage / affaissement du sol.
+
+## 104. Belvédère des Fils : photos de plus loin (plaque, panorama)
+
+- Plaque de la stèle : « En 1912 c'est ici qu'aboutissait "l'antenne harpe" de la puissante station TSF établie par l'ingénieur Clemens Galletti de Cadilhac. Elle fut entendue en Amérique. L'antenne était gardée par J. Gros. Offerte par le C.H.C.R, 12 juin 1988. » Dessin d'un éventail de fils à gauche du texte.
+- Panorama : de gauche à droite, stèle, plateforme d'envol en planches collée à la stèle, vue sur le Rhône et une colline arrondie en face, rocher, cabane à toit de tuiles, ligne électrique. Dans le pré : poteau, poste électrique tagué.
+- Conséquence : la piste d'envol n'est PAS à droite du rocher ; ma lecture gauche-droite du §103 (stèle, pierres, rocher, aire d'envol) est fausse pour le 4e symbole.
+- Boucle possible : énigme 2 = Christophe Colomb (Amérique, « deux océans »), site final = antenne « entendue en Amérique ». « Harpe » = fil musical.
