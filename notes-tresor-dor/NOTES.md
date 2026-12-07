@@ -1473,3 +1473,13 @@ Vérifié dans la table du vocabulaire de 1854 :
   Lecture possible de la super solution : on est « arrivé » à un affaissement ; ou la cache est repérée par rapport à un creux du terrain. Non démontré.
 - Autres nombres dans la même table : **14-3 = « dénouer, dénoûment »** (143 journées) ; 21-5 = « perpendiculaire » ; 7-34 = « journalier » ; 4-5 = Deux-Sèvres ; 5-6 = Nord (département) ; 92-14 = spacieux ; 10-12 = Russie.
   Prudence : toute paire donne un mot (8 000 entrées), le risque de coïncidence est réel. Les plus parlants : affaissement / arriver, dénouement.
+
+## 101. Terrain du Belvédère des Fils : cadastre et profil (captures de l'utilisateur, 7 déc. soir)
+
+- Itinéraire balisé : point 3 = parking (≈ 45,6311 N, 5,6900 E, 711 m), au carrefour du « Chemin du Point de Vue » ; point 4 = Belvédère des Fils (≈ 45,6326 N, 5,6875 E).
+  Du parking au belvédère : ≈ 250 m vers le nord-ouest, par un chemin qui longe les parcelles 0175 / 0183 / 0184 / 1594 / 1485 ; symbole ⊗ sur la petite parcelle 1576, à côté du belvédère ;
+  limite de section « 0A » (tirets verts) le long de la falaise.
+- Profil en long de la randonnée : un creux net en V vers le km 4, dont le fond est exactement le belvédère (on y descend depuis le parking puis on remonte).
+  → ressemble à la 4ᵉ forme du visuel de Droit au but (trait horizontal avec un creux) et au mot « affaissement » (21-53). Réserve : tout aller-retour vers un point plus bas dessine ce V.
+- Le secteur est découpé en parcelles numérotées (probablement privées) ; seuls le chemin et ses abords immédiats sont sûrement publics. Le livre affirme que la cache n'est pas sur terrain privé :
+  à vérifier au cadastre avant toute fouille. Bord de falaise : prudence.
