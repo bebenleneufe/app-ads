@@ -1293,3 +1293,12 @@ Le fort d'Aiton est aussi sur le trait, mais c'est un fort (exclu par la FAQ —
   le lègue par testament aux Chartreux (chartreuse de Pierre-Châtel, siège de l'ordre de l'Annonciade) ; fort construit en 1825. Commune de Virignin (Ain), rive droite du Rhône.
 - Lecture possible : « Du blanc au vert » = d'Humbert aux Blanches Mains (énigme 5) au Comte Vert (Pierre-Châtel) ; « Mon troisième est un prénom » = PIERRE(-Châtel) ;
   le rai traverserait tout le département, du soleil au Rhône. Réserve : Pierre-Châtel est dans l'Ain (FAQ : les quatre châteaux sont en Savoie ; mais « tous les éléments ne concernent pas la Savoie »).
+
+## 87. Super solution : idées de l'utilisateur du 7 déc. (soir)
+
+- Idée « mots-clés à des rangs variables » (pas, est, chemin, maître = mètre…) : le vocabulaire existe (« De » ouvre les énigmes 1, 3, 6 du livre ; « là » est le dernier mot
+  du livre ; « maître » une seule fois, énigme 10, rang 58 ou 13ᵉ avant la fin, dans un vers de remplissage ; « est » dans 3, 5, 7, 9 ; « pas » partout), mais sans règle
+  de rang on peut fabriquer n'importe quelle consigne.
+- Recherche contrainte par « maître » : 4 160 combinaisons (ordres livre / résolution / boucle dans les deux sens et toutes rotations ; deux façons de compter ; depuis le début
+  ou la fin ; rang constant ou progressant de −6 à +6 par énigme). Aucune phrase lisible.
+- Idée « composer la mélodie avec la portée » : pas encore possible, la portée n'est pas établie. Notes données par le livre : do (C), sol-mi (73412 sur Miolans), ré (rai), mi (MIEN).
