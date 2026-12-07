@@ -1302,3 +1302,25 @@ Le fort d'Aiton est aussi sur le trait, mais c'est un fort (exclu par la FAQ —
 - Recherche contrainte par « maître » : 4 160 combinaisons (ordres livre / résolution / boucle dans les deux sens et toutes rotations ; deux façons de compter ; depuis le début
   ou la fin ; rang constant ou progressant de −6 à +6 par énigme). Aucune phrase lisible.
 - Idée « composer la mélodie avec la portée » : pas encore possible, la portée n'est pas établie. Notes données par le livre : do (C), sol-mi (73412 sur Miolans), ré (rai), mi (MIEN).
+
+## 88. Portée « SOL = flèche, MI = parallèle par Miolans » : notes des étapes (calcul, 7 déc. soir)
+
+Hypothèse : 73412 sur MIOLANS = « SOL MI » nomme deux lignes voisines de la portée en clé de sol : la flèche vers le SOLeil = ligne du sol ; la parallèle par MIolans = ligne du mi.
+Interligne = écart de Miolans à la flèche = 5,35 km (≈ demi-pas) ; un degré = 2,7 km. Notes (nom seul, sans tenir compte de l'octave) des lieux des énigmes :
+
+| Énigme (ordre de résolution) | Lieu | Écart à la flèche | Note | Erreur |
+|---|---|---|---|---|
+| 2 Inventa / 3 Le feu sous la glace | Grésy, Grande Casse | 0 | SOL | 0 |
+| 4 Pas à pas / 5 Des paroles en l'air | Saint-Jean-de-Maurienne | 30,0 km | DO | 0,6 km |
+| 6 Du blanc au vert | bout du rai (Dent du Chat / Molard Noir) | 8,4-8,8 km | RÉ | 0,4-0,8 km |
+| 7 En pleine terre | Aix, milieu C–Grésy | 4,4 km | MI | 0,9 km |
+| 8 Jeu | Miolans | 5,3 km | MI | 0 |
+| 9 Poursuis… | Rochefort | ≈ 20,9 km | FA | 0,5 km |
+| 10 Droit au but | Belvédère des Fils / bout de route | ≈ 18 km | SOL | 0,4-1,1 km |
+
+→ **sol, sol, do, do, ré, mi, mi, fa, sol** : à partir de la 4ᵉ énigme, les noms des notes montent la gamme dans l'ordre do-ré-mi-fa-sol. (Demi-degré = 1,3 km : toutes les erreurs sont en dessous.)
+- Cohérences : rai = RÉ ; Saint-Jean = DO / ut (hymne à saint Jean « Ut queant laxis ») ; Miolans = MI.
+- Réserves : les octaves ne se suivent pas (Saint-Jean est très bas sous la portée) ; positions de Rochefort et du Borgey approximatives ; avec un interligne de 5,0 km pile, Saint-Jean devient si.
+  Probabilité par hasard d'obtenir do-ré-mi-fa-sol dans l'ordre : de l'ordre de 1 sur 2 000, à pondérer par les essais déjà faits.
+- Piste liée : « l'hymne retentissant » = le chant des Allobroges, hymne de la Savoie (« Je te salue, ô terre hospitalière… » ; refrain sur la Liberté) :
+  « En pleine TERRE », « fais ta SALUTation », « rends-lui sa… liberté ». À vérifier (paroles et mélodie).
