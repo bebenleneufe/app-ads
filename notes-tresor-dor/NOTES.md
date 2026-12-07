@@ -374,3 +374,16 @@ L'utilisateur a retrouvé le livre de 1854 (PDF, 105 pages) :
   château est au Bourget-du-Lac). À vérifier.
 - Lien avec la suite : « Du blanc au vert » pourrait aller d'Humbert aux Blanches Mains au Comte Vert (Amédée VI).
 - IS 12 (les quatre châteaux à mi-parcours) : des châteaux de la Maison de Savoie ?
+
+## 18. Du blanc au vert / « le premier trente-huit » — pistes (7 déc.)
+
+- Décompte des chefs de la Maison de Savoie (comtes, puis ducs, puis rois de Sardaigne), fait de mémoire, à vérifier :
+  1 Humbert Iᵉʳ aux Blanches Mains … 17 Amédée VI le Comte Vert … 19 Amédée VIII (1ᵉʳ duc) … 33 Victor-Amédée II (1ᵉʳ roi),
+  34 Charles-Emmanuel III, 35 Victor-Amédée III, 36 Charles-Emmanuel IV, 37 Victor-Emmanuel Iᵉʳ, **38 Charles-Félix**.
+- Charles-Félix a fait restaurer l'abbaye de Hautecombe (1824) et y est enterré, dans la nécropole de sa maison.
+  → « Ici … le trente-huit laisse sa trace … lui et son illustre maison » = Hautecombe ? (case I 3, ★★ sur la carte).
+  Cette lecture remplace la piste Gémeaux → Thomas Iᵉʳ. « Le premier » reste à expliquer.
+- Charade de « Du blanc au vert », essai par lettres : F = un E qui a perdu une dent ; X = la croix du bulletin de vote
+  (« lui a donné sa voix ») et le X du visuel ; « un prénom » = LI/Lee ? → F-É-LI-X = FÉLIX ? Le 2ᵉ (« est le MIEN ») non expliqué.
+- Visuel : une droite avec un X au bout, puis les repères B et A. « Trace un rai vers l'ombre ».
+- « Sois intègre / ne te laisse pas distraire / sois le plus malin » : vocabulaire de calcul (entier, soustraire, plus) ? Non exploité.
