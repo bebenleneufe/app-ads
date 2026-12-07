@@ -1284,3 +1284,12 @@ Le fort d'Aiton est aussi sur le trait, mais c'est un fort (exclu par la FAQ —
 - « lui a donné sa voix » = l'a choisi → **Choisel** ? « un prénom » : Saint-**Jean**-de-Chevelu (La Forest) ou Saint-**Paul** (Choisel) ?
 - Réserve : le secteur de Yenne est dense en châteaux (Lutrin, Cummugnin, Ameysin, la Dragonnière à 3-5 mm du trait). Coordonnées non vérifiées sur la carte.
 - Ces trois châteaux sont AU-DELÀ du Chat : zone jamais relevée sur la carte par l'utilisateur.
+
+## 86. Le rai prolongé au-delà du Chat : vers Pierre-Châtel ? (7 déc., soir)
+
+- Photo de l'utilisateur (secteur Yenne) : le rai prolongé passe par Saint-Paul-sur-Yenne / Chevelu / Ameysin, avec plusieurs petits rectangles (symboles de château,
+  sans nom) près du trait ; « certains oui, d'autres non » pour La Forest / Choisel / Chambuet. Le trait semble aboutir au Rhône vers le **défilé de Pierre-Châtel** (lecture de photo, à confirmer).
+- **Pierre-Châtel** (vérifié en ligne) : ancien château et résidence des comtes de Savoie d'Amédée III à Pierre II (qui y serait mort) ; en 1383, **Amédée VI, le Comte Vert**,
+  le lègue par testament aux Chartreux (chartreuse de Pierre-Châtel, siège de l'ordre de l'Annonciade) ; fort construit en 1825. Commune de Virignin (Ain), rive droite du Rhône.
+- Lecture possible : « Du blanc au vert » = d'Humbert aux Blanches Mains (énigme 5) au Comte Vert (Pierre-Châtel) ; « Mon troisième est un prénom » = PIERRE(-Châtel) ;
+  le rai traverserait tout le département, du soleil au Rhône. Réserve : Pierre-Châtel est dans l'Ain (FAQ : les quatre châteaux sont en Savoie ; mais « tous les éléments ne concernent pas la Savoie »).
