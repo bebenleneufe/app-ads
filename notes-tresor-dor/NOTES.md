@@ -1415,3 +1415,14 @@ Tiges + branches = un arbre qui n'est pas végétal ; douze branches = « duodec
   Lien avec le vapeur encore à trouver (la FAQ dit que l'IS 4 permet de s'en passer).
 - Recherche de la distance avec cette grille (tiges) : 21.53 → Bois, Bois, Terre, Feu ; 143 → Bois, Feu, Feu ; 4.5.6 → Feu, Terre, Terre ; 80 / 78 / 10 : rien de net.
   Seul candidat : le 7 de 73412 (Métal, ré, ouest, blanc), chiffre qui reste hors de SOL MI. Distance NON déterminée.
+
+## 96. Idée de l'utilisateur : une branche de l'arbre à douze pointe vers Grésy (7 déc. soir)
+
+Calcul des caps vers Grésy / les gorges du Sierroz depuis les lieux voisins (branches à 30° d'intervalle) :
+- **depuis l'abbaye de Hautecombe, les gorges du Sierroz sont au cap 118,7° ≈ 120°** (7,0 km) ; la flèche Grésy → Grande Casse continue au cap 116,7° (Hautecombe est sur la flèche prolongée, § 36).
+- 120° = la 5ᵉ branche si la 1ʳᵉ est au nord (0°), mais c'est aussi **« 4 heures » sur un cadran** (12 divisions : duodecim). Même mécanisme que « 9 heures = ouest » (Miolans → Rochefort, § 74).
+  « Arbre » en horlogerie = l'axe qui porte les aiguilles.
+- Lecture d'Inventa : « Des têtes couronnées, tu croiseras » = Hautecombe, nécropole de la Maison de Savoie ; « 4.5.6. choisis l'arbre adéquat » = parmi 4 h, 5 h, 6 h, prendre 4 h ;
+  « il te mènera sans détour à l'embarcation perdue » = tout droit jusqu'aux gorges du Sierroz.
+- Autres caps relevés : plein est (90°) vers les gorges depuis les châteaux de Billième et de Bornessant ; 150° vers Grésy depuis La Chambotte, Chindrieux, Château-Vieux / Château-Neuf.
+- Deux lectures concurrentes de l'arbre : cadran d'horloge (4 h depuis Hautecombe) ou branches terrestres (§ 95). Non tranché.
