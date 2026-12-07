@@ -1268,3 +1268,19 @@ Tests proposés : règle Grande Casse → Dent du Chat (Miolans dessus ?) ; châ
 - Relevé de l'utilisateur : colonne L = fort du Télégraphe, fort du Mont, château de Mercury (Chevron) ; ligne 6 = fort du Télégraphe, fort d'Avrieux, forts du Sapey.
   Presque uniquement des forts (exclus par la FAQ) → hypothèse écartée. Relevé peut-être incomplet (symboles petits et variés).
 - Vu sur la photo de Saint-Jean-de-Maurienne : symbole de ruines à côté du Châtel / Hermillon (tour du Châtel ? lieu traditionnel de la mort d'Humbert), à confirmer.
+
+## 85. Châteaux sur le rai, calculés (coordonnées Wikipédia / Wikidata), 7 déc. soir
+
+Rai Grande Casse → Miolans (ou → Dent du Chat), prolongé au-delà du Chat vers Yenne. Vrais châteaux à moins de 2 mm (300 m) du trait :
+| Château | Commune | Distance au soleil | Écart |
+|---|---|---|---|
+| Miolans | Saint-Pierre-d'Albigny | 53,6 km | 0 |
+| **La Forest (la Grande Forêt)** | Saint-Jean-de-Chevelu | 85,3 km | 40 à 190 m |
+| **Choisel** (maison forte) | Saint-Paul | 86,5 km | 130 à 290 m |
+| **Chambuet** | (secteur de Yenne) | 88,8 km | 90 à 250 m |
+Le fort d'Aiton est aussi sur le trait, mais c'est un fort (exclu par la FAQ — ce qui expliquerait la question posée aux organisateurs).
+→ **exactement quatre châteaux sur le rai**, tous en Savoie : candidats pour l'IS 12 et pour la charade.
+- « Du blanc au vert » : le rai passe près d'Aigue**blanche** puis aboutit au château de la **Forest** (forêt = vert) ?
+- « lui a donné sa voix » = l'a choisi → **Choisel** ? « un prénom » : Saint-**Jean**-de-Chevelu (La Forest) ou Saint-**Paul** (Choisel) ?
+- Réserve : le secteur de Yenne est dense en châteaux (Lutrin, Cummugnin, Ameysin, la Dragonnière à 3-5 mm du trait). Coordonnées non vérifiées sur la carte.
+- Ces trois châteaux sont AU-DELÀ du Chat : zone jamais relevée sur la carte par l'utilisateur.
