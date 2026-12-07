@@ -599,3 +599,11 @@ Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances su
 - Lecture : « De C, regarde… » = depuis un point de vue (« regarde ») sur la commune de **Curienne** (C ?), au Mont Saint-Michel ★.
   La Féclaz reste « à un pas et à mi-chemin » de Grésy (la trière) et de ce point.
 - À côté : © de La Ravoire, « Tour » + ruines à Chignin (tours de Chignin : ruines de châteaux), © de Montmélian.
+
+## 33. « Salutation au soleil » — test négatif (7 déc.)
+
+- Trait La Féclaz → Grande Casse : passe à ≈ 8 mm (1,2 km) de Miolans, ne croise qu'Aigueblanche et La Léchère, aucun château.
+  → cette lecture de « fais ta salutation au soleil » n'est pas confirmée.
+- Piste : les « quatre victoires déjà là » renverraient aux quatre châteaux, à trouver dans Du blanc au vert (6ᵉ énigme, mi-parcours,
+  quatre éléments de même nature selon la FAQ). Cette énigme reste à résoudre avant de finir En pleine terre.
+- Vu sur la carte : Saint-Victor, à côté de Trévignin, au départ de la flèche.
