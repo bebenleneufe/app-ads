@@ -553,3 +553,17 @@ Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances su
 - Pas à pas, à tester : au km 50 de la nouvelle flèche (33,3 cm), la perpendiculaire vers le sud-sud-ouest atteindrait
   **Saint-Jean-de-Maurienne et l'Arc à ≈ 30 km (20 cm)** → « en trois pas, retrouve ton arc » → **pas = 10 km** ;
   « ex-quadra » = à l'équerre ; Saint-Jean = « l'hymne retentissant » d'En pleine terre (hymne à saint Jean-Baptiste, dont la ville garde des reliques).
+
+## 29. Nouvelle flèche vérifiée sur la carte (7 déc.)
+
+- Tracé Grésy-sur-Aix → Grande Casse (photos de l'utilisateur) : Trévignin, col de la Cluse, Saint-François-de-Sales, **Le Noyer**,
+  secteur du Vallon de Bellevaux, Mont Armenaz / Roche Torse, Montailleur, entre Grésy-sur-Isère et Saint-Vital, Bonvillard,
+  **le Grand Arc** (confirmé), Pussy, Grand-Cœur, Villoudry / Le Breuil, Hautecour, Pomblière / Saint-Marcel, Champagny-en-Vanoise ★★,
+  Becca Motta, Grande Casse.
+- **Km 50 (33,3 cm)** : croix de l'utilisateur à Grand-Cœur / Villargerel, au-dessus d'Aigueblanche. À côté : Petit-Cœur, Naves,
+  Navette, Grand-Naves ; Feissons-sur-Isère avec un symbole de ruines de château.
+- **Perpendiculaire vers le sud-ouest, 20 cm (30 km) : juste à côté de Saint-Jean-de-Maurienne** (« clairement plausible »).
+  → « en trois pas, retrouve ton arc » : **pas = 10 km** (plus petit que le PETIT pas de géant, conforme à la FAQ).
+- Mesures retenues : pas de géant 80 km ; PETIT pas de géant 78 km ; pas 10 km.
+- Conséquence pour En pleine terre (FAQ : extrêmes « à un pas et à mi-chemin », alignés avec C et la trière) :
+  si la trière est le bateau de Grésy, C serait à 2 pas = 20 km de Grésy, et les extrêmes mélangés à 10 km de chacun.
