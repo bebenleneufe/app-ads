@@ -854,3 +854,17 @@ Lignes parallèles à la flèche, espacées d'un pas (6,67 cm), du nord-est au s
 - Le Belvédère des Fils est à un demi-pas au nord de Rochefort, donc dans l'interligne entre la 4ᵉ et la 3ᵉ ligne (ré – si), qui porte le DO
   en clé de sol (do = Terre dans le tableau des éléments ; « En pleine terre »). Observation, non démontrée.
 - Candidats pour « les quatre châteaux » : un par ligne (Chevron, Hautecour, la Terrosière ou celui du Grand Filon, Rochefort) ? À préciser.
+
+## 53. Relecture des 17 IS face à l'état actuel (7 déc.)
+
+Aucune contradiction franche. Détail :
+- Utilisées et cohérentes : IS 1, 2, 3-1 (L'ÉPERDU), 4 (12.10.1492), 5 (pentagramme → Eau / Mercure → 80), 6 (Mercure = distance, Icare = altitude → Grande Casse),
+  7 (ordre : pas de géant, PETIT, flèche vers le soleil), 8 (recrue M = MERCURE, argent liquide = mercure, n° 80), 9 (latin : inventa, duodecim, Antlia, exquadra),
+  11 (solfège), 13, 14 (oreille → Eau → la ; Miolans dans l'interligne du la), 15, 16 (zénith = point culminant), 17 (portée dès la 3ᵉ énigme : la flèche), erratum (grille 5 × 5).
+- **Pas complètement expliquées :**
+  - IS 3-2 : comment « ciel étoilé + arbre duodecim + 4.5.6 » mène au steamer (le Bois / Jupiter n'aboutit pas encore à « Christophe Colomb ») ;
+  - IS 10, 3ᵉ point : « en partant du pas de géant, détermine la mesure du pas » : notre pas de 10 km vient de la géométrie (Saint-Jean-de-Maurienne,
+    La Féclaz, Chevron, Rochefort), pas d'un calcul depuis 80. Piste : « déplace le séparateur » → 80 / 8 = 10 (octave ?) ;
+  - IS 12 : les quatre châteaux, candidats seulement ;
+  - IS 14 : le mot « percée » (une note évidée, blanche ou ronde ?).
+- FAQ encore non satisfaite : les pantins « existent physiquement » (non identifiés).
