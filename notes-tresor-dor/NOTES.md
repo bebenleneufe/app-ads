@@ -628,3 +628,14 @@ Source : https://fr.wikipedia.org/wiki/Liste_des_ch%C3%A2teaux_de_la_Savoie (les
   Cinq lignes exactement entre le château de Chevron et Saint-Jean-de-Maurienne. À tester : Miolans, Charbonnières, Épierre…
 - Seconde liste (cartedeschateaux.fr) : confirme les noms des forts de l'Esseillon (Victor-Emmanuel, Marie-Christine,
   Charles-Félix, Charles-Albert) ; ajoute tour du Châtel, château Saint-Jacques. Rien de décisif pour la charade.
+
+## 36. Portée à interligne d'un pas — relevé de l'utilisateur (7 déc.)
+
+- Ligne +1 : Mercury (château de Chevron).
+- Ligne 0 (flèche, prolongée) : abbaye de Hautecombe ★★, Dent de Rossanaz, Grand Arc, Hautecour, Grande Casse.
+- Ligne −1 : Le Bourget-du-Lac (château de Thomas II), Croix du Nivolet ★★, Saint-Jean-de-la-Porte, un château à Montendry, Crève-Tête ★, Méribel.
+- Ligne −2 : Saint-Cassin, Apremont, Les Marches, pointe du Rognais (?), Montgellafrey, Le Mollard des Bœufs, Les Menuires, Val Thorens, barrage de Plan d'Amont.
+- Ligne −3 : Saint-Alban-des-Villards, Saint-Jean-de-Maurienne ★, Grand Châtelard, Saint-Martin-de-la-Porte, Orelle, près de Fourneaux (deux symboles de château/fort).
+- Châteaux sur les lignes : Chevron (+1) ; Thomas II au Bourget et Montendry (−1) ; Apremont et Les Marches (−2).
+- La flèche prolongée vers l'ouest passe par Hautecombe, nécropole de la Maison de Savoie (« son illustre maison » ?).
+- Miolans : position par rapport aux lignes non relevée.
