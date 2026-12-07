@@ -952,3 +952,33 @@ Liste Wikipédia (« Liste des comtes et ducs de Savoie ») : 19 comtes avant le
 - Résidences successives des comtes (de mémoire, à vérifier) : **Charbonnières (Aiguebelle)** → **Montmélian** → **Le Bourget-du-Lac** (Thomas II, 1248)
   → **Chambéry** (acheté par Amédée V en 1295 ; le Comte Vert y est né). Quatre châteaux, tous en Savoie : candidats pour l'IS 12.
 - Position estimée sur la portée (coordonnées approximatives) : Le Bourget ≈ ligne 3 ; Charbonnières ≈ interligne flèche–ligne 3 ; Chambéry et Montmélian ≈ interligne lignes 3–4.
+
+## 61. Positions calculées sur la portée avec les coordonnées de Wikipédia (7 déc.)
+
+Flèche Grésy-sur-Aix → Grande Casse : 78,0 km, cap 116,9°. Portée : lignes parallèles espacées de 10 km ; ligne 1 mi (NE), ligne 2 sol (flèche),
+ligne 3 si, ligne 4 ré, ligne 5 fa ; interlignes fa / la / do / mi. t = distance le long de la flèche depuis Grésy ; n = écart à la flèche (− = sud-ouest).
+
+| Lieu | t (km) | n (km) | Position | Écart |
+|---|---|---|---|---|
+| Cathédrale de Saint-Jean-de-Maurienne | 51,4 | −30,0 | ligne 5, FA | 0,0 |
+| Château des Marches | 16,1 | −20,0 | ligne 4, RÉ | 0,0 |
+| Château du Bourget (Thomas II) | −1,2 | −9,6 | ligne 3, SI | 0,4 |
+| Château de Chevron | 30,4 | +9,4 | ligne 1, MI | 0,6 |
+| Abbaye de Hautecombe | −7,8 | −0,8 | ligne 2, SOL | 0,8 |
+| Château de Miolans | 24,7 | −5,3 | interligne LA | 0,3 |
+| Mont Saint-Michel (point C) | 13,3 | −14,6 | interligne DO | 0,4 |
+| Charbonnières (Aiguebelle, approx.) | 34,9 | −4,6 | interligne LA | 0,4 |
+| Château de Tournon | 30,6 | +5,5 | interligne FA | 0,5 |
+| Château de la Rochette | 26,3 | −19,6 | ligne 4, RÉ | 0,4 |
+| Rochefort (approx.) | −7,9 | −20,9 | ligne 4, RÉ | 0,9 |
+| Château des ducs (Chambéry) | 6,8 | −16,4 | interligne DO | 1,4 |
+| Montmélian (approx.) | 19,6 | −17,5 | entre DO et RÉ | 2,5 |
+| Molard Noir | −4,7 | −8,8 | près de la ligne 3 | 1,2 |
+| Château de Bourdeau | −3,4 | −6,6 | entre LA et SI | 1,6 |
+| Belvédère des Fils (approx.) | −12,5 | −18,3 | entre DO et RÉ | 1,7 |
+| Barrière de l'Esseillon | 81,2 | −21,9 | près de la ligne 4 | 1,9 |
+
+- **Le point C (Mont Saint-Michel) tombe dans l'interligne du DO** (do = C) : confirmation de la portée ET du nom des notes.
+- Saint-Jean-de-Maurienne à 30,0 km pile de la flèche, à t = 51,4 km (« la cinquantaine »).
+- Les quatre résidences des comtes : Le Bourget = si (7) ; Chambéry = do (1) ; Charbonnières = la (6) ; Montmélian = do ou ré. D'ouest en est : si, do, do/ré, la.
+  73412 commence par 7 (si) = Le Bourget, le plus à l'ouest ; la suite ne correspond pas.
