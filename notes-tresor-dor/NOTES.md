@@ -800,3 +800,25 @@ Le tableau relie donc les deux « fils conducteurs » : le pentagramme (cinq él
 - Charade (quatre éléments de même nature) : probablement quatre notes — « le MIEN » = mi ; « lui a donné sa voix » = la (donner le la) ;
   « a perdu sa dent » et « un prénom » non résolus (si = scie ? sol, do, ré ?). 73412 = si mi fa do ré commence aussi par si, mi.
 - Seules mi, sol, do, ré, la appartiennent à la gamme à cinq notes ; si et fa n'y sont pas.
+
+## 50. Tableau complet des cinq éléments (Wikipédia) et charade de Du blanc au vert (7 déc.)
+
+Lignes utiles du tableau (Bois | Feu | Terre | Métal | Eau) :
+- Couleur : bleu à vert | rouge | jaune | blanc | noir
+- Planète : Jupiter | Mars | Saturne | Vénus | Mercure — Notes : mi | sol | do | ré | la — Points cardinaux : est | sud | centre | ouest | nord
+- **Dent** : incisive | canine | molaire | prémolaire | dent de sagesse
+- **Cinq cris** : appel | rire | chant | pleur | grognement
+- **Organe des sens** : œil | lèvres | langue | nez | **oreille**
+- Fruit : poire | **prune** | raisin | pêche | châtaigne — Vertu : humanité | bienséance | parole | devoir | sagesse
+- Doigt : index | majeur | pouce | annulaire | auriculaire — Animal : dragon azur | oiseau vermillon | licorne jaune | tigre blanc | tortue noire
+
+Remarque de l'utilisateur : « rai » sonne comme « ré » (et « raisonnement » dans En pleine terre). Ré = Métal = blanc = ouest.
+
+Lecture proposée de la charade (quatre éléments « de même nature » = quatre des cinq éléments) :
+- « a perdu sa dent » → une ligne « Dent » existe dans le tableau (dent de sagesse = Eau ? à préciser) ;
+- « est le MIEN » → mi = Bois ;
+- « est un prénom » → Prune (Feu) ? ou Vénus (Métal) ? ;
+- « lui a donné sa voix » → ligne des cris / de la parole (chant, parole = Terre ?).
+- « Pour trouver mon tout, sois intègre » : compléter l'ensemble → l'élément manquant. Si c'est le Métal : blanc, ré → « Trace un rai (ré) vers l'ombre ».
+- IS 14, « l'oreille percée est un château et une note » : dans le tableau l'oreille appartient à l'Eau, dont la note est **la** (noir, nord).
+  « Descends-LA du rocher » (Jeu) ; Molard NOIR au bout du rai.
