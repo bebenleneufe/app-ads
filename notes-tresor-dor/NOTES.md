@@ -458,3 +458,20 @@ L'utilisateur a retrouvé le livre de 1854 (PDF, 105 pages) :
 - « À un pas et à mi-chemin » : à un interligne (la ligne du MI). MIOLANS = MI + SOL + AN (anagramme) ; Jeu dit « non pas depuis un an ».
 - À tester : ce que touchent les parallèles à 4, 6, 8 et 10 cm (châteaux ? « les quatre châteaux » de l'IS 12).
 - Remarque : Le Mollard des Bœufs est sur la flèche (« va au sommet de la colline », Pas à pas ? mollard = butte).
+
+## 25. Parallèles à la flèche tous les 2 cm (photos de l'utilisateur, 7 déc.) — lecture approximative
+
+Lecture faite sur photos, à quelques millimètres près ; à confirmer sur la carte.
+
+- 0 cm (flèche) : Grésy-sur-Aix, Trévignin, secteur du Revard, col de Plainpalais, **col du Frêne (950)**, Saint-Pierre-d'Albigny ©,
+  Saint-Jean-de-la-Porte, Châteauneuf, Champ-Laurent, Le Pontet, Le Grand Mas, Saint-François-Longchamp, Mollard des Bœufs, Fourneaux.
+- 2 cm : Le Montcel, La Chapelle, col de la Cluse, Saint-François-de-Sales, Aillon-le-Jeune (?), **Sainte-Reine**, **Miolans ★**,
+  Chamousset, Bourgneuf, Saint-Georges-d'Hurtières, **col de la Madeleine ★** (?).
+- 4 cm : Saint-Offenge, Roche de Prépoulain, Le Noyer (?), Dent de Rossanaz / Grand Colombier, Gratteloup, Dent d'Arclusaz (?),
+  La Fiardière, **Aiton**, Montgilbert, Argentine (?).
+- 6 cm : Cusy, **Pont de l'Abîme ★** (?), Arith / Lescheraines, École (?), N.-D. de Bellevaux, Pointe des Arces,
+  **Grésy-sur-Isère ©**, « Tour » (Bonvillaret), Aiguebelle / Montsapey (?), **Crève-Tête ★** (?).
+- 8 cm : Allèves, **Pont du Diable ★** (?), La Motte-en-Bauges, Le Châtelard (?), La Compôte, Le Pécloz, Montailleur, Bonvillard, col de Basmont.
+- 10 cm : Crêt de Châtillon ★★★ (Haute-Savoie, ?), col de Leschaux, Bellecombe-en-Bauges, Le Trélod, Cléry, Sainte-Hélène-sur-Isère, La Léchère.
+- Entre deux lignes : Vallon de Bellevaux ★ (entre 6 et 8), Le Grand Filon ★ et Saint-Alban-d'Hurtières ★ (entre 2 et 4).
+- Idée à tester : les étoiles Michelin seraient les notes posées sur la portée (« aide-toi du ciel étoilé »).
