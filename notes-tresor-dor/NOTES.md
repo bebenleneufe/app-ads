@@ -1362,3 +1362,12 @@ Refrain : Allobroges vaillants, dans vos vertes campagnes / Accordez-moi toujour
 
 → « l'hymne retentissant » = le chant des Allobroges (≈ 90 %). L'hymne semble avoir nourri le vocabulaire de tout le livre : candidat sérieux pour servir de clé à la super solution
 (IS 11 solfège ; IS 13 « note tes trouvailles sur la carte » ; IS 17 portée). À explorer : paroles ou notes de l'hymne comme clé.
+
+## 91. Hymne des Allobroges comme clé : deux essais négatifs (7 déc. soir)
+
+- Par les paroles : 73412, 21437, 4.5.6, ordre et inverse, 143, 80/78/10, 21.53, date de Colomb, les 36 nombres du code télégraphique, appliqués aux mots, vers et lettres
+  (couplet 1, refrain, combinaisons, trois couplets ; début et fin ; deux comptages) : aucune consigne. (4.5.6 tombe sur « ô terre hospitalière » et « vos vertes campagnes » : simple effet de début de texte.)
+- Par la musique : premières notes lues sur la partition (do la do | fa mi | fa do la do | fa | fa do la do | fa mi | fa mi fa fa♯ | sol) posées sur la portée
+  « sol = flèche, mi = Miolans » (un degré = 2,7 km), en avançant d'un pas, d'un demi-pas ou en parts égales le long de la flèche : les points tombent n'importe où
+  (aucun lieu des énigmes, aucune régularité). La règle d'avancement est inconnue ; essai non concluant, à ne pas retenir.
+- Reste acquis : l'hymne comme source du vocabulaire du livre (§ 90) ; les lieux des énigmes lus comme notes donnent do-ré-mi-mi-fa-sol (§ 88).
