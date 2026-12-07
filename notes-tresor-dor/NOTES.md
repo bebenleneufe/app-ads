@@ -327,3 +327,16 @@ Pistes pour « le premier trente-huit » :
   Miolans domine l'Isère (énigme JEU plus loin).
 - 38 = rang des Gémeaux (Gemini) dans la liste latine des constellations → « le premier » = Castor ; « lui et son [frère jumeau ?] ».
 Il manque deux mots : il faut le vocabulaire complet de 1854 (99 × 99) pour les paires 96-75 et 64-97, et vérifier 27-03.
+
+## 15. Des paroles en l'air — suite (7 déc.)
+
+- Deux décodeurs donnent une case vide pour 27-03. Rien sur dCode n'indique un vocabulaire au-delà de 92 :
+  l'info « 99 pages × 99 lignes » venait d'un résumé de la page dCode fait par un sous-agent, non vérifiée.
+  Les paires 96-75 et 64-97 restent donc inexpliquées (hors vocabulaire ? autre édition ? autre règle ?).
+- Carte autour de Val-d'Isère : « Sces de l'Isère » (sources de l'Isère) au nord-est du village → appuie la lecture
+  « le premier 38 » = l'Isère à sa naissance. Aussi : Val-d'Isère ★★, Tête du Solaise ★★, Rocher de Bellevarde ★★★,
+  Belvédère de la Tarentaise ★★, col de l'Iseran ★, Barrage de Tignes ★, Aiguille Percée (2778), Les Boisses (O 5),
+  Bonneval-sur-Arc ★★ et l'Arc en bas à droite. Pas de château ni de « jumeaux » vus.
+- La perpendiculaire tracée depuis Fourneaux arrivait « vers Val d'Isère » : l'angle droit (ex-quadra) redevient plausible.
+  À mesurer : distance Fourneaux → Val-d'Isère / sources de l'Isère, pour tester « trois pas ».
+- Arbres par ligne du carroyage : col du Frêne J 4, Les Boisses O 5 (ou Le Bois M 5), Freney M 6.
