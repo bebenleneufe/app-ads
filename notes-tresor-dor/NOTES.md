@@ -781,3 +781,22 @@ Ce que ça expliquerait :
 - Titres : Le FEU sous la glace (eau), En pleine TERRE, Du BLANC (métal, ouest) au VERT (bois, est) ; Molard NOIR (eau, nord, l'ombre).
 - Les directions pourraient servir à l'étape finale (boussole).
 Non expliqué : comment le Bois / Jupiter « mène sans détour » au bateau ; le lien avec les quatre châteaux et la charade.
+
+## 49. Cinq éléments — correspondances VÉRIFIÉES (Wikipédia, « Wuxing (cosmologie) »), 7 déc.
+
+| Élément | Planète | Point cardinal | Note | Couleur |
+|---|---|---|---|---|
+| Bois | Jupiter | est | **mi** | vert |
+| Feu | Mars | sud | **sol** | rouge |
+| Terre | Saturne | centre | **do** | jaune |
+| Métal | Vénus | ouest | **ré** | blanc |
+| Eau | Mercure | nord | **la** | noir |
+
+Le tableau relie donc les deux « fils conducteurs » : le pentagramme (cinq éléments) et le solfège (cinq notes).
+- **En pleine TERRE → do → « De C »** (C = do en notation anglaise) ; visuel = une note sur la ligne supplémentaire du do. Confirmation forte.
+- **Le FEU sous la glace → sol → le soleil** ; la glace = Eau = la.
+- **Du blanc au vert = du Métal au Bois = du ré au mi** (et de l'ouest à l'est).
+- Miolans = mi = Bois = vert ; Molard Noir = noir = Eau = la = nord ; l'arbre d'Inventa = Bois = Jupiter (4.5.6 = Mars, Jupiter, Saturne ; 12 ans).
+- Charade (quatre éléments de même nature) : probablement quatre notes — « le MIEN » = mi ; « lui a donné sa voix » = la (donner le la) ;
+  « a perdu sa dent » et « un prénom » non résolus (si = scie ? sol, do, ré ?). 73412 = si mi fa do ré commence aussi par si, mi.
+- Seules mi, sol, do, ré, la appartiennent à la gamme à cinq notes ; si et fa n'y sont pas.
