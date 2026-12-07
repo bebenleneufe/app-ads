@@ -1434,3 +1434,21 @@ Calcul des caps vers Grésy / les gorges du Sierroz depuis les lieux voisins (br
   La direction de la flèche n'a donc plus besoin d'être devinée : c'est celle de l'arbre (4 h), prolongée.
 - Lecture « cadran à douze heures » retenue pour l'arbre duodecim (≈ 65 %) ; elle sert aussi à l'énigme 9 (9 h = ouest, Miolans → Rochefort).
 - À explorer : autres directions données en heures (énigme 10 « lève la tête » = 12 h ? ; consigne finale).
+
+## 98. Tous les trajets relus en « heures » (cap / 30°), calcul du 7 déc. soir
+
+| Trajet | Cap | Heure | Écart |
+|---|---|---|---|
+| Hautecombe → gorges du Sierroz (Inventa) | 118,7° | 4 h | 1,3° |
+| Grésy → Grande Casse (flèche) | 116,7° | 3,9 h | 3,3° |
+| **Aix (milieu C–Grésy) → Miolans (énigme 7 → 8)** | **118,9°** | **4 h** | **1,1°** ; 27,1 km |
+| Miolans → Rochefort (énigme 9) | 271,1° | 9 h | 1,1° |
+| Rochefort → Belvédère des Fils (coord. approx.) | 328° | 11 h | 1,6° |
+| Rochefort → bout de route du Borgey (coord. approx.) | 335° | 11,2 h | 5,5° |
+| km 50 → Saint-Jean-de-Maurienne ; rai ; C → Grésy ; Saint-Jean → Grande Casse | 204° ; 291° ; 55° ; 68° | — | 5 à 9° : pas des heures rondes |
+
+- Trois trajets tombent sur une heure ronde à ≈ 1° : 4 h (Inventa), 4 h (Aix → Miolans), 9 h (Miolans → Rochefort) ; peut-être 11 h pour la fin.
+- **« Plein d'espoir » figure dans deux énigmes, Inventa et Jeu, et dans les deux le trajet est à 4 h** (Hautecombe → vapeur ; Aix → Miolans, parallèle à la flèche).
+  Jeu : « Il est temps d'avancer. Plein d'espoir, regarde vers la lumière. Il te faut trouver l'oreille percée. » → depuis les « extrêmes mélangés » (AIX), cap 4 h : Miolans.
+  Miolans est donc désigné trois fois : 143 jours, SOL MI, et ce cap ; il est aussi sur le rai.
+- Les autres trajets (équerre, rai, C → trière) sont définis par d'autres moyens (angle droit, visée d'un lieu), pas par une heure.
