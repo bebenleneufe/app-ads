@@ -1452,3 +1452,13 @@ Calcul des caps vers Grésy / les gorges du Sierroz depuis les lieux voisins (br
   Jeu : « Il est temps d'avancer. Plein d'espoir, regarde vers la lumière. Il te faut trouver l'oreille percée. » → depuis les « extrêmes mélangés » (AIX), cap 4 h : Miolans.
   Miolans est donc désigné trois fois : 143 jours, SOL MI, et ce cap ; il est aussi sur le rai.
 - Les autres trajets (équerre, rai, C → trière) sont définis par d'autres moyens (angle droit, visée d'un lieu), pas par une heure.
+
+## 99. Consigne finale « en heures » : candidats, rien de démontré (7 déc. soir)
+
+- Heures déjà employées par le parcours : 4 h (Inventa), 4 h (Jeu), 9 h (énigme 9), peut-être 11 h (énigme 10).
+- **Meilleur candidat pour un nombre réservé à la fin : « 21.53 »** (Le feu sous la glace). Le texte dit « Ne brule pas ENCORE tes Ailes / 21.53 » ; l'erratum officiel ajoute
+  « En deuxième lecture, voici un indice : … tes L.L 21.53 ». C'est le seul nombre du livre explicitement mis de côté pour plus tard (comme « Diaphane vaudra 41 » en Haute-Savoie).
+  Lectures possibles, non départagées : (a) une heure, 21 h 53 (petite aiguille ≈ 296°, grande aiguille ≈ 318°) ; (b) une distance et un cap (21 … à 53°, ou 53 … à 21°) ;
+  (c) une distance, 21,53 m ; (d) « L.L » = deux L, deux équerres (deux angles droits), ou « elle, elle ».
+- Autres candidats : SOL MI = sud-est (§ 94) ; le 7 de 73412 ; 143 ; 4.5.6 (5 h et 6 h jamais utilisées).
+- Sans connaître le repère de départ sur place, impossible de trancher.
