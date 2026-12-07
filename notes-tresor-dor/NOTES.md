@@ -868,3 +868,12 @@ Aucune contradiction franche. Détail :
   - IS 12 : les quatre châteaux, candidats seulement ;
   - IS 14 : le mot « percée » (une note évidée, blanche ou ronde ?).
 - FAQ encore non satisfaite : les pantins « existent physiquement » (non identifiés).
+
+## 54. IS 10 et la mesure du pas (7 déc.)
+
+- IS 10 : « Dans la troisième [Pas à pas], en partant du pas de géant, détermine la mesure du pas. »
+- Lecture arithmétique : pas de géant = 80 ; « À la cinquantaine, modère ton allure » = 50 ; il reste 80 − 50 = 30 ;
+  « en trois pas, retrouve ton arc » → 30 / 3 = **10**. « Déplace le séparateur » = déplacer la coupure sur les 80 (50 | 30).
+- Lecture géométrique (déjà mesurée) : au km 50 de la flèche, à l'équerre (« ex-quadra »), Saint-Jean-de-Maurienne et l'Arc sont à 30 km = trois pas.
+- Les deux lectures donnent 10 km, en accord avec La Féclaz (6,6 cm), Chevron (6,5 cm) et Rochefort sur la 4ᵉ ligne.
+- « Ex-quadra » a aussi un sens courant : un ancien quadragénaire, donc quelqu'un qui a « la cinquantaine ».
