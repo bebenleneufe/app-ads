@@ -9,7 +9,7 @@ Résumé propre. Le détail chronologique (avec les pistes abandonnées) est dan
 | # | Énigme | Résultat | Confiance |
 |---|---|---|---|
 | 1 | Prélude | donne l'ordre (L'ÉPERDU = PRÉLUDE ; IS 15) | acquis |
-| 2 | Inventa | IS 4 = 12.10.1492 → vapeur « Christophe Colomb », gorges du Sierroz → départ Grésy-sur-Aix | forte |
+| 2 | Inventa | IS 4 = 12.10.1492 → vapeur « Christophe Colomb », gorges du Sierroz → départ Grésy-sur-Aix ; arbre duodecim = cadran : depuis Hautecombe (têtes couronnées), « 4 heures » mène au vapeur et se prolonge jusqu'au soleil | forte ; arbre ≈ 65 % |
 | 3 | Le feu sous la glace | grille 5 × 5 → ANTLIA ; soleil = Grande Casse ; flèche Grésy → Grande Casse, 52 cm | forte |
 | 4 | Pas à pas | (80 − 50) / 3 = 10 ; au km 50, à l'équerre, 20 cm → Saint-Jean-de-Maurienne ; pantins = télégraphes Chappe | bonne |
 | 5 | Des paroles en l'air | vocabulaire télégraphique de 1854 : « Ici le premier a laissé sa trace. Tu le trouveras et ne le quitteras pas, lui et son illustre maison. » → Humbert aux Blanches Mains | forte (message) |

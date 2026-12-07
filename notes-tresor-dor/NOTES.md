@@ -1426,3 +1426,11 @@ Calcul des caps vers Grésy / les gorges du Sierroz depuis les lieux voisins (br
   « il te mènera sans détour à l'embarcation perdue » = tout droit jusqu'aux gorges du Sierroz.
 - Autres caps relevés : plein est (90°) vers les gorges depuis les châteaux de Billième et de Bornessant ; 150° vers Grésy depuis La Chambotte, Chindrieux, Château-Vieux / Château-Neuf.
 - Deux lectures concurrentes de l'arbre : cadran d'horloge (4 h depuis Hautecombe) ou branches terrestres (§ 95). Non tranché.
+
+## 97. Hautecombe sur la flèche : confirmé à la règle (7 déc. soir)
+
+- L'utilisateur confirme : Hautecombe, les gorges du Sierroz et la Grande Casse sont alignés (« exactement sur la flèche »).
+- Parcours révisé du début : Hautecombe (« têtes couronnées ») → direction « 4 heures » (≈ 120°) → gorges du Sierroz / Grésy (le vapeur), 7 km → même direction → Grande Casse (le soleil), 78 km.
+  La direction de la flèche n'a donc plus besoin d'être devinée : c'est celle de l'arbre (4 h), prolongée.
+- Lecture « cadran à douze heures » retenue pour l'arbre duodecim (≈ 65 %) ; elle sert aussi à l'énigme 9 (9 h = ouest, Miolans → Rochefort).
+- À explorer : autres directions données en heures (énigme 10 « lève la tête » = 12 h ? ; consigne finale).
