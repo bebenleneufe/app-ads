@@ -1057,3 +1057,16 @@ Mont Saint-Michel 12,7° · Chambéry 13,0° · Rochefort 13,7° · Les Marches 
   ré = le « rai » (Du blanc au vert) → do = C (En pleine terre) → fa = la trière, Grésy, sur la flèche (« regarde vers la trière ») → mi = Miolans (Jeu)
   → si = Rochefort (énigme 9, « hors de portée »).
 - L'ancienne attribution (flèche = sol, portée renversée) est abandonnée : elle donnait la même position au do mais n'expliquait pas 73412.
+
+## 67. Les châteaux de la Maison de Savoie sur la portée « à l'endroit » (mesures de l'utilisateur, 7 déc.)
+
+- Le Bourget-du-Lac : sur la 1ʳᵉ parallèle (RÉ). Aiguebelle (Charbonnières) : exactement entre la flèche et la 1ʳᵉ parallèle (MI).
+  Chambéry : pile entre la 1ʳᵉ et la 2ᵉ parallèle (DO). Montmélian : aux 2/3 entre la 1ʳᵉ et la 2ᵉ parallèle → ne tombe sur rien.
+  (Accord avec le calcul : −0,96 ; −0,51 ; −1,64 ; −1,78 pas.)
+- Lecture : dans l'ordre historique, Charbonnières (mi) → Le Bourget (ré) → Chambéry (do) = une descente mi – ré – do.
+  Montmélian est une forteresse (la FAQ exclut les forts) et ne se place pas : probablement pas l'un des quatre.
+- Hypothèse pour la charade : quatre châteaux en descente **fa – mi – ré – do** :
+  1ᵉʳ (fa, sur la flèche) « a perdu sa dent » → à trouver (châteaux sur la flèche : Grésy, Briançon à La Léchère, celui vu près de Hautecour) ;
+  2ᵉ (mi) « est le MIEN » → Charbonnières ou Miolans (même interligne) ;
+  3ᵉ (ré) « est un prénom » → château de **Thomas** II, au Bourget ;
+  4ᵉ (do) « lui a donné sa voix » → Chambéry (à expliquer).
