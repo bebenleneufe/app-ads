@@ -567,3 +567,12 @@ Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances su
 - Mesures retenues : pas de géant 80 km ; PETIT pas de géant 78 km ; pas 10 km.
 - Conséquence pour En pleine terre (FAQ : extrêmes « à un pas et à mi-chemin », alignés avec C et la trière) :
   si la trière est le bateau de Grésy, C serait à 2 pas = 20 km de Grésy, et les extrêmes mélangés à 10 km de chacun.
+
+## 30. Autour de Saint-Jean-de-Maurienne ; cercle des 20 km (7 déc.)
+
+- Le point des « trois pas » tombe sur l'étoile ★ de Saint-Jean-de-Maurienne (entourée au crayon par l'utilisateur).
+- Vu sur la carte autour : Grand Châtelard (2144) et Le Châtel ; col du Mollard (1638) et Le Mollard (« mollard » = butte, colline) ;
+  deux « La Villette » ; Albiez-le-Jeune et Albiez-Montrond ; La Grande Chible (2932) ; Combe Genin ; Jarrier ; Hermillon ; Montvernier.
+- Pantins : non identifiés ici. Ligne Chappe Lyon–Turin : 33 postes, dont des postes en Basse-Maurienne, mais aucune source trouvée
+  pour un poste à Saint-Jean. Postes connus : Orelle, Plan de l'Ours (n° 20), Courberon (Avrieux), Mollard Fleury.
+- Cercle de 13,3 cm (20 km) autour de Grésy : l'utilisateur ne relève que le **Mont Saint-Michel ★** (au-dessus de Challes-les-Eaux / Curienne).
