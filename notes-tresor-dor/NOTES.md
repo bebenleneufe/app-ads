@@ -1108,3 +1108,12 @@ soleil = Grande Casse, flèche 78,0 km · message télégraphique complet · Mio
 - **Saint-Ombre** (de mémoire : quartier de Chambéry-le-Vieux) est le seul « ombre » littéral. Précédent : dans la chasse de Haute-Savoie, l'auteur
   a utilisé un lieu-dit nommé « Ombre ». → candidat prioritaire pour « Trace un rai vers l'ombre » : Grande Casse → Saint-Ombre.
   D'après des coordonnées approximatives, ce rai-là passerait à ≈ 4 km de Miolans (donc pas dessus). À tracer et à relever (A, B, X).
+
+## 70. Rochefort et Saint-Ombre : mises au point (7 déc.)
+
+- Rochefort : mesure corrigée, **13,9 cm** de la flèche (20,9 km) → à 6 mm (850 m) de la ligne à 13,3 cm. Proche mais pas dessus :
+  « hors de portée » et la note si restent plausibles, non acquis.
+- **Saint-Ombre n'est pas sur la carte Michelin 333** (trouvé sur internet, au nord de Chambéry). La FAQ affirme que la carte 333 suffit → candidat écarté pour le rai.
+- Le rai reste donc Grande Casse → Molard Noir. Logique d'ordre : l'énigme 6 fixe le rai vers « l'ombre » ; l'énigme 8 (« regarde vers la lumière… trouver l'oreille percée »)
+  demande ensuite de trouver Miolans sur ce rai, identifié de façon indépendante par les 143 jours. Parmi les lieux « noir » de la carte, le Molard Noir est le seul
+  dont le trait vers la Grande Casse passe par Miolans (vérifié à la règle par l'utilisateur). À confirmer en testant les autres « noir ».
