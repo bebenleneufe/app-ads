@@ -411,3 +411,24 @@ L'utilisateur a retrouvé le livre de 1854 (PDF, 105 pages) :
 - Non expliqués dans Jeu : « l'oreille percée », le féminin (« elle », « descends-la »), le visuel 73412.
 - Ordre des énigmes (IS 15) : 5.4.6.10.2.9.1.7.8.3 = Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles en l'air,
   Du blanc au vert, En pleine terre, Jeu, Poursuis…, Droit au but.
+
+## 21. « Le premier trente-huit » = Victor-Emmanuel Iᵉʳ → forts de l'Esseillon ? (7 déc.)
+
+- L'utilisateur compte Victor-Emmanuel Iᵉʳ comme 38ᵉ chef de la Maison de Savoie. « Le premier » = « Iᵉʳ ».
+- Barrière de l'Esseillon, à Aussois / Avrieux (à côté de Modane et des télégraphes Chappe) : forts construits par le
+  royaume de Sardaigne (vers 1819-1834), portant les prénoms de la famille royale : Victor-Emmanuel, Charles-Félix,
+  Marie-Christine, Charles-Albert, Marie-Thérèse. (De mémoire — à vérifier.)
+- Lecture : « Ici [Aussois] le premier trente-huit laisse sa trace [fort Victor-Emmanuel]… lui et son illustre maison
+  [les autres forts] ». IS 12 : les « quatre châteaux » = quatre de ces forts ? Visuel de l'énigme = une tour.
+- Aussois porte une étoile sur la carte.
+
+## 22. En pleine terre — premières pistes (7 déc.)
+
+- Visuel : un grand chevron avec un petit repère sous la pointe = un métronome ? (Prélude : « mon septième donne le tempo ».)
+- « L'hymne retentissant » : l'hymne à saint Jean-Baptiste « Ut queant laxis / resonare fibris », d'où viennent les noms
+  des notes → un lieu « Saint-Jean » ? Saint-Jean-de-Maurienne (reliques de saint Jean-Baptiste) ou Saint-Jean-de-la-Porte
+  (à côté de Miolans, lieu de l'énigme suivante).
+- « De C » : après les points A et B du visuel de Du blanc au vert ? Ou le symbole © (chef-lieu de canton) de la légende ?
+  Ou la note do (C en notation anglaise) ?
+- Notes cachées possibles : MI-chemin, SOLeil, déjà LÀ, RAIsonnement (ré), hymne (ut).
+- « Les quatre victoires » : les quatre Victor de la dynastie (Victor-Amédée I, II, III, Victor-Emmanuel Iᵉʳ) ? Les quatre forts ?
