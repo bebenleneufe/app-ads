@@ -1139,3 +1139,10 @@ soleil = Grande Casse, flèche 78,0 km · message télégraphique complet · Mio
   - A, plus loin : **Aiton** (fort à 0,3 km du rai), **Aiguebelle** / Charbonnières (0,9 km), la rivière **Arc** (franchie vers Aiton).
 - Lecture possible : en venant du soleil, le rai passe par A = Aiguebelle (Charbonnières, berceau d'Humbert aux BLANCHES Mains), puis B = Le Bourget, puis X = l'ombre.
   « Du blanc au vert » : de A à B ? (lien du Bourget avec le « vert » non établi).
+
+## 73. A et B sur le rai — relevé de l'utilisateur (7 déc.)
+
+- **Aiton : sur le rai, sûr.** Aiguebelle : peut-être (hésitation entre le rond d'Aiguebelle et celui de Randens). Côté ouest : rien d'autre que le **lac du Bourget**.
+- Lecture retenue pour le visuel : soleil → **A = Aiton** → Miolans → **B = lac du Bourget** → **X = Molard Noir**. Ordre conforme au dessin (X au bout, B tout près, A plus loin).
+- Reste compatible, pas probant (un trait de 83 km croise beaucoup de noms). Rai ≈ 70-75 %.
+- À tester ensuite : Rochefort plein ouest de Miolans (« mon neuvième donne l'heure » → 9 heures).
