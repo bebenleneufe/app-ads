@@ -904,3 +904,13 @@ Ce que la FAQ dit et qu'on n'a pas encore exploité :
   « garde le contrôle » = signaux de contrôle du télégraphe.
 - Enchaînement avec Des paroles en l'air (message en code télégraphique) : « Ici » = ce secteur ; « le premier trente-huit… lui et son illustre maison »
   = fort Victor-Emmanuel et les autres forts de l'Esseillon (noms de la famille royale), ou un rang de constellation (38 = Gemini en latin). Non tranché.
+
+## 57. Lire la portée comme une partition (idée de l'utilisateur, 7 déc.)
+
+- Saint-Michel-de-Maurienne n'est pas sur la 5ᵉ ligne → écarté. Sur la 3ᵉ ligne : plutôt Le Châtelard ou la Terrosière (secteur de Yenne).
+- Idée : en lisant la portée d'un bout à l'autre (dans un sens ou dans l'autre — les deux flèches du Prélude), les châteaux posés dessus doivent
+  donner la suite de notes 73412 (si, mi, fa, do, ré), et inversement la suite doit désigner les bons châteaux.
+- Rappel des positions en clé de sol, du nord-est au sud-ouest : ligne 1 mi ; interligne fa ; ligne 2 (flèche) sol ; interligne la ; ligne 3 si ;
+  interligne do ; ligne 4 ré ; interligne mi ; ligne 5 fa. Do et ré existent aussi au-delà de la ligne 1 (ligne supplémentaire et espace).
+- Premier essai sur coordonnées approximatives, d'ouest en est : Terrosière / Châtelard (ligne 3, si) → Chevron (ligne 1, mi) → Saint-Jean-de-Maurienne (ligne 5, fa) :
+  les trois premières notes dans l'ordre. Il resterait à trouver, plus à l'est, un château pour do puis un pour ré. À vérifier sur la carte.
