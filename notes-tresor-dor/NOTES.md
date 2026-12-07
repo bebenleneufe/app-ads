@@ -1493,3 +1493,11 @@ Vérifié dans la table du vocabulaire de 1854 :
 - Suite du relevé (même fichier) : **A 1576, « La Charpine » : « EDF DISTRIBUTION SAVOIE »** (le petit local = un poste électrique ; exclu) ;
   **A 1594 : absente du fichier → propriétaire particulier (exclue par le règlement)**.
 - Conclusion : seule la parcelle **A 1485 (État, ministère de la Défense)**, celle du belvédère, de la stèle et des rochers, est un terrain non privé. Si la cache est au Belvédère des Fils, elle est sur cette parcelle.
+
+## 103. Sur place, parcelle A 1485 : recherche du « creux » (7 déc. soir)
+
+- Sources en ligne (tourisme, fiche rando du Radio-Musée Galletti) : antenne-harpe de 10 câbles d'environ 1 km entre Champagneux et le haut de la falaise ; stèle ; aire d'envol. Aucune description de vestiges au sol.
+- Le même circuit de randonnée cite les ruines des châteaux de Mauchamp et de Conspectus (Saint-Maurice-de-Rotherens) : avec Rochefort et Montbel, quatre châteaux ou ruines dans ce secteur (IS 12 ?).
+- Photo Google Maps de **mai 2021** (trois mois après l'enfouissement) fournie par l'utilisateur : sur l'aire d'envol, dalles alvéolées en plastique et une planche en demi-disque
+  (bord droit en haut, arrondi dessous) qui rappelle la 4ᵉ forme du visuel (trait avec un creux). Objet mobile : indice fragile, mais contemporain de la cache.
+- Correspondances proposées pour le visuel de Droit au but : arche = poste EDF (parcelle 1576) ; butte = stèle ; bloc = rochers du bord ; creux = aire d'envol / planche / ancrage / affaissement du sol.
