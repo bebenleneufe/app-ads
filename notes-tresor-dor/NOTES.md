@@ -245,3 +245,14 @@ Sommet « La Belle Étoile » (1841) juste au-dessus de Mercury : candidat pour 
   Fourneaux / Modane / Avrieux. Candidat pour « le soleil » (FAQ : un seul soleil, situé sur la carte).
 - Vu sur la carte près de Fourneaux : Le Freney (frêne), Fort du Sappey (sapin), Le Bourget, La Norma, Aussois ★, GR 5.
 - Reste : PETIT pas de géant, « Mercure et Icare », lequel des symboles est « le » soleil.
+
+## 10. Pas à pas — les pantins = télégraphe Chappe (7 déc.)
+
+- Visuel : deux bonshommes articulés en miroir (mât, barre horizontale, petits bras aux bouts) = signaux du télégraphe Chappe.
+- Ligne Chappe Lyon–Turin (1806-1814), trois postes en Haute-Maurienne : Plan de l'Ours (Saint-André),
+  Courberon (Avrieux), Mollard Fleury (Sardières, 2004 m). Tous à côté de Fourneaux / Modane.
+- « Pars de la petite ou de la grande » = l'Ourse → Plan de l'Ours.
+- « Va au sommet de la colline » = Mollard Fleury (« mollard » = butte, colline en savoyard).
+- Hypothèse de mesure : « À la cinquantaine… déplace le séparateur » = 50 → 5,0 : le pas vaudrait 5 km ;
+  « en trois pas » = 15 km (≈ 10 cm sur la carte) pour « retrouver ton arc » (la rivière Arc ?). À mesurer.
+- Non expliqué : « garde le contrôle, sois le maître absolu », point de départ exact des trois pas.
