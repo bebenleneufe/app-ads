@@ -1146,3 +1146,12 @@ soleil = Grande Casse, flèche 78,0 km · message télégraphique complet · Mio
 - Lecture retenue pour le visuel : soleil → **A = Aiton** → Miolans → **B = lac du Bourget** → **X = Molard Noir**. Ordre conforme au dessin (X au bout, B tout près, A plus loin).
 - Reste compatible, pas probant (un trait de 83 km croise beaucoup de noms). Rai ≈ 70-75 %.
 - À tester ensuite : Rochefort plein ouest de Miolans (« mon neuvième donne l'heure » → 9 heures).
+
+## 74. Miolans → Rochefort : plein ouest le long du parallèle (mesures de l'utilisateur, 7 déc.)
+
+- Par rapport au bord haut de la carte : Miolans 28,6 cm, Rochefort 29,4 cm (8 mm d'écart) — le bord du papier n'est pas l'est-ouest géographique.
+- **Par rapport à une même ligne bleue horizontale du quadrillage (un parallèle) : Miolans 6,4 cm, Rochefort 6,3 cm → 1 mm d'écart sur ≈ 24 cm.**
+  Les deux châteaux sont à la même latitude (coordonnées : 45,580° et ≈ 45,585°).
+- Lecture : « mon neuvième donne l'heure » → 9 heures → la gauche → plein ouest depuis Miolans (énigme 8) jusqu'à Rochefort (énigme 9, Mandrin, la roue).
+  Deux châteaux identifiés indépendamment (143 jours de Sade ; Mandrin) et alignés à 1 mm : lien 8 → 9 jugé bon (≈ 75-80 %).
+  Réserve : l'alignement se lit sur les lignes bleues de la carte, pas sur le bord du papier.
