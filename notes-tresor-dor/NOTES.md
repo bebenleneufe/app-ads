@@ -607,3 +607,14 @@ Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances su
 - Piste : les « quatre victoires déjà là » renverraient aux quatre châteaux, à trouver dans Du blanc au vert (6ᵉ énigme, mi-parcours,
   quatre éléments de même nature selon la FAQ). Cette énigme reste à résoudre avant de finir En pleine terre.
 - Vu sur la carte : Saint-Victor, à côté de Trévignin, au départ de la flèche.
+
+## 34. Châteaux de Savoie (liste Wikipédia, 93 entrées) — candidats pour la charade (7 déc.)
+
+Source : https://fr.wikipedia.org/wiki/Liste_des_ch%C3%A2teaux_de_la_Savoie (les tours de Chignin n'y figurent pas).
+- « est le MIEN » : Miolans (mio = le mien en italien) — Saint-Pierre-d'Albigny.
+- « lui a donné sa voix » : Chantemerle (La Bâthie) ? (le merle qui chante).
+- « est un prénom » : Lucey, Thomas II (Le Bourget-du-Lac), Saint-Michel-de-Maurienne, Sainte-Hélène-sur-Isère, Saint-Innocent, Gerbaix…
+- « a perdu sa dent » : Châtillon (Chindrieux), Le Châtelard, Bourdeau (au pied de la Dent du Chat) ? Non résolu.
+- À noter : **château de Chevron, à Mercury** — le visuel d'En pleine terre est un chevron, et Mercury renvoie à Mercure / « recrue M ».
+- Autres châteaux proches des tracés : Charbonnières (Aiguebelle, berceau de la Maison de Savoie), Feissons, Briançon (La Léchère),
+  manoir d'Aigueblanche, Épierre, Sainte-Hélène-sur-Isère, Tournon, Montmayeur, Grésy (Grésy-sur-Aix), tour de Bozel.
