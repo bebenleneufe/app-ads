@@ -204,3 +204,13 @@ Verel-de-Montbel H? · Verel-Pragondran I? · Le Verneil K? · Verrens-Arvey K? 
 Villard-d'Héry J? · Villard-Léger K? · Villard-Sallet J? · Villard-sur-Doron M? · Villarembert K? ·
 Villargondran L? · Villarlurin M? · Villarodin-Bourget N? · Villaroger O? · Villaroux J? · Villette M? ·
 Vimines I? · Vions H? · Viviers-du-Lac I? · Voglans I? · Yenne H?
+
+## 7. Vérification Montsapey / Montvernier (photos de carte, 7 déc.)
+
+- Montsapey (L 4) : au-dessus d'Aiguebelle, route en lacets sans issue (vers Tieulever / col de Basmont à pied).
+  Voisins : Grand Arc (2482), Argentine, Le Grand Filon ★, rivière Arc.
+- Montvernier (L 6) : au-dessus de Pontamafrey, route en lacets ; voisins : Le Châtel, Hermillon,
+  Saint-Jean-de-Maurienne ★, Montpascal, col de Chaussy, Grand Perron des Encombres ★★.
+- Aucune des deux routes ne mène « sans détour » quelque part : ce sont des lacets en cul-de-sac.
+  Le col du Frêne (D 911 continue jusqu'à Grésy-sur-Aix) reste le meilleur candidat pour l'arbre.
+- À noter : Sainte-Marie-de-Cuines et Saint-Colomban-des-Villards sont sur la même route (D 927, vallée du Glandon).
