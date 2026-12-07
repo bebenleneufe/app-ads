@@ -1529,3 +1529,15 @@ Vérifié dans la table du vocabulaire de 1854 :
   - Réserve : l'ordre de résolution se lit presque aussi bien (« Jeu, poursuis… sans hésitation, droit au but »). Confiance ≈ 40 %.
 - « Des paroles en l'air » ↔ station TSF : nouvel appui pour le Belvédère des Fils, indépendant de la lecture des titres.
 - Distance candidate : « pas à pas » (deux pas ? des pas réels ?), L.L = 50.50, demi-pas. Non tranché.
+
+## 107. Idée de l'utilisateur : le belvédère n'est que le départ d'une randonnée (7 déc.)
+
+Texte : « la route s'arrête. Ce n'est que le commencement de ton aventure pédestre » ; « Ce n'est pas un chemin compliqué ».
+Dépliant officiel « Les Balcons de St-Maurice-de-Rotherens » (APST, 2015, PDF Apidae) :
+- Les Fils : antenne harpe de **10 fils** de 1 km, 500 m au-dessus de la station ; Galletti « répétait à cet endroit les télécommunications par **feux** d'alerte allumés par les Celtes du Mont Tournier ».
+- Itinéraire balisé jaune : belvédère des Fils → bifurcation Au Fay → Les Sérus → GR9-GR65 (Compostelle, coquille jaune) → **Pierre Vire** → Mont Tournier (877 m, 15 min aller-retour) → col du Mont Tournier (D42) → La Lattaz.
+- **La « Pierre qui vire »** : « chicot calcaire posé sur le lapiaz. On dit qu'elle aurait servi pour **donner l'heure et la saison** aux Celtes. Selon la légende, elle **tournerait** le 25 décembre. » Alt. ≈ 800 m. Autre rocher sur la carte : Pierre Chapautée (835 m).
+- Visorando (boucle par la Boissière) : Les Sérus → sommet du Mont Tournier → descendre à Pierre qui Vire → revenir 50 m → Croix de la Dronière → D42. Sous le belvédère : Trou de la Mule, grotte de Jean Gonet.
+Échos avec le livre : « mon neuvième [donne] l'heure » ; « le tour est joué », « Pour un tour du monde » (pierre qui tourne, Mont TOURnier) ; « chemin de lianes » (10 fils, 10 énigmes) ; « Le feu… » ; « Lève la tête » (le Mont Tournier domine).
+Dessin : stèle (rectangle) → Mont Tournier (butte) → Pierre qui Vire (bloc) → col / Dronière (creux) : l'ordre colle avec le tracé Visorando, pas avec celui du dépliant (Pierre Vire avant le sommet).
+Confiance ≈ 45 % que la cache soit sur ce parcours plutôt qu'au belvédère même. À vérifier : forme réelle de la Pierre qui Vire, propriétaire du terrain.
