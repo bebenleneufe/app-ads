@@ -926,3 +926,16 @@ Ce que la FAQ dit et qu'on n'a pas encore exploité :
   - fa (ligne 5) : « est un prénom » → Saint-**Jean**-de-Maurienne (sur la ligne 5, mesuré) ;
   - do : « lui a donné sa voix » → ? (do = ut, première syllabe de l'hymne à saint Jean ; point C du Mont Saint-Michel ?) ;
   - ré : le « rai ».
+
+## 59. Des paroles en l'air — correction du message : 26-26 = « a », pas « trente-huit » (7 déc.)
+
+- Dans la table du vocabulaire de 1854, la paire 26-26 a DEUX entrées : « a » et « trente-huit ». dCode n'affichait que la seconde.
+- Message corrigé : **« Ici le premier a laissé sa trace. Tu le trouveras et ne le quitteras pas, lui et son illustre maison. »**
+  (26-26 « a » + 57-84 « laisser » = « a laissé ».) Le « trente-huit » était un artefact : toutes les pistes bâties dessus tombent (38ᵉ souverain, constellation n° 38).
+- Lecture : Pas à pas mène à **Saint-Jean-de-Maurienne**, où se trouve le tombeau (ou cénotaphe) d'**Humbert aux Blanches Mains**, premier comte
+  (fondateur de la Maison de Savoie), sous le porche de la cathédrale ; mort à Hermillon, juste à côté (sources vérifiées en ligne).
+  « Ici le premier a laissé sa trace… lui et son illustre maison » = Humbert Iᵉʳ et la Maison de Savoie.
+- Enchaînement : énigme suivante « Du BLANC au vert » ↔ Humbert aux BLANCHES Mains → Amédée VI, le Comte VERT ?
+  Les « quatre châteaux » (IS 12, à mi-parcours) = quatre châteaux de la Maison de Savoie en Savoie ?
+  Candidats : Charbonnières (Aiguebelle, berceau), Chambéry (château des ducs), Le Bourget-du-Lac (Thomas II), Montmélian.
+- Visuel de l'énigme : une tour d'échecs (= un château).
