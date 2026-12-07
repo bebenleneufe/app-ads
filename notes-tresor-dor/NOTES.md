@@ -618,3 +618,13 @@ Source : https://fr.wikipedia.org/wiki/Liste_des_ch%C3%A2teaux_de_la_Savoie (les
 - À noter : **château de Chevron, à Mercury** — le visuel d'En pleine terre est un chevron, et Mercury renvoie à Mercure / « recrue M ».
 - Autres châteaux proches des tracés : Charbonnières (Aiguebelle, berceau de la Maison de Savoie), Feissons, Briançon (La Léchère),
   manoir d'Aigueblanche, Épierre, Sainte-Hélène-sur-Isère, Tournon, Montmayeur, Grésy (Grésy-sur-Aix), tour de Bozel.
+
+## 35. Château de Chevron (Mercury) et hypothèse de portée à interligne d'un pas (7 déc.)
+
+- Mesures de l'utilisateur : symbole de château à Mercury (Chevron) à **6,5 cm de la flèche** (≈ 1 pas = 6,67 cm),
+  21 cm de La Féclaz, 22,5 cm de Grésy.
+- Hypothèse (FAQ : « la valeur du pas a une importance dans le tracé de la portée ») : cinq lignes parallèles à la flèche
+  Grésy → Grande Casse, espacées d'un pas (6,67 cm) : Chevron (+1), la flèche (0), −1, −2, Saint-Jean-de-Maurienne (−3).
+  Cinq lignes exactement entre le château de Chevron et Saint-Jean-de-Maurienne. À tester : Miolans, Charbonnières, Épierre…
+- Seconde liste (cartedeschateaux.fr) : confirme les noms des forts de l'Esseillon (Victor-Emmanuel, Marie-Christine,
+  Charles-Félix, Charles-Albert) ; ajoute tour du Châtel, château Saint-Jacques. Rien de décisif pour la charade.
