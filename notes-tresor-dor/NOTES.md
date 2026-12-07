@@ -1386,3 +1386,21 @@ Refrain : Allobroges vaillants, dans vos vertes campagnes / Accordez-moi toujour
 Ce sont des lignes entières (parallèles à la flèche, côté nord-est), pas des points : la = 2,7 km (1,8 cm) ; si = 5,3 km (3,6 cm) ; do = 8,0 km (5,3 cm).
 Sur « la » : château du Châtelard, La Compôte, château de Feissons (90 m), Sainte-Hélène-sur-Isère. Sur « si » : château de Tournon (120 m), Cevins, Château-Vieux / Château-Neuf (Chindrieux).
 Sur « do » : fort de Tamié, tour Gaillarde. Rien de décisif (densité de châteaux) ; sans règle d'avancement le long de la portée, on ne peut pas désigner un point.
+
+## 94. Des notes à une direction : le pentagramme des cinq éléments (7 déc. soir) — hypothèse
+
+Tableau des cinq éléments (Wikipédia, « Wuxing (cosmologie) », lignes vérifiées au § 49-50) :
+| Élément | Note | Point cardinal | Couleur | Tiges célestes (numéros) |
+|---|---|---|---|---|
+| Bois | mi | est | vert | 1, 2 |
+| Feu | sol | sud | rouge | 3, 4 |
+| Terre | do | centre | jaune | 5, 6 |
+| Métal | ré | ouest | blanc | 7, 8 |
+| Eau | la | nord | noir | 9, 10 |
+
+- **SOL MI → sud + est = sud-est.** (La FAQ : boussole nécessaire à l'étape ultime ; la carte n'est pas nécessaire pour la super solution.)
+- **73412 lu par les numéros du tableau : 7 = Métal (blanc, ré, ouest) ; 3, 4 = Feu (rouge, sol, sud) ; 1, 2 = Bois (vert, mi, est).**
+  → le nombre va « du blanc au vert » (titre de l'énigme 6) ; et 34 = SOL, 12 = MI, comme avec les lettres de MIOLANS (O-L = 3-4 dans SOL, M-I = 1-2).
+  Deux décodages indépendants de 73412 donnent donc SOL MI.
+- do = Terre = centre : « En pleine terre », « De C » = du centre ?
+- Candidat pour la super solution : une consigne du type « … au sud-est », distance à déterminer (le 7 ? IS 5 : « l'élément, la planète et le numéro »). Non démontré.
