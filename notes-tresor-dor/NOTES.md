@@ -751,3 +751,13 @@ Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ;
   « Le premier trente-huit » pourrait aussi désigner cela. Le 38ᵉ mot de chaque énigme ne donne rien de lisible.
 - Premiers mots dans l'ordre du livre : De / Ici / De / Pour / Mon / De / Il / Si / Mon / À. Trois énigmes commencent par « De » (« De là… »).
 - Pistes restantes : rôle de 73412 (visuel de Jeu, 7ᵉ énigme du livre) ; lecture en boustrophédon ; lettres plutôt que mots.
+
+## 47. 73412 — pistes (7 déc.)
+
+- Idées de l'utilisateur : mots n° 7-3-4-1-2 d'une énigme (En pleine terre → « À regarde vers De C », rien de net) ; code postal (73 = Savoie,
+  mais 73412 n'est pas un code postal de commune connu).
+- Testé : découpages de 73412 en paires dans le vocabulaire télégraphique de 1854 → rien de cohérent.
+- **Lecture en notes (do = 1) : 7-3-4-1-2 = SI – MI – FA – DO – RÉ.** Seuls les chiffres 1, 2, 3, 4 et 7 sont utilisés.
+  En clé de sol, les lignes de la portée sont mi, sol, si, ré, fa, et le do se pose sur une ligne supplémentaire (visuel d'En pleine terre).
+  73412 contient mi, si, ré, fa (quatre lignes) + do ; il manque sol. IS 14 : l'oreille percée (Miolans) est un château ET une note (mi ?).
+  Les quatre châteaux = quatre notes ? À creuser avec la portée (interligne lié au pas, FAQ).
