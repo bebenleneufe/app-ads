@@ -214,3 +214,23 @@ Vimines I? · Vions H? · Viviers-du-Lac I? · Voglans I? · Yenne H?
 - Aucune des deux routes ne mène « sans détour » quelque part : ce sont des lacets en cul-de-sac.
   Le col du Frêne (D 911 continue jusqu'à Grésy-sur-Aix) reste le meilleur candidat pour l'arbre.
 - À noter : Sainte-Marie-de-Cuines et Saint-Colomban-des-Villards sont sur la même route (D 927, vallée du Glandon).
+
+## 8. Le feu sous la glace — code du visuel RÉSOLU (7 déc.)
+
+La phrase corrigée par l'erratum, « NE BRULES PAS ENCORE TES AILES », fait 25 lettres = grille 5 × 5 :
+
+        1 2 3 4 5
+    1   N E B R U
+    2   L E S P A
+    3   S E N C O
+    4   R E T E S
+    5   A I L E S
+
+Lecture (ligne, colonne) :
+- 25.33.43.21.52.25 = A N T L I A = ANTLIA (nom latin de la constellation de la Machine pneumatique).
+- 21.53 = L.L (c'est la « seconde lecture » de l'erratum : « tes L.L 21.53 »), ce qui valide la grille.
+
+Mesure sur la carte (1/150 000) : gorges du Sierroz (Grésy-sur-Aix) → Mercury ≈ 21,2 cm ≈ 31,8 km.
+Sept lieues anciennes (4,444 km) = 31,1 km. Pas de « soleil » vu sur le trajet.
+Sommet « La Belle Étoile » (1841) juste au-dessus de Mercury : candidat pour le soleil (une étoile) ?
+À faire : comprendre ce que donne ANTLIA (rang 2 dans la liste latine ; Lacaille ; pompe à air → « Des paroles en l'air » ?).
