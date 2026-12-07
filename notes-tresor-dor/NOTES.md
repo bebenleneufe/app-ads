@@ -1564,3 +1564,10 @@ Source : sentier-nature.com (G. Barré), billets 2007 et 17 déc. 2023, photos a
 - Pierre Chapeautée retirée comme candidat du 2e symbole (objection de l'utilisateur : boule aussi haute que large avec cairn, alors que le symbole est une butte très plate et dissymétrique). Piste randonnée ≈ 45 %.
 - Croix de la Dronière (photo Wikimedia Commons) : croix de pierre sur un fût de granit trapézoïdal, médaillon coquille Saint-Jacques, plaque « Ultreïa 2008 » (lecture incertaine), socle maçonné carré, en sous-bois. Ne ressemble à aucun des quatre symboles. Posée en 2008, donc présente en 2021.
 - Près de la Pierre Vire (photo sentier-nature.com) : un banc en bois et une dalle calcaire plate entaillée de rigoles (lapiaz). Une dalle plate avec une rigole vue en coupe = trait avec un creux ? Hypothèse faible pour le 4e symbole.
+
+## 111. Dalle à rigoles de la Pierre Vire, vue de près (7 déc.)
+
+- Photos : altituderando.com (album de la sortie 2292, « Une des rigoles », Mont_Tournier_205.jpg) et sentier-nature.com (2016).
+- La dalle est à quelques mètres de la pierre, sur le sentier d'accès, à côté du banc. Deux rigoles (texte Altituderando) ; celle photographiée est un canal rectiligne, profond d'une vingtaine de cm, long de plusieurs mètres, avec une cuvette latérale (herbe dedans). Légende : sang des sacrifices ; « Tourne ou vire » dit trois fois.
+- En coupe, la dalle plate + la rigole = un trait horizontal avec un creux en U : compatible avec le 4e symbole, et placée juste à côté du 3e (bloc penché). À faire valider par l'utilisateur.
+- Même album : photo légendée « Four à pain » = petit édicule de pierre (deux piliers, toit à deux pans, ouverture rectangulaire fleurie), lieu non précisé sur le plateau. Cadre rectangulaire mais pas de voûte.
