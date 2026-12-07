@@ -576,3 +576,16 @@ Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances su
 - Pantins : non identifiés ici. Ligne Chappe Lyon–Turin : 33 postes, dont des postes en Basse-Maurienne, mais aucune source trouvée
   pour un poste à Saint-Jean. Postes connus : Orelle, Plan de l'Ours (n° 20), Courberon (Avrieux), Mollard Fleury.
 - Cercle de 13,3 cm (20 km) autour de Grésy : l'utilisateur ne relève que le **Mont Saint-Michel ★** (au-dessus de Challes-les-Eaux / Curienne).
+
+## 31. En pleine terre — C = Challes-les-Eaux ? extrêmes mélangés = La Féclaz ? (7 déc.)
+
+- Mesures de l'utilisateur depuis Grésy : Chambéry 11 à 12 cm, Curienne 12,3 cm, **Challes-les-Eaux 13,3 cm (= 20 km = 2 pas)**.
+  À mi-chemin : **La Féclaz**, « à peu près ».
+- Lecture : « De C [Challes], regarde vers la trière [le bateau perdu de Grésy]. À un pas et à mi-chemin [10 km de chaque côté],
+  trouve les extrêmes mélangés » = **La Féclaz**, qui sonne comme « feu » + « glace » : les deux extrêmes du titre
+  « Le feu sous la glace », mélangés en un nom.
+- Cela recoupe le pas de 10 km trouvé indépendamment par Pas à pas.
+- À tester : « fais ta salutation au soleil » = depuis La Féclaz, viser la Grande Casse. D'après un calcul approximatif,
+  ce trait passerait près d'Aillon-le-Jeune puis à moins de 2 km de Miolans (Jeu : « regarde vers la lumière »).
+- Autour de Saint-Jean-de-Maurienne (2ᵉ photo) : Saint-Colomban-des-Villards, col du Glandon, col de la Croix de Fer ★★,
+  Saint-Jean-d'Arves, Combe Genin. Pantins toujours non identifiés.
