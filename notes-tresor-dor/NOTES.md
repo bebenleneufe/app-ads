@@ -475,3 +475,23 @@ Lecture faite sur photos, à quelques millimètres près ; à confirmer sur la c
 - 10 cm : Crêt de Châtillon ★★★ (Haute-Savoie, ?), col de Leschaux, Bellecombe-en-Bauges, Le Trélod, Cléry, Sainte-Hélène-sur-Isère, La Léchère.
 - Entre deux lignes : Vallon de Bellevaux ★ (entre 6 et 8), Le Grand Filon ★ et Saint-Alban-d'Hurtières ★ (entre 2 et 4).
 - Idée à tester : les étoiles Michelin seraient les notes posées sur la portée (« aide-toi du ciel étoilé »).
+
+## 26. Les deux dernières énigmes — première lecture (7 déc.)
+
+Retour de l'utilisateur sur les parallèles : Crève-Tête, Mont du Vallon et Pont de l'Abîme pile sur une ligne ; Pont du Diable,
+Aussois et Cime de Caron pile entre deux lignes. Non concluant (≈ 4 chances sur 10 par hasard).
+
+**Poursuis cette étonnante aventure sans hésitation** (9ᵉ ; visuel : cercle avec un point au centre)
+- « Mon neuvième donne l'heure » (Prélude) ; « remonte le temps », « ne perds pas un instant » : une horloge ?
+- « Hors de portée » : la portée musicale, ou la portée d'un tir.
+- Piste : « rusé », « caché », « arrêté », « rends-lui hommage » → Louis Mandrin, contrebandier arrêté en 1755 au château de
+  Rochefort-en-Novalaise (Rochefort, case H 4), en Savoie, où il se croyait hors d'atteinte. (De mémoire — à vérifier.)
+  « Cherche dans le pays » = l'Avant-Pays savoyard ? Après Sade à Miolans, un autre prisonnier célèbre.
+- « Point de trésor d'or ici » : ce lieu n'est pas la cache, il donne des indices.
+
+**Droit au but** (10ᵉ ; visuel : quatre formes — une sorte de pont, un triangle, un polygone, une ligne ondulée)
+- « De là, compte un demi-pas. Lève la tête, la route s'arrête. » : un demi-pas jusqu'au bout d'une route, puis à pied.
+- Le visuel ressemble à un croquis de terrain (pont, butte, rocher, ruisseau), comme dans la chasse de Haute-Savoie.
+- « Décrypter entièrement les énigmes dans un sens comme dans l'autre » : annonce d'une super solution.
+  Testé sans succès : le Nᵉ mot de chaque énigme (N = 1 à 44), depuis le début et depuis la fin, ordre du livre et ordre de résolution.
+- Mots en capitales dans le livre (indices possibles, comme LA / LE en Haute-Savoie) : C, PETIT, MIEN, Ailes. Visuel « 73412 » non décodé.
