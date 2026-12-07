@@ -1251,3 +1251,13 @@ Tests proposés : règle Grande Casse → Dent du Chat (Miolans dessus ?) ; châ
 - Observations à garder : le trait C → Grésy passe par N.-D. de l'Étoile et le Grand Port ; « salutation » au sens religieux = l'Ave Maria (salutation angélique) ;
   le chevron du visuel = un V renversé (victoire ?) ; une Victoire ailée se dresse sur une proue de navire (Samothrace) ↔ trière, « Ailes ».
 - État d'En pleine terre : 1ʳᵉ strophe bonne (C = Molard Noir, Grésy à un pas, AIX à mi-chemin) ; 2ᵉ strophe ouverte.
+
+## 83. Demi-pas autour de Rochefort : contrôle (7 déc., soir)
+
+- Tour complet du cercle de 3,3 cm (utilisateur) : la route du Borgey est la seule qui s'arrête sur le cercle ; une autre, vers Les Paris, est à ≈ 3,8 cm (trop loin).
+- Distances au bout de la route du Borgey : **3,5 cm depuis le symbole « Chau »** (5,25 km), 3,9 cm depuis le rond du village de Rochefort (5,85 km).
+  Calcul du relecteur depuis les coordonnées Wikidata du « château de Mandrin » : ≈ 5,1 km, cap ≈ 340° (nord-nord-ouest).
+- Château de Rochefort : dans le village (73240), privé, reste le bâtiment d'entrée entre deux tours ; capture de Mandrin dans la nuit du 10 au 11 mai 1755 (sources vérifiées).
+  Le symbole « Chau » de la carte est très probablement ce château (cohérent avec les coordonnées).
+- Bilan : demi-pas respecté à 1-2 mm près depuis le « Chau », pas « pile » ; pas de route concurrente ; « lève la tête » ≠ plein nord (plutôt « regarde en haut » : belvédère en haut de falaise).
+  Zone finale : plausible (≈ 50 %), non confirmée.
