@@ -1588,3 +1588,9 @@ Sources : sentier-nature.com (2006), Altituderando, dépliant Apidae « Le chât
 - Accès : route « privée » depuis le col de la Crusille, 1,35 km, puis sentier fléché (« la route s'arrête », « aventure pédestre », « Lève la tête » : la ruine domine du haut de sa falaise). Boucle balisée jaune depuis le col du Banchet (6 km, 3 h).
 - Mandrin : grotte de Mandrin à Vérel-de-Montbel (3,1 km au sud, accès interdit depuis 2010) ; légende de deux pistolets trouvés sous la croix du col du Banchet. Énigme : « Si, rusé, il s'était caché hors de portée », « Cherche dans le pays ».
 - Objections : (1) ce n'est pas à un demi-pas (5 km) du château de Rochefort mais à 1,1 km ; (2) le dépliant dit « L'accès aux ruines est interdit ! » et le sentier longe une falaise ; (3) Montbel = un des châteaux candidats de l'IS 12.
+
+## 114. Rochefort et Montbel sur la Michelin : deux symboles distincts (7 déc.)
+
+- Photo de l'utilisateur (secteur Rochefort, prise plus tôt) relue : il y a un « Chau » avec les points de ruines collé au village de Rochefort, côté Sainte-Marie-d'Alvey (le château de Rochefort, départ du demi-pas, cercle tracé au crayon), ET un « Chau de Montbel » avec le même symbole près du col de la Crusille, à l'intérieur du cercle.
+- Mesures de l'utilisateur : Montbel → belvédère des Fils 4,5 cm ; Montbel → bout de la route du Borgey 4,2 cm ; Chau de Rochefort → bout de la route du Borgey 3,5 cm (mesure antérieure).
+- Conclusion : la chaîne Rochefort → demi-pas → Le Borgey est inchangée. Montbel n'est ni le départ ni à un demi-pas ; sa ressemblance avec le dessin (§113) reste inexpliquée. Les deux châteaux voisins portent le même symbole : candidats naturels pour l'IS 12 (quatre châteaux).
