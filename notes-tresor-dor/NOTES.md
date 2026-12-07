@@ -1177,3 +1177,12 @@ où ils servaient à caler la position d'un mot : un schéma « Nᵉ mot » rest
 - Testé sans obtenir de phrase : Nᵉ mot (N = 1 à 38, début et fin) des énigmes prises dans l'ordre du cycle et dans l'ordre inverse ;
   mot ou vers de rang « position » ou « numéro » dans chaque énigme.
 - 73412 dans ce cadre : positions 7, 3, 4, 1, 2 = énigmes du livre n° 1, 6, 10, 5, 4 ; énigmes n° 7, 3, 4, 1, 2 = positions 8, 10, 2, 7, 5. Rien de net.
+
+## 77. Trois idées de l'utilisateur pour la super solution (7 déc.) — testées, sans résultat
+
+- Ordre des énigmes lu dans le vocabulaire télégraphique de 1854 (paires de l'ordre, de l'inverse, de la boucle, (numéro, position), etc.) :
+  mots sans suite (maigrir, Genève, s'abstenir de, lisière, légataire ; longitude, fléchir, bohême, Gironde, lazaret…). Écarté.
+- Dix points du pentagramme (5 pointes + 5 croisements) numérotés de trois façons, ordre et ordre inverse tracés comme un chemin : aucune figure lisible.
+- Page 4 du PDF : une étoile blanche pleine à cinq branches dans un disque noir (pas un pentagramme tracé). Couverture : pentagramme dans un cercle.
+  Remarque : le contour d'une étoile pleine est une boucle fermée passant par 10 sommets, comme la permutation des énigmes (un seul cycle de 10).
+  Les 4ᵉ de couverture et pages liminaires ne contiennent pas d'autre symbole.
