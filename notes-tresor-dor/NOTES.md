@@ -1517,3 +1517,15 @@ Vérifié dans la table du vocabulaire de 1854 :
 - **Trouvaille : 21.53 dans l'autre sens de la grille 5 × 5.** Grille NEBRU / LESPA / SENCO / RETES / AILES. Lu ligne-colonne : 21 = L, 53 = L (« tes L.L », erratum « en deuxième lecture »). Lu colonne-ligne (ou chiffres retournés 12.35) : **E, O = est, ouest**. ANTLIA lu dans l'autre sens ne donne rien (INCEAI) : seul 21.53 a un sens dans les deux lectures.
   Concorde avec les deux flèches du Prélude (→ au-dessus de ←) et avec « dans un sens comme dans l'autre ». Hasard estimé ≈ 1 % pour E puis O exactement, ≈ 10-15 % pour un couple de points cardinaux quelconque (la grille est riche en E, S, N). Confiance ≈ 55 % que ce soit voulu.
   La distance reste inconnue. Pistes : L = 50 en chiffres romains (L.L = 50.50) ; demi-pas ; 21,53.
+
+## 106. Recherche de la distance ; les titres lus dans l'ordre du livre (7 déc.)
+
+- Distance : rien de démontré. Grille 5 × 5 appliquée aux autres nombres : inapplicable (chiffres > 5) ou sans sens (143 → R,T / R,C).
+- Nouvelle piste, non testée auparavant : **les dix TITRES dans l'ordre du livre, lus à rebours (flèche ←)** :
+  « Pas à pas, du blanc au vert, poursuis cette étonnante aventure sans hésitation. Jeu. Le feu sous la glace. Prélude. Inventa. Droit au but, des paroles en l'air, en pleine terre. »
+  - début = consigne de marche : pas à pas, du blanc au vert. Wuxing : blanc = ouest, vert = est → d'ouest en est, cohérent avec E.O (§105). Autre lecture : d'un repère blanc vers un repère vert sur place.
+  - fin = description du lieu : inventa (« trouvé »), droit au but, des paroles en l'air (antenne TSF « entendue en Amérique »), en pleine terre (enterré).
+  - Le titre « Du blanc au vert » n'est pas expliqué par son énigme (le rai va d'est en ouest), ce qui laisse penser qu'il sert ailleurs.
+  - Réserve : l'ordre de résolution se lit presque aussi bien (« Jeu, poursuis… sans hésitation, droit au but »). Confiance ≈ 40 %.
+- « Des paroles en l'air » ↔ station TSF : nouvel appui pour le Belvédère des Fils, indépendant de la lecture des titres.
+- Distance candidate : « pas à pas » (deux pas ? des pas réels ?), L.L = 50.50, demi-pas. Non tranché.
