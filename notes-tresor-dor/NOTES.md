@@ -234,3 +234,14 @@ Mesure sur la carte (1/150 000) : gorges du Sierroz (Grésy-sur-Aix) → Mercury
 Sept lieues anciennes (4,444 km) = 31,1 km. Pas de « soleil » vu sur le trajet.
 Sommet « La Belle Étoile » (1841) juste au-dessus de Mercury : candidat pour le soleil (une étoile) ?
 À faire : comprendre ce que donne ANTLIA (rang 2 dans la liste latine ; Lacaille ; pompe à air → « Des paroles en l'air » ?).
+
+## 9. Le feu sous la glace — cible : Fourneaux / Modane (7 déc.)
+
+- Hypothèse : ANTLIA (Machine pneumatique) = tunnel ferroviaire du Fréjus, percé à l'air comprimé (Sommeiller),
+  entrée à Fourneaux. Fourneaux = Fornax (le feu), La Norma = Norma : trois constellations de Lacaille au même endroit.
+- Mesure sur la carte : gorges du Sierroz → Fourneaux ≈ « un peu moins de 54 cm » ≈ 80 km (53,3 cm = 80 km).
+  Pas de géant = 80 km ? (80 = numéro atomique du mercure, « argent liquide » de l'IS 8).
+- Légende Michelin : le symbole « Usine » est une roue dentée qui ressemble à un soleil. Plusieurs autour de
+  Fourneaux / Modane / Avrieux. Candidat pour « le soleil » (FAQ : un seul soleil, situé sur la carte).
+- Vu sur la carte près de Fourneaux : Le Freney (frêne), Fort du Sappey (sapin), Le Bourget, La Norma, Aussois ★, GR 5.
+- Reste : PETIT pas de géant, « Mercure et Icare », lequel des symboles est « le » soleil.
