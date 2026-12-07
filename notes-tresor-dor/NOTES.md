@@ -1404,3 +1404,14 @@ Tableau des cinq éléments (Wikipédia, « Wuxing (cosmologie) », lignes véri
   Deux décodages indépendants de 73412 donnent donc SOL MI.
 - do = Terre = centre : « En pleine terre », « De C » = du centre ?
 - Candidat pour la super solution : une consigne du type « … au sud-est », distance à déterminer (le 7 ? IS 5 : « l'élément, la planète et le numéro »). Non démontré.
+
+## 95. « L'arbre duodecim » = les douze branches terrestres ? (7 déc. soir) — hypothèse forte
+
+Le même tableau des cinq éléments (Wikipédia) a deux lignes de numéros :
+- **Tiges célestes** (10) : Bois 1-2 · Feu 3-4 · Terre 5-6 · Métal 7-8 · Eau 9-10 ;
+- **Branches terrestres** (12) : Bois 3-4 · Feu 6-7 · Terre 2-5-8-11 · Métal 9-10 · Eau 12-1.
+Tiges + branches = un arbre qui n'est pas végétal ; douze branches = « duodecim » ; « aide-toi du ciel étoilé » ↔ tiges CÉLESTES. (IS 3, FAQ Q35, Q38, Q63.)
+- « 4.5.6. choisis l'arbre adéquat » : branches 4, 5, 6 = Bois, Terre, Feu → l'arbre = le Bois = la branche 4 (mi, est, vert ; signe du Lièvre / Lapin).
+  Lien avec le vapeur encore à trouver (la FAQ dit que l'IS 4 permet de s'en passer).
+- Recherche de la distance avec cette grille (tiges) : 21.53 → Bois, Bois, Terre, Feu ; 143 → Bois, Feu, Feu ; 4.5.6 → Feu, Terre, Terre ; 80 / 78 / 10 : rien de net.
+  Seul candidat : le 7 de 73412 (Métal, ré, ouest, blanc), chiffre qui reste hors de SOL MI. Distance NON déterminée.
