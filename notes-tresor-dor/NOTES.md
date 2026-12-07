@@ -714,3 +714,14 @@ Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ;
   1) un rectangle avec une arche dedans (pont, tunnel, buse) ; 2) une butte arrondie ; 3) un bloc polygonal (rocher, pierre) ;
   4) un trait horizontal avec un creux en U au milieu — ressemble au symbole « ∪ » de la carte, ou à un fossé / un gué.
 - Lecture probable : quatre repères de terrain à suivre à pied depuis le bout de la route (comme le croquis final de la chasse de Haute-Savoie).
+
+## 44. Carte IGN et vue aérienne du bout de la route (7 déc.)
+
+- Secteur : falaise de la Platière, au-dessus de Leschaux (Champagneux) et du Rhône ; carrière (« Carr. », MBTP carrière de Champagneux) au pied.
+- En haut de la falaise : parking (P), **« Belv. Mon. » = Belvédère des Fils** avec un monument, aire d'envol de parapente ; plus au nord-est
+  **Pierre Vire** (point de vue, GR 65 / chemin de Saint-Jacques), lieux-dits la Boissière, le Vernay, l'Échalou, les Sérus (chemin des Sérus).
+  Un itinéraire de randonnée numéroté (points 3, 4, 5, 6) relie le parking, le belvédère et Pierre Vire.
+- De mémoire (à vérifier) : le Belvédère des Fils tient son nom des fils d'antenne de la station de TSF de Galletti (1912-1914), tendus
+  entre la falaise et Champagneux ; radio-musée Galletti à Saint-Maurice-de-Rotherens → écho direct à « Des paroles en l'air » et au télégraphe.
+- Rapprochement avec le visuel de Droit au but : bloc polygonal ↔ Pierre Vire (un rocher) ? creux en U ↔ carrière ou fil qui pend ?
+  arche ↔ monument ? butte ↔ un mamelon (cotes 746, 767) ? Non vérifié.
