@@ -1371,3 +1371,12 @@ Refrain : Allobroges vaillants, dans vos vertes campagnes / Accordez-moi toujour
   « sol = flèche, mi = Miolans » (un degré = 2,7 km), en avançant d'un pas, d'un demi-pas ou en parts égales le long de la flèche : les points tombent n'importe où
   (aucun lieu des énigmes, aucune régularité). La règle d'avancement est inconnue ; essai non concluant, à ne pas retenir.
 - Reste acquis : l'hymne comme source du vocabulaire du livre (§ 90) ; les lieux des énigmes lus comme notes donnent do-ré-mi-mi-fa-sol (§ 88).
+
+## 92. Seconde partition des Allobroges (J. Desaix, « Chant national savoisien », en DO majeur), 7 déc. soir
+
+- Tonalité de **do majeur (C)**. Début lu sur la partition : « Je te sa-lue » = **SOL – MI – sol – do**, puis si do sol mi sol | do…
+  → **les deux premières notes de l'hymne sont SOL MI**, exactement ce que donne 73412 sur MIOLANS. (« De C » = en do ?)
+- Dernier vers du couplet (« Et maintenant je suis fière de vous ») : sol – **do – ré – mi – fa** – la – si – do : une montée de gamme (sans le sol).
+  La suite exacte du parcours (do ré mi mi fa sol) n'y figure pas telle quelle.
+- Paroles légèrement différentes de la version TTA (« Je viens fêter la constitution », « Proscrite, hélas, un moment de la France », « Et maintenant je suis fière de vous »,
+  « dans NOS vertes campagnes »).
