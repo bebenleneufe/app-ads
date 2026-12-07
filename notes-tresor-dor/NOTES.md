@@ -725,3 +725,17 @@ Les quatre châteaux et la charade ; la portée ; « le premier trente-huit » ;
   entre la falaise et Champagneux ; radio-musée Galletti à Saint-Maurice-de-Rotherens → écho direct à « Des paroles en l'air » et au télégraphe.
 - Rapprochement avec le visuel de Droit au but : bloc polygonal ↔ Pierre Vire (un rocher) ? creux en U ↔ carrière ou fil qui pend ?
   arche ↔ monument ? butte ↔ un mamelon (cotes 746, 767) ? Non vérifié.
+
+## 45. Belvédère des Fils — photos du site (7 déc.)
+
+- Plaque sur une stèle en pierre : « En 1912 c'est ici qu'aboutissait "l'antenne harpe" de la puissante station TSF établie par l'ingénieur
+  Clemens Galletti de Cadilhac. Elle fut entendue en Amérique. L'antenne était gardée par J. Gros. Offerte par le C.H.C.R., 12 juin 1988. »
+- Échos avec la chasse :
+  - **« fils conducteurs »** (IS 5 et IS 11 ; la FAQ insiste sur l'expression) ↔ Belvédère des **Fils**, fils d'antenne = fils conducteurs au sens propre ;
+  - **harpe** ↔ solfège / portée ; TSF ↔ « Des paroles en l'air » (télégraphie) ;
+  - **« entendue en Amérique »** ↔ Christophe Colomb (Inventa, 12.10.1492), « deux océans », « tour du monde » ; le Prélude : « commence et finit en Savoie ».
+- Sur place : stèle en pierre avec plaque, plate-forme en bois au bord de la falaise (aire d'envol), gros rochers calcaires,
+  vue sur une boucle en U du Rhône autour d'une colline arrondie, un pont au loin.
+- Visuel de Droit au but, lecture possible : creux en U = la boucle du Rhône ; butte = la colline dans la boucle ; bloc polygonal = rocher ou plate-forme ;
+  arche dans un rectangle = pont ou stèle. Non confirmé.
+- Sécurité : bord de falaise. Super solution toujours nécessaire pour le point exact.
