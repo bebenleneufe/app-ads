@@ -1558,3 +1558,9 @@ Source : sentier-nature.com (G. Barré), billets 2007 et 17 déc. 2023, photos a
 - Coordonnées : Chapeautée 45.64222 N 5.70583 E (GPS photo) ; signal 45.64025 N 5.70508 E (GPS photo) ; Pierre Vire 45.63916 N 5.70362 E (OSM) ; Croix de la Dronière 45.63531 N 5.70294 E ; col 45.63377 N 5.70941 E ; belvédère 45.63262 N 5.68813 E.
 - Distances / caps : Chapeautée → signal 227 m, cap 195° ; signal → Pierre Vire 166 m, cap 223° ; Pierre Vire → Croix 432 m, cap 187° ; belvédère → Chapeautée 1 742 m, cap **52,2°** (à comparer à « 53 » de 21.53 ; incertitude ≈ 1°, coïncidence possible ≈ 2-5 %) ; belvédère → Pierre Vire 1 407 m, cap 59°.
 - Lecture possible du dessin dans le sens nord → sud du GR 65 : ? (1er symbole) → Pierre Chapeautée (dôme) → Pierre Vire (bloc) → Croix de la Dronière / col (creux). Le 1er symbole serait alors au nord de la Chapeautée, ou resterait la stèle.
+
+## 110. Croix de la Dronière, abords de la Pierre Vire (7 déc.)
+
+- Pierre Chapeautée retirée comme candidat du 2e symbole (objection de l'utilisateur : boule aussi haute que large avec cairn, alors que le symbole est une butte très plate et dissymétrique). Piste randonnée ≈ 45 %.
+- Croix de la Dronière (photo Wikimedia Commons) : croix de pierre sur un fût de granit trapézoïdal, médaillon coquille Saint-Jacques, plaque « Ultreïa 2008 » (lecture incertaine), socle maçonné carré, en sous-bois. Ne ressemble à aucun des quatre symboles. Posée en 2008, donc présente en 2021.
+- Près de la Pierre Vire (photo sentier-nature.com) : un banc en bois et une dalle calcaire plate entaillée de rigoles (lapiaz). Une dalle plate avec une rigole vue en coupe = trait avec un creux ? Hypothèse faible pour le 4e symbole.
