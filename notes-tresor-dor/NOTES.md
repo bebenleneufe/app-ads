@@ -1483,3 +1483,10 @@ Vérifié dans la table du vocabulaire de 1854 :
   → ressemble à la 4ᵉ forme du visuel de Droit au but (trait horizontal avec un creux) et au mot « affaissement » (21-53). Réserve : tout aller-retour vers un point plus bas dessine ce V.
 - Le secteur est découpé en parcelles numérotées (probablement privées) ; seuls le chemin et ses abords immédiats sont sûrement publics. Le livre affirme que la cache n'est pas sur terrain privé :
   à vérifier au cadastre avant toute fouille. Bord de falaise : prudence.
+
+## 102. Propriété des parcelles du Belvédère des Fils (fichier DGFiP des parcelles des personnes morales, relevé par l'utilisateur, 7 déc. soir)
+
+- **Saint-Maurice-de-Rotherens, section A, parcelle 1485, lieu-dit « La Charpine » : propriétaire « ÉTAT – MINISTÈRE DE LA DÉFENSE ».**
+  C'est la parcelle du belvédère (bord de falaise, côté stèle). Terrain public (de l'État), donc compatible avec « le trésor n'est pas enterré sur un terrain privé ».
+- Parcelles 1594 et 1576 : pas encore relevées. (Fichier des bâtiments 2019 : aucune des trois n'y figure.)
+- Prudence : terrain du ministère de la Défense — vérifier sur place l'absence d'interdiction avant toute fouille.
