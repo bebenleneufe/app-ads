@@ -1168,3 +1168,12 @@ Testé sans obtenir de phrase :
 Observations : premiers mots (ordre du livre) De / Ici / De / Pour / Mon / De / Il / Si / Mon / À ; derniers mots retentissant / maison / joué / toujours / Savoie / Ailes / gré / voie / s'éclaircira / là.
 Plusieurs énigmes contiennent des vers de remplissage (« Ne te décourage pas », « Mais n'abandonne pas », « Et n'oublie pas… ») comme dans la chasse de Haute-Savoie,
 où ils servaient à caler la position d'un mot : un schéma « Nᵉ mot » reste probable, mais la clé (le nombre, et la façon de compter) manque.
+
+## 76. Idée de l'utilisateur : la permutation de l'ordre et son inverse (7 déc.)
+
+- Ordre de résolution 5.4.6.10.2.9.1.7.8.3 ; inverse (« l'énigme 1 du livre est la 7ᵉ », etc.) : 7.5.10.2.1.3.8.9.6.4. Les deux flèches du Prélude = les deux sens de lecture.
+- **Constat : la permutation forme un seul cycle de longueur 10** : 1 → 5 → 2 → 4 → 10 → 3 → 6 → 9 → 8 → 7 → 1
+  (et en sens inverse 1 → 7 → 8 → 9 → 6 → 3 → 10 → 4 → 2 → 5 → 1). « Pour un tour du monde… et au commencement, tu seras » ?
+- Testé sans obtenir de phrase : Nᵉ mot (N = 1 à 38, début et fin) des énigmes prises dans l'ordre du cycle et dans l'ordre inverse ;
+  mot ou vers de rang « position » ou « numéro » dans chaque énigme.
+- 73412 dans ce cadre : positions 7, 3, 4, 1, 2 = énigmes du livre n° 1, 6, 10, 5, 4 ; énigmes n° 7, 3, 4, 1, 2 = positions 8, 10, 2, 7, 5. Rien de net.
