@@ -282,3 +282,17 @@ Sommet « La Belle Étoile » (1841) juste au-dessus de Mercury : candidat pour 
   « Retrouve ton arc » = l'Arc à Modane. « Déplace le séparateur » : 80 km = 8,0 pas.
 - Confiance moyenne. Non expliqués : PETIT pas de géant, « garde le contrôle, sois le maître absolu ».
 - IS 8 : « recrue M » est l'anagramme de MERCURE.
+
+## 13. Des paroles en l'air — piste : message télégraphique par paires (7 déc.)
+
+- Les six lignes du code ont 4, 8, 4, 10, 4 et 6 nombres : toujours un nombre pair → 18 paires.
+- Code Chappe : chaque mot = deux signaux (page, ligne) dans un « vocabulaire ». L'énigme précédente (Pas à pas) parle du télégraphe.
+- Les nombres montent à 97 : trop pour le Chappe d'origine (92 × 92), mais compatible avec le « vocabulaire spécial »
+  de 1854 (99 pages × 99 lignes), celui qu'utilise le décodeur de dCode (https://www.dcode.fr/chappe-code).
+- Paires : (55,08) (15,79) / (26,26) (57,84) (10,73) (33,58) / (37,31) (41,08) / (59,75) (18,27) (41,08) (80,55) (27,03) /
+  (76,27) (59,75) / (25,72) (96,75) (64,97). Répétitions : (41,08) × 2, (59,75) × 2.
+- Vocabulaire non récupéré (liens AMHITEL en 404, site Eveilleau injoignable). À décoder avec dCode.
+- Testé sans succès : index de lettres ou de mots dans les textes du livre, grilles 10 × 10, (énigme, position), éléments chimiques, départements.
+- Pas à pas, complément : « la petite ou la grande » = signaux Chappe « petite activité / grande activité » ;
+  « garde le contrôle » = signaux de contrôle ; « maître » = le régulateur ? (lecture Ourse → Plan de l'Ours moins sûre).
+- IS 12 : cette énigme est la 5ᵉ sur 10 (« mi-parcours ») et son visuel est une tour d'échecs = un château → les « quatre châteaux » ?
