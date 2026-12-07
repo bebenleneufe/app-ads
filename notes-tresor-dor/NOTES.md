@@ -1070,3 +1070,30 @@ Mont Saint-Michel 12,7° · Chambéry 13,0° · Rochefort 13,7° · Les Marches 
   2ᵉ (mi) « est le MIEN » → Charbonnières ou Miolans (même interligne) ;
   3ᵉ (ré) « est un prénom » → château de **Thomas** II, au Bourget ;
   4ᵉ (do) « lui a donné sa voix » → Chambéry (à expliquer).
+
+## 68. Audit de solidité (7 déc.)
+
+Vérification faite dans le livre de 1854 (PDF de l'utilisateur, 1ʳᵉ page du lexique) : **26-26 = « A (syll.) »**. Le message
+« Ici le premier a laissé sa trace… » est donc confirmé par la source d'origine.
+
+### Solide
+Ordre des énigmes (IS 15) · bateau « Christophe Colomb » à Grésy (12.10.1492) · pas de géant 80 (mercure) · grille → ANTLIA ·
+soleil = Grande Casse, flèche 78,0 km · message télégraphique complet · Miolans (143 jours de Sade) · Humbert à Saint-Jean-de-Maurienne (tombeau vérifié).
+
+### Moyen (à consolider)
+- Pas = 10 km : calcul (80 − 50) / 3 + cathédrale à 30,0 km de la flèche ; mais l'équerre partant du km 50 exact tombe à 1,4 km de la cathédrale.
+- Point C (Mont Saint-Michel) et La Féclaz : mesurés, alignés avec Grésy ; la lettre C ne s'explique que par la portée (do).
+- Le rai : il passe par Miolans et finit au Molard Noir, MAIS il a été tracé en visant Miolans, lieu de l'énigme 8, alors que le rai appartient à l'énigme 6.
+  Rien d'indépendant ne fixe encore sa direction (« l'ombre »).
+- Mandrin / Rochefort (roue, portrait) ; position exacte de Rochefort sur la portée non assurée (1,4 km d'après Wikidata).
+- Belvédère des Fils : demi-pas au nord de Rochefort + thèmes (fils conducteurs, TSF, Amérique).
+- Portée à l'endroit (flèche = fa, quatre lignes dessous) et 73412 lu à l'envers : cohérents mais établis après coup.
+- Pantins = télégraphes Chappe.
+
+### Faible ou absent
+- Lien arbre / « 4.5.6 » / duodecim → bateau ; « deux océans » ; « plein d'espoir », « têtes couronnées ».
+- Charade de Du blanc au vert ; les quatre châteaux (IS 12) ; A, B, X.
+- Seconde moitié d'En pleine terre : salutation au soleil, quatre victoires, hymne retentissant.
+- Jeu : « oreille percée », « descends-la », « rends-lui sa liberté ».
+- Énigme 9 : « donne l'heure », « cherche dans le pays », passage de Miolans à Rochefort.
+- Super solution.
