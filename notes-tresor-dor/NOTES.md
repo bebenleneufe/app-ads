@@ -432,3 +432,14 @@ L'utilisateur a retrouvé le livre de 1854 (PDF, 105 pages) :
   Ou la note do (C en notation anglaise) ?
 - Notes cachées possibles : MI-chemin, SOLeil, déjà LÀ, RAIsonnement (ré), hymne (ut).
 - « Les quatre victoires » : les quatre Victor de la dynastie (Victor-Amédée I, II, III, Victor-Emmanuel Iᵉʳ) ? Les quatre forts ?
+
+## 23. Vérifications sur la carte (7 déc., photo Aussois / Modane)
+
+- « Fort L'Esseillon ★★ » est bien sur la carte, entre Aussois ★ et Avrieux, avec plusieurs symboles de fort et un groupe
+  de quatre points bleus à côté du mot « Fort ». Les noms des forts (Victor-Emmanuel, etc.) ne sont pas écrits.
+- **Saint-Jean-de-la-Porte est exactement sur la flèche** Grésy → Fourneaux (mesure de l'utilisateur).
+  → « Poursuis ton raisonnement jusqu'à l'hymne retentissant » (hymne à saint Jean) : En pleine terre se jouerait sur la flèche.
+  Jeu de mots possible : « rai-sonnement » ↔ « Trace un rai vers l'ombre » (Du blanc au vert).
+- Vu aussi sur la photo : Sollières-Sardières avec « Endroit » et « Sollières-Envers » (endroit = versant au soleil,
+  envers = versant à l'ombre), Le Verney, Monolithe ★ (Sardières), Mont Froid, Le Châtel, L. Blanc ★★ (Lac Blanc),
+  Pointe de l'Observatoire, Dent Parrachée, Le Bourget, La Norma.
