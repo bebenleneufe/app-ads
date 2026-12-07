@@ -1490,3 +1490,6 @@ Vérifié dans la table du vocabulaire de 1854 :
   C'est la parcelle du belvédère (bord de falaise, côté stèle). Terrain public (de l'État), donc compatible avec « le trésor n'est pas enterré sur un terrain privé ».
 - Parcelles 1594 et 1576 : pas encore relevées. (Fichier des bâtiments 2019 : aucune des trois n'y figure.)
 - Prudence : terrain du ministère de la Défense — vérifier sur place l'absence d'interdiction avant toute fouille.
+- Suite du relevé (même fichier) : **A 1576, « La Charpine » : « EDF DISTRIBUTION SAVOIE »** (le petit local = un poste électrique ; exclu) ;
+  **A 1594 : absente du fichier → propriétaire particulier (exclue par le règlement)**.
+- Conclusion : seule la parcelle **A 1485 (État, ministère de la Défense)**, celle du belvédère, de la stèle et des rochers, est un terrain non privé. Si la cache est au Belvédère des Fils, elle est sur cette parcelle.
