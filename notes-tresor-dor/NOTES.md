@@ -1028,3 +1028,12 @@ Mont Saint-Michel 12,7° · Chambéry 13,0° · Rochefort 13,7° · Les Marches 
 - Avis de l'utilisateur : le rayon vers La Féclaz est trop proche du rai (0,7° d'écart) ; celui vers le Mont Saint-Michel a un écart plus crédible (7° du rai).
 - Observation : flèche 0°, rai 5,7°, et le Belvédère des Fils à ≈ 11,4° = deux fois l'écart flèche–rai (à ± 0,4° près, position du belvédère approximative).
   tan 5,7° ≈ 0,1 : l'écart entre deux rayons vaut 1/10 de la distance au soleil. À tester sur la carte.
+
+## 65. Test du « troisième rayon » (7 déc.) — non concluant
+
+- Écart flèche–rai à hauteur de Grésy mesuré par l'utilisateur : 5,5 à 5,6 cm (calcul : ≈ 5,2 cm). Écart reporté une seconde fois, rayon tracé depuis la Grande Casse.
+- Résultat (photo) : le rayon passe par Novalaise, Gerbaix, le Mont Chaffaron (854) / La Lattaz, puis par la **« Tour » en ruines** entre Saint-Maurice-de-Rotherens
+  et Gresin, et par un chemin interrompu — **pas** par le bout de la route du Borgey (≈ 8 à 9 mm plus au nord).
+- Conclusion : la coïncidence « Belvédère des Fils = double de l'angle flèche–rai » ne tient pas à la précision demandée (3-4 mm). Le rayon est une construction
+  personnelle, non demandée par le livre : ne pas s'appuyer dessus. Le Belvédère garde ses appuis propres (demi-pas au nord de Rochefort, « fils conducteurs », TSF).
+- À noter quand même : une ruine de château (« Tour ») et une route interrompue vers La Lattaz / Mont Chaffaron, dans le même secteur.
