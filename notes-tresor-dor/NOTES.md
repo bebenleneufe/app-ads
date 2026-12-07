@@ -1231,3 +1231,14 @@ Tests proposés : règle Grande Casse → Dent du Chat (Miolans dessus ?) ; châ
 - Candidats pour la charade, dans l'ordre le long du rai (ombre → soleil) : 1 le Chat · 2 Miolans (MIEN) · 3 **Villard-Benoît** (seul prénom du relevé) · 4 ?
   Pistes pour le 4ᵉ (« lui a donné sa voix ») : Aigueblanche (« voix blanche » ; « Du BLANC… »), Doucy (DO), Aiton (« ton »). Non tranché.
 - À noter : Randens contient « dens » (dent en latin) ; Forêt Noire près de la Grande Casse (un « noir » côté soleil, donc pas « vers l'ombre »).
+
+## 81. En pleine terre repris : C = bout du rai (Molard Noir), extrêmes mélangés = AIX (7 déc., soir)
+
+- Hypothèse : le visuel de l'énigme 6 porte A, B, X ; l'énigme 7 commence par « De C » → C = l'endroit où finit le rai, sur le Mont du Chat (Molard Noir, point de vue :
+  « regarde »). L'ancien point C (Mont Saint-Michel) et La Féclaz sont abandonnés.
+- **Mesure de l'utilisateur : Molard Noir → rond de Grésy-sur-Aix = 6,7 cm pile = 1 pas** (calcul : 10,0 km).
+- **À mi-chemin (3,3 cm), sur le trait : la lettre X de « AIX-LES-BAINS »** imprimée sur la carte. Le trait passe aussi par le Grand Port (symbole de bateau) et N.-D. de l'Étoile.
+- Lecture : « De C, regarde vers la trière [Grésy, à un pas]. À un pas et à mi-chemin, trouve les extrêmes mélangés » = **AIX** : A et X, les deux repères extrêmes
+  du visuel précédent (A … X), réunis en un seul nom (FAQ : « les extrêmes mélangés se trouvent à un seul endroit » ; C, trière, extrêmes alignés).
+- Reste : « fais ta salutation au soleil », « les quatre victoires sont déjà là » (la reine Victoria a séjourné plusieurs fois à Aix-les-Bains — de mémoire, à vérifier),
+  « l'hymne retentissant ».
