@@ -822,3 +822,20 @@ Lecture proposée de la charade (quatre éléments « de même nature » = quatr
 - « Pour trouver mon tout, sois intègre » : compléter l'ensemble → l'élément manquant. Si c'est le Métal : blanc, ré → « Trace un rai (ré) vers l'ombre ».
 - IS 14, « l'oreille percée est un château et une note » : dans le tableau l'oreille appartient à l'Eau, dont la note est **la** (noir, nord).
   « Descends-LA du rocher » (Jeu) ; Molard NOIR au bout du rai.
+
+## 51. Portée à un pas : la flèche serait la ligne du SOL (7 déc.)
+
+- Retour de l'utilisateur : la charade lue avec le tableau (Prune, etc.) n'est pas crédible ; MIEN est en majuscules (anagrammes : MINE, MEIN).
+- Mesure : **Le Grand Filon (mine) est collé au « trait du milieu »** des cinq parallèles espacées d'un pas (ligne −1, celle du Bourget-du-Lac,
+  de Saint-Jean-de-la-Porte, de Montendry). À confirmer : de quel trait il s'agit.
+- Hypothèse : portée en clé de sol, lignes espacées d'un pas (6,67 cm), **la flèche vers le SOLeil = ligne du SOL** (Feu = sol ; la clé de sol
+  se pose sur cette ligne, au « commencement » = Grésy). Alors :
+  - ligne +1 (château de Chevron, Mercury) = MI ;
+  - flèche = SOL ;
+  - **interligne entre la flèche et la ligne −1 = LA : Miolans y est (3,66 cm pour 3,33 attendus)** → « l'oreille percée est un château et une note » :
+    oreille = Eau = la dans le tableau des éléments ; « Descends-LA du rocher » ;
+  - ligne −1 (Grand Filon, château de Thomas II au Bourget-du-Lac, Montendry) = SI ;
+  - ligne −2 (Apremont, Les Marches, Mollard des Bœufs) = RÉ ;
+  - ligne −3 (Saint-Jean-de-Maurienne) = FA ;
+  - DO = ligne supplémentaire, un pas au-delà de la ligne de Chevron.
+- 73412 = si, mi, fa, do, ré : cinq hauteurs à repérer sur cette portée ?
