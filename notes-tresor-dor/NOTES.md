@@ -2249,3 +2249,12 @@ Interlignes : Rochefort (14,15 / 14,25), bout des trois pas à Saint-Jean (20,0 
 - Contre : 5,7 cm = 8,55 km, pas rond (10 km l'était) ; « retrouve ton arc » devient une image, le trait à l'équerre n'atteint plus la rivière (Saint-Jean seulement « non loin ») ; une rivière sinueuse coupe presque toujours une droite deux fois.
 - Estimations : pas unique 5,7 ≈ 40 % ; pas 10 km + interligne ≈ 40 %.
 - Test demandé : le trait à l'équerre (km 50) coupe-t-il la 4e ligne au MILIEU entre Saint-Étienne-de-Cuines et Modane (flèche au milieu de la corde) ?
+
+## 179. « Pas à pas » relu sur la portée, sans trait à l'équerre (idées de l'utilisateur, 8 déc.)
+
+- Test « flèche au milieu de la corde » : échec (le trait du km 50 ne coupe pas la 4e ligne au milieu entre Saint-Étienne-de-Cuines et Modane).
+- Remarques de l'utilisateur : « ex-quadra… trois pas » n'impose pas de tracer un trait, seulement de changer de ligne ; Modane = secteur des télégraphes Chappe restaurés (Saint-André 2010, Sardières 2012, Aussois 2018 ; Saint-André mesuré à 18,9 cm, soit 1,8 cm de la 4e ligne → « non loin de toi »).
+- Relecture : « séparateur » = barre de mesure, déplacée au km 50 ; « ex-quadra, trois pas » = descendre de trois lignes le long de la barre ; « retrouve ton arc » = la 4e ligne rejoint l'Arc à ses deux bouts ; « la petite ou la grande » = les deux morceaux inégaux de la ligne (côté Cuines, côté Modane) ; « sommet de la colline, admire la vue » = un télégraphe ; enchaînement avec le message de « Des paroles en l'air ».
+- Gênes : « Ici le premier a laissé sa trace » collait mieux avec Saint-Jean ; pas de 8,55 km sans origine ; FAQ sur les traits à relire pour cette énigme.
+- Estimations : cette lecture ≈ 45 % ; trait jusqu'à Saint-Jean ≈ 35 %. Suite du parcours inchangée.
+- Mesure demandée : longueurs des deux morceaux de la 4e ligne de part et d'autre du point sous le km 50.
