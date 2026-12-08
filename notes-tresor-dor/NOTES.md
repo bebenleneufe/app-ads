@@ -1892,3 +1892,8 @@ Idée restante (remarque de l'utilisateur sur 29.92) : → ← = palindrome, « 
 | 11 | dessin de la dernière énigme = plan d'approche sur place jusqu'à une borne ; super solution appliquée à la borne, boussole posée dessus | dessin aux quatre symboles ; FAQ identique | lieu ≈ 75 %, repère inconnu |
 Différence officielle : en Savoie la super solution doit être « trouvée » PUIS « décryptée » (FAQ) : c'est un code, pas une phrase en clair comme en Haute-Savoie.
 Nombres du livre relus au vocabulaire Chappe : 21-53 affaissement ; 53-21 arriver ; 14-3 dénouement ; 21-5 perpendiculaire ; 15-2 nord-ouest ; 5-6 Nord (département) ; 10-80 arrestation ; 6-45 sonner ; 45-6 expliquer ; 2-41 phare ; 12-34 potelet. Aucun enchaînement démontré.
+
+## 144. Initiales inversées (méthode n° 7 de Haute-Savoie), 8 déc. : négatif
+
+Initiales de chaque vers des dix énigmes, du message Chappe et des mots des pantins, lues dans les deux sens et comparées aux initiales d'une soixantaine de lieux (parcours, secteur du belvédère, repères possibles) et de consignes types. Aucune correspondance de 4 lettres ou plus. Correspondances de 3 lettres = bruit (ex. « Change De Couleur » = CDC, palindrome, comme Chemin De Compostelle).
+Message Chappe, initiales à rebours : MISELPQLNETLTTSLAPLI. Titres (livre) : EDDIPLJPDP / PDPJLPIDDE ; (résolution) : PILPDDEJPD. Rien de lisible.
