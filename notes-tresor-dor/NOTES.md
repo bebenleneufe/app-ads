@@ -1652,3 +1652,16 @@ Section du forum : « Le Trésor d'or en Savoie › Les énigmes » (supprimée 
 - Pistes anciennes (2022), avant l'IS 14 : Aiguille Percée de Tignes (« oreille percée »), Tignes = soleil (blason), barrage du Chevril (géant de Tignes), Orelle (OREILLE − I), Notre-Dame des Anges, 143e jour = 23 mai, marmotte. zarquos (14/01/2023) : « nous sommes bien au Fort du Télégraphe à cet instant du jeu ». Leur soleil et leur parcours diffèrent des nôtres ; « le tout est d'être certain du soleil » (jeritch).
 - Klondike / Yapéito (01/2024) : pourquoi « journées » et non « jours » ?
 - Autres fils archivés non lus (accès impossible) : Inventa (tid 1897), Le feu sous la glace (1899), La FAQ (1925). Page 6 de « JEU » non fournie.
+
+## 120. Forum Ultima Forsan, fil « LE FEU SOUS LA GLACE », pages 1 à 8 (archives fournies par l'utilisateur, 8 déc.)
+
+Messages de mars 2022 à février 2024. Avis de joueurs.
+- Décryptage commun : carré de Polybe 5 × 5 sur la phrase à faute (« brules »), ANTLIA / machine pneumatique, 21.53 = L.L (zarquos : « juste un coup de pouce de l'auteur, pas sûr qu'il faille s'attarder là-dessus »). Le signe moins n'est expliqué par personne (pistes : glace / 0°, déclinaison d'Antlia, « pompe à air »).
+- Mercure : « recrue M » = Mercure, Hg, numéro 80 (vol_libre, 20/08/2022) ; « la frontière italienne est à pratiquement 80 km » de Grésy (31/08/2022). Identique à notre lecture. Pour lui PETIT pas = 80.
+- **Grande Casse** : zarquos (12/08/2023) : « Icare désigne un sommet, si on prend le plus élevé de Savoie c'est la Pointe de la Grande Casse (3855 m), mais on ne coupe pas la rivière l'Arc donc c'est peu probable » → il préfère le col de Sollières (SOLEIL / SOLLIERES, 90 km). Harry_cover (même jour) : la flèche n'a pas à croiser l'Arc si on lit dans Pas à pas « File tout droit ex-quadra (jusqu'à l'arc) et en 3 pas retrouve ton arc » ; « non loin de la Grande Casse il y a un refuge ».
+  **jeritch (12/08/2023) : « j'ai longtemps pensé que le PETIT pas de géant est une sorte de jeu de mot (PETIT étant écrit en casse majuscule) »** → PETIT en capitales = en « grande casse ». Appui typographique indépendant pour Grande Casse = soleil.
+- zarquos (12/08/2023) : « 73412 me donne 3 codes INSEE utiles dont un qu'on rencontre forcément dans POURSUIS… » → Rochefort (73214), comme nous.
+- zarquos (07/04/2022), rapportant l'auteur : « il y avait des choses un peu redondantes, et il n'était pas nécessaire de tout décrypter pour faire péter la supersolution ».
+- Autres pistes de joueurs : soleil = Tignes, Valmorel, col de Sollières, col du Granier / plein sud (zénith), château des ducs à Chambéry (rue Denis-Papin) ; Mercury (commune « quasi-éponyme », voisine de Gilly-sur-Isère 73124) ; commune en P au blason évocateur près des Arcs (voisine de Landry 73142) ; pas = pied = 33 cm ; pentagramme posé sur la carte.
+- Dams (22/08/2023) : a trouvé le soleil sans connaître aucun pas. Dany74 (19/01/2024) : en Savoie « le spot n'est même pas encore soupçonné ».
+- Rien sur la portée ni sur son écartement.
