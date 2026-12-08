@@ -2231,3 +2231,12 @@ Interlignes : Rochefort (14,15 / 14,25), bout des trois pas à Saint-Jean (20,0 
 - Estimations : bout de la route du Borgey = fin du tracé sur carte ≈ 75 % ; portée oblique ≈ 75 % ; Champagneux ≈ 10 %.
 - Non réglé : demi-pas (Rochefort village → pointe = 3,9 cm ; Chau → bout de route 3,5 ; attendu 3,33) ; petit trait traversant le point ; point exact de la cache ; super solution.
 - Suite : lire le dessin aux quatre symboles comme objets rencontrés À PARTIR du bout de la route du Borgey (Pierre qui Vire toute proche).
+
+## 177. « Droit au but » relu sur la portée (lecture de l'utilisateur, 8 déc.)
+
+- « De là, compte un demi-pas » = depuis Rochefort (interligne 3-4) remonter d'un demi-interligne jusqu'à la 3e ligne : 2,75 cm mesurés pour 2,85. Direction donnée (perpendiculaire à la ligne), plus besoin du cercle de 3,33 cm (qui donnait 3,5 / 3,9).
+- « Lève la tête, la route s'arrête » = regarder vers la tête (le début) de la ligne : bout de la route du Borgey, sur la barre de début.
+- « Ce n'est que le commencement » = le commencement de la portée ; échos : « et au commencement, tu seras » (Inventa), « mon tout commence et finit en Savoie » (Prélude).
+- Réserve : « pas » vaudrait ici un interligne (5,7 cm = 8,6 km) et non 10 km ; double valeur non démontrée. FAQ : la valeur du pas compte pour la portée (sans précision).
+- Estimations : lecture du demi-pas ≈ 65 % ; bout de la route du Borgey = fin du tracé ≈ 80 %.
+- Terrain (rappel §107-112) : sentier balisé belvédère → Les Sérus → Pierre qui Vire → Mont Tournier ; candidats des symboles : stèle, Mont Tournier, Pierre qui Vire, dalle à rigoles ; cache près de la Pierre qui Vire ≈ 35 %.
