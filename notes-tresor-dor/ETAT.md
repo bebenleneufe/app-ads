@@ -1,31 +1,39 @@
-# Le Trésor d'or en Savoie — état au 7 décembre 2026 (soir)
+# Le Trésor d'or en Savoie — état au 8 décembre
 
-Résumé propre. Le détail chronologique (avec les pistes abandonnées) est dans NOTES.md.
+Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles en l'air, Du blanc au vert, En pleine terre, Jeu, Poursuis cette étonnante aventure…, Droit au but.
+Carte Michelin 333, 1 cm = 1,5 km. Détail et sources : NOTES.md (sections 1 à 133).
 
-## Mesures
-- Pas de géant : 80 km (mercure). PETIT pas de géant : 78 km (80 − Antlia, 2ᵉ constellation latine). Pas : 10 km = 6,7 cm sur la carte au 1/150 000.
+## Le parcours
 
-## Parcours, énigme par énigme (ordre de résolution 5.4.6.10.2.9.1.7.8.3)
-| # | Énigme | Résultat | Confiance |
-|---|---|---|---|
-| 1 | Prélude | donne l'ordre (L'ÉPERDU = PRÉLUDE ; IS 15) | acquis |
-| 2 | Inventa | IS 4 = 12.10.1492 → vapeur « Christophe Colomb », gorges du Sierroz → départ Grésy-sur-Aix ; arbre duodecim = cadran : depuis Hautecombe (têtes couronnées), « 4 heures » mène au vapeur et se prolonge jusqu'au soleil | forte ; arbre ≈ 65 % |
-| 3 | Le feu sous la glace | grille 5 × 5 → ANTLIA ; soleil = Grande Casse ; flèche Grésy → Grande Casse, 52 cm | forte |
-| 4 | Pas à pas | (80 − 50) / 3 = 10 ; au km 50, à l'équerre, 20 cm → Saint-Jean-de-Maurienne ; pantins = télégraphes Chappe | bonne |
-| 5 | Des paroles en l'air | vocabulaire télégraphique de 1854 : « Ici le premier a laissé sa trace. Tu le trouveras et ne le quitteras pas, lui et son illustre maison. » → Humbert aux Blanches Mains | forte (message) |
-| 6 | Du blanc au vert | rai Grande Casse → Mont du Chat (Molard Noir = l'ombre ; le Chat « a perdu sa dent ») ; Miolans (« MIEN ») sur le rai ; A = Aiton, B = lac du Bourget | bonne ; vers 3 et 4 de la charade ouverts |
-| 7 | En pleine terre | C = bout du rai (Molard Noir) ; Grésy à un pas (6,7 cm pile) ; à mi-chemin, le X d'AIX = « extrêmes mélangés » | bonne (1ʳᵉ strophe) ; 2ᵉ strophe ouverte |
-| 8 | Jeu | Miolans : 143 jours de Sade ; 73412 sur M-I-O-L-A-N-S = SOL MI, reste AN | forte |
-| 9 | Poursuis… | Mandrin (rusé / roué, la roue) → château de Rochefort, plein ouest de Miolans (« neuvième = 9 heures ») | moyenne |
-| 10 | Droit au but | demi-pas (3,5 cm mesurés pour 3,3) → seule route qui s'arrête : Le Borgey → Belvédère des Fils (« chemin de lianes ») | ≈ 50 % |
+| # | Énigme | Solution | Confiance | Appuis |
+|---|---|---|---|---|
+| 1 | Prélude | donne l'ordre (L'ÉPERDU = PRÉLUDE) | acquis | IS 15 |
+| 2 | Inventa | Grésy-sur-Aix (vapeur « Christophe Colomb », 12.10.1492) ; arbre adéquat = Aquarius, 4e de la liste latine des constellations ; pas de géant = 80 km (Mercure, Hg, n° 80) | 95 % | IS 4, FAQ, forum |
+| 3 | Le feu sous la glace | ANTLIA (2e de la liste) → PETIT pas de géant = 78 km ; flèche Grésy → Grande Casse, 52 cm | 90 % | mesure ; Icare = altitude max ; PETIT en « grande casse » |
+| 4 | Pas à pas | au km 50, à l'équerre, 20 cm = trois pas → Saint-Jean-de-Maurienne ; pas = 10 km = 6,7 cm | 85 % | trois mesures ; IS 10 |
+| 5 | Des paroles en l'air | message Chappe : « Ici le premier a laissé sa trace. Tu le trouveras et ne le quitteras pas, lui et son illustre maison. » = Humbert aux Blanches Mains, Maison de Savoie | 95 % (message) | vocabulaire 1854, forum |
+| 6 | Du blanc au vert | rai du soleil (Grande Casse) vers le Mont du Chat ; charade = quatre sommets du Mont du Chat (Dent du Chat, Molard Noir, Pierre Gravée, Signal) | 75 % | FAQ (le rai part du soleil ; quatre éléments de même nature ; mon tout = tout) |
+| 7 | En pleine terre | C = Molard Noir ; Grésy à un pas (6,7 cm) ; X d'AIX à mi-chemin ; hymne = Chant des Allobroges ; acrostiche DATE (11 mai 1856 ?) | 80 % | mesures |
+| 8 | Jeu | château de Miolans (Sade, 143 jours ; cellule « Espérance ») ; 73412 → code INSEE 73214 = Rochefort | 95 % | IS 14, forum |
+| 9 | Poursuis… | Mandrin, château de Rochefort (nuit du 10 au 11 mai 1755) ; Grésy – triangle 1482 du Mont du Chat – Rochefort alignés | 97 % | trois voies indépendantes |
+| 10 | Droit au but | un demi-pas depuis le « Chau » de Rochefort (3,5 cm mesurés) → bout de la route du Borgey → belvédère des Fils (Saint-Maurice-de-Rotherens) | 65 % | seule route arrêtée sur le cercle ; « chemin de lianes » / fils ; TSF « entendue en Amérique » |
 
-## Ouvert
-- Super solution (FAQ : à trouver puis à décrypter ; ordre du livre utile ; flèches du Prélude ; une énigme aide). Le schéma « Nᵉ mot de chaque énigme » est épuisé.
-- Les quatre châteaux (IS 12). Charade : « est un prénom », « lui a donné sa voix ».
-- En pleine terre : salutation au soleil, quatre victoires, hymne retentissant.
-- Inventa : arbre duodecim, 4.5.6, deux océans. La portée musicale (IS 17).
+## Ce qui n'est pas résolu
 
-## Testé et écarté (ne pas refaire)
-Flèche vers Fourneaux ; « trente-huit » (26-26 = « a ») ; point C au Mont Saint-Michel et La Féclaz ; portée de parallèles tous les 10 km ; éventail de rayons ;
-Saint-Ombre (absent de la carte) ; reine Victoria (trois séjours) ; tour d'échecs sur le carroyage ; rai prolongé jusqu'à Pierre-Châtel (1 cm d'écart) ;
-relevé des lieux le long du rai (fait plusieurs fois : rien de plus pour la charade).
+1. **La super solution** (direction + distance depuis un repère). FAQ : une énigme en particulier aide à la trouver, avec les deux flèches du Prélude ; il faut ensuite la décrypter ; la carte ne sert pas ; l'ordre du livre compte ; pas de chiffres romains, pas de Morse. Candidats faibles : 21.53 lu dans l'autre sens de la grille = E.O (est-ouest) ; titres lus à rebours (« pas à pas, du blanc au vert… ») ; 21-53 = « affaissement » en Chappe ; date 11 mai.
+2. **Le dessin de Droit au but** (quatre symboles) : repères sur place, étapes d'une marche (Pierre qui Vire = 3e symbole ?), quatre châteaux, ou étapes du parcours. Ruines de Montbel : meilleure ressemblance, mais hors parcours. Non tranché.
+3. **La portée** (IS 11, 13, 17). Candidat : lignes parallèles à la flèche tous les 5,71 cm (un degré = 3/7 de pas ; « en trois pas, retrouve ton arc » = une octave). Colle : Molard Noir, Le Borgey (ligne du milieu), Saint-Jean, Rochefort (à 3 mm). Ne colle pas : Miolans, triangle 1482. ≈ 45 %.
+4. **Les quatre châteaux** (IS 12, à mi-parcours, vrais châteaux, en Savoie).
+5. Détails : « l'oreille percée » (esclave de l'Exode ?), « quatre victoires », « salutation au soleil », « deux océans » (Verseau ?), points A et B du dessin, le « A » syllabe 26.26, les pantins 29.92 / 30.73 (publier, général en chef, charroi, exemplaire), la date de l'acrostiche.
+
+## Pistes écartées (ne pas y revenir)
+
+Hautecombe / cadran de 12 heures pour l'arbre (remplacé par Aquarius) ; MIEN = Miolans ; rai Saint-Jean → Pierre-Châtel comme « le rai » (FAQ) ; Signal du Mont du Chat comme point C (8,3 cm) ; Tour de Conspectus à un demi-pas (2,6 cm) ; alignement Grésy – Molard Noir – Le Borgey ; portées à 6,7 / 3,6 / 2,2 / 2 cm ; cinq traits = cinq lignes ; Pierre Chapeautée ; plaque du belvédère (12 juin 1988, J. Gros) ; code Chappe relu à l'envers ; acrostiches autres que DATE ; Nᵉ mot par énigme ; pentagramme tracé sur la carte, chiffres romains (FAQ).
+
+## Terrain
+
+Belvédère des Fils : parcelle A 1485, État (ministère de la Défense), bord de falaise. Ruines de Montbel : accès interdit. Ne pas se déplacer ni creuser avant d'avoir la super solution (obligatoire selon la FAQ).
+
+## Sources ajoutées le 8 décembre
+
+Forum Ultima Forsan (zarquos.net), section supprimée, lue via la Wayback Machine : fils Jeu, Le feu sous la glace, Inventa, La FAQ, Supersolution, Poursuis…, Du blanc au vert, Pas à pas, Le pas, En pleine terre, Des paroles en l'air, Prélude, L'ordre des énigmes. Aucun joueur n'y donne de lieu final.
