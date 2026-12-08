@@ -1751,3 +1751,10 @@ Avis de joueurs (mars 2022 – janvier 2024).
 - zarquos : pantins physiques = télégraphes Chappe remis en service (Saint-André 2010, Sardières 2012, Aussois 2018) ; sommet de la colline = fort du Télégraphe. Dany74 (21/01/2024) : le pas = l'espace entre deux télégraphes ? ; « la petite ou la grande » = l'Albane et l'Albanette près du fort du Télégraphe.
 - Autres : pas = rotation de 30° (zarquos, abandonné) ; duodecim = 2 décimètres (Floflow73) ; 19 140 m pour le pas de géant (Klondike).
 - Mesures de l'utilisateur (8 déc.) sur le triangle non nommé coté 1482 m (pris pour le Signal / relais du Mont du Chat) : 8,3 cm de Grésy-sur-Aix ; 7,7 cm de la flèche (perpendiculaire) = 2,70 degrés de 2,857 cm → ne tombe pas sur un degré de la portée. → Le point C reste le Molard Noir (6,7 cm = un pas). Le triangle n'est qu'un point du trait Grésy → Rochefort. Portée à 3/7 de pas : inchangée, ≈ 45 % (un point de plus qui ne colle pas, avec Miolans).
+
+## 128. Forum Ultima Forsan, fil « EN PLEINE TERRE » (2 pages), 8 déc.
+
+- **Acrostiche DATE dans la première strophe** (jube, 25/03/2022) : **D**e C… / **A** un pas… / **T**rouve… / **E**t fais… (Je l'avais sous les yeux au § 105 — « DATENLPJN » — sans le voir.) Seul acrostiche lisible du livre. → il faut une date : celle de l'hymne ? Chant des Allobroges, créé le **11 mai 1856** (titre d'origine « La Liberté ») ; Mandrin capturé dans la nuit du 10 au **11 mai** 1755 (« remonte le temps »). Ou les dates de « quatre victoires ».
+- Hymne = Les Allobroges : trouvé par zarquos dès le 30/03/2022.
+- Grand Sapin (12/08/2023) : C = la note DO / UT ; A et B de Du blanc au vert = LA et SI. « Les quatre victoires sont déjà là » = quatre lignes parallèles déjà tracées, il n'en manque qu'une pour une portée complète « pour un hymne retentissant ». Dany74 : « les points seront des notes, et il faudrait trouver la dernière pour le spot ».
+- zarquos : leur C = l'Aura ; salutation au soleil (yoga, 12 postures) ; « un seul soleil, la lumière et l'ombre s'y réfèrent ».
