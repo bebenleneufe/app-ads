@@ -1665,3 +1665,14 @@ Messages de mars 2022 à février 2024. Avis de joueurs.
 - Autres pistes de joueurs : soleil = Tignes, Valmorel, col de Sollières, col du Granier / plein sud (zénith), château des ducs à Chambéry (rue Denis-Papin) ; Mercury (commune « quasi-éponyme », voisine de Gilly-sur-Isère 73124) ; commune en P au blason évocateur près des Arcs (voisine de Landry 73142) ; pas = pied = 33 cm ; pentagramme posé sur la carte.
 - Dams (22/08/2023) : a trouvé le soleil sans connaître aucun pas. Dany74 (19/01/2024) : en Savoie « le spot n'est même pas encore soupçonné ».
 - Rien sur la portée ni sur son écartement.
+
+## 121. Forum Ultima Forsan, fil « INVENTA », pages 1-5, 9-13 et 15 (pages 6-8 et 14 non archivées), 8 déc.
+
+Messages de mars 2022 à septembre 2023. Avis de joueurs, sauf les citations de FAQ.
+- FAQ citées : « Une liste des constellations, ordonnées dans la bonne langue, peut s'avérer utile » (carte du ciel inutile) ; « Dans l'IS 5, la planète et le numéro font-ils partie des choses à découvrir dans Inventa ? Oui » (l'élément aussi) ; « Dans l'IS 7, la mesure du PETIT pas de géant est-elle la distance que doit parcourir la flèche ? Oui » ; « les deux océans existent-ils réellement ? Oui » ; après le steamer, « il y a d'autres éléments à découvrir dans cette énigme ».
+- **4.5.6 = les 4e, 5e et 6e constellations de la liste latine (vol_libre, 12/09/2022)** : Andromeda 1, Antlia 2, Apus 3, **Aquarius 4, Aquila 5, Ara 6**. « Choisis l'arbre adéquat » → Aquarius, le Verseau (deux océans = les deux vagues du symbole ♒ ; « adéquat » ↔ aqua, Aquae = Aix). Complété le 09/11/2022 : « duodecim » = 12 = le zodiaque ; Aquarius est la seule des trois qui soit dans le zodiaque. zarquos (16/11/2022) : ciel étoilé = liste des 88 constellations en latin ; arbre duodecim = les 12 constellations du zodiaque.
+  → Même liste et même logique que notre « Antlia = 2e » (80 − 2 = 78). Explique « arbre », « duodecim », « 4.5.6 » et « adéquat » d'un coup. Je la place devant la lecture « Hautecombe / cadran de 12 heures » (§ 96-98) : ≈ 60 % contre ≈ 25 %.
+- zarquos (25/03/2022) : chez les Mésopotamiens le Verseau se nomme « le Géant » → pas de GÉANT (il en tirait Eau / Saturne / 11 ; nous : Mercure / 80, donné par l'IS « recrue M »).
+- Hymne de la Savoie créé le 11 mai 1856 (zarquos, 04/04/2022). À rapprocher : Mandrin capturé dans la nuit du 10 au 11 mai 1755.
+- Autres idées : INVENTA = anagramme d'AVENTIN ; têtes couronnées = Céphée et Cassiopée, Corona Australis / Borealis, Rois catholiques ; pin cembro de Méribel (5 aiguilles) ; Homme de Vitruve (yeux, pas, bras) ; trière = bâtiment « La Galère » du fort de l'Esseillon, C = l'Aura (leur parcours) ; 1 pas de géant = 3 pas ; « entre pas, demi-pas et double pas, les énigmes semblent se contredire » (zarquos, 18/07/2022).
+- Harry_cover (15/02/2023) : verrait le soleil « entre l'Arc et la limite du 73 ». Rien sur la fin du parcours ni sur la portée.
