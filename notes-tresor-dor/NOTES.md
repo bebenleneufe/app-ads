@@ -2071,3 +2071,4 @@ IS 12 : « à mi-parcours, trouve les quatre châteaux ». Le trait Grésy – S
 - château de Montfleury à Avressieux (16,2 cm, 1 mm), dans le prolongement.
 Sur le même trait : Verthemex (9,9 cm) — « … au VERT » ?
 → candidats pour les quatre châteaux : Grésy, Bourdeau, Rochefort, Montfleury. ≈ 35 % avant vérification.
+- Vérification de l'utilisateur (8 déc.) : sur le trait Grésy – Rochefort, pas de symbole de château à Grésy ; celui du bord du lac (Bourdeau) n'est pas sur la ligne ; celui d'Avressieux (Montfleury) est bien traversé. → deux châteaux seulement (Rochefort, Montfleury) : l'hypothèse « quatre châteaux sur ce trait » tombe. Reste un fait : le trait Grésy – Signal – Rochefort, prolongé, traverse le château de Montfleury (≈ 1,3 cm après Rochefort). IS 12 toujours ouverte.
