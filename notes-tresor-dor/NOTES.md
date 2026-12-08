@@ -2027,3 +2027,10 @@ Sources : site de la commune (rochefort73.com), Explore Savoie, Amis de Saint-Ja
 - Azimut Rochefort → Compostelle ≈ 260° (calcul). Un demi-pas dans cet azimut ≈ 45,575 N 5,657 E (vers le Guiers, limite du département). À vérifier sur la carte.
 - Constat de l'utilisateur (8 déc.) : à 3,3 cm de Rochefort dans la direction ≈ ouest légèrement sud (azimut de Compostelle, ≈ 260° calculé), le trait coupe « précisément » un pictogramme de VOITURE (aire de covoiturage), près d'Avressieux. « La route s'arrête… aventure pédestre… il faut te déplacer » ↔ on laisse la voiture. ≈ 35 %.
   Recherche : aucune aire de covoiturage trouvée à Avressieux même ; une aire « A43 – D916B », 70 places, est répertoriée à Belmont-Tramonet (échangeur de Saint-Genix-sur-Guiers), commune voisine : probablement celle du pictogramme. Date de création inconnue (à vérifier : existait-elle en février 2021 ?). Château de Montfleury (Avressieux) : musée (vélocipèdes, archéologie militaire), pas d'automobiles.
+
+## 158. Les titres comme consignes de tracé (8 déc.)
+
+- En Haute-Savoie, les titres nommaient le geste (« Le chemin de ronde » = cercle, « Premier rayon » = rayon). Appliqué ici :
+  « Poursuis cette étonnante aventure sans hésitation » : le TEXTE de l'énigme 9 ne contient aucune consigne géométrique ; le titre en serait une : « poursuis… sans hésitation » = prolonge ton trait tout droit. Or Rochefort est exactement dans le prolongement de Grésy – Signal du Mont du Chat (vérifié). → titre expliqué (≈ 55 %).
+  « Droit au but » : de même, consigne pour le demi-pas, dont le texte ne donne pas la direction. « Droit » = tout droit (testé : les Teppes, limite du département, rien) ou à angle droit (cf. « ex-quadra » = équerre dans Pas à pas, appliquée à la flèche) : perpendiculaire au trait Grésy – Rochefort, côté nord-ouest (« lève la tête ») → à mesurer : 3,33 cm.
+- Titre long : initiales P C E A S H ; mots cachés « ours », « aven » (gouffre), « site », « station » ; longueurs 8-5-9-8-4-10. Rien d'exploitable.
