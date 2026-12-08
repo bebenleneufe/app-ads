@@ -1859,3 +1859,9 @@ Lecture : de LA (Rochefort) à SI (Le Borgey) = un degré (3/7 de pas ≈ « un 
 Faiblesses : Miolans (3,66 cm = 1,28 degré, entre mi et ré, à 8 mm du mi) ; triangle 1482 (2,7) ; C n'est pas « do » dans ce nommage (C = simple lettre après A et B) ; une seule liberté de nommage (flèche = fa) pour quatre échos, dont mi découle de ré. Confiance ≈ 50 %.
 - Vérifié par l'utilisateur (8 déc.) : la parallèle à la flèche à 11,4 cm (ligne du SI) passe **pile sur le belvédère des Fils**. Portée à 5,71 cm : Molard Noir 2,00 · belvédère 4,00 · Saint-Jean 7,00 · Rochefort 4,90. ≈ 60 %. Belvédère des Fils ≈ 75 %.
 - Miolans (3,66 cm = 1,28 degré) : impossible à placer sur une position sans casser les autres (il faudrait un degré de 3,66 ou 1,83 cm : Molard Noir tomberait à 1,56 ou 3,1). L'IS 14 dit seulement « à la fois un château et une note » : la note peut venir du NOM (MI-olans, SOL MI par 73412), pas de la position. « Percée » = traversée par le rai ? Non tranché.
+
+## 141. Super solution par la portée (8 déc.) : pas de consigne, une direction candidate
+
+- Notes des étapes dans l'ordre de résolution : fa (Grésy), fa (Grande Casse), fa grave (Saint-Jean), ré (Mont du Chat), mi (X d'AIX), [mi : Miolans, par son nom], la (Rochefort), si (belvédère). Ni mot ni mélodie reconnaissable (à l'endroit : fa fa fa ré mi mi la si ; à l'envers : si la mi mi ré fa fa fa). 21.53 et 73412 lus comme degrés (ré do sol mi ; si mi fa do ré) : rien.
+- Seul apport exploitable sur le terrain : la ligne du si passe par le belvédère avec le cap de la flèche, **≈ 117° / 297°** (est-sud-est / ouest-nord-ouest). Une boussole peut la suivre. À rapprocher de « E.O » (21.53 dans l'autre sens de la grille) : même axe à 27° près — trop d'écart pour parler de confirmation.
+- Aucune distance. Le « demi-pas » relu à l'échelle du terrain n'a pas de valeur définie.
