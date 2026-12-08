@@ -1905,3 +1905,11 @@ Message Chappe, initiales à rebours : MISELPQLNETLTTSLAPLI. Titres (livre) : ED
   Échos : « remonte le temps », « ne perds pas un instant », « Des indices tu trouveras qui te montreront la bonne voie » ; Du blanc au vert : « un jour viendra où tout s'éclaircira » ↔ « il révèle tout ». Rochefort : quatrième confirmation indépendante.
 - Conséquence possible : le repère de l'énigme 9 serait l'église / le village de Rochefort (l'alignement Grésy – triangle 1482 – Rochefort était « mieux avec le village »), alors que le demi-pas vers Le Borgey marchait depuis le « Chau » (3,5 cm) et pas depuis le village (3,9 cm). Tension non résolue.
 - Hypothèse « date + heure = ombre » (§ précédent) : le visuel ne porte aucune heure → ≈ 15 %.
+
+## 146. Trait Grande Casse → Rochefort : passe par le Grand Filon et le Mont Saint-Michel (constat de l'utilisateur, 8 déc.)
+
+- Constat sur la carte : la règle du soleil (Grande Casse) à Rochefort passe « exactement » par le Grand Filon ★ (mine, Saint-Georges-d'Hurtières) et le Mont Saint-Michel ★ (Curienne).
+- Rappel (§ 31-33, abandonné au § 71) : Grésy → La Féclaz = 6,6 cm (un pas), prolongé de 6,6 cm = symbole de panorama du Mont Saint-Michel (deux pas) ; La Féclaz = un seul endroit « à un pas ET à mi-chemin » (FAQ : « les extrêmes mélangés se trouvent à un seul endroit ») ; Féclaz ≈ « feu / glace ». L'ancien point C était donc le Mont Saint-Michel.
+- Lecture que ce constat rouvre (S2) : « Trace un rai vers l'OMBRE » = du soleil vers les cadrans solaires de Rochefort (un cadran marche par son ombre ; devise « le temps… révèle tout » ↔ « un jour viendra où tout s'éclaircira ») ; le rai part bien du soleil (FAQ) ; C = Mont Saint-Michel, sur ce rai (« fais ta salutation au soleil ») ; Grand Filon ↔ « point de trésor d'or ici » (filon, symbole ☉ de l'or).
+- Lecture en place (S1) : rai → Molard Noir (Mont du Chat, charade des quatre sommets), C = Molard Noir à 6,7 cm de Grésy, X d'AIX à mi-chemin, Molard Noir sur la 2e ligne de la portée (5,7 cm).
+- Les deux s'appuient sur des mesures exactes de l'utilisateur. Non tranché : S1 ≈ 50 %, S2 ≈ 35 %. Rochefort, le belvédère et la portée ne dépendent pas de ce choix (Mont Saint-Michel à ≈ 9,7 cm de la flèche : ne tombe pas sur une position de la portée, à mesurer).
