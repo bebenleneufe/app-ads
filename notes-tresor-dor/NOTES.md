@@ -2167,3 +2167,10 @@ Autres échos :
 - Contre « oreille percée » : IS 14 (château + note) ; « descends-la du rocher » ; 143 jours de Sade à Miolans.
 - Autre rôle possible : « va au sommet de la colline » (Pas à pas), puisqu'il est sur le trait de cette énigme.
 - Estimation : rôle du Crève-Tête dans le parcours ≈ 20 % ; comme oreille percée ≈ 5-10 %.
+
+## 171. Crève-Tête → Arc : 13,6-13,7 cm (utilisateur), 8 déc.
+
+- Le « 14,3 » du §170 est réfuté (13,65 mesuré). 143 = hasard.
+- L'Arc est donc à 5,7 + 13,65 = 19,35 cm de la flèche le long du trait à l'équerre ; les 20 cm (trois pas de 6,67) tombent dans la ville, 6 mm au-delà de la rivière.
+- Si « en trois pas, retrouve ton arc » s'arrêtait pile à la rivière : pas = 6,45 cm (9,7 km), demi-pas = 3,2 cm. Écart d'1 mm sur le demi-pas : sans effet sur les candidats. Pas maintenu à 10 km (trois vérifications).
+- Crève-Tête : reste l'égalité 5,7 cm avec le Molard Noir et la proximité du trait → rôle ≈ 10-15 % (plutôt « sommet de la colline »).
