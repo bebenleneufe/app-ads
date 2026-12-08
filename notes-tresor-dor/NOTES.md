@@ -2338,3 +2338,9 @@ Non expliqué (trous) :
 - Un seul pas (10 km, IS 10) ; plus besoin du pas de 8,55 km ni de deux unités.
 - Géométrie : le croisement est sur la ligne 3 à ≈ 1,9 cm du pied de la perpendiculaire de Rochefort, soit ≈ 4,6 cm à l'est du bout de la route du Borgey. À vérifier : qu'y a-t-il au croisement, une route s'y arrête-t-elle ?
 - Estimations : Borgey = fin du tracé ≈ 85 % ; portée oblique ≈ 85 % ; pas unique de 10 km ≈ 85 %.
+
+## 188. Le croisement trait de Grésy × 3e ligne = carrefour D921 / route de Gerbaix (utilisateur, 8 déc.)
+
+- Aucune route ne s'y arrête → simple point de passage (point précis de la carte). « Lève la tête, la route s'arrête » = regarder vers la tête de la ligne → bout de la route du Borgey, seul candidat (≈ 85 %).
+- Tracé complet au 8 déc. au soir : Grésy → flèche de 78 km → Grande Casse (ligne 1) ; pas de 10 km, portée à cinq lignes (5,7 cm) ; rai, Miolans ; Rochefort par le trait Grésy – Signal ; demi-pas en remontant ce trait → carrefour D921 sur la ligne 3 ; tête de la ligne → bout de la route du Borgey (belvédère des Fils).
+- Restent : super solution ; IS 12 (quatre châteaux) ; IS 14 (oreille percée) ; point C.

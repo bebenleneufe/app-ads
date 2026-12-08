@@ -37,7 +37,7 @@ Lignes : 0 – 5,7 – 11,4 – 17,1 – 22,8. Interlignes : 2,85 – 8,55 – 1
 Barre de début : perpendiculaire à la flèche là où la flèche prolongée vers l'ouest sort du département.
 - Rochefort (village) à 2,75 cm de la barre et à 2,75 cm de la ligne 3.
 - La barre coupe la ligne 3 au bout de la route du Borgey.
-- Trait Grésy – Rochefort : de Rochefort (village) à la ligne 3, le long du trait = 3,33 cm (un demi-pas pile).
+- Trait Grésy – Rochefort : de Rochefort (village) à la ligne 3, le long du trait = 3,33 cm (un demi-pas pile). Ce croisement = carrefour de la D921 et de la route de Gerbaix ; aucune route ne s'y arrête.
 - À 3,3 cm de Rochefort le long des traits : trait de Grésy prolongé au-delà de Rochefort → limite du département ; trait Grande Casse – Rochefort vers la Grande Casse → rien ; prolongé au-delà de Rochefort → la barre de début.
 - Ligne 4 : coupe l'Arc à Saint-Étienne-de-Cuines et à Modane ; depuis le point sous le km 50 : 4,5 cm vers Cuines, 18,9 cm vers Modane.
 
