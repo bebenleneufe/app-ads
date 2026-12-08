@@ -1795,3 +1795,11 @@ Messages de mars à juillet 2022, antérieurs à l'IS 15 qui a donné l'ordre of
 - Éléments par énigme (zarquos) : Inventa = Eau, Le feu sous la glace = Feu, En pleine terre = Terre, Des paroles en l'air = Air, Droit au but = Esprit (ruse, astuce, sagacité).
 - Mots-relais entre énigmes (zarquos) : « plein d'espoir » (Inventa / Jeu), « si, rusé » / « sois rusé » (Poursuis / Droit au but), « ne te décourage pas » / « n'abandonne pas » (En pleine terre / Poursuis), « réchauffe-toi au soleil » / « salutation au soleil ».
 - FAQ citée : la chasse est « un parcours de nature géographique », à suivre « dans un ordre bien précis ».
+
+## 134. Super solution avec la date du 11 mai (tests, 8 déc.) : rien
+
+- Vocabulaire Chappe : 11-5 = « être-ce que » ; 5-11 = « péniche » (curiosité : une embarcation) ; 18-56 = risque ; 56-18 = graveur ; 17-55 = confiance ; 55-17 = attendre des détails ; 11-55 = jusqu'à ce que ; 11-56 = avoir dirigé. Aucune consigne.
+- 11e et 5e mots (depuis le début et depuis la fin), 5e et 11e vers de chaque énigme : aucune phrase (seul écho : 11e vers de Droit au but = « Et surtout, sois le premier. »).
+- Grille 5 × 5 : 11 = N ; 05 / 18 / 56 hors grille.
+- Écart 1856 − 1755 = 101 ans : sans emploi.
+Conclusion : la date du 11 mai, si elle est voulue, sert de confirmation (hymne ↔ Mandrin), pas de clé pour la super solution.
