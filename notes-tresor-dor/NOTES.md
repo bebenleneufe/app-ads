@@ -1865,3 +1865,12 @@ Faiblesses : Miolans (3,66 cm = 1,28 degré, entre mi et ré, à 8 mm du mi) ; t
 - Notes des étapes dans l'ordre de résolution : fa (Grésy), fa (Grande Casse), fa grave (Saint-Jean), ré (Mont du Chat), mi (X d'AIX), [mi : Miolans, par son nom], la (Rochefort), si (belvédère). Ni mot ni mélodie reconnaissable (à l'endroit : fa fa fa ré mi mi la si ; à l'envers : si la mi mi ré fa fa fa). 21.53 et 73412 lus comme degrés (ré do sol mi ; si mi fa do ré) : rien.
 - Seul apport exploitable sur le terrain : la ligne du si passe par le belvédère avec le cap de la flèche, **≈ 117° / 297°** (est-sud-est / ouest-nord-ouest). Une boussole peut la suivre. À rapprocher de « E.O » (21.53 dans l'autre sens de la grille) : même axe à 27° près — trop d'écart pour parler de confirmation.
 - Aucune distance. Le « demi-pas » relu à l'échelle du terrain n'a pas de valeur définie.
+
+## 142. Super solution par les deux flèches (→ puis ←) : lectures testées (8 déc.)
+
+Tests (énigmes dans l'ordre du livre et de résolution, de la première à la dernière et de la dernière à la première ; message Chappe en clair) :
+- boustrophédon (vers impairs de gauche à droite, pairs de droite à gauche, et l'inverse) : premier / dernier mot de chaque vers, première / dernière lettre, Nᵉ mot (N ≤ 44) ;
+- lecture de droite à gauche de chaque vers ; texte entier lu à rebours ;
+- texte concaténé, un mot sur N (N = 2 à 59, tous décalages), dans les deux sens et en boustrophédon.
+Résultat : aucune phrase. Seule curiosité : 43ᵉ mot en partant de la fin, de la dernière énigme vers la première : « creuser, hors, est, –, est, –, toi, –, tu, rythme » (bruit : trois énigmes trop courtes).
+Idée restante (remarque de l'utilisateur sur 29.92) : → ← = palindrome, « mon tout commence et finit » de la même façon. Palindromes du livre : voir la liste calculée (ICI, ELLE, NON…).
