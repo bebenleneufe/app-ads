@@ -1696,3 +1696,25 @@ Conséquences pour nous :
 - L.L = 50.50 en chiffres romains : exclu. Croix de la Dronière et autres lieux de culte : pas des repères obligés.
 - **PETIT et MIEN sont les deux seuls mots en capitales.** Si PETIT en capitales = « grande casse » (§ 120), alors MIEN aussi : « Mon deuxième est le MIEN » = la Grande Casse. La charade donnerait : 1 le Chat (Dent du Chat), 2 la Grande Casse = les deux bouts du rai ; les quatre éléments « de même nature » seraient quatre sommets ; 3 = un sommet à prénom, 4 = un sommet lié à la voix. L'objection de l'utilisateur (« MIEN est en majuscules, pas MI ») était juste ; « MIEN = Miolans » tombe à ≈ 15 %. Hypothèse ≈ 50 %.
 Avis de joueurs : zarquos voit Du blanc au vert comme l'énigme de la super solution (point fixe, direction = le rai, distance ?) ; jeritch : « une des énigmes permet de tracer un rectangle parfait sur la carte » ; zarquos : « deux pas » entre Aquarius (4e) et Antlia (2e) dans la liste ; campanule73 : flèche depuis Grésy, « à la cinquantaine, filer à la perpendiculaire pour retrouver notre arc » (= notre lecture).
+
+## 123. Forum Ultima Forsan, fil « SUPERSOLUTION » (2 pages), 8 déc.
+
+- **IS 13 (juillet 2023)** : « Note tes trouvailles sur la carte et tu sauras où porter ta pelle. » Double sens relevé par zarquos (12/08/2023) : des notes (de musique) sur la carte ; « porter ta pelle » ≈ « portée t'appelle ».
+- jeritch (11/08/2023) : « les lieux dessinent une portée, qui permet de trouver la zone finale. Un peu comme les lieux de la Haute-Savoie permettent de dessiner une cible. » ; « dix énigmes permettent de dessiner une portée qui nous emmène à un lieu. La supersolution cachée donne [direction + distance] à partir de ce lieu. » Le visuel de Droit au but = cheminement pédestre jusqu'au point où appliquer la super solution.
+- zarquos (11/08/2023) : « on doit repasser sur les énigmes à l'envers » ; lit le visuel de Droit au but comme « un pont, une bosse, une construction en forme de parallélépipède, une cuvette », peut-être des choses à relever sur la carte : le pont = l'arche des gorges du Sierroz (carte postale : barque sous une arche rocheuse) ; la bosse = « va au sommet de la colline » (Pas à pas). Méthode supposée : repère > direction > distance. « Facile d'écrire DOMICILE ADORÉ avec des notes [do mi si la do ré], difficile d'écrire CREUSE À 3 M VERS LE NORD. »
+- Rappel Haute-Savoie (solutions officielles) : chaque énigme ajoutait un cercle centré sur le Môle passant par le lieu trouvé ; l'ensemble formait une cible de fléchettes couvrant toute la carte. Par analogie, la portée de Savoie serait une grande construction, une ligne ou une note par énigme.
+
+## 124. Portée : un degré = 3/7 de pas ? (calcul, 8 déc.)
+
+Recherche de l'interligne qui place au mieux les lieux mesurés (écarts perpendiculaires à la flèche, côté sud-ouest) : aucun interligne ne les place tous. Mais avec une unité u = 20 cm / 7 = 2,857 cm (4,29 km) :
+| Lieu | Écart | En unités u |
+|---|---|---|
+| flèche (Grésy, Grande Casse) | 0 | 0 |
+| X d'AIX | 2,85 (milieu, par construction) | 1,00 |
+| Molard Noir (C) | 5,7 mesuré | 2,00 |
+| Miolans | 3,66 mesuré | 1,28 (ne colle pas) |
+| bout de la route du Borgey | ≈ 11,7 calculé | 4,1 |
+| Chau de Rochefort | ≈ 14,1 calculé | 4,95 |
+| Saint-Jean-de-Maurienne | 20 mesuré | 7,00 |
+Lecture musicale : « en trois pas, retrouve ton arc » = trois pas font une octave (sept degrés, on « retrouve » la même note) ; un degré = 3/7 de pas ; l'interligne (deux degrés) = 5,71 cm = l'écart mesuré entre C et la flèche. La FAQ dit que le pas sert à tracer la portée.
+Seule coïncidence indépendante pour l'instant : 5,7 mesuré = 2/7 de 20 (hasard ≈ 3,5 %). Rochefort et Le Borgey sont calculés, pas mesurés : à vérifier (attendu 14,3 et 11,4 cm). Miolans ne tombe pas sur un degré. Confiance ≈ 35 %.
