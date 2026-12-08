@@ -2083,3 +2083,10 @@ Sur le même trait : Verthemex (9,9 cm) — « … au VERT » ?
 | Chambéry (château des ducs) | 10,65 cm | 3,73 | entre do et si : ne colle pas |
 | Montmélian | 11,64 cm | 4,07 | si (ligne, comme le belvédère) |
 Trois sur quatre à moins de 2 mm d'une position ; hasard estimé ≈ 1 à 3 % (liste de châteaux choisie avant, au § 59). Attendus si la portée est juste : 2,86 / 5,71 / (8,57 ou 11,43) / 11,43. Sur la portée « un demi-pas » : 0,88 / 1,76 / 3,20 / 3,49 : rien.
+
+## 163. Les quatre châteaux de la Maison de Savoie dans le repère horizontal de la carte (mesures utilisateur, 8 déc.)
+
+Hauteurs sous une même ligne horizontale de la carte : Le Bourget 1,6 · Chambéry 6,2 · Aiguebelle (rond de la ville) 9,0 · Montmélian 11,5 cm.
+Écarts depuis Le Bourget : Chambéry 4,6 · Aiguebelle 7,4 · Montmélian 9,9 → en unités de 5 cm : 0,92 · 1,48 · 1,98.
+Hypothèse : portée HORIZONTALE à lignes espacées de 5 cm (= 7,5 km = 3/4 de pas), calée sur Grésy (18,6 cm du haut) : lignes à 18,6 / 23,6 / 28,6 / 33,6 / 38,6. Si Le Bourget est ≈ 5 cm sous Grésy (estimation 4,9 cm, à mesurer) : ligne 1 Grésy ; ligne 2 Le Bourget ; ligne 3 Miolans (28,6 pile) et Chambéry (≈ 28,1 : 5 mm) ; interligne 3-4 Aiguebelle (≈ 30,9 pour 31,1) ; ligne 4 Montmélian (≈ 33,4) ; ligne 5 Grande Casse (39,4 mesuré « environ » pour 38,6 : 8 mm). Hors grille : Rochefort (29,4 : 8 mm). Hauteur totale = 20 cm = trois pas.
+À mesurer pour relier les deux séries : hauteur de Grésy par rapport à la même ligne horizontale (ou du Bourget par rapport au haut de la carte).
