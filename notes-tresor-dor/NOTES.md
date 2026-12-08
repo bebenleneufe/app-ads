@@ -1816,3 +1816,14 @@ Conclusion : la date du 11 mai, si elle est voulue, sert de confirmation (hymne 
 - Remarque de l'utilisateur : 29.92 se lit pareil dans les deux sens (chiffres retournés : 2992 → 2992), contrairement à 30.73 (→ 37.03). En Chappe : 37-3 = « ni l'un ni l'autre », 3-37 = protocole, 3-73 = sourdine, 73-3 = comestible. « Dans un sens comme dans l'autre » ; « ni l'un ni l'autre » amusant mais sans emploi.
 - 11 mai en Savoie : seulement Mandrin (nuit du 10 au 11 mai 1755, passage du Guiers au gué d'Avaux ; roué vif à Valence le **26 mai** 1755) et la création du Chant des Allobroges au théâtre de Chambéry (11 mai 1856, chanté par Clarisse Miroy). Rien d'autre trouvé.
 - 11 mai hors Savoie : **saint Mamert, premier des saints de glace** (11, 12, 13 mai) ↔ « Le feu sous la glace » ? ; bataille de Fontenoy (victoire, 11 mai 1745) ; traité de Corbeil (1258) ; mort de Vidocq (1857).
+
+## 137. Les quatre victoires (réflexion, 8 déc.)
+
+Contraintes : FAQ « les quatre victoires correspondent à quatre éléments de même nature : oui » (même formule que pour la charade de Du blanc au vert) ; texte « sont DÉJÀ là » = déjà trouvées ; l'énigme se joue « De C » = au Molard Noir, sur le Mont du Chat.
+Lectures, par ordre de préférence :
+1. (≈ 50 %) Les quatre victoires = les quatre éléments de la charade de l'énigme précédente = les quatre sommets du Mont du Chat (un sommet « vaincu » = une victoire). Ils sont « déjà là » parce qu'on vient de les trouver et qu'on s'y tient (C = Molard Noir en fait partie). Enchaînement cohérent : au Mont du Chat, « salutation au soleil » = se tourner vers la Grande Casse le long du rai ; puis Jeu : « regarde vers la lumière » → Miolans, qui est sur le rai.
+2. (≈ 20 %) = les quatre châteaux de l'IS 12 (si la charade désigne des châteaux et non des sommets).
+3. (≈ 15 %) = quatre lignes de portée déjà tracées (Grand Sapin).
+4. (≈ 10 %) = quatre « V » : angles déjà dessinés sur la carte (Grésy, km 50, Grande Casse, Molard Noir) ; visuel en chevron.
+Écartés : reine Victoria (trois séjours), quatre Victor de Savoie (pas « déjà là »), Morse (FAQ).
+« Poursuis ton raisonnement jusqu'à l'hymne retentissant » : jeu de mots possible « rai-sonnement » (poursuis ton RAI / ça sonne) ; l'hymne a retenti pour la première fois au théâtre de Chambéry (11 mai 1856, acrostiche DATE) → un lieu (Chambéry) plutôt qu'une simple référence ? Non démontré.
