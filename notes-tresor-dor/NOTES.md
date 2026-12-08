@@ -1605,3 +1605,18 @@ Coordonnées (OSM) : Rochefort 45.58217 / 5.72002 ; Montbel 45.58411 / 5.73375 ;
   → **la Tour de Conspectus est à un demi-pas (5 km, 3,35 cm) du château de Rochefort, à 1,5 mm près**, aussi bien placée que le bout de la route du Borgey (3,5 cm mesurés). Le belvédère des Fils est à 1,5 km plein nord (cap 359°) de Conspectus.
 - Échos : « le tour est joué » ↔ La Tour ; « Lève la tête » ↔ Conspectus / Beauregard ; « sois le premier » ↔ premier château ; nom latin comme « Inventa ».
 - Symboles ↔ châteaux (hypothèse, non validée) : voûte = brèche de Montbel (bon) ; butte = Mauchamp sur sa butte (moyen) ; bloc = aula / tour de Conspectus (faible) ; creux = ? (Rochefort non documenté, ou citerne de Montbel).
+
+## 116. Portée : l'écartement remis en cause (8 déc.)
+
+Objection de l'utilisateur : avec des lignes à 10 km (6,7 cm) ou 5,35 km (3,6 cm), la portée est énorme et les notes très éloignées ; l'écartement lui paraît faux.
+État honnête : aucun écartement n'a été démontré (10 km : aucun appui statistique, § 79 ; 5,35 km : construit après coup sur Miolans, § 88).
+Écarts perpendiculaires à la flèche (côté sud-ouest), en cm sur la carte : Grésy 0 ; Hautecombe 0 ; X d'AIX ≈ 2,2 (calcul) ; Aiton ≈ 3,0 ; Miolans 3,66 (mesuré) ; Molard Noir ≈ 4,45 (calcul, à mesurer) ; Dent du Chat ≈ 5,0 ; bout de la route du Borgey ≈ 11,7 ; Rochefort ≈ 14,1 ; Saint-Jean-de-Maurienne 20 (mesuré).
+Indices de texte pour une portée étroite :
+- « Si, rusé, il s'était caché hors de portée » : Rochefort (14 cm de la flèche) serait HORS de la portée → elle ne couvre pas tout le parcours.
+- IS 10 : « détermine la MESURE du pas » : le pas pourrait régler la mesure (la longueur le long de la portée), pas l'interligne.
+Nouvelle hypothèse (à mesurer) : l'interligne vient d'En pleine terre, dont le visuel est une note sur une ligne supplémentaire (do).
+- do (C) = Molard Noir, sur la ligne supplémentaire ; sol = la flèche (vers le SOLeil), 2ᵉ ligne ; le mi (1ʳᵉ ligne) est pile entre les deux.
+- « À un pas et à MI-chemin, trouve les extrêmes mélangés » : le X d'AIX, milieu de C–Grésy, est sur la ligne du MI.
+- Interligne = moitié de l'écart Molard Noir – flèche ≈ 2,2 cm (3,3 km = un tiers de pas, si l'écart vaut bien 4,45 cm = 6,67 km).
+- Portée : do −4,45 ; mi −2,2 ; sol 0 (flèche) ; si +2,2 ; ré +4,45 ; fa +6,7 cm (les trois dernières au nord-est de la flèche).
+- Point faible : Miolans (3,66 cm) tombe entre mi et do, près du ré (3,3 cm attendus), pas sur le mi. Compatible avec « rai = ré » (le rai passe par Miolans) mais contredit « Miolans = mi ».
