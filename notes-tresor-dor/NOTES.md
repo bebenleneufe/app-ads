@@ -2304,3 +2304,11 @@ Non expliqué (trous) :
 - Le Bourget – Montmélian = 5,7 d'écart (un interligne) : non exploité (mesure incertaine).
 - Charade par les quatre résidences : ≈ 40 % (lecture de texte seulement). IS 12 toujours ouverte. Rappel : « le blanc » = Humbert Ier aux Blanches Mains (1er comte), « le vert » = Amédée VI.
 - Création de MESURES.md : toutes les mesures de l'utilisateur regroupées (à consulter avant de demander).
+
+## 184. L'hymne des Allobroges posé sur la portée oblique (8 déc.) — piste
+
+- Édition en fa (fiche utilisateur, §89) : « Je te sa-lue » = do – la – do – fa ; « note de départ : do (C) » ; tonalité fa majeur.
+- Sur la portée (clé de sol, flèche = ligne du haut = fa) : do = interligne 8,55 (aucun lieu mesuré) ; la = interligne 14,25 (Rochefort) ; fa = la flèche (Grésy, Grande Casse = le soleil).
+- Accroches avec En pleine terre : « De C » = départ sur do ; « fais ta salutation au soleil » = « Je te salue » aboutit au fa, ligne du soleil ; « Je te salue, ô terre hospitalière » ↔ titre ; « jusqu'à l'hymne retentissant ». Tonique de l'hymne = note de la flèche.
+- Conséquence testable : C serait un lieu à 8,55 cm de la flèche (ni Molard Noir 5,7 ni Mont Saint-Michel 10,0). Candidat par calcul (± 1 cm) : col de la Madeleine ≈ 8,7 (« C » = col ?), voisin du Crève-Tête. Mesure demandée.
+- Réserves : notes lues sur image ; l'édition en do commence par sol – mi – sol – do (sol = ligne du Granier, mi = ligne du col du Télégraphe) ; règle d'avancement le long de la portée inconnue. ≈ 35 %.
