@@ -1786,3 +1786,12 @@ Rien de décisif. Récapitulatif des IS / FAQ déjà connus. zarquos : pas = arc
 ## 132. Forum Ultima Forsan, fil « PRÉLUDE » (2 pages), 8 déc.
 
 Messages de 2022. Rien de neuf sur les faits. Idées : les deux flèches du visuel = on parcourt les énigmes à l'endroit (parcours sur la carte) puis à l'envers (extraction de la super solution) — zarquos, jube (« la difficulté sera de différencier les interprétations de l'aller et du retour ») ; zarquos (25/03/2022) : le Prélude donnerait aussi un lieu en 10 lettres (une par « mon nième »), dont la première et la dernière se trouvent dans SAVOIE — non poursuivi ; Yapéito : l'ordre du livre comme indice caché.
+
+## 133. Forum Ultima Forsan, fil « L'ordre des énigmes » (pages 1 à 6 sur 8), 8 déc.
+
+Messages de mars à juillet 2022, antérieurs à l'IS 15 qui a donné l'ordre officiel (5.4.6.10.2.9.1.7.8.3) : débat dépassé. À retenir :
+- L'ÉPERDU (IS 3) = anagramme de PRÉLUDE (zarquos).
+- Jeux = jeu de 421 (visuel de Jeu) et tour d'échecs (visuel de Des paroles en l'air) ; d'où 5e et 8e dans l'ordre officiel.
+- Éléments par énigme (zarquos) : Inventa = Eau, Le feu sous la glace = Feu, En pleine terre = Terre, Des paroles en l'air = Air, Droit au but = Esprit (ruse, astuce, sagacité).
+- Mots-relais entre énigmes (zarquos) : « plein d'espoir » (Inventa / Jeu), « si, rusé » / « sois rusé » (Poursuis / Droit au but), « ne te décourage pas » / « n'abandonne pas » (En pleine terre / Poursuis), « réchauffe-toi au soleil » / « salutation au soleil ».
+- FAQ citée : la chasse est « un parcours de nature géographique », à suivre « dans un ordre bien précis ».
