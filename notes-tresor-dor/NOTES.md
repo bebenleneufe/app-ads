@@ -1827,3 +1827,9 @@ Lectures, par ordre de préférence :
 4. (≈ 10 %) = quatre « V » : angles déjà dessinés sur la carte (Grésy, km 50, Grande Casse, Molard Noir) ; visuel en chevron.
 Écartés : reine Victoria (trois séjours), quatre Victor de Savoie (pas « déjà là »), Morse (FAQ).
 « Poursuis ton raisonnement jusqu'à l'hymne retentissant » : jeu de mots possible « rai-sonnement » (poursuis ton RAI / ça sonne) ; l'hymne a retenti pour la première fois au théâtre de Chambéry (11 mai 1856, acrostiche DATE) → un lieu (Chambéry) plutôt qu'une simple référence ? Non démontré.
+
+## 138. « L'hymne retentissant » à Chambéry (8 déc.)
+
+- Histoire : « La Liberté » (futur Chant des Allobroges) donnée pour la première fois au théâtre de Chambéry le 11 mai 1856, pour la fête du Statut (constitution de 1848) ; paroles Joseph Dessaix ; musique attribuée à Conterno, chef de musique d'un contingent sarde **revenant de Crimée**.
+- Géométrie (calcul, coordonnées non vérifiées) : théâtre / rond de Chambéry à ≈ 11,7 cm de Grésy (l'utilisateur avait mesuré 11 à 12), ≈ 9,7 cm du Molard Noir, ≈ 10,2 cm du X d'AIX, ≈ 10,5 cm de la flèche (3,7 degrés de portée : entre deux positions). Aucune distance ronde en pas ; pas d'alignement nouveau. Chambéry ne joue pas de rôle géométrique visible.
+- Idée née de la source : les « quatre victoires déjà là » en mai 1856 = les quatre victoires de la guerre de Crimée (Alma, Inkerman, Traktir / Tchernaïa où combattirent les Sardes, Malakoff / Sébastopol), « jusqu'à l'hymne » joué par la musique qui en revenait ? Quatre éléments de même nature, antérieurs à l'hymne. ≈ 20 % ; sans conséquence sur la carte.
