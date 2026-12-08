@@ -2041,3 +2041,15 @@ Sources : site de la commune (rochefort73.com), Explore Savoie, Amis de Saint-Ja
 - Mesure de l'utilisateur (8 déc.) : rond de Champagneux à **12,8 cm** de la flèche = 4,48 degrés de la portée à 3/7 de pas : pile ENTRE le si (11,43, belvédère) et le la (14,29, Rochefort) → hors position. (Cohérent géographiquement : le village est ≈ 2 km au sud-sud-ouest du belvédère.) La portée soutient le haut, l'équerre du titre soutient Champagneux ; les deux points sont à ≈ 1,4 cm l'un de l'autre sur la carte. Champagneux ≈ 40 %, haut ≈ 35 %.
 - Objection de l'utilisateur (8 déc.) : pourquoi l'équerre sur Grésy – Rochefort alors que, dans l'ordre, on vient de Miolans ? → choix non justifié par le texte ; Champagneux redescendu à ≈ 30 %.
 - Raisonnement inverse de l'utilisateur : pour qu'un angle droit à Rochefort mène au belvédère des Fils, il faut arriver de **La Féclaz** (rien d'autre sur cette direction). La Féclaz = ancien point « à un pas et à mi-chemin » (Grésy – La Féclaz 6,6 cm – Mont Saint-Michel 13,2 cm), « feu / glace ». Calcul dans le repère de la flèche (positions le long de la flèche estimées) : La Féclaz ≈ (4,3 ; −5,0), Rochefort ≈ (−4,9 ; −14,15), belvédère ≈ (−7,7 ; −11,4) → angle ≈ 89°, et La Féclaz – Rochefort ≈ 13,0 cm (deux pas = 13,33 ?). À mesurer : distance La Féclaz – Rochefort. Hasard possible (≈ 30-40 % qu'un lieu connu tombe sur une direction donnée).
+- Mesure de l'utilisateur (8 déc.) : La Féclaz – rond de Rochefort = **14,5 cm** (2,2 pas), pas 13,33. L'angle droit La Féclaz – Rochefort – belvédère est une coïncidence de direction : rangé.
+
+## 159. État de la fin du parcours au soir du 8 décembre
+
+Acquis : Rochefort (≈ 99 % : Mandrin, code INSEE dans 73412, alignement Grésy – Mont du Chat – Rochefort, cadrans solaires dont un Verseau). « De là, compte un demi-pas » : la distance est connue (3,33 cm), la direction ne l'est pas.
+Candidats sur le cercle du demi-pas :
+- bout de la route du Borgey / belvédère des Fils (3,5 cm du Chau, 3,9 du village) : seule route qui s'arrête ; ligne du si de la portée à 3/7 de pas ; « lianes » = fils ; GR 65 tout proche. ≈ 35 %.
+- Champagneux (équerre sur le trait Grésy – Rochefort, pile) : titre « Droit au but » = angle droit ; « lève la tête » ; station TSF ; carrière. Trait de référence non justifié par l'ordre des énigmes. ≈ 30 %.
+- pictogramme voiture près d'Avressieux (azimut de Compostelle) : ≈ 10 %.
+- autre : ≈ 25 %.
+Écartés aujourd'hui : le Mollard, mont Chaffaron, les Teppes, Tour de Conspectus, angle droit depuis La Féclaz.
+À obtenir : la plaquette des cadrans solaires (office de tourisme Val Guiers, Saint-Genix) — elle donne l'énigme du cadran sud et l'azimut de Compostelle.
