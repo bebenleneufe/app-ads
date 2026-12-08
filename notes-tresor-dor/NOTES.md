@@ -1833,3 +1833,10 @@ Lectures, par ordre de préférence :
 - Histoire : « La Liberté » (futur Chant des Allobroges) donnée pour la première fois au théâtre de Chambéry le 11 mai 1856, pour la fête du Statut (constitution de 1848) ; paroles Joseph Dessaix ; musique attribuée à Conterno, chef de musique d'un contingent sarde **revenant de Crimée**.
 - Géométrie (calcul, coordonnées non vérifiées) : théâtre / rond de Chambéry à ≈ 11,7 cm de Grésy (l'utilisateur avait mesuré 11 à 12), ≈ 9,7 cm du Molard Noir, ≈ 10,2 cm du X d'AIX, ≈ 10,5 cm de la flèche (3,7 degrés de portée : entre deux positions). Aucune distance ronde en pas ; pas d'alignement nouveau. Chambéry ne joue pas de rôle géométrique visible.
 - Idée née de la source : les « quatre victoires déjà là » en mai 1856 = les quatre victoires de la guerre de Crimée (Alma, Inkerman, Traktir / Tchernaïa où combattirent les Sardes, Malakoff / Sébastopol), « jusqu'à l'hymne » joué par la musique qui en revenait ? Quatre éléments de même nature, antérieurs à l'hymne. ≈ 20 % ; sans conséquence sur la carte.
+
+## 139. Quatre châteaux sur le rai ? (recalcul avec le rai mesuré, 8 déc.)
+
+Rai recalé sur les mesures de l'utilisateur (Grande Casse → Miolans à 3,66 cm de la flèche → Molard Noir à 5,7 cm), 55,8 cm. Châteaux (≈ 200 sites Wikipédia / Wikidata) à moins de 4,5 mm du trait ; précision de mes positions ≈ 3 mm (Miolans, pourtant sur le trait par construction, sort à 2,5 mm) :
+- entre le soleil et le Mont du Chat : château de Charbonnières (Aiguebelle, berceau de la Maison de Savoie) à 28,3 cm du soleil ; fort d'Aiton à 31,5 (fort : exclu par la FAQ) ; Miolans à 35,4. → deux vrais châteaux seulement.
+- au-delà du Molard Noir (prolongement vers Yenne) : Lutrin, La Forest, Choisel, Chambuet, Ameysin, la Dragonnière (56,5 à 59,6 cm) : six sites serrés, impossible d'en isoler deux.
+Conclusion : pas de compte net de quatre sur le rai. « Deux sur le rai + deux ailleurs » ou « quatre ailleurs » restent possibles ; IS 12 non résolue.
