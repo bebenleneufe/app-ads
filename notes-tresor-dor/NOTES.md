@@ -1620,3 +1620,5 @@ Nouvelle hypothèse (à mesurer) : l'interligne vient d'En pleine terre, dont le
 - Interligne = moitié de l'écart Molard Noir – flèche ≈ 2,2 cm (3,3 km = un tiers de pas, si l'écart vaut bien 4,45 cm = 6,67 km).
 - Portée : do −4,45 ; mi −2,2 ; sol 0 (flèche) ; si +2,2 ; ré +4,45 ; fa +6,7 cm (les trois dernières au nord-est de la flèche).
 - Point faible : Miolans (3,66 cm) tombe entre mi et do, près du ré (3,3 cm attendus), pas sur le mi. Compatible avec « rai = ré » (le rai passe par Miolans) mais contredit « Miolans = mi ».
+- Mesure de l'utilisateur (8 déc.) : Molard Noir à **5,7 cm** de la flèche (perpendiculaire), et non 4,45 (mes coordonnées étaient fausses). L'hypothèse « interligne = un tiers de pas » du § 116 est réfutée (5,7 cm = 8,55 km, rien de rond).
+- Reste : écart Molard Noir – Miolans = 5,7 − 3,66 = 2,04 cm (≈ 3 km). En clé de sol, le do (ligne supplémentaire) et le mi (1ʳᵉ ligne) sont deux lignes voisines : si C = do et Miolans = mi, l'interligne vaut ≈ 2 cm. Mais alors la flèche (à 1,8 interligne du mi) ne tombe sur aucune ligne, sauf à prendre Miolans à 3,8 cm (ancienne mesure) : flèche = ligne du si. Non concluant.
