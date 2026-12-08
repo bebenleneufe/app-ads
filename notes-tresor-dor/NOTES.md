@@ -2093,3 +2093,15 @@ Hypothèse : portée HORIZONTALE à lignes espacées de 5 cm (= 7,5 km = 3/4 de 
 - Mesure de l'utilisateur (8 déc.) : Grésy est à 4,2 cm AU-DESSUS de la même ligne horizontale → Le Bourget est 5,8 cm sous Grésy (et non 5,0) : la grille calée sur Grésy échoue.
 - **Mais, en hauteurs comptées sous Grésy : Le Bourget 5,8 · Rochefort 10,8 · Montmélian 15,7 · Grande Casse 20,8 (« environ »).** Progression de 5,0 cm à 1 mm près : quatre lieux sur quatre horizontales espacées de 5 cm (7,5 km = 3/4 de pas ; c'était la valeur du pas dans la chasse de Haute-Savoie). Hauteurs depuis le haut de la carte : 24,4 / 29,4 / 34,4 / 39,4 ; lignes suivantes à 44,4 et 49,4 (Saint-Jean-de-Maurienne mesuré ≈ 49). Aiguebelle (13,2 sous Grésy) = milieu d'interligne (13,3). Hors grille : Grésy (0), Miolans (10,0), Chambéry (10,4).
   Hasard estimé ≈ 1 % (trois écarts à ± 1 mm, mais points choisis après coup et deux hauteurs données « environ »). Rochefort serait SUR une ligne (« hors de portée »). Portée horizontale de 5 cm : ≈ 40 %. À mesurer : hauteurs du belvédère des Fils, de Champagneux et du Molard Noir par rapport à la même ligne ; revérifier Grande Casse et Saint-Jean.
+
+## 164. Grille horizontale à 5 cm : réfutée (8 déc.)
+
+Mesures utilisateur par rapport à la même ligne horizontale imprimée (Grésy = 4,2 au-dessus) :
+belvédère des Fils 2,5 ; Champagneux ≈ 3,5 (étendu) ; Molard Noir −0,4 ; Grande Casse 18,9 ; Saint-Jean ≈ 29 (ville étendue).
+
+- Lignes de la grille §163 : 1,6 – 6,6 – 11,6 – 16,6 – 21,6 – 26,6. Aucun de ces cinq lieux n'y tombe (écarts 0,9 à 2,4 cm).
+- Erreur de construction du §163 : mélange de deux repères. Grande Casse et Rochefort venaient des mesures depuis le bord haut, Le Bourget et Montmélian de la ligne horizontale. Les deux repères divergent de 2 à 3 cm (Grande Casse 20,8 contre 23,1 sous Grésy ; Saint-Jean 30,4 contre 33,2). La suite 5,0 – 4,9 – 5,1 était un artefact.
+- Rochefort jamais mesuré dans le repère de la ligne horizontale (à demander ; attendu vers 5,5 par calcul, non fiable).
+- Châteaux des ducs dans ce repère : Le Bourget 1,6 ; Chambéry 6,2 ; Aiguebelle 9,0 ; Montmélian 11,5. Pas d'espacement régulier.
+- Conclusion : grilles horizontales (3,33 puis 5 cm) abandonnées. Reste la portée oblique parallèle à la flèche (~45 %).
+- Leçon : ne jamais combiner des mesures prises depuis deux références différentes.
