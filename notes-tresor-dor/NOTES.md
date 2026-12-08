@@ -1991,3 +1991,10 @@ Rangs utiles (liste latine) : 73 Scorpius, 41 Horologium, 2 Antlia (73.41.2) ; 7
 - Échos avec Jeu : titre « JEU » ↔ le jeu de dames supposé ; « Plein d'espoir » ↔ l'Espérance ; « regarde vers la lumière » ↔ la chandelle vue par le trou de la serrure ; « descends-la » ↔ la descente par la fenêtre ; « liberté ». Une femme dans l'histoire : la cantinière (non nommée) — le « grâce aux charmes d'une femme » du site officiel rapporté par l'utilisateur ?
 - « Oreille percée » : toujours pas expliqué (trou de la serrure ? porte ? ). Souvenir non vérifié : un guide local nommé Joseph Violon aurait aidé la fuite (biographies de Sade) → « ouïes » du violon, « une note » ? Aucune source trouvée aujourd'hui : à vérifier avant d'en tenir compte.
 - Miolans ≈ 95 %.
+
+## 154. Idée de l'utilisateur : 143 = clé de la super solution, comme « Diaphane vaudra 41 » (8 déc.)
+
+Parallèle exact avec la Haute-Savoie : là-bas le nombre (41) venait de l'énigme « Terrain de JEU » ; ici « Jeu » contient « 143 journées précisément » (insistance : « non pas… mais… précisément ») ; la FAQ dit qu'une énigme en particulier aide à trouver la super solution. → Jeu = cette énigme ? (≈ 50 %). Les 143 jours peuvent être à la fois vrais (Sade) et utiles.
+Tests avec 143 : 143e lettre de chaque énigme (ordre du livre et de résolution ; avec ou sans titres, chiffres, message Chappe en clair ou codé ; depuis le début et la fin) : T·ASDBTAEP, E·AEEAMIST, etc. → rien. Texte concaténé (497 mots, 2 241 lettres) : 143e, 286e, 429e mots ; une lettre toutes les 143 : rien. Mots 1-4-3, 14-3, 1-43, 14e, 43e de chaque énigme : rien (le 43e et dernier mot de Jeu est « gré »).
+Vocabulaire Chappe : **14-3 = dénouer / dénoûment** ; 1-43 = colonel / irrigation.
+Limite : si la clé est « le 143e quelque chose », l'unité (mot, lettre, vers, page) et le texte de référence restent à trouver.
