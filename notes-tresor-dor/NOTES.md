@@ -1982,3 +1982,12 @@ Rangs utiles (liste latine) : 73 Scorpius, 41 Horologium, 2 Antlia (73.41.2) ; 7
   Échos avec le livre : « Plein d'espoir » (Inventa et Jeu) ; **« Pars de la petite ou de la grande »** (Pas à pas, 2e strophe — jamais expliqué ; un joueur du forum disait « retrouver Miolans dans Pas à pas ») ; « va au sommet de la colline, admire la vue » ; « point de trésor d'or ici ».
   → Miolans conforté (≈ 90 %). « Elle » pourrait être l'Espérance (la cellule) ou la Liberté (hymne : « au foyer j'ai laissé l'espérance », « un rayon d'espérance », « Je suis la Liberté ») : non tranché.
   Question ouverte : la 2e strophe de Pas à pas (pantins, petite / grande, colline) parle-t-elle déjà de Miolans plutôt que des télégraphes de Maurienne ?
+
+## 153. L'évasion de Sade à Miolans : détails (123savoie, Patrimoines Savoie), 8 déc.
+
+- Arrivée le 9 décembre 1772 (ces sources ; d'autres : le 8), évasion le soir du 30 avril 1773 avec son valet Latour et le baron de l'Allée de Songy. Cellule : « l'Espérance » (grande fenêtre au sud), valet à la « Petite-Espérance ».
+- Ruse : Latour allume les chandelles dans la chambre. Le gardien Jacquet voit de la LUMIÈRE à la fenêtre, monte, regarde par le TROU DE LA SERRURE, voit la lumière, croit qu'ils **jouent « aux dames »**, s'endort ; à 3 h du matin, même lumière, il s'inquiète ; on enfonce la porte : deux lettres d'excuse.
+- Sortie par une fenêtre sans grille de la cantine (pièce cédée par le lieutenant Ducloz à la CANTINIÈRE, qui servait le marquis), côté montagne, « pas très haute » ; ils se font descendre à bout de bras.
+- Échos avec Jeu : titre « JEU » ↔ le jeu de dames supposé ; « Plein d'espoir » ↔ l'Espérance ; « regarde vers la lumière » ↔ la chandelle vue par le trou de la serrure ; « descends-la » ↔ la descente par la fenêtre ; « liberté ». Une femme dans l'histoire : la cantinière (non nommée) — le « grâce aux charmes d'une femme » du site officiel rapporté par l'utilisateur ?
+- « Oreille percée » : toujours pas expliqué (trou de la serrure ? porte ? ). Souvenir non vérifié : un guide local nommé Joseph Violon aurait aidé la fuite (biographies de Sade) → « ouïes » du violon, « une note » ? Aucune source trouvée aujourd'hui : à vérifier avant d'en tenir compte.
+- Miolans ≈ 95 %.
