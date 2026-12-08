@@ -2320,3 +2320,13 @@ Non expliqué (trous) :
 - Lecture : à Rochefort, reprendre un tracé déjà fait ; le demi-pas (3,33 cm, pas de 10 km) se compte le long de ce tracé → donne la direction manquante.
 - Tracés passant par Rochefort (vérifiés) : Grésy – Signal (1482) – Rochefort (prolongé : château de Montfleury à ≈ 1,3 cm) ; Grande Casse – Grand Filon – Mont Saint-Michel – Rochefort. Deux sens chacun → quatre points à 3,33 cm à examiner (route qui s'arrête ?).
 - En concurrence avec la lecture §176-177 (demi-interligne, pointe du chevron au Borgey). Non tranché.
+
+## 186. Les quatre points à un demi-pas de Rochefort le long des traits (utilisateur, 8 déc.)
+
+À 3,3 cm du rond de Rochefort :
+1. trait Grésy – Rochefort, vers Grésy : « la strophe du dessus » = la 3e ligne de la portée ;
+2. même trait, au-delà de Rochefort : la limite du département ;
+3. trait Grande Casse – Rochefort, vers la Grande Casse : rien ;
+4. même trait, au-delà de Rochefort : la barre de début de la portée.
+- Si (1) est exact : « remonte le temps » + « compte un demi-pas » (pas de 10 km) mène sur la 3e ligne → les deux lectures de Droit au but se rejoignent.
+- Doute : par calcul (caps approximatifs), le trait de Grésy atteint la ligne à ≈ 2,9 cm et le trait de la Grande Casse atteint la barre à ≈ 2,8 cm (Rochefort étant à 2,75 à angle droit des deux). Mesures exactes demandées, ainsi que ce qu'il y a au croisement (1).
