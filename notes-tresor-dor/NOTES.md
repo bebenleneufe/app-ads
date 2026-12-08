@@ -1782,3 +1782,7 @@ Autres droites depuis Saint-Jean : → Rochefort (38,7 cm) passe par le château
 ## 131. Forum Ultima Forsan, fil « Le pas » (3 pages), 8 déc.
 
 Rien de décisif. Récapitulatif des IS / FAQ déjà connus. zarquos : pas = arc de pentacle (2/5 de cercle), abandonné depuis (FAQ : pas de pentagramme à tracer). Klondike (19/06/2024) : le pas est « à la fois sous nos yeux et bien dissimulé », indice « éCHAPPÉ » → il le tire du code Chappe (le mot « pas » du message = 27.03 ? non expliqué). Personne ne donne de valeur ; notre pas de 10 km (trois vérifications sur la carte) n'apparaît nulle part.
+
+## 132. Forum Ultima Forsan, fil « PRÉLUDE » (2 pages), 8 déc.
+
+Messages de 2022. Rien de neuf sur les faits. Idées : les deux flèches du visuel = on parcourt les énigmes à l'endroit (parcours sur la carte) puis à l'envers (extraction de la super solution) — zarquos, jube (« la difficulté sera de différencier les interprétations de l'aller et du retour ») ; zarquos (25/03/2022) : le Prélude donnerait aussi un lieu en 10 lettres (une par « mon nième »), dont la première et la dernière se trouvent dans SAVOIE — non poursuivi ; Yapéito : l'ordre du livre comme indice caché.
