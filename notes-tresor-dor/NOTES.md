@@ -1764,3 +1764,12 @@ Avis de joueurs (mars 2022 – janvier 2024).
 - Tous décodent au vocabulaire Chappe (dCode), même phrase que nous ; personnage + « illustre maison » = Maison de Savoie (Heinken69). FAQ : « il ne manque rien ».
 - **Le 26.26 intrigue** (vol_libre 23/08/2022, Yapéito, Grand Sapin) : le mot attendu se coderait 52.68 ou 30.87 ; l'auteur a choisi la SYLLABE « A » (26.26). Grand Sapin hésite entre « à laisser » et « a laissé ». Yapéito (12/11/2023) : 26.26 serait à rapprocher du **point A de la figure de Du blanc au vert**. → lecture possible : « Ici le premier, A, [a] laissé sa trace » : le lieu du message = le point A du rai. Non démontré.
 - Visuel = une tour, identique à celle de Haute-Savoie. Klondike : personnage « C.C. » (Christophe Colomb / Claude Chappe ?). Personne n'a de « finalité » après décodage (nov. 2023).
+
+## 130. Un rai partant de Saint-Jean-de-Maurienne (calcul, 8 déc.) — à vérifier sur la carte
+
+Hypothèse : A (syllabe 26.26) = point A du rai = Saint-Jean-de-Maurienne, où Humbert aux Blanches Mains « a laissé sa trace ».
+Droite Saint-Jean → triangle 1482 du Mont du Chat (38,4 cm, cap 315°), d'après mes coordonnées (peu fiables, déjà fausses plusieurs fois) :
+- passe à ≈ 0,4 km (3 mm) du **château des ducs de Savoie à Chambéry** (à 30 cm de Saint-Jean) ;
+- prolongée au-delà du Mont du Chat, arrive à ≈ 0,2 km de **Pierre-Châtel** (à 44 cm), où Amédée VI, le **Comte Vert**, a fondé la chartreuse (1383) et où est né l'ordre du Collier.
+→ « Du BLANC au VERT » = d'Humbert aux Blanches Mains (Saint-Jean) au Comte Vert (Pierre-Châtel), en passant par la « maison » (château des ducs) et par « mon tout » (Mont du Chat). Quatre sites de la Maison de Savoie alignés ; « tu ne le quitteras pas, lui et son illustre maison ».
+Autres droites depuis Saint-Jean : → Rochefort (38,7 cm) passe par le château d'Aiguebelette ; → Le Borgey passe par le château de Gerbaix et finit au belvédère des Fils ; Saint-Jean – Grésy 38,8 cm ≈ Saint-Jean – Rochefort 38,7 cm (triangle isocèle ? à mesurer).
