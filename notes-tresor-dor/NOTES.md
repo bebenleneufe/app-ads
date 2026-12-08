@@ -1967,3 +1967,10 @@ Piste : portée horizontale (lignes est-ouest, comme une vraie portée lue le no
 - « L'oreille percée » ne figure que dans Jeu (« Il te faut trouver l'oreille percée. Sur place, elle t'attend… depuis 143 journées ») : l'IS 14 concerne donc bien Jeu.
 - Lieu de Jeu = Miolans (143 jours de Sade) ≈ 95 % ; oreille percée = Miolans ≈ 85 % (lien par le texte de l'énigme, pas par l'IS) ; sens de « une note » : ouvert (nom : mi / SOL MI ; forme : blanche ou ronde, d'où le féminin « elle » ?).
 - Conséquence pour la portée : rien n'oblige Miolans à tomber sur une position. Éléments exigés : la flèche (IS 17), Rochefort (« hors de portée »). Portée à 3/7 de pas ≈ 55 %.
+
+## 151. Jeu : le féminin « elle » et une lecture par Andromède / Persée (8 déc.)
+
+Objection de l'utilisateur : tout est au féminin (« elle t'attend », « descends-la du rocher », « rends-lui sa belle et précieuse liberté », « elle t'en saura gré ») ; la FAQ confirme que « elle » = l'oreille percée ; or Sade est un homme et n'a pas d'oreille percée. Le mot « gré » intrigue aussi (ré ?).
+Lecture nouvelle : **Andromède**, la belle enchaînée à un ROCHER et délivrée par **PERSÉE** → « l'oreille PERCÉE » / Persée (homophones) ; « descends-la du rocher, rends-lui sa belle et précieuse liberté, elle t'en saura gré » (elle épouse son libérateur). Appuis : la liste latine des constellations sert déjà deux fois (Antlia = 2, Aquarius = 4) et ANDROMEDA en est la n° 1, PERSEUS la n° 63 ; Céphée et Cassiopée (parents d'Andromède) = les « têtes couronnées » d'Inventa (zarquos) ; Persée vole (« Ailes ») ; FAQ : un personnage à identifier dans Jeu.
+Ce que cette lecture n'explique pas : « oreille » ; les 143 journées (Sade à Miolans les explique exactement) ; le château et la note de l'IS 14. Les deux lectures peuvent coexister (Sade pour le lieu, Andromède pour l'image), ou l'une des deux est fausse. Andromède comme source de l'image ≈ 45 % ; Miolans comme lieu ≈ 85 % (baissé de 95).
+Rangs utiles (liste latine) : 73 Scorpius, 41 Horologium, 2 Antlia (73.41.2) ; 7 Aries, 3 Apus, 4 Aquarius, 1 Andromeda, 2 Antlia (7.3.4.1.2) ; 80 Triangulum, 78 Taurus.
