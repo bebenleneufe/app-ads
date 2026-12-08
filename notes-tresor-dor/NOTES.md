@@ -2184,3 +2184,11 @@ Autres échos :
 - Estimations : portée oblique ≈ 55 % ; belvédère des Fils ≈ 45 % ; Champagneux ≈ 20 %. Hasard de l'égalité 5,7 / 5,7 estimé ≈ 10 %.
 - Lecture musicale : inchangée, aucune mélodie ni mot (§141) ; pas de ressemblance avec le début du Chant des Allobroges (§91-92).
 - Piste : IS 13 (« tu sauras où porter ta pelle ») → lieu = croisement de la ligne des 11,4 cm avec le cercle du demi-pas autour de Rochefort.
+
+## 173. Le Borgey à exactement 11,4 cm de la flèche (utilisateur, 8 déc.)
+
+- Le Borgey et le belvédère des Fils sont tous deux à 11,4 cm de la flèche → alignés sur la 3e ligne de la portée oblique.
+- Lecture : demi-pas de Rochefort (Chau) au bout de la route du Borgey (3,5 mesurés pour 3,33) ; « la route s'arrête » ; « aventure pédestre » = suivre la ligne (axe de la flèche, ouest-nord-ouest) jusqu'au belvédère ; « Droit au but » = tout droit sur la ligne.
+- Trois lignes portent chacune deux points mesurés : Grésy / Grande Casse ; Molard Noir / Crève-Tête ; Borgey / belvédère.
+- Réserves : demi-pas à 3,5 au lieu de 3,33 (≈ 300 m) ; Borgey et belvédère proches (l'égalité prouve moins) ; Miolans hors portée.
+- Estimations : zone Borgey – belvédère ≈ 55 % ; portée oblique ≈ 60 %. Point exact et super solution toujours inconnus ; dessin aux quatre symboles = objets entre le Borgey et le belvédère ?
