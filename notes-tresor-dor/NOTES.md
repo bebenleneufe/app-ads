@@ -2287,3 +2287,13 @@ Non expliqué (trous) :
 - IS 14 : oreille percée = château + note.
 - FAQ En pleine terre : les extrêmes mélangés sont à UN seul endroit, « à un pas et à mi-chemin » → C serait à DEUX pas de la trière (variante S2 : Mont Saint-Michel, La Féclaz au milieu) plutôt qu'à un pas (Molard Noir). À rouvrir.
 - Super solution : « une énigme en particulier aide à trouver, entre autres, la super solution », ordre du livre utile, carte inutile, visuel p. 16.
+
+## 182. Charade de « Du blanc au vert » relue avec les quatre résidences de la Maison de Savoie (8 déc.)
+
+- Titre : d'Humbert aux BLANCHES Mains au Comte VERT (Amédée VI, né à Chambéry). Énigme précédente : « tu ne le quitteras pas, lui et son illustre maison ».
+- Résidences successives (de mémoire, §60, à re-sourcer) : 1 Charbonnières (Aiguebelle) ; 2 Montmélian ; 3 Le Bourget-du-Lac (château de Thomas II) ; 4 Chambéry.
+- Vers : 1 « a perdu sa dent » → Charbonnières (non expliqué) ; 2 « le MIEN » → MONtmélian (mon / mien) ; 3 « un prénom » → Thomas ; 4 « lui a donné sa voix » → Chambéry (Chant des Allobroges créé au théâtre de Chambéry ; carillon du château). Mon tout = la Maison de Savoie (« illustre maison »).
+- Appuis : IS 12 (quatre châteaux, mi-parcours, même énigme, en Savoie) ; FAQ « même nature » ; vers 3 et 4 dans l'ordre chronologique ; quatre châteaux déjà surlignés par l'utilisateur.
+- Contre : vers 1 ; MIEN léger ; ordre non re-sourcé ; Charbonnières non imprimé sur la Michelin (constat utilisateur).
+- Estimations : quatre châteaux de Savoie ≈ 50 % ; quatre sommets du Mont du Chat ≈ 30 %.
+- Test portée (calculs ± 1 cm, §162) : Le Bourget ≈ 5,9 (ligne 2 = 5,7) ; Montmélian ≈ 11,6 (ligne 3 = 11,4) ; Chambéry ≈ 10,7 (rien) ; Aiguebelle ≈ 3,0 (interligne 2,85). Mesures demandées à l'utilisateur.
