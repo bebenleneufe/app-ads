@@ -2344,3 +2344,11 @@ Non expliqué (trous) :
 - Aucune route ne s'y arrête → simple point de passage (point précis de la carte). « Lève la tête, la route s'arrête » = regarder vers la tête de la ligne → bout de la route du Borgey, seul candidat (≈ 85 %).
 - Tracé complet au 8 déc. au soir : Grésy → flèche de 78 km → Grande Casse (ligne 1) ; pas de 10 km, portée à cinq lignes (5,7 cm) ; rai, Miolans ; Rochefort par le trait Grésy – Signal ; demi-pas en remontant ce trait → carrefour D921 sur la ligne 3 ; tête de la ligne → bout de la route du Borgey (belvédère des Fils).
 - Restent : super solution ; IS 12 (quatre châteaux) ; IS 14 (oreille percée) ; point C.
+
+## 189. Le précédent « Mathilde de La Mole → Le Môle » (trouvaille de l'utilisateur, 8 déc.)
+
+- Haute-Savoie, 2e énigme : « elle », « fille volcanique », visuel cœur rouge sur fond noir → Mathilde de La Mole (Stendhal) → Le Môle, trouvé SUR un trait déjà tracé (Cluses – horloge fleurie de Genève). Solution : « LA jeune fille et LE jeune homme sont associés sans distinction. Le personnage féminin Mathilde de La Mole devient Le Môle. »
+- Mécanisme : personnage → lieu par le NOM, confirmé par un trait ; féminin / masculin interchangeables.
+- Chez nous (Jeu) : « elle », un personnage à identifier (FAQ), Sade trouvé par les 143 jours mais utilisé pour son histoire (Miolans), pas pour son nom.
+- Candidat par le nom : Donatien Alphonse FRANÇOIS DE SADE ↔ SAINT-FRANÇOIS-DE-SALES (commune de Savoie, plateau du Revard). Calcul (± 1 cm) : presque sur la flèche, ≈ 6 cm de Grésy (≈ un pas ?). Mesure demandée.
+- Contre : pas un château (IS 14) ; Miolans explique déjà tout le texte ; Sales ≠ Sade. ≈ 15 % avant mesure.
