@@ -1676,3 +1676,23 @@ Messages de mars 2022 à septembre 2023. Avis de joueurs, sauf les citations de 
 - Hymne de la Savoie créé le 11 mai 1856 (zarquos, 04/04/2022). À rapprocher : Mandrin capturé dans la nuit du 10 au 11 mai 1755.
 - Autres idées : INVENTA = anagramme d'AVENTIN ; têtes couronnées = Céphée et Cassiopée, Corona Australis / Borealis, Rois catholiques ; pin cembro de Méribel (5 aiguilles) ; Homme de Vitruve (yeux, pas, bras) ; trière = bâtiment « La Galère » du fort de l'Esseillon, C = l'Aura (leur parcours) ; 1 pas de géant = 3 pas ; « entre pas, demi-pas et double pas, les énigmes semblent se contredire » (zarquos, 18/07/2022).
 - Harry_cover (15/02/2023) : verrait le soleil « entre l'Arc et la limite du 73 ». Rien sur la fin du parcours ni sur la portée.
+
+## 122. Forum Ultima Forsan, fil « La FAQ » (section « La chasse »), pages 1 à 9 sur 13, 8 déc.
+
+Réponses OFFICIELLES de la FAQ recopiées par les joueurs (avril 2022 – septembre 2023) :
+- « Certains mots sont volontairement en majuscules. » zarquos : il n'y en a que deux dans le livre, **PETIT** et **MIEN**.
+- Illustration de la page 16 (Prélude) : « surtout utile pour appréhender la super solution ».
+- Départ : « c'est la commune de localisation de l'embarcation perdue que vous devez retenir » ; le steamer était réellement un bateau à vapeur.
+- IS 4 utile seulement pour Inventa ; l'élément (IS 5) est à découvrir dans Inventa ; un personnage au moins est à identifier dans Inventa ; les deux océans existent réellement ; taille de l'illustration sans importance.
+- Page de gauche « indispensable pour déterminer le PETIT pas de géant » ; un seul soleil ; « le soleil est un lieu que vous devez localiser » ; il « existe bel et bien sur la carte Michelin 333 » ; lieu du soleil = endroit où l'on arrive après avoir traversé le département ; « aller d'un bout à l'autre du département sans en sortir », « au sens large » ; la flèche part en direction du soleil ; le pas n'indique aucune négation ; Icare : « il s'est brûlé les Ailes parce qu'il a voulu prendre un maximum d'altitude pour atteindre le soleil » ; Mercure et Icare aident chacun d'une manière différente.
+- Pas à pas : l'arc et les pantins existent physiquement ; longueur des traits du visuel sans importance. « Le pas est une mesure précise. » L'IS 8 aide à trouver le pas de géant.
+- Des paroles en l'air : « il ne manque rien ». Jeu : la lumière vient du soleil ; un personnage à identifier ; « elle » = l'oreille percée.
+- Du blanc au vert : « les quatre éléments des quatre premières phrases sont de même nature ».
+- Super solution : obligatoire avant de se déplacer, donne « le pile-poil » ; impossible sans les dix énigmes ; carte 333 inutile pour elle ; « hormis le visuel de la page 16, une énigme en particulier vous aide à trouver, entre autres, la super solution. Il faut ensuite décrypter cette super solution. »
+- L'ordre des énigmes du livre a une importance « à un moment donné ».
+- **Non** : chiffres romains ; code Morse ; plusieurs pentagrammes ; tracer un pentagramme sur la carte ; mesures sur les illustrations ; se rendre près de monuments religieux ou de lieux de culte (« un seul déplacement, à l'étape ultime ») ; pentagramme utile pour chaque énigme (seulement certaines) ; autre fil conducteur que pentagramme et solfège.
+- **Oui** : relier par un trait des points précis sur la carte ; tous les traits tiennent sur un seul côté de la carte. « d » minuscule de Droit au but : sans importance.
+Conséquences pour nous :
+- L.L = 50.50 en chiffres romains : exclu. Croix de la Dronière et autres lieux de culte : pas des repères obligés.
+- **PETIT et MIEN sont les deux seuls mots en capitales.** Si PETIT en capitales = « grande casse » (§ 120), alors MIEN aussi : « Mon deuxième est le MIEN » = la Grande Casse. La charade donnerait : 1 le Chat (Dent du Chat), 2 la Grande Casse = les deux bouts du rai ; les quatre éléments « de même nature » seraient quatre sommets ; 3 = un sommet à prénom, 4 = un sommet lié à la voix. L'objection de l'utilisateur (« MIEN est en majuscules, pas MI ») était juste ; « MIEN = Miolans » tombe à ≈ 15 %. Hypothèse ≈ 50 %.
+Avis de joueurs : zarquos voit Du blanc au vert comme l'énigme de la super solution (point fixe, direction = le rai, distance ?) ; jeritch : « une des énigmes permet de tracer un rectangle parfait sur la carte » ; zarquos : « deux pas » entre Aquarius (4e) et Antlia (2e) dans la liste ; campanule73 : flèche depuis Grésy, « à la cinquantaine, filer à la perpendiculaire pour retrouver notre arc » (= notre lecture).
