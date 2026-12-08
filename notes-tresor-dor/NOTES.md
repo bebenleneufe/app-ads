@@ -1960,3 +1960,10 @@ Piste : portée horizontale (lignes est-ouest, comme une vraie portée lue le no
   Écarts : Grésy → Miolans = 10,0 cm pile (1,5 pas) ; Rochefort → Grande Casse = 10,0 cm pile ; Grésy → Saint-Jean ≈ 30,4 (4,56 pas) ; Miolans → Rochefort 0,8.
   Grille horizontale en demi-pas (3,33 cm) calée sur Grésy : Miolans 3,00 (pile), Saint-Jean 9,12 (4 mm), mais Rochefort 3,24 et Grande Casse 6,24 (8 mm chacun). Pas de portée horizontale propre : ≈ 15 %.
   Curiosité : trois « 10,0 cm pile » (1,5 pas) dans nos mesures (Mont Saint-Michel – flèche ; Grésy – Miolans en hauteur ; Rochefort – Grande Casse en hauteur). Avec ±1 mm et un quart de pas comme unité, ≈ 12 % de chance par mesure : pas concluant.
+
+## 150. IS 14 et Miolans : trois faits à tenir séparés (8 déc.)
+
+- IS 14, texte exact : « L'oreille percée est, à la fois, un château et une note de musique. » Elle ne nomme pas Miolans et ne parle pas de la portée.
+- « L'oreille percée » ne figure que dans Jeu (« Il te faut trouver l'oreille percée. Sur place, elle t'attend… depuis 143 journées ») : l'IS 14 concerne donc bien Jeu.
+- Lieu de Jeu = Miolans (143 jours de Sade) ≈ 95 % ; oreille percée = Miolans ≈ 85 % (lien par le texte de l'énigme, pas par l'IS) ; sens de « une note » : ouvert (nom : mi / SOL MI ; forme : blanche ou ronde, d'où le féminin « elle » ?).
+- Conséquence pour la portée : rien n'oblige Miolans à tomber sur une position. Éléments exigés : la flèche (IS 17), Rochefort (« hors de portée »). Portée à 3/7 de pas ≈ 55 %.
