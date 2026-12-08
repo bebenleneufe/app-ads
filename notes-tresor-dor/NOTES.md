@@ -1638,3 +1638,17 @@ Rappel FAQ : « elle » = l'oreille percée (Q96) ; un personnage intervient (Q8
 - Autres lectures possibles, non appuyées : « percer les oreilles » = son aigu ; note « percée » = note évidée (blanche, ronde) ; ouïe (ouïes d'un violon) ; marins, pirates, gitans (Universalis : marque de marginalité).
 - Sade à Miolans : cellule « Espérance » (valet à la « Petite-Espérance ») ; évasion le soir du 30 avril 1773 « par une fenêtre sans grille de l'appartement de Ducloz », avec Latour et le baron de l'Allée de Songy. Date d'entrée : 8 ou 9 décembre 1772 selon les sources (143 ou 142 jours).
 - Un fil « JEU » existe sur le forum zarquos.net (ultima-forsan, tid=1900) : un joueur y donne Sade / Miolans / 143 jours. Fil inaccessible sans compte (« Le sujet demandé n'existe pas »). Aucune source ne donne le sens de l'expression.
+
+## 119. Forum Ultima Forsan (zarquos.net), fil « JEU », pages 1 à 5 sur 6 (archives Wayback fournies par l'utilisateur, 8 déc.)
+
+Section du forum : « Le Trésor d'or en Savoie › Les énigmes » (supprimée du site, archivée). Messages de mars 2022 à janvier 2024. Avis de joueurs, rien d'officiel sauf mention contraire.
+- **73412 = code INSEE mélangé (zarquos, 28/03/2022 ; approuvé par jube)** : le titre « Jeu » = le 421 ; on permute 4, 1, 2 : 73124 Gilly-sur-Isère, 73142 Landry, **73214 Rochefort**, 73241 Sainte-Hélène-sur-Isère (73412 et 73421 n'existent pas, la liste s'arrête à 73330). Codes vérifiés. zarquos : « l'auteur a bien dit qu'il y avait des confirmations dans le jeu ».
+  → Rochefort est justement notre étape suivante (Mandrin), trouvée par une autre voie. Hasard ≈ 4 communes sur ≈ 285, soit ≈ 1,5 %. Les trois autres communes ne sont ni sur la flèche ni sur le rai (calcul).
+- **73412 = une date (jeritch, 12/08/2023)** : Sade à Miolans de décembre (12) 1772 à avril (4) 1773 (73), 143 jours. zarquos : « ton décompte est impeccable ».
+- Grand Sapin (14/09/2023) : « depuis la dernière IS, cette piste [Miolans] ne souffre quasiment aucune contestation » ; le O de MIOLANS = un trou → MI LANS = « mi lent » (« mon quatrième ralentit le rythme » ?).
+- jeritch (14/09/2023) : a obtenu en FAQ que « elle » = l'oreille percée, donc le château et non l'homme ; « reste à comprendre pourquoi surnommer ainsi ce château ». Grand Sapin : peut-être la prison plutôt que le château. Personne n'explique l'expression.
+- Dams (22/08/2023) : retrouve Miolans dans « Pas à pas », sans pouvoir confirmer faute de connaître le pas.
+- Hymne de la Savoie « Les Allobroges » / la Liberté réfugiée dans les montagnes ↔ « rends-lui sa liberté » : vu par zarquos dès le 30/03/2022.
+- Pistes anciennes (2022), avant l'IS 14 : Aiguille Percée de Tignes (« oreille percée »), Tignes = soleil (blason), barrage du Chevril (géant de Tignes), Orelle (OREILLE − I), Notre-Dame des Anges, 143e jour = 23 mai, marmotte. zarquos (14/01/2023) : « nous sommes bien au Fort du Télégraphe à cet instant du jeu ». Leur soleil et leur parcours diffèrent des nôtres ; « le tout est d'être certain du soleil » (jeritch).
+- Klondike / Yapéito (01/2024) : pourquoi « journées » et non « jours » ?
+- Autres fils archivés non lus (accès impossible) : Inventa (tid 1897), Le feu sous la glace (1899), La FAQ (1925). Page 6 de « JEU » non fournie.
