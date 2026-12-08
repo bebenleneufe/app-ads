@@ -2053,3 +2053,11 @@ Candidats sur le cercle du demi-pas :
 - autre : ≈ 25 %.
 Écartés aujourd'hui : le Mollard, mont Chaffaron, les Teppes, Tour de Conspectus, angle droit depuis La Féclaz.
 À obtenir : la plaquette des cadrans solaires (office de tourisme Val Guiers, Saint-Genix) — elle donne l'énigme du cadran sud et l'azimut de Compostelle.
+
+## 160. Plaquette des cadrans de Rochefort : introuvable en ligne ; ce que montrent les photos (8 déc.)
+
+- Plaquette « mode d'emploi » : seulement à l'office de tourisme Val Guiers (Saint-Genix-sur-Guiers) ; aucun PDF en ligne. L'énigme et sa solution ne sont publiées nulle part (sources : commune, Explore Savoie, Savoie Mont Blanc, Amis de Saint-Jacques, inventaire Lalos). Livre possible : P. Gagnaire, « Cadrans solaires en Savoie » (1999, antérieur aux cadrans).
+- Photos Paul Gagnaire (2010), lues par moi :
+  Cadran sud (pèlerins d'Emmaüs) : bande bleue des heures en chiffres romains de VI (matin) à V (soir), points rouges aux demi-heures ; **à la place du VI du soir, une ÉTOILE à cinq branches** ; trois personnages (celui de gauche porte la main à la tête, celui de droite la main sur le cœur ; bâton de pèlerin au centre). C'est sans doute le « pentagramme en fin d'énigme » dont parlait un joueur du forum (Stagamalal, 2022).
+  Cadran ouest (Verseau) : lignes rouges numérotées de 1 à 7 (heures restant avant le coucher du soleil), le style planté près de la jarre ; devise sur un bandeau blanc ; signature Arcabas.
+- L'étoile du cadran ↔ le pentagramme, « fil conducteur » du livre (IS 5) et visuel d'Inventa (énigme du Verseau). Usage pour la direction du demi-pas : non établi.
