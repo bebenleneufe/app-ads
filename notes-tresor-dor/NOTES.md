@@ -1897,3 +1897,11 @@ Nombres du livre relus au vocabulaire Chappe : 21-53 affaissement ; 53-21 arrive
 
 Initiales de chaque vers des dix énigmes, du message Chappe et des mots des pantins, lues dans les deux sens et comparées aux initiales d'une soixantaine de lieux (parcours, secteur du belvédère, repères possibles) et de consignes types. Aucune correspondance de 4 lettres ou plus. Correspondances de 3 lettres = bruit (ex. « Change De Couleur » = CDC, palindrome, comme Chemin De Compostelle).
 Message Chappe, initiales à rebours : MISELPQLNETLTTSLAPLI. Titres (livre) : EDDIPLJPDP / PDPJLPIDDE ; (résolution) : PILPDDEJPD. Rien de lisible.
+
+## 145. Visuel de « Poursuis… » = ☉ ; les deux cadrans solaires de Rochefort (8 déc.)
+
+- Visuel (image de l'utilisateur) : un cercle avec un point au centre, rien d'autre. C'est le symbole astronomique du **Soleil** et le symbole alchimique de l'**or** (☉). Texte de l'énigme : « POINT de trésor d'OR ici » (point + or). Pas une roue.
+- Prélude : « mon neuvième [donne] l'heure » → cadran SOLAIRE. **Église de Rochefort (73) : deux cadrans solaires peints sur le clocher** par Arcabas (gnomonique Paul Gagnaire), inaugurés le 10/10/2010 : cadran sud (décor : Pèlerins d'Emmaüs), cadran ouest avec la devise **« Le temps est sage, il révèle tout »** (Thalès). Source : inventaire M. Lalos, cadrans de l'Ancien Pays de Savoie. C'est le « lieu où se trouvent 2 cadrans solaires » de zarquos.
+  Échos : « remonte le temps », « ne perds pas un instant », « Des indices tu trouveras qui te montreront la bonne voie » ; Du blanc au vert : « un jour viendra où tout s'éclaircira » ↔ « il révèle tout ». Rochefort : quatrième confirmation indépendante.
+- Conséquence possible : le repère de l'énigme 9 serait l'église / le village de Rochefort (l'alignement Grésy – triangle 1482 – Rochefort était « mieux avec le village »), alors que le demi-pas vers Le Borgey marchait depuis le « Chau » (3,5 cm) et pas depuis le village (3,9 cm). Tension non résolue.
+- Hypothèse « date + heure = ombre » (§ précédent) : le visuel ne porte aucune heure → ≈ 15 %.
