@@ -1629,3 +1629,12 @@ Traits (caps calculés, longueurs sur la carte) : 1 flèche Grésy → Grande Ca
 - Résultat : ce n'est pas une portée. Aucun trait n'est parallèle à un autre ; la flèche et le rai font 5,9° entre eux et se rejoignent au soleil.
 - La figure : un triangle très effilé fermé Grésy – Grande Casse – Molard Noir – Grésy (traits 1, 3, 4 : on revient au point de départ, cf. « Pour revenir sur tes pas… et au commencement, tu seras »), avec deux branches : l'équerre vers Saint-Jean et le trait Miolans → Rochefort → Le Borgey.
 - **Alignement à vérifier sur la carte** : le trait 4 (Grésy – X d'AIX – Molard Noir), prolongé au-delà du Molard Noir vers le sud-ouest, passe à ≈ 3 mm du bout de la route du Borgey (cap Grésy → Molard Noir 238,4° d'après les mesures ; cap Grésy → Borgey 239,6°, → belvédère 241,5° d'après les coordonnées). Grésy → Borgey ≈ 21 km (14 cm). « De C, regarde vers la trière » : dans l'autre sens, la même droite mènerait au lieu final (« dans un sens comme dans l'autre », deux flèches du Prélude). Hasard estimé ≈ 10 % (plusieurs droites essayées).
+
+## 118. « L'oreille percée » : recherche du sens (8 déc.)
+
+Rappel FAQ : « elle » = l'oreille percée (Q96) ; un personnage intervient (Q86) ; le rocher est réel (Q36) ; IS 14 : à la fois un château et une note.
+- Sens courant (Linternaute) : oreille percée pour y mettre une boucle. Rien de plus.
+- Sens biblique (Exode 21, 5-6) : l'esclave qui refuse d'être affranchi a l'oreille percée au poinçon contre la porte et sert « pour toujours » ; marque de servitude. Colle avec « Rends-lui sa belle et précieuse liberté » et avec « esclaves » dans le Chant des Allobroges. Déjà noté au § 79 ; reste le meilleur candidat (≈ 50 %).
+- Autres lectures possibles, non appuyées : « percer les oreilles » = son aigu ; note « percée » = note évidée (blanche, ronde) ; ouïe (ouïes d'un violon) ; marins, pirates, gitans (Universalis : marque de marginalité).
+- Sade à Miolans : cellule « Espérance » (valet à la « Petite-Espérance ») ; évasion le soir du 30 avril 1773 « par une fenêtre sans grille de l'appartement de Ducloz », avec Latour et le baron de l'Allée de Songy. Date d'entrée : 8 ou 9 décembre 1772 selon les sources (143 ou 142 jours).
+- Un fil « JEU » existe sur le forum zarquos.net (ultima-forsan, tid=1900) : un joueur y donne Sade / Miolans / 143 jours. Fil inaccessible sans compte (« Le sujet demandé n'existe pas »). Aucune source ne donne le sens de l'expression.
