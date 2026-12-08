@@ -2221,3 +2221,13 @@ Interlignes : Rochefort (14,15 / 14,25), bout des trois pas à Saint-Jean (20,0 
 - Aucune nouvelle coïncidence de lieu : relecture seulement. Estimation : version décalée ≈ 35 % ; flèche = ligne 1 ≈ 35 % ; dessin = autre chose ≈ 30 %.
 - Test : 28,5 et 34,2 cm doivent rester sur la carte et en Savoie (FAQ : les traits tiennent sur un côté de la carte). Calculs approximatifs : rien de connu à 28,5 (Glandon / Croix de Fer ≈ 26,4 ; Aiguilles d'Arves ≈ 30).
 - Rappel : le fort du Télégraphe 22,1 ; château de Chevron (Mercury) à 6,5 de l'autre côté de la flèche (pas 5,7).
+
+## 176. Le chevron d'En pleine terre posé sur la carte (idée et mesures de l'utilisateur, 8 déc.) — RÉSULTAT FORT
+
+- Ligne à 28,5 cm : sur la carte et en Savoie (Mont Falcon, pointe du Châtel, Bonnenuit) → version décalée de la portée non éliminée, non confirmée.
+- Idée de l'utilisateur : début de la portée = point où la flèche prolongée vers l'ouest sort du département ; perpendiculaire en ce point = barre de début. Barre + 3e ligne (11,4 cm) = angle droit = le chevron ; Rochefort = le point.
+- Mesures : Rochefort (village) à 2,75 cm de la barre ; il est à 14,15 − 11,4 = 2,75 cm de la ligne → sur la bissectrice, comme le point du dessin. La pointe (barre ∩ ligne des 11,4) = le bout de la route du Borgey.
+- Deux coïncidences indépendantes (≈ 1/10 chacune) : projection de la sortie du département sur le bout de la route ; égalité 2,75 / 2,75. Appuis textuels : « tu traverseras le département », « la route s'arrête », « Droit au but » (angle droit).
+- Estimations : bout de la route du Borgey = fin du tracé sur carte ≈ 75 % ; portée oblique ≈ 75 % ; Champagneux ≈ 10 %.
+- Non réglé : demi-pas (Rochefort village → pointe = 3,9 cm ; Chau → bout de route 3,5 ; attendu 3,33) ; petit trait traversant le point ; point exact de la cache ; super solution.
+- Suite : lire le dessin aux quatre symboles comme objets rencontrés À PARTIR du bout de la route du Borgey (Pierre qui Vire toute proche).
