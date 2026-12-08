@@ -2112,3 +2112,12 @@ belvédère des Fils 2,5 ; Champagneux ≈ 3,5 (étendu) ; Molard Noir −0,4 ; 
 - L'écart entre repères croît d'ouest en est (−0,3 à Rochefort, +2,3 à la Grande Casse) : la ligne imprimée est inclinée d'environ 2,5° par rapport au bord de la feuille (probablement un parallèle). Les mesures utilisateur étaient cohérentes.
 - Grille 5 cm : échoue dans les deux repères (ligne : écarts 4,7 – 5,2 – 7,4 ; bord, avec conversion calculée : 4,8 – 4,6 – 5,4).
 - Conséquence : une portée « horizontale » est ambiguë sur cette carte (deux horizontales à 2,5°, > 2 cm d'écart sur 50 cm). Argument en faveur d'une portée appuyée sur un trait tracé (flèche).
+
+## 166. Le bas de l'antenne : Leschaux, commune de Champagneux (8 déc.)
+
+- Message télégraphique relu à l'envers (paires inversées, chiffres retournés, décalage d'un nombre) : aucune phrase (confirmation du §142).
+- Galletti s'installe en 1913 au hameau de Leschaux (Champagneux), au pied d'une falaise de 500 m ; dix câbles de cuivre d'un kilomètre montent jusqu'aux Fils (Wikipédia « Roberto Galletti »). Matériel réquisitionné en 1914.
+- Site de la mairie de Champagneux : Leschaux est « situé sur une légère éminence rocheuse » (une butte → « Droit au but(te) », idée de l'utilisateur, §156) ; falaises « de Recorba à la Tuilière » ; lieu-dit « la Raffa » (effondrement de la montagne) ; croix de Sasseigne (lieu-dit, limite de Grésin).
+- Aucune source ne décrit de vestiges au sol, ni à Leschaux ni au belvédère (Visorando : « vestiges de l'antenne harpe » sans détail).
+- « Boucle Galletti » (7 km, Champagneux, balisage orange, donnée comme boucle vélo) : tracé non lu (pays-lac-aiguebelette.com en erreur 503 ce jour) → à relire.
+- Estimation : Champagneux / Leschaux ≈ 35 %, belvédère des Fils ≈ 35 % : les deux bouts de la même antenne (« chemin de lianes »). Question ouverte : en haut ou en bas.
