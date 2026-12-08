@@ -1718,3 +1718,15 @@ Recherche de l'interligne qui place au mieux les lieux mesurés (écarts perpend
 | Saint-Jean-de-Maurienne | 20 mesuré | 7,00 |
 Lecture musicale : « en trois pas, retrouve ton arc » = trois pas font une octave (sept degrés, on « retrouve » la même note) ; un degré = 3/7 de pas ; l'interligne (deux degrés) = 5,71 cm = l'écart mesuré entre C et la flèche. La FAQ dit que le pas sert à tracer la portée.
 Seule coïncidence indépendante pour l'instant : 5,7 mesuré = 2/7 de 20 (hasard ≈ 3,5 %). Rochefort et Le Borgey sont calculés, pas mesurés : à vérifier (attendu 14,3 et 11,4 cm). Miolans ne tombe pas sur un degré. Confiance ≈ 35 %.
+
+## 125. Mesures de contrôle du degré à 3/7 de pas ; fil « POURSUIS… » du forum (8 déc.)
+
+Mesures de l'utilisateur (perpendiculaire à la flèche) : Chau de Rochefort **14,0 cm** (attendu 14,29 → 4,90 degrés, écart 2,9 mm) ; bout de la route du Borgey **11,5 cm** (attendu 11,43 → 4,03 degrés, écart 0,7 mm).
+Bilan, degré u = 2,857 cm : Molard Noir 2,00 · Le Borgey 4,03 · Saint-Jean 7,00 · Rochefort 4,90 · Miolans 1,28 (seul à ne pas coller). Confiance ≈ 50 %.
+Portée correspondante (une ligne tous les deux degrés = 5,71 cm) : ligne 1 = la flèche (0) ; ligne 2 = par le Molard Noir, C (5,71) ; **ligne 3 = par le bout de la route du Borgey (11,43)** ; ligne 4 à 17,14 ; ligne 5 à 22,86 cm. Interlignes : X d'AIX (2,86), 8,57, Rochefort (14,29), Saint-Jean (20,0).
+Noms des notes si C = do : (a) en descendant vers le sud-ouest : flèche mi, X ré, C do, 3 = si, Borgey la, Rochefort sol, 6 = fa, Saint-Jean mi → lignes ré-fa-la-do-mi = clé d'ut 4e ligne, la clé d'UT (« De C ») étant posée sur la ligne de C ; (b) en montant : flèche la, X si, C do, Borgey mi, Rochefort fa, Saint-Jean la. Non tranché.
+
+Fil « POURSUIS CETTE ÉTONNANTE AVENTURE SANS HÉSITATION », page 1 sur 2 :
+- Visuel de l'énigme = un cadran solaire portant une énigme → une date précise et un personnage célèbre (Heinken69, campanule73, 04/2022). zarquos (06/07/2022) : « un personnage célèbre, un visuel évoquant le temps et un lieu où se trouvent 2 cadrans solaires » ; « ce lieu est déjà apparu dans une énigme antérieure (indirectement) » (= le code INSEE de Jeu). Stagamalal : l'énigme « nous amène à un pentagramme en fin d'énigme » (non expliqué).
+- **zarquos (19/09/2024)** : « Si, rusé, il s'était caché hors de portée, jamais il ne se serait arrêté. On parle de Louis Mandrin. Mais ça signifie que le château de Rochefort est SUR la portée musicale, et qu'il est donc lui-même une note de musique. » → correction de mon § 116 : la phrase dit que Rochefort est DANS la portée (il a été arrêté), donc la portée va au moins jusqu'à 14 cm de la flèche. Elle n'est pas étroite.
+- Klondike (12/09/2023) : le titre invite-t-il à refaire le chemin à l'envers pour la super solution ?
