@@ -2121,3 +2121,25 @@ belvédère des Fils 2,5 ; Champagneux ≈ 3,5 (étendu) ; Molard Noir −0,4 ; 
 - Aucune source ne décrit de vestiges au sol, ni à Leschaux ni au belvédère (Visorando : « vestiges de l'antenne harpe » sans détail).
 - « Boucle Galletti » (7 km, Champagneux, balisage orange, donnée comme boucle vélo) : tracé non lu (pays-lac-aiguebelette.com en erreur 503 ce jour) → à relire.
 - Estimation : Champagneux / Leschaux ≈ 35 %, belvédère des Fils ≈ 35 % : les deux bouts de la même antenne (« chemin de lianes »). Question ouverte : en haut ou en bas.
+
+## 167. Page Wikipédia « Pentagramme » (texte fourni par l'utilisateur, 8 déc.)
+
+Aucune route ne s'arrête à Leschaux / au bord du Rhône (utilisateur) → Champagneux redescend à ≈ 25 %, bout de la route du Borgey ≈ 40 %.
+
+Trois reprises littérales entre la page et le livre :
+- pentágrammos = « formé de cinq lignes ou RAIES » ↔ « Trace un rai vers l'ombre » ;
+- « signum salutatis », signe de la salutation (pythagoriciens ; Hugiaine = santé) ↔ « fais ta salutation au soleil » (En pleine terre) ;
+- « un pentacle est une amulette » ↔ « amulette magique » du coffret.
+→ le pentagramme (visuel d'Inventa, p. 14) sert bien de clé (≈ 75 %).
+
+Déductions (hypothèses) :
+- pentagramme = « cinq lignes » = la portée (en italien pentagramma = portée) ; le rai serait l'une des cinq raies ;
+- « salutation au soleil » = le signe aux cinq lignes fait depuis le soleil → portée = cinq traits partant de la Grande Casse plutôt que cinq parallèles (≈ 40 %). FAQ : pas de pentagramme à tracer sur la carte (cinq rayons ≠ étoile).
+- Trois rayons déjà vérifiés par l'utilisateur : GC → Grésy (flèche) ; GC → Miolans → Molard Noir (rai) ; GC → Grand Filon → Mont Saint-Michel → Rochefort. Deux manquants.
+
+Autres échos :
+- Sumer : quatre directions (avant, arrière, gauche, droite) + « dessus » ; planètes Jupiter, Mercure, Mars, Saturne + Vénus « Reine des Cieux » en haut ↔ Inventa (« les yeux vers le ciel », « têtes couronnées ») et Mercure = pas de géant (80).
+- Éléments (terre, air, feu, eau, esprit) ↔ titres « En pleine terre », « Des paroles en l'air », « Le feu sous la glace ».
+- Pentalpha = cinq A enlacés ↔ « Ailes », 26-26 = A.
+- Nombre d'or φ ↔ « Trésor d'or » ; Villard de Honnecourt : pentagramme comme grille de tracé.
+À demander : orientation et variante du pentagramme de la p. 14 (pointe en haut / bas, cercle, entrelacs).
