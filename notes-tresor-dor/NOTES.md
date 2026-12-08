@@ -1758,3 +1758,9 @@ Avis de joueurs (mars 2022 – janvier 2024).
 - Hymne = Les Allobroges : trouvé par zarquos dès le 30/03/2022.
 - Grand Sapin (12/08/2023) : C = la note DO / UT ; A et B de Du blanc au vert = LA et SI. « Les quatre victoires sont déjà là » = quatre lignes parallèles déjà tracées, il n'en manque qu'une pour une portée complète « pour un hymne retentissant ». Dany74 : « les points seront des notes, et il faudrait trouver la dernière pour le spot ».
 - zarquos : leur C = l'Aura ; salutation au soleil (yoga, 12 postures) ; « un seul soleil, la lumière et l'ombre s'y réfèrent ».
+
+## 129. Forum Ultima Forsan, fil « DES PAROLES EN L'AIR » (3 pages sur 4), 8 déc.
+
+- Tous décodent au vocabulaire Chappe (dCode), même phrase que nous ; personnage + « illustre maison » = Maison de Savoie (Heinken69). FAQ : « il ne manque rien ».
+- **Le 26.26 intrigue** (vol_libre 23/08/2022, Yapéito, Grand Sapin) : le mot attendu se coderait 52.68 ou 30.87 ; l'auteur a choisi la SYLLABE « A » (26.26). Grand Sapin hésite entre « à laisser » et « a laissé ». Yapéito (12/11/2023) : 26.26 serait à rapprocher du **point A de la figure de Du blanc au vert**. → lecture possible : « Ici le premier, A, [a] laissé sa trace » : le lieu du message = le point A du rai. Non démontré.
+- Visuel = une tour, identique à celle de Haute-Savoie. Klondike : personnage « C.C. » (Christophe Colomb / Claude Chappe ?). Personne n'a de « finalité » après décodage (nov. 2023).
