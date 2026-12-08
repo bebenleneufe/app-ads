@@ -2061,3 +2061,13 @@ Candidats sur le cercle du demi-pas :
   Cadran sud (pèlerins d'Emmaüs) : bande bleue des heures en chiffres romains de VI (matin) à V (soir), points rouges aux demi-heures ; **à la place du VI du soir, une ÉTOILE à cinq branches** ; trois personnages (celui de gauche porte la main à la tête, celui de droite la main sur le cœur ; bâton de pèlerin au centre). C'est sans doute le « pentagramme en fin d'énigme » dont parlait un joueur du forum (Stagamalal, 2022).
   Cadran ouest (Verseau) : lignes rouges numérotées de 1 à 7 (heures restant avant le coucher du soleil), le style planté près de la jarre ; devise sur un bandeau blanc ; signature Arcabas.
 - L'étoile du cadran ↔ le pentagramme, « fil conducteur » du livre (IS 5) et visuel d'Inventa (énigme du Verseau). Usage pour la direction du demi-pas : non établi.
+
+## 161. Les quatre châteaux sur le trait Grésy – Rochefort ? (calcul, 8 déc.) — à vérifier sur la carte
+
+IS 12 : « à mi-parcours, trouve les quatre châteaux ». Le trait Grésy – Signal du Mont du Chat – Rochefort appartient à la 6e énigme (Du blanc au vert), donc à mi-parcours. Calcul (coordonnées Wikipédia, précision ≈ 3 mm) des châteaux à moins de 5 mm de ce trait (14,9 cm de Grésy à Rochefort, cap ≈ 226°) :
+- château de Grésy-sur-Aix (au départ, 1 mm) ;
+- château de Bourdeau, rive ouest du lac du Bourget (à ≈ 4,9 cm, 3,5 mm d'écart : douteux) ;
+- château de Rochefort, dit « de Mandrin » (14,9 cm, 2 mm) ;
+- château de Montfleury à Avressieux (16,2 cm, 1 mm), dans le prolongement.
+Sur le même trait : Verthemex (9,9 cm) — « … au VERT » ?
+→ candidats pour les quatre châteaux : Grésy, Bourdeau, Rochefort, Montfleury. ≈ 35 % avant vérification.
