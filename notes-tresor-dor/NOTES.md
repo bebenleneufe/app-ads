@@ -2240,3 +2240,12 @@ Interlignes : Rochefort (14,15 / 14,25), bout des trois pas à Saint-Jean (20,0 
 - Réserve : « pas » vaudrait ici un interligne (5,7 cm = 8,6 km) et non 10 km ; double valeur non démontrée. FAQ : la valeur du pas compte pour la portée (sans précision).
 - Estimations : lecture du demi-pas ≈ 65 % ; bout de la route du Borgey = fin du tracé ≈ 80 %.
 - Terrain (rappel §107-112) : sentier balisé belvédère → Les Sérus → Pierre qui Vire → Mont Tournier ; candidats des symboles : stèle, Mont Tournier, Pierre qui Vire, dalle à rigoles ; cache près de la Pierre qui Vire ≈ 35 %.
+
+## 178. Un pas unique = un interligne (5,7 cm) ? (théorie de l'utilisateur, 8 déc.)
+
+- Blocage identifié pour « demi-pas = 2,75 partout » : « en trois pas, retrouve ton arc » (l'Arc est à 19,35 cm le long de l'équerre ; 3 × 5,7 = 17,1).
+- Théorie : trois pas = trois interlignes = la 4e ligne (17,1 cm), qui coupe l'Arc à Saint-Étienne-de-Cuines et à Modane (utilisateur) : ligne = corde, rivière = bois → « retrouve ton arc » (et la flèche lancée à l'énigme 3).
+- Avec un pas unique de 5,7 cm, tout se mesure à angle droit de la flèche : « à un pas » = Molard Noir (5,7) ; « trois pas » = 4e ligne ; « demi-pas » = Rochefort → 3e ligne (2,75).
+- Contre : 5,7 cm = 8,55 km, pas rond (10 km l'était) ; « retrouve ton arc » devient une image, le trait à l'équerre n'atteint plus la rivière (Saint-Jean seulement « non loin ») ; une rivière sinueuse coupe presque toujours une droite deux fois.
+- Estimations : pas unique 5,7 ≈ 40 % ; pas 10 km + interligne ≈ 40 %.
+- Test demandé : le trait à l'équerre (km 50) coupe-t-il la 4e ligne au MILIEU entre Saint-Étienne-de-Cuines et Modane (flèche au milieu de la corde) ?
