@@ -2072,3 +2072,14 @@ IS 12 : « à mi-parcours, trouve les quatre châteaux ». Le trait Grésy – S
 Sur le même trait : Verthemex (9,9 cm) — « … au VERT » ?
 → candidats pour les quatre châteaux : Grésy, Bourdeau, Rochefort, Montfleury. ≈ 35 % avant vérification.
 - Vérification de l'utilisateur (8 déc.) : sur le trait Grésy – Rochefort, pas de symbole de château à Grésy ; celui du bord du lac (Bourdeau) n'est pas sur la ligne ; celui d'Avressieux (Montfleury) est bien traversé. → deux châteaux seulement (Rochefort, Montfleury) : l'hypothèse « quatre châteaux sur ce trait » tombe. Reste un fait : le trait Grésy – Signal – Rochefort, prolongé, traverse le château de Montfleury (≈ 1,3 cm après Rochefort). IS 12 toujours ouverte.
+
+## 162. Les quatre châteaux de la Maison de Savoie sur la portée à 3/7 de pas (calcul, 8 déc.) — à mesurer
+
+Écarts à la flèche calculés (coordonnées Wikipédia, ± 3 mm), en degrés de 2,857 cm :
+| Château | Écart calculé | Degrés | Position |
+|---|---|---|---|
+| Charbonnières (Aiguebelle) | 2,95 cm | 1,03 | mi (interligne, comme le X d'AIX) |
+| Le Bourget-du-Lac (Thomas II) | 5,86 cm | 2,05 | ré (ligne, comme le Molard Noir) |
+| Chambéry (château des ducs) | 10,65 cm | 3,73 | entre do et si : ne colle pas |
+| Montmélian | 11,64 cm | 4,07 | si (ligne, comme le belvédère) |
+Trois sur quatre à moins de 2 mm d'une position ; hasard estimé ≈ 1 à 3 % (liste de châteaux choisie avant, au § 59). Attendus si la portée est juste : 2,86 / 5,71 / (8,57 ou 11,43) / 11,43. Sur la portée « un demi-pas » : 0,88 / 1,76 / 3,20 / 3,49 : rien.
