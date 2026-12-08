@@ -2258,3 +2258,9 @@ Interlignes : Rochefort (14,15 / 14,25), bout des trois pas à Saint-Jean (20,0 
 - Gênes : « Ici le premier a laissé sa trace » collait mieux avec Saint-Jean ; pas de 8,55 km sans origine ; FAQ sur les traits à relire pour cette énigme.
 - Estimations : cette lecture ≈ 45 % ; trait jusqu'à Saint-Jean ≈ 35 %. Suite du parcours inchangée.
 - Mesure demandée : longueurs des deux morceaux de la 4e ligne de part et d'autre du point sous le km 50.
+
+## 180. Les deux morceaux de la 4e ligne (utilisateur, 8 déc.)
+
+- Du point sous le km 50 : 4,5 cm jusqu'à l'Arc à Saint-Étienne-de-Cuines, 18,9 cm jusqu'à l'Arc à Modane (corde 23,4 cm).
+- Aucun nombre entier de pas (5,7 : 0,79 et 3,32 ; 6,67 : 0,67 et 2,83). « La petite ou la grande » garde un sens d'image, sans confirmation chiffrée. Lecture du §179 maintenue à ≈ 45 %.
+- 18,9 = aussi l'écart Saint-André – flèche : tenu pour un hasard.
