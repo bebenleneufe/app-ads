@@ -1803,3 +1803,9 @@ Messages de mars à juillet 2022, antérieurs à l'IS 15 qui a donné l'ordre of
 - Grille 5 × 5 : 11 = N ; 05 / 18 / 56 hors grille.
 - Écart 1856 − 1755 = 101 ans : sans emploi.
 Conclusion : la date du 11 mai, si elle est voulue, sert de confirmation (hymne ↔ Mandrin), pas de clé pour la super solution.
+
+## 135. Les quatre mots des pantins et la super solution (8 déc.)
+
+- Les mots (publier, général en chef, charroi, exemplaire) : aucun lien exploitable avec le texte du livre (recherche de publi-, exemplaire, général, chef, charr- : seulement le règlement, « l'exemplaire de son livre », « en règle générale »). Pas de consigne.
+- **Les nombres eux-mêmes : 29.92 et 30.73 sont des hauteurs de mercure en pouces.** 29,92 inHg = 760 mm Hg (pression atmosphérique normale, valeur de référence des baromètres et altimètres) ; 30,73 inHg = 780,5 mm Hg = **78 cm de mercure**. IS 8 : « Emboîte le pas de géant de la recrue M [Mercure] et compte son argent liquide » ; PETIT pas de géant = 78 (km). « Pars de la petite ou de la grande » = 76 ou 78. Coïncidence possible (≈ 1 chance sur plusieurs milliers pour 29.92 seul), mais l'auteur est français et les pouces de mercure sont une unité anglo-saxonne / aéronautique. Confiance ≈ 35 % que ce soit voulu. Si oui : confirmation indépendante du 78, et un « 76 » sans emploi.
+- Règlement, article 8 (relu) : « l'emplacement du Trésor ne se situe pas sur un terrain privé » → cohérent avec la parcelle A 1485 (État) ; exclut un château privé (Rochefort) ; Montbel à vérifier.
