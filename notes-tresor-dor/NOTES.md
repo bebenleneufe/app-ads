@@ -2174,3 +2174,13 @@ Autres échos :
 - L'Arc est donc à 5,7 + 13,65 = 19,35 cm de la flèche le long du trait à l'équerre ; les 20 cm (trois pas de 6,67) tombent dans la ville, 6 mm au-delà de la rivière.
 - Si « en trois pas, retrouve ton arc » s'arrêtait pile à la rivière : pas = 6,45 cm (9,7 km), demi-pas = 3,2 cm. Écart d'1 mm sur le demi-pas : sans effet sur les candidats. Pas maintenu à 10 km (trois vérifications).
 - Crève-Tête : reste l'égalité 5,7 cm avec le Molard Noir et la proximité du trait → rôle ≈ 10-15 % (plutôt « sommet de la colline »).
+
+## 172. Portée oblique : le Crève-Tête sur la deuxième ligne (proposition de l'utilisateur, 8 déc.)
+
+- Proposition : flèche = ligne 1, Molard Noir – Crève-Tête = ligne 2 (5,7 cm). Écart constant → lignes à 0 – 5,7 – 11,4 – 17,1 – 22,8 ; interlignes à 2,85 – 8,55 – 14,25 – 19,95. C'est la portée oblique des §140-141 (degré 20/7 cm).
+- Dessus (mesures utilisateur) : Grésy, Grande Casse (0) ; Molard Noir et Crève-Tête (5,7) ; belvédère des Fils (11,4) ; Rochefort village (14,15 pour 14,25) ; bout des trois pas à Saint-Jean (20,0 pour 19,95).
+- Dehors : Miolans (3,66), Signal du Mont du Chat (7,7), Mont Saint-Michel (10,0), Champagneux (12,8). Lignes 4 et 5 vides.
+- Le Crève-Tête est le premier point confirmant la portée sans avoir servi à la régler (trouvé par un jeu de mots). Molard Noir = « mon deuxième » de la charade, sur la deuxième ligne.
+- Estimations : portée oblique ≈ 55 % ; belvédère des Fils ≈ 45 % ; Champagneux ≈ 20 %. Hasard de l'égalité 5,7 / 5,7 estimé ≈ 10 %.
+- Lecture musicale : inchangée, aucune mélodie ni mot (§141) ; pas de ressemblance avec le début du Chant des Allobroges (§91-92).
+- Piste : IS 13 (« tu sauras où porter ta pelle ») → lieu = croisement de la ligne des 11,4 cm avec le cercle du demi-pas autour de Rochefort.
