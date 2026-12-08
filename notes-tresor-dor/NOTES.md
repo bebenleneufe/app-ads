@@ -2312,3 +2312,11 @@ Non expliqué (trous) :
 - Accroches avec En pleine terre : « De C » = départ sur do ; « fais ta salutation au soleil » = « Je te salue » aboutit au fa, ligne du soleil ; « Je te salue, ô terre hospitalière » ↔ titre ; « jusqu'à l'hymne retentissant ». Tonique de l'hymne = note de la flèche.
 - Conséquence testable : C serait un lieu à 8,55 cm de la flèche (ni Molard Noir 5,7 ni Mont Saint-Michel 10,0). Candidat par calcul (± 1 cm) : col de la Madeleine ≈ 8,7 (« C » = col ?), voisin du Crève-Tête. Mesure demandée.
 - Réserves : notes lues sur image ; l'édition en do commence par sol – mi – sol – do (sol = ligne du Granier, mi = ligne du col du Télégraphe) ; règle d'avancement le long de la portée inconnue. ≈ 35 %.
+
+## 185. « Remonte le temps » : une formule de l'auteur (trouvaille de l'utilisateur, 8 déc.)
+
+- Haute-Savoie, 7e énigme « Premier rayon » : « Une fois n'est pas coutume, remonte le temps. / Va jusqu'au point méridional / Et prends la tangente par la grande lucarne. / De là, compte 6,36 pas… ». Solution officielle : « repartir sur la construction précédente, le cercle bleu » ; les 6,36 pas (7,5 km chacun) se comptent LE LONG de la tangente ; le sens est fixé par la carte (à l'est on en sort).
+- Savoie : énigme 9 « Rends-lui hommage, remonte le temps » puis énigme 10 « De là, compte un demi-pas » : même paire de formules, même ordre.
+- Lecture : à Rochefort, reprendre un tracé déjà fait ; le demi-pas (3,33 cm, pas de 10 km) se compte le long de ce tracé → donne la direction manquante.
+- Tracés passant par Rochefort (vérifiés) : Grésy – Signal (1482) – Rochefort (prolongé : château de Montfleury à ≈ 1,3 cm) ; Grande Casse – Grand Filon – Mont Saint-Michel – Rochefort. Deux sens chacun → quatre points à 3,33 cm à examiner (route qui s'arrête ?).
+- En concurrence avec la lecture §176-177 (demi-interligne, pointe du chevron au Borgey). Non tranché.
