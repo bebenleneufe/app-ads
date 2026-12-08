@@ -2005,3 +2005,12 @@ Limite : si la clé est « le 143e quelque chose », l'unité (mot, lettre, vers
   → Par analogie, les quatre symboles de Droit au but (arche, butte, bloc, creux) = quatre objets réels rencontrés À PIED après « la route s'arrête », dans l'ordre, le dernier étant le point d'application. Lecture « légende Michelin » : affaiblie (≈ 25 %) ; lecture « objets sur le sentier » : ≈ 50 %.
 - Formules communes aux deux livres : « Ne te décourage pas, la victoire est bientôt là » (HS, dernière énigme) ↔ « Ne te décourage pas, les quatre victoires sont déjà là » ; « Maintenant, tout est limpide » (HS, reliquat final) ↔ « un jour viendra où tout s'éclaircira » ; « De l'ombre vers la lumière » ↔ « rai vers l'ombre », « regarde vers la lumière » ; nombre-clé dans l'énigme du jeu (« Diaphane vaudra 41 », Terrain de jeu) ↔ « 143 journées précisément » (Jeu).
   → Couple de reliquats probable en Savoie : « 143 journées » (Jeu) + « un JOUR viendra où tout s'éclaircira » (Du blanc au vert). Mode d'emploi toujours inconnu (jour n° 143 de l'année = 23 mai ?).
+
+## 156. Le titre « Droit au but » comme consigne (idée de l'utilisateur, 8 déc.)
+
+- En Haute-Savoie les titres servaient (« De l'ombre vers la lumière » = partir du lieu-dit Ombre ; « Proche de l'aulne » = près de La Vernaz). Le titre « Droit au but » n'a jamais été exploité.
+- Constat : le texte dit « De là, compte un demi-pas » SANS donner de direction. Nous avons choisi Le Borgey en cherchant une route qui s'arrête sur le cercle : c'est le maillon faible. Le titre pourrait fournir la direction :
+  (a) « droit » = tout droit : prolonger d'un demi-pas le trait qui arrive à Rochefort (Grésy – triangle 1482 – Rochefort, vérifié aligné ; ou soleil – Mont Saint-Michel – Rochefort ; ou Miolans → Rochefort plein ouest) ;
+  (b) « droit » = à angle droit / à droite (cf. « ex-quadra » dans Pas à pas) ; avec « lève la tête » = vers le haut de la carte, le nord ;
+  (c) « but » ≈ « butte » (2e symbole du dessin) ou « bout » (de la route) ; « but » = cible de la flèche (vocabulaire du tir à l'arc : flèche, arc, but).
+- À vérifier sur la carte : le point situé à 3,33 cm au-delà de Rochefort dans le prolongement exact de Grésy – 1482 – Rochefort.
