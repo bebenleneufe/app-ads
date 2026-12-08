@@ -2297,3 +2297,10 @@ Non expliqué (trous) :
 - Contre : vers 1 ; MIEN léger ; ordre non re-sourcé ; Charbonnières non imprimé sur la Michelin (constat utilisateur).
 - Estimations : quatre châteaux de Savoie ≈ 50 % ; quatre sommets du Mont du Chat ≈ 30 %.
 - Test portée (calculs ± 1 cm, §162) : Le Bourget ≈ 5,9 (ligne 2 = 5,7) ; Montmélian ≈ 11,6 (ligne 3 = 11,4) ; Chambéry ≈ 10,7 (rien) ; Aiguebelle ≈ 3,0 (interligne 2,85). Mesures demandées à l'utilisateur.
+
+## 183. Châteaux de la Maison de Savoie sur la portée oblique : négatif (mesures utilisateur, 8 déc.)
+
+- Le Bourget 6,3 (« dur à dire ») ; Montmélian 12,0 ; Chambéry 10,7 (« je crois ») ; Charbonnières absent de la carte (rasé). Aucun sur une ligne (écarts 6-7 mm).
+- Le Bourget – Montmélian = 5,7 d'écart (un interligne) : non exploité (mesure incertaine).
+- Charade par les quatre résidences : ≈ 40 % (lecture de texte seulement). IS 12 toujours ouverte. Rappel : « le blanc » = Humbert Ier aux Blanches Mains (1er comte), « le vert » = Amédée VI.
+- Création de MESURES.md : toutes les mesures de l'utilisateur regroupées (à consulter avant de demander).

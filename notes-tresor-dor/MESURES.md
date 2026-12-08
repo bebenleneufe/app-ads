@@ -1,0 +1,77 @@
+# Mesures de l'utilisateur sur la Michelin 333 (1 cm = 1,5 km)
+
+Seules ces mesures font foi. Mes calculs par coordonnées se trompent d'environ 1 cm.
+À consulter AVANT de demander une mesure. À compléter à chaque nouvelle mesure.
+
+## Distance à la flèche (Grésy → Grande Casse), à angle droit, côté sud-ouest
+
+| Lieu | cm | Remarque |
+|---|---|---|
+| Grésy-sur-Aix, Grande Casse | 0 | sur la flèche (52 cm de long) |
+| Miolans | 3,66 | |
+| Molard Noir | 5,7 | ligne 2 |
+| Crève-Tête | 5,7 | ligne 2 ; à 3-4 mm du trait à l'équerre |
+| Le Bourget-du-Lac (château) | 6,3 | « dur à dire » |
+| Signal du Mont du Chat (triangle 1482) | 7,7 | |
+| Mont Saint-Michel | 10,0 | |
+| Chambéry (château des ducs) | 10,7 | « je crois » |
+| Belvédère des Fils | 11,4 | ligne 3 |
+| Le Borgey / bout de la route | 11,4 (11,5 en première mesure) | ligne 3 |
+| Montmélian | 12,0 | |
+| Champagneux | 12,8 | étendu |
+| Château (« Chau ») de Rochefort | 14,0 | |
+| Rochefort (rond du village) | 14,15 | interligne 3-4 |
+| Mont Granier | ≈ 17,1 | traversé par la ligne 4 |
+| Saint-André | 18,9 | |
+| Arc, le long du trait à l'équerre | 19,35 | = 5,7 + 13,65 |
+| Saint-Jean-de-Maurienne (bout des trois pas) | 20,0 | ville étendue |
+| Fort du Télégraphe | 22,1 | |
+| Col du Télégraphe | ≈ 22,8 | « pile sur la ligne » 5 |
+| Ligne à 28,5 | — | passe par le Mont Falcon, la pointe du Châtel, Bonnenuit |
+
+Côté nord-est : château de Chevron (Mercury) 6,5.
+
+## Portée oblique (parallèles à la flèche)
+
+Lignes : 0 – 5,7 – 11,4 – 17,1 – 22,8. Interlignes : 2,85 – 8,55 – 14,25 – 19,95.
+Barre de début : perpendiculaire à la flèche là où la flèche prolongée vers l'ouest sort du département.
+- Rochefort (village) à 2,75 cm de la barre et à 2,75 cm de la ligne 3.
+- La barre coupe la ligne 3 au bout de la route du Borgey.
+- Ligne 4 : coupe l'Arc à Saint-Étienne-de-Cuines et à Modane ; depuis le point sous le km 50 : 4,5 cm vers Cuines, 18,9 cm vers Modane.
+
+## Autres distances
+
+| De → à | cm |
+|---|---|
+| Grésy → Molard Noir | 6,7 |
+| Grésy → triangle 1482 | 8,3 |
+| Chau de Rochefort → bout de la route du Borgey | 3,5 |
+| Rochefort (village) → bout de la route du Borgey | 3,9 |
+| Rochefort → Tour (Conspectus) | 2,6 |
+| Montbel → belvédère des Fils | 4,5 |
+| Montbel → bout de la route du Borgey | 4,2 |
+| La Féclaz → Rochefort | 14,5 |
+| Crève-Tête → Arc (le long de l'équerre) | 13,6 à 13,7 |
+| Mollard (au nord du Chau) | ≈ 0,85 |
+| Mont Chaffaron (au nord de Rochefort) | ≈ 2,3 |
+
+## Hauteurs
+
+Depuis le bord haut de la carte : Grésy 18,6 ; Miolans 28,6 ; Rochefort 29,4 ; Grande Casse ≈ 39,4 ; Saint-Jean ≈ 49.
+Sous une même ligne horizontale imprimée (inclinée d'environ 2,5° par rapport au bord) : Grésy 4,2 au-dessus ; Molard Noir 0,4 au-dessus ; Le Bourget 1,6 ; belvédère 2,5 ; Champagneux ≈ 3,5 ; Chambéry 6,2 ; Rochefort 6,3 ; Aiguebelle 9,0 ; Montmélian 11,5 ; Grande Casse 18,9 ; Saint-Jean ≈ 29.
+Ne jamais mélanger ces deux repères.
+
+## Alignements vérifiés
+
+- Grésy – triangle 1482 – Rochefort (mieux avec le rond du village) ; prolongé : château de Montfleury (Avressieux).
+- Saint-Jean – Chambéry – triangle 1482 – Pierre-Châtel.
+- Grande Casse – Grand Filon – Mont Saint-Michel – Rochefort.
+- Grande Casse – Miolans – Molard Noir (le rai) ; il traverse Aiguebelle.
+- Grande Casse → Saint-Jean : rien de notable (la Chollière, Roc des Trois Marches, la Gratte).
+
+## Constats sur la carte
+
+- Pas de symbole de château à Aiguebelle (Charbonnières rasé, non imprimé) ni à Grésy.
+- Rochefort : deux symboles, « Chau » et rond du village ; « Chau de Montbel » avec les trois points.
+- Aucune route ne s'arrête à Leschaux ni au bord du Rhône sous la falaise.
+- Le trait à l'équerre (km 50, 20 cm) finit dans la ville de Saint-Jean, que l'Arc traverse.
