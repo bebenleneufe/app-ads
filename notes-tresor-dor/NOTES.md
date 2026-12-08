@@ -1874,3 +1874,21 @@ Tests (énigmes dans l'ordre du livre et de résolution, de la première à la d
 - texte concaténé, un mot sur N (N = 2 à 59, tous décalages), dans les deux sens et en boustrophédon.
 Résultat : aucune phrase. Seule curiosité : 43ᵉ mot en partant de la fin, de la dernière énigme vers la première : « creuser, hors, est, –, est, –, toi, –, tu, rythme » (bruit : trois énigmes trop courtes).
 Idée restante (remarque de l'utilisateur sur 29.92) : → ← = palindrome, « mon tout commence et finit » de la même façon. Palindromes du livre : voir la liste calculée (ICI, ELLE, NON…).
+
+## 143. Inventaire des méthodes de l'auteur en Haute-Savoie, et état en Savoie (8 déc.)
+
+| # | Méthode (Haute-Savoie, solutions officielles) | Équivalent en Savoie | État |
+|---|---|---|---|
+| 1 | charade d'ordre (Préambule) | Prélude | fait |
+| 2 | structure chiffrée du texte (vers de 7 et 5 mots → 7,5 km ; 8 vers × 8 mots = échiquier) | mots par vers comptés pour les dix énigmes : aucune régularité (Inventa presque tout en vers de 5 mots) | testé, négatif |
+| 3 | mots en capitales (LA, LE, Soleil) = lien entre deux lieux / un personnage | PETIT, MIEN | PETIT expliqué (Grande Casse) ; MIEN ouvert |
+| 4 | lecture par déplacement du cavalier dans une grille de mots (visuel : une tour) | visuel de Des paroles en l'air = la même tour ; aucun texte de 64 mots ; code de 36 nombres (lignes inégales) | NON testé (pas de grille évidente) |
+| 5 | date cachée : un chiffre sur deux, dans un sens puis dans l'autre | IS 4 : 92.14.1012 → 12.10.1492 | fait |
+| 6 | nombre d'une énigme réutilisé dans la suivante (« nombre feuillu − 10 » → César + 3) | signe moins devant ANTLIA (80 − 2 = 78) | fait |
+| 7 | initiales d'une phrase décodée, INVERSÉES parce que le visuel porte une flèche bidirectionnelle (DDPDG → GDPDD = Gorges Du Pont Du Diable) | visuel du Prélude = deux flèches opposées, « utile pour la super solution » | NON testé sous cette forme |
+| 8 | latin, blasons, toponymes (macellum, verne) | INVENTA, liste latine des constellations, duodecim | fait |
+| 9 | auto-validation par une figure d'ensemble (cible de fléchettes, scores) | portée musicale, notes (fa, mi, ré, si, la) | en cours, ≈ 60 % |
+| 10 | « reliquats » : phrases sans emploi (« Diaphane vaudra 41 », « Maintenant tout est limpide ») → 41e mot de chaque corps d'énigme, ordre du livre ; l'énigme codée, trop courte, « referme la phrase » | reliquats candidats : « Ne brule pas encore tes Ailes 21.53 », « un jour viendra où tout s'éclaircira », « 143 journées », les quatre vers de Droit au but | 21e, 53e, 20e, 22e mot (trois façons de compter, début et fin) : rien. Le message Chappe décodé fait exactement 20 mots (< 21), comme l'énigme courte de Haute-Savoie, mais la phrase ne sort pas |
+| 11 | dessin de la dernière énigme = plan d'approche sur place jusqu'à une borne ; super solution appliquée à la borne, boussole posée dessus | dessin aux quatre symboles ; FAQ identique | lieu ≈ 75 %, repère inconnu |
+Différence officielle : en Savoie la super solution doit être « trouvée » PUIS « décryptée » (FAQ) : c'est un code, pas une phrase en clair comme en Haute-Savoie.
+Nombres du livre relus au vocabulaire Chappe : 21-53 affaissement ; 53-21 arriver ; 14-3 dénouement ; 21-5 perpendiculaire ; 15-2 nord-ouest ; 5-6 Nord (département) ; 10-80 arrestation ; 6-45 sonner ; 45-6 expliquer ; 2-41 phare ; 12-34 potelet. Aucun enchaînement démontré.
