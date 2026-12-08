@@ -1840,3 +1840,20 @@ Rai recalé sur les mesures de l'utilisateur (Grande Casse → Miolans à 3,66 c
 - entre le soleil et le Mont du Chat : château de Charbonnières (Aiguebelle, berceau de la Maison de Savoie) à 28,3 cm du soleil ; fort d'Aiton à 31,5 (fort : exclu par la FAQ) ; Miolans à 35,4. → deux vrais châteaux seulement.
 - au-delà du Molard Noir (prolongement vers Yenne) : Lutrin, La Forest, Choisel, Chambuet, Ameysin, la Dragonnière (56,5 à 59,6 cm) : six sites serrés, impossible d'en isoler deux.
 Conclusion : pas de compte net de quatre sur le rai. « Deux sur le rai + deux ailleurs » ou « quatre ailleurs » restent possibles ; IS 12 non résolue.
+
+## 140. Portée : nommer les notes (8 déc.)
+
+Portée candidate (§ 124-125) : lignes parallèles à la flèche tous les 5,71 cm, côté sud-ouest. En clé de sol, flèche = ligne du haut (FA), on descend d'un degré tous les 2,857 cm :
+| Écart | Position | Note | Lieu | Écho dans le texte |
+|---|---|---|---|---|
+| 0 | ligne 5 | fa | flèche (Grésy, Grande Casse) | |
+| 2,86 | interligne | **mi** | X d'AIX | « à un pas et à MI-chemin » |
+| 5,71 | ligne 4 | **ré** | Molard Noir, bout du rai | « trace un RAI » |
+| 8,57 | interligne | do | — | |
+| 11,43 | ligne 3 | **si** | bout de la route du Borgey (11,5 mesuré) | « SI, rusé, il s'était CACHÉ hors de portée… » |
+| 14,29 | interligne | **la** | Chau de Rochefort (14,0 mesuré) | « De LÀ, compte un demi-pas » ; « LÀ, la route s'arrête » |
+| 17,14 | ligne 2 | sol | — | |
+| 20,0 | interligne | fa | Saint-Jean-de-Maurienne | |
+| 22,86 | ligne 1 | mi | — | |
+Lecture : de LA (Rochefort) à SI (Le Borgey) = un degré (3/7 de pas ≈ « un demi-pas ») ; la cache est sur la ligne du SI (« tu sauras où porter ta pelle », IS 13). Le Borgey = intersection de la ligne si et du cercle d'un demi-pas autour de Rochefort.
+Faiblesses : Miolans (3,66 cm = 1,28 degré, entre mi et ré, à 8 mm du mi) ; triangle 1482 (2,7) ; C n'est pas « do » dans ce nommage (C = simple lettre après A et B) ; une seule liberté de nommage (flèche = fa) pour quatre échos, dont mi découle de ré. Confiance ≈ 50 %.
