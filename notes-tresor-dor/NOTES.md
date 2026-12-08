@@ -2192,3 +2192,22 @@ Autres échos :
 - Trois lignes portent chacune deux points mesurés : Grésy / Grande Casse ; Molard Noir / Crève-Tête ; Borgey / belvédère.
 - Réserves : demi-pas à 3,5 au lieu de 3,33 (≈ 300 m) ; Borgey et belvédère proches (l'égalité prouve moins) ; Miolans hors portée.
 - Estimations : zone Borgey – belvédère ≈ 55 % ; portée oblique ≈ 60 %. Point exact et super solution toujours inconnus ; dessin aux quatre symboles = objets entre le Borgey et le belvédère ?
+
+## 174. Portée oblique complétée : Mont Granier (ligne 4) et col du Télégraphe (ligne 5), 8 déc.
+
+Mesures utilisateur : fort du Télégraphe 22,1 (hors ligne) mais le COL du Télégraphe « pile sur la ligne » (22,8) ; Saint-André 18,9 (rien) ; Mont Granier traversé par la 4e ligne (17,1).
+
+| Ligne | cm | Lieux |
+|---|---|---|
+| 1 | 0 | Grésy, Grande Casse |
+| 2 | 5,7 | Molard Noir, Crève-Tête |
+| 3 | 11,4 | Le Borgey, belvédère des Fils |
+| 4 | 17,1 | Mont Granier |
+| 5 | 22,8 | col du Télégraphe |
+Interlignes : Rochefort (14,15 / 14,25), bout des trois pas à Saint-Jean (20,0 / 19,95).
+
+- Granier : prédit par calcul (17,1) avant mesure → test réussi. Col du Télégraphe : trouvé par l'utilisateur après échec du fort (prédit) ; sens fort (pantins = télégraphe, « sommet de la colline »).
+- Réserve : ~40 lieux essayés pour deux lignes → hasard ≈ 1 chance sur 4 pour ces deux-là ; le poids vient de l'ensemble (cinq lignes occupées, écart constant).
+- Non expliqués : Miolans hors portée (IS 14) ; Granier absent des textes ; quatre châteaux (IS 12).
+- Notes en clé de sol depuis la flèche : fa, ré, si, sol (Granier), mi (col du Télégraphe). SOL MI = début du Chant des Allobroges (édition en do) et 73412 sur MIOLANS : rapprochement non conclu.
+- Estimations : portée oblique ≈ 70 % ; zone Borgey – belvédère ≈ 60 %.
