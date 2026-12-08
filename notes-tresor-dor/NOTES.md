@@ -2143,3 +2143,10 @@ Autres échos :
 - Pentalpha = cinq A enlacés ↔ « Ailes », 26-26 = A.
 - Nombre d'or φ ↔ « Trésor d'or » ; Villard de Honnecourt : pentagramme comme grille de tracé.
 À demander : orientation et variante du pentagramme de la p. 14 (pointe en haut / bas, cercle, entrelacs).
+
+## 168. Rayon Grande Casse → Saint-Jean : non retenu (8 déc.)
+
+- Rappel de l'utilisateur : le texte de Pas à pas mène à l'ARC (« retrouve ton arc »), Saint-Jean est une déduction (« non loin de toi » + Humbert). Sur la carte, le trait à l'équerre finit dans la ville de Saint-Jean (étendue), que l'Arc traverse : pas d'écart.
+- Trait Grande Casse → Saint-Jean (utilisateur) : rien de notable, seulement des sommets secondaires (la Chollière, le Roc des Trois Marches, la Gratte). Aucun texte ne le demande. → non retenu.
+- Hypothèse « cinq rayons depuis le soleil » : trois rayons seulement (flèche, rai, GC–Rochefort) → ≈ 25 %.
+- Toujours non résolu dans Pas à pas : « Pars de la petite ou de la grande et va au sommet de la colline ».
