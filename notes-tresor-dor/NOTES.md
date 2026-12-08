@@ -2150,3 +2150,11 @@ Autres échos :
 - Trait Grande Casse → Saint-Jean (utilisateur) : rien de notable, seulement des sommets secondaires (la Chollière, le Roc des Trois Marches, la Gratte). Aucun texte ne le demande. → non retenu.
 - Hypothèse « cinq rayons depuis le soleil » : trois rayons seulement (flèche, rai, GC–Rochefort) → ≈ 25 %.
 - Toujours non résolu dans Pas à pas : « Pars de la petite ou de la grande et va au sommet de la colline ».
+
+## 169. Visuel d'Inventa (p. 14, photo de l'utilisateur) : un pentacle (8 déc.)
+
+- Pentagramme droit (pointe en haut), inscrit dans un cercle, traits simples sans entrelacs.
+- Page Wikipédia : « Il peut être inclus dans un cercle : on a alors le pentacle » ; « Un pentacle est une amulette […] fortement connoté de magie » ↔ « amulette magique » du coffret ; Inventa = « choses trouvées », « trouvailles plein les bras ».
+- Lecture retenue (≈ 70 %) : le visuel d'Inventa montre l'amulette. Avec le ☉ de l'énigme 9 (or) : amulette + or = le trésor d'or.
+- Révision : pentagramme = annonce de la portée ≈ 30 % ; cinq rayons depuis le soleil ≈ 15 %. Cohérent avec la FAQ (pas de pentagramme à tracer sur la carte).
+- Dessin droit : aucune direction désignée.
