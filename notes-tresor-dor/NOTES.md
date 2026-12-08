@@ -2211,3 +2211,13 @@ Interlignes : Rochefort (14,15 / 14,25), bout des trois pas à Saint-Jean (20,0 
 - Non expliqués : Miolans hors portée (IS 14) ; Granier absent des textes ; quatre châteaux (IS 12).
 - Notes en clé de sol depuis la flèche : fa, ré, si, sol (Granier), mi (col du Télégraphe). SOL MI = début du Chant des Allobroges (édition en do) et 73412 sur MIOLANS : rapprochement non conclu.
 - Estimations : portée oblique ≈ 70 % ; zone Borgey – belvédère ≈ 60 %.
+
+## 175. Visuel d'En pleine terre (photo utilisateur) relu avec la portée oblique, 8 déc.
+
+- Dessin : chevron (angle ≈ droit) ; dessous, près de la pointe, un point traversé d'un petit trait horizontal.
+- Lecture : note sur une LIGNE SUPPLÉMENTAIRE, sous un accent (^). « De C » : C = do ; en clé de sol le do grave est sur la première ligne supplémentaire sous la portée (déjà effleuré au §47).
+- Conséquence si C = Molard Noir : la portée se décale d'une ligne. Flèche (0) = 2e ligne supplémentaire = la (A ↔ « Ailes », 26-26 = A) ; 5,7 = do (Molard Noir, Crève-Tête) ; 11,4 = mi, ligne 1 (Borgey, belvédère ↔ « MIEN ») ; 17,1 = sol (Granier) ; 22,8 = si (col du Télégraphe) ; lignes 4 et 5 à 28,5 et 34,2.
+- IS 17 (« portée commencée à la 3e énigme ») compatible : la flèche = amorce sous la portée.
+- Aucune nouvelle coïncidence de lieu : relecture seulement. Estimation : version décalée ≈ 35 % ; flèche = ligne 1 ≈ 35 % ; dessin = autre chose ≈ 30 %.
+- Test : 28,5 et 34,2 cm doivent rester sur la carte et en Savoie (FAQ : les traits tiennent sur un côté de la carte). Calculs approximatifs : rien de connu à 28,5 (Glandon / Croix de Fer ≈ 26,4 ; Aiguilles d'Arves ≈ 30).
+- Rappel : le fort du Télégraphe 22,1 ; château de Chevron (Mercury) à 6,5 de l'autre côté de la flèche (pas 5,7).
