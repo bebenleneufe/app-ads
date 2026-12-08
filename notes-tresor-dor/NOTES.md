@@ -2330,3 +2330,11 @@ Non expliqué (trous) :
 4. même trait, au-delà de Rochefort : la barre de début de la portée.
 - Si (1) est exact : « remonte le temps » + « compte un demi-pas » (pas de 10 km) mène sur la 3e ligne → les deux lectures de Droit au but se rejoignent.
 - Doute : par calcul (caps approximatifs), le trait de Grésy atteint la ligne à ≈ 2,9 cm et le trait de la Grande Casse atteint la barre à ≈ 2,8 cm (Rochefort étant à 2,75 à angle droit des deux). Mesures exactes demandées, ainsi que ce qu'il y a au croisement (1).
+
+## 187. Rochefort → 3e ligne le long du trait de Grésy = 3,33 cm (utilisateur, 8 déc.) — RÉSULTAT FORT
+
+- Mesure exacte : 3,33 cm = un demi-pas de 10 km. (Mon calcul à 2,9 était faux.)
+- Chaîne : « remonte le temps » (énigme 9, formule de Haute-Savoie = reprendre le tracé précédent) → remonter le trait Grésy – Signal – Rochefort ; « De là, compte un demi-pas » → 3,33 cm le long du trait → 3e ligne ; « Lève la tête » → vers la tête de la ligne ; « la route s'arrête » → bout de la route du Borgey (sur la barre de début) ; « le commencement » → début de la portée.
+- Un seul pas (10 km, IS 10) ; plus besoin du pas de 8,55 km ni de deux unités.
+- Géométrie : le croisement est sur la ligne 3 à ≈ 1,9 cm du pied de la perpendiculaire de Rochefort, soit ≈ 4,6 cm à l'est du bout de la route du Borgey. À vérifier : qu'y a-t-il au croisement, une route s'y arrête-t-elle ?
+- Estimations : Borgey = fin du tracé ≈ 85 % ; portée oblique ≈ 85 % ; pas unique de 10 km ≈ 85 %.
