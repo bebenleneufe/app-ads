@@ -1927,3 +1927,20 @@ Message Chappe, initiales à rebours : MISELPQLNETLTTSLAPLI. Titres (livre) : ED
 - Carte IGN envoyée par l'utilisateur (8 déc.) : la carrière (« Carr. ») est EN CONTREBAS, au pied de la falaise, côté Rhône, près de la D 1516 (commune de Champagneux), à ≈ 600 m au nord-nord-ouest du belvédère et ≈ 450 m plus bas. En haut : « Belv. », « Mon. » (la stèle), antenne, aire d'envol ; « la Boiss[ière] » entre les deux. Pas de pont à Rochefort (pas d'eau).
   → deux niveaux : le haut (belvédère, parcelle de l'État, bout de la route du Borgey, ligne du si à 11,4 cm) et le bas (carrière, accès par la vallée du Rhône ; la station TSF de Galletti était aussi en bas, à Champagneux, les fils montant à la falaise). Écart estimé de la carrière à la flèche ≈ 11,1 cm (3 mm de moins que le belvédère) : la portée favorise légèrement le haut, sans trancher.
   Si le dessin est un trajet sur la carte, le pont serait à chercher dans la vallée (Rhône / Guiers), pas à Rochefort ; château de Martel à Champagneux (cité au § 113) candidat pour le 3e symbole.
+
+## 148. Portée reconstruite à partir des seuls textes (sans le belvédère), 8 déc.
+
+Textes : IS 17 « dès la troisième énigme, commence à tracer la portée » (3e = Le feu sous la glace → la flèche est la première ligne) ; FAQ « la valeur du pas a une importance dans le tracé de la portée : oui » → interligne = un pas (6,67 cm), lecture la plus simple ; Pas à pas (4e) : l'équerre de trois pas gradue la portée (lignes à 0, 1, 2, 3 pas) ; IS 14 : Miolans = un château et une note → MI ; « De C » : C = do ; En pleine terre (7e) : « les quatre victoires sont déjà là » = quatre lignes déjà tracées (flèche + trois pas), la cinquième reste à ajouter (Grand Sapin).
+Clé de sol, flèche = ligne du haut (fa), un degré = un demi-pas = 3,33 cm vers le sud-ouest :
+| Écart | Position | Note | Lieu mesuré | Écart au modèle |
+|---|---|---|---|---|
+| 0 | ligne 5 | fa | flèche | 0 |
+| 3,33 | interligne | **mi** | Miolans 3,66 | 3 mm |
+| 6,67 | ligne 4 | ré | (Molard Noir 5,7) | 1 cm : ne colle pas |
+| 10,0 | interligne | **do** | **Mont Saint-Michel 10,0** (ancien point C) | 0 |
+| 13,33 | ligne 3 | **si** | Chau de Rochefort 14,0 (« SI, rusé… » premier mot de son énigme) | 7 mm |
+| 16,67 | interligne | la | | |
+| 20,0 | ligne 2 | sol | Saint-Jean-de-Maurienne 20,0 | 0 |
+| 26,67 | ligne 1 | mi | | |
+C'est l'attribution du § 66, abandonnée faute de mesures ; elle retrouve aujourd'hui deux mesures exactes (Mont Saint-Michel = do = C ; Saint-Jean sur une ligne) et s'accorde avec la lecture S2 (rai du soleil vers Rochefort par le Mont Saint-Michel, La Féclaz à un pas et à mi-chemin). « De là, compte un demi-pas » = un degré exactement.
+Comparaison honnête : portée « un pas » : colle Miolans, Mont Saint-Michel, Saint-Jean ; pas Molard Noir ; Rochefort à 7 mm. Portée « 3/7 de pas » : colle Molard Noir, belvédère, Saint-Jean ; Rochefort à 3 mm ; pas Miolans ni Mont Saint-Michel ; et elle a été ajustée sur les lieux. La portée « un pas » découle des textes → préférée : ≈ 45 % contre ≈ 30 %.
