@@ -2105,3 +2105,10 @@ belvédère des Fils 2,5 ; Champagneux ≈ 3,5 (étendu) ; Molard Noir −0,4 ; 
 - Châteaux des ducs dans ce repère : Le Bourget 1,6 ; Chambéry 6,2 ; Aiguebelle 9,0 ; Montmélian 11,5. Pas d'espacement régulier.
 - Conclusion : grilles horizontales (3,33 puis 5 cm) abandonnées. Reste la portée oblique parallèle à la flèche (~45 %).
 - Leçon : ne jamais combiner des mesures prises depuis deux références différentes.
+
+## 165. Rochefort sur la ligne horizontale : 6,3 — la ligne imprimée est inclinée (8 déc.)
+
+- Rochefort : 6,3 sous la ligne de référence (mesure utilisateur) → 10,5 sous Grésy, contre 10,8 depuis le bord haut. Grande Casse : 23,1 contre 20,8.
+- L'écart entre repères croît d'ouest en est (−0,3 à Rochefort, +2,3 à la Grande Casse) : la ligne imprimée est inclinée d'environ 2,5° par rapport au bord de la feuille (probablement un parallèle). Les mesures utilisateur étaient cohérentes.
+- Grille 5 cm : échoue dans les deux repères (ligne : écarts 4,7 – 5,2 – 7,4 ; bord, avec conversion calculée : 4,8 – 4,6 – 5,4).
+- Conséquence : une portée « horizontale » est ambiguë sur cette carte (deux horizontales à 2,5°, > 2 cm d'écart sur 50 cm). Argument en faveur d'une portée appuyée sur un trait tracé (flèche).
