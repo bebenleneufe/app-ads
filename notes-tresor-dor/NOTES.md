@@ -2264,3 +2264,26 @@ Interlignes : Rochefort (14,15 / 14,25), bout des trois pas à Saint-Jean (20,0 
 - Du point sous le km 50 : 4,5 cm jusqu'à l'Arc à Saint-Étienne-de-Cuines, 18,9 cm jusqu'à l'Arc à Modane (corde 23,4 cm).
 - Aucun nombre entier de pas (5,7 : 0,79 et 3,32 ; 6,67 : 0,67 et 2,83). « La petite ou la grande » garde un sens d'image, sans confirmation chiffrée. Lecture du §179 maintenue à ≈ 45 %.
 - 18,9 = aussi l'écart Saint-André – flèche : tenu pour un hasard.
+
+## 181. Relecture FAQ + IS contre l'état du 8 déc. au soir
+
+Confirmé par les textes officiels :
+- IS 5 (« le pentagramme mène au pas de géant : l'élément, la planète, le nombre ») ↔ Mercure sur une pointe du pentagramme (page Wikipédia, §167) : confirmation directe.
+- IS 11 / FAQ (« le pentagramme et le solfège comme fils conducteurs », pas d'autre) ↔ pentacle + portée.
+- IS 17 (portée dès la 3e énigme) ↔ la flèche = 1re ligne.
+- FAQ « la valeur du pas a une importance dans le tracé de la portée » ↔ 3 pas = 20 cm = 7 degrés (une octave) → degré 20/7, interligne 5,71.
+- FAQ « la route [de Droit au but] est visible sur la carte 333 » ; « le chemin (après l'arrêt de la route) menant à la cache » n'est pas balisé par l'équipe ↔ bout de la route du Borgey puis marche.
+- FAQ « les pantins existent de manière physique » ↔ télégraphes Chappe restaurés (secteur de Modane) ; « l'arc existe de manière physique » ↔ rivière Arc.
+- FAQ Jeu : « la lumière vient du soleil » ↔ regarder vers la Grande Casse le long du rai → Miolans ; « le rocher existe » ; « elle » = l'oreille percée.
+- FAQ : traits reliant des points précis, sur un seul côté de la carte ; boussole inutile pour les tracés ; pas de pentagramme à tracer.
+
+Fragilisé :
+- Pas unique de 5,7 cm (8,55 km, §178) : contredit par l'IS 10 (« en partant du pas de géant, détermine la mesure du pas » → 80 − 50 = 30, 30 / 3 = 10) et par « le pas est une mesure précise », « en kilomètres ». → ≈ 15 %. Retenu : pas = 10 km, et la portée s'en déduit (3 pas = une octave) ≈ 65 %.
+- Barre de début « là où la flèche sort du département » (§176) : la FAQ dit que la traversée se fait « sans en sortir », « d'un bout à l'autre au sens large », départ et arrivée pas sur la frontière. Pas contredit (on prolonge), pas appuyé non plus. Le résultat géométrique (2,75 / 2,75, pointe au Borgey) reste.
+- « Demi-pas » de Droit au but : si le pas est 10 km, c'est 3,33 cm ; Rochefort → 3e ligne = 2,75 (un degré = 2,86 = 3/7 de pas). Non réglé.
+
+Non expliqué (trous) :
+- IS 12 : quatre châteaux (vrais châteaux ou ruines, tous en Savoie) à trouver à mi-parcours DANS LA MÊME ÉNIGME. Mi-parcours = 5e ou 6e énigme ; la charade de Du blanc au vert a quatre éléments « de même nature » (FAQ) → probablement quatre châteaux, pas quatre sommets. Notre lecture « quatre sommets du Mont du Chat » (75 %) est à redescendre (≈ 40 %).
+- IS 14 : oreille percée = château + note.
+- FAQ En pleine terre : les extrêmes mélangés sont à UN seul endroit, « à un pas et à mi-chemin » → C serait à DEUX pas de la trière (variante S2 : Mont Saint-Michel, La Féclaz au milieu) plutôt qu'à un pas (Molard Noir). À rouvrir.
+- Super solution : « une énigme en particulier aide à trouver, entre autres, la super solution », ordre du livre utile, carte inutile, visuel p. 16.
