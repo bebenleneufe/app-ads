@@ -1974,3 +1974,11 @@ Objection de l'utilisateur : tout est au féminin (« elle t'attend », « desce
 Lecture nouvelle : **Andromède**, la belle enchaînée à un ROCHER et délivrée par **PERSÉE** → « l'oreille PERCÉE » / Persée (homophones) ; « descends-la du rocher, rends-lui sa belle et précieuse liberté, elle t'en saura gré » (elle épouse son libérateur). Appuis : la liste latine des constellations sert déjà deux fois (Antlia = 2, Aquarius = 4) et ANDROMEDA en est la n° 1, PERSEUS la n° 63 ; Céphée et Cassiopée (parents d'Andromède) = les « têtes couronnées » d'Inventa (zarquos) ; Persée vole (« Ailes ») ; FAQ : un personnage à identifier dans Jeu.
 Ce que cette lecture n'explique pas : « oreille » ; les 143 journées (Sade à Miolans les explique exactement) ; le château et la note de l'IS 14. Les deux lectures peuvent coexister (Sade pour le lieu, Andromède pour l'image), ou l'une des deux est fausse. Andromède comme source de l'image ≈ 45 % ; Miolans comme lieu ≈ 85 % (baissé de 95).
 Rangs utiles (liste latine) : 73 Scorpius, 41 Horologium, 2 Antlia (73.41.2) ; 7 Aries, 3 Apus, 4 Aquarius, 1 Andromeda, 2 Antlia (7.3.4.1.2) ; 80 Triangulum, 78 Taurus.
+
+## 152. Jeu : « elle » = la Liberté ? ; les cachots de Miolans (8 déc.)
+
+- Statue ou réplique de la Liberté sur un rocher ou près d'un château en Savoie : rien trouvé (une réplique à Excenevex, Haute-Savoie, jardin privé ; Roybon, Isère). Andromède / Persée : aucun ancrage local.
+- Miolans, prison d'État jusqu'en 1792, surnommée « la Bastille savoyarde » (féminin). Noms des cachots : Enfer, Purgatoire, Paradis, **Trésor**, **Petite Espérance**, **Grande Espérance** (Sade logeait à la Grande Espérance, son valet à la Petite).
+  Échos avec le livre : « Plein d'espoir » (Inventa et Jeu) ; **« Pars de la petite ou de la grande »** (Pas à pas, 2e strophe — jamais expliqué ; un joueur du forum disait « retrouver Miolans dans Pas à pas ») ; « va au sommet de la colline, admire la vue » ; « point de trésor d'or ici ».
+  → Miolans conforté (≈ 90 %). « Elle » pourrait être l'Espérance (la cellule) ou la Liberté (hymne : « au foyer j'ai laissé l'espérance », « un rayon d'espérance », « Je suis la Liberté ») : non tranché.
+  Question ouverte : la 2e strophe de Pas à pas (pantins, petite / grande, colline) parle-t-elle déjà de Miolans plutôt que des télégraphes de Maurienne ?
