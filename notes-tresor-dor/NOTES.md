@@ -2158,3 +2158,12 @@ Autres échos :
 - Lecture retenue (≈ 70 %) : le visuel d'Inventa montre l'amulette. Avec le ☉ de l'énigme 9 (or) : amulette + or = le trésor d'or.
 - Révision : pentagramme = annonce de la portée ≈ 30 % ; cinq rayons depuis le soleil ≈ 15 %. Cohérent avec la FAQ (pas de pentagramme à tracer sur la carte).
 - Dessin droit : aucune direction désignée.
+
+## 170. Le Crève-Tête (idée de l'utilisateur : « oreille percée » ?), 8 déc.
+
+- Mesures utilisateur : Crève-Tête à 5,7 cm de la flèche (à angle droit), à 3-4 mm au plus du trait à l'équerre ; si le trait passait dessus, il tomberait « encore mieux en plein Saint-Jean ».
+- 5,7 cm = même écart à la flèche que le Molard Noir → la parallèle à 5,7 cm (ligne du ré de la portée oblique) porte deux sommets.
+- 20 − 5,7 = 14,3 cm restants jusqu'au bout du trait ↔ « 143 journées précisément » : à vérifier par une mesure directe Crève-Tête → Arc (méfiance : deux mesures à ±1-2 mm).
+- Contre « oreille percée » : IS 14 (château + note) ; « descends-la du rocher » ; 143 jours de Sade à Miolans.
+- Autre rôle possible : « va au sommet de la colline » (Pas à pas), puisqu'il est sur le trait de cette énigme.
+- Estimation : rôle du Crève-Tête dans le parcours ≈ 20 % ; comme oreille percée ≈ 5-10 %.
