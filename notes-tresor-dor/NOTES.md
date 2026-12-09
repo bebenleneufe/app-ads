@@ -2654,3 +2654,11 @@ Comptage : message télégraphique mot codé par mot codé ; 21.53 = deux mots.
 - Si quatre symboles jalonnent le trajet jusqu'au rocher, le rocher vient après le 4e ; la Pierre qui Vire (3e symbole) ne peut pas être la destination.
 - Sorties possibles : (1) rocher plus loin sur le sentier : rocher arrondi du sommet du Mont Tournier (signal géodésique, ≈ 170 m) ou Pierre Chapeautée (≈ 230 m plus loin) ≈ 25 % ; (2) le 4e symbole (trait + creux) = la cache elle-même → rocher = 3e symbole = Pierre qui Vire, creux à un mètre au nord (analogue à la borne de Haute-Savoie, dernier repère du dessin) ≈ 40 % ; (3) Pierre qui Vire mal identifiée, autre lieu ≈ 35 %.
 - Verrou : les deux premiers symboles (cadre à arche, butte) non identifiés entre le site des Fils et la Pierre qui Vire.
+
+## 224. Le rocher doit être petit (objection de l'utilisateur, 9 déc.)
+
+- Haute-Savoie : « nous posons notre boussole… sur la borne 213 en son centre », mesure depuis le pied de la borne en son milieu → le repère final est un objet de la taille d'une borne. « Un mètre au nord » de la Pierre qui Vire (monolithe de plusieurs mètres) n'a pas de sens → écartée comme rocher de la consigne (≈ 10 %).
+- FAQ : outil de mesure « préférable » (pas indispensable) ↔ distance courte (un mètre).
+- Mon objection « trop près pour quatre jalons » ne valait rien : en Haute-Savoie tout le dessin tenait en quelques dizaines de mètres (poteau, rochers, talus, buses, borne).
+- Lecture à l'échelle du site des Fils : 1 stèle (arbre à lianes) ; 2 monticule ; 3 rocher plat (près du mât blanc) ; 4 la cache, un mètre au nord. Rocher du belvédère ≈ 40 % ; autre ≈ 50 %.
+- À voir : sol à un mètre au nord du rocher plat (herbe, pied des arbres, vide ?) ; position de la stèle par rapport au monticule. TERRAIN.md corrigé.

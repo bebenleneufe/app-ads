@@ -13,17 +13,17 @@ Lecture retenue : « Quatre tracent le chemin, de l'arbre à lianes au rocher. N
 
 - **Arbre à lianes** : le site des Fils (dix fils de l'antenne de 1912), marqué par la stèle.
 - **Quatre** : les quatre symboles du dessin de « Droit au but ».
-- **Rocher** : à identifier. Candidats : Pierre qui Vire (40 %), rocher du belvédère (15 %), autre (45 %).
+- **Rocher** : à identifier. Il doit être petit, à dessus plat, de la taille d'une borne : en Haute-Savoie la boussole se posait au centre du repère. Candidats : rocher plat du belvédère, à droite du monticule, près du mât blanc (40 %) ; autre (50 %) ; Pierre qui Vire (10 %, trop grosse).
 - **N, un mètre** : un mètre au nord du rocher.
 
 ## Les quatre symboles à reconnaître, dans l'ordre
 
 | N° | Dessin | Candidats |
 |---|---|---|
-| 1 | cadre rectangulaire avec une ouverture en arche | stèle du belvédère ? oratoire, abri, four, portail sur le sentier ? |
-| 2 | butte basse, dissymétrique | monticule du belvédère ? Mont Tournier ? |
-| 3 | bloc à pans, penché, plus large en haut | Pierre qui Vire (ressemblance validée) ; rocher près du monticule |
-| 4 | trait horizontal avec un creux en U | dalle à rigoles près de la Pierre qui Vire ? ou la cache elle-même |
+| 1 | cadre rectangulaire avec une ouverture en arche | stèle du belvédère et sa plaque (lecture principale) ; sinon oratoire, abri, four sur le sentier |
+| 2 | butte basse, dissymétrique | monticule du belvédère (lecture principale) ; sinon Mont Tournier |
+| 3 | bloc à pans, penché, plus large en haut | rocher plat près du monticule (lecture principale) ; Pierre qui Vire (ressemblance validée, mais trop grosse pour servir de repère) |
+| 4 | trait horizontal avec un creux en U | la cache elle-même, un mètre au nord du rocher (lecture principale) ; sinon dalle à rigoles |
 
 ## Départ
 
