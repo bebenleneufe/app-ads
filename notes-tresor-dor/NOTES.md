@@ -2821,3 +2821,11 @@ Mots (règle de l'auteur) : 40. Rangs : De1 C2 regarde3 vers4 la5 trière6 A7 un
 - Note de chaque énigme (clé de sol, flèche = fa ; do 1 … si 7) : Inventa, Le feu, Pas à pas, Des paroles, Jeu = fa (4) ; Du blanc au vert, En pleine terre = ré (2) ou C = do (1) ; Poursuis = la (6) ; Droit au but = si (7) ; Prélude sans lieu.
 - Rang = note × k (k = 1, 2, 3, 7, 13), depuis le début ou la fin : bruit dans tous les cas (ex. « C a la du · une d' caché premier modère »).
 - Dernière idée de lecture « solfège » mécanique écartée.
+
+## 243. Le montage de « Terrain de jeu » transposé : 143 = nombre-clé (9 déc.)
+
+Haute-Savoie : énigme « Terrain de JEU » ; liste « Rouge vaudra 50 / Orange 25 / Jaune 11 / Vert 3 / Bleu 15 / Violet 14 ou 38 » (scores de la cible) + intrus « Diaphane vaudra 41 » (mot de lumière, aucune couleur de ce nom) ; appelé par « Maintenant, tout est limpide » (dernière énigme) ; 41 = rang des mots.
+Savoie : énigme « JEU » ; « Plein d'espoir, regarde vers la LUMIÈRE » + « depuis 143 JOURNÉES précisément » dans le même poème ; appelé par « Et, un JOUR viendra, / Où TOUT S'ÉCLAIRCIRA » (Du blanc au vert) ≈ « tout est limpide » ; lien doublé jour / journées.
+- Quatre correspondances sur quatre → 143 = nombre-clé, Jeu = « l'énigme en particulier » (FAQ) ≈ 75 %.
+- Différence : 143 > longueur max (75 mots) → doit être « décrypté » (FAQ : trouver puis décrypter). Découpages testés (1, 3, 4, 14, 31, 41, 43, 34, clé cyclique 1-4-3) : bruit ; seul 13 (= 11 × 13, ou extrêmes 1 et 3) donne une ligne.
+- Le rang n'est plus choisi parmi 98 : il découle du nombre de l'auteur ; reste l'aléa du passage 143 → 13. Consigne ≈ 55 %.
