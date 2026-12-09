@@ -2517,3 +2517,12 @@ Comptage de l'auteur (l', n', d', s' = un mot ; trait d'union sépare ; 143, 4.5
 - Début = approche (chemin, quitteras, arrête, vers, pas, troisième, droit) ; fin = point précis (trace, quatre, mètre, rocher, arbre, lianes, chemin). Sept mots utiles sur dix dans chaque colonne. ≈ 55 %.
 - Lecture approximative : quitter le chemin, s'arrêter au troisième repère, aller droit ; du rocher, quatre mètres vers l'arbre aux lianes (ou l'inverse). Ordre et direction non établis.
 - Ne suffit pas pour se déplacer (FAQ). À faire : ordre des mots (paires de titres, visuel des deux flèches) ; rocher / troisième repère ↔ 3e symbole du dessin (bloc penché, Pierre qui Vire ?) ; faire vérifier le comptage sur le livre papier (« maître » dans Pas à pas, « rocher » dans Jeu).
+
+## 208. Rang 13 dans l'ORDRE DE RÉSOLUTION : la première colonne est une phrase (9 déc.) — RÉSULTAT FORT
+
+Ordre (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles en l'air, Du blanc au vert, En pleine terre, Jeu, Poursuis, Droit au but.
+- 13e depuis le début : pas – vers – sa – droit – quitteras – troisième – chemin – Il – se – arrête → « Pas vers sa droit(e). Quitteras troisième chemin. Il s'arrête. » (« Il / se / arrête » = énigmes 8, 9, 10 ; élision coupée comme l'auteur la compte). Écho : « la route s'arrête », « ce n'est pas un chemin compliqué ».
+- 13e depuis la fin : lianes – arbre – toi – maître – trace – un – quatre – rocher – n' – chemin (à rebours : chemin – n' – rocher – quatre – un – trace – maître – toi – arbre – lianes). Non ponctué : repères (arbre aux lianes, rocher, chemin), mesure (maître = mètre ; un / quatre : 14, 41, 1,4 ?), verbe « trace ».
+- Méthode = 13e mot de chaque énigme, depuis le début et depuis la fin (« dans un sens comme dans l'autre »), dans l'ordre donné par le Prélude : ≈ 80 %.
+- Aucun autre rang (1 à 20, vérifié dans cet ordre) ne donne de phrase.
+- À faire : ponctuer la seconde ligne ; faire vérifier le comptage sur le livre papier (Le feu : « sa » / « toi » ; Du blanc au vert : « troisième » / « un »).
