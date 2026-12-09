@@ -2789,3 +2789,11 @@ Document de la communauté de communes Val Guiers (2012), texte J.-P. Blazin. Te
 4. **Audit du texte** : transcription identique au PDF original (vérif. visuelle mot par mot) ; 13es mots depuis la fin confirmés (quatre, [trace], chemin, arbre, lianes, au, rocher, n', un, maître ; « au » avec 21.53 = deux mots). Décodage Chappe vérifié sur le scan (paire a-b = page a, ligne b) : 27-03 = Pas, 96-75 = Illustre (numéro de page coupé, déduit), 64-97 = Maison ; 26-26 = « Trente-huit. — A (syll.) ». Le JSON stocke les clés sans zéro initial (55-8, 41-8).
 
 Estimations révisées : consigne = super solution ≈ 45 % (au lieu de 70 %) ; site des Fils comme arrivée ≈ 85 % (inchangé) ; point exact (un mètre au nord du rocher plat) ≈ 15 %. Confirmation attendue : le terrain.
+
+## 239. Fils conducteurs et « dans un sens comme dans l'autre » : a-t-on bien servi ? (question de l'utilisateur, 9 déc.)
+
+- Pentagramme et solfège (FAQ : les deux seuls fils conducteurs = axe principal) : très utilisés pour le parcours (portée → Borgey ; SOL MI dans MIOLANS ; Mercure ; amulette ; étoile d'Aix ; étoile de 17 h 55), PAS dans l'extraction de la super solution (méthode de Haute-Savoie). Faiblesse.
+- Lien possible : le pentagramme se trace en joignant les sommets un sur deux puis en revenant = « un chiffre sur deux, dans un sens, puis dans l'autre » (Haute-Savoie). Appliqué aux dix mots du rang 13 : « quatre chemin lianes rocher un maître n' au arbre trace » — pas meilleur que l'ordre du livre.
+- Gamme montante cachée dans En pleine terre, dans l'ordre : C (do), REgarde, MI-chemin, FAis, SOLeil, déjà LÀ — seul poème à le faire ; + « Ne te décourage pas, les quatre victoires sont déjà là » (presque la phrase précédant la super solution en Haute-Savoie) → candidat pour « l'énigme en particulier » de la FAQ.
+- « Dans un sens comme dans l'autre » : la ligne depuis le début ne donne rien (règle corrigée) → on n'utilise qu'un sens. Explications : (1) les deux sens = les deux ordres (parcours dans l'ordre du Prélude, super solution dans l'ordre du livre ; deux flèches de la p. 16) — préférée ; (2) « un sur deux, aller puis retour » — testé sans résultat ; (3) lecture fausse.
+- Consigne maintenue à ≈ 45 %. Piste : reprendre En pleine terre sous l'angle de la super solution.
