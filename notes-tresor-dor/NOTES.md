@@ -2708,3 +2708,12 @@ Conséquences chez nous :
 - Pour N : FAQ « Il faut ensuite décrypter cette super solution » (rien à décrypter en Haute-Savoie) ; boussole « nécessaire à l'étape ultime » → un point cardinal doit figurer ; aucun « est / sud / ouest / nord » dans les dix mots, seul « n' » peut porter la direction.
 - Autres lectures : négation (pas de phrase) ; mot sans rôle (mais « n'un » ne veut rien dire) ; direction ailleurs (est : « Du blanc au vert », E.O, ombre de VI du soir).
 - Estimations : nord ≈ 45 % ; est ≈ 25 % ; autre ≈ 30 %. Rocher et « un mètre » inchangés ; à un mètre, nord et est sont distants d'≈ 1,4 m.
+
+## 230. Entrelacement 11e depuis le début / 13e depuis la fin (idée de l'utilisateur, 9 déc.) : négatif
+
+Règle corrigée (§227), 21.53 = deux mots.
+- 11 début + 13 fin, ordre du livre : à quatre – ne trace – s' chemin – Les arbre – emboîtent lianes – suis au – la rocher – il n' – MIEN un – File maître. Ordre du parcours : emboîtent lianes – Les arbre – suis au – File maître – ne trace – MIEN un – à quatre – la rocher – il n' – s' chemin. Fragments (« suis au… rocher », « file… mètre ») noyés dans du bruit ; pas de phrase.
+- 13 début + 13 fin, ordre du livre : Trouve quatre – quitteras trace – Ce chemin – vers arbre – pas lianes – sa au – Il rocher – se n' – troisième un – droit maître : même effet (fragments + déchets).
+- 13 début + 11 fin, 11 + 11 : rien.
+- Avec la règle corrigée, 11e depuis le début = à – ne – s' – Les – emboîtent – suis – la – il – MIEN – File (« route » remplacé par « s' ») → rang 11 ≈ 5 %.
+- Bilan : aucun entrelacement ne passe le test de Haute-Savoie (dix mots, une phrase, aucun reste). La ligne seule (13e depuis la fin, ordre du livre) reste la meilleure. Le rôle du 11 (143 = 11 × 13 ; MIEN au 11e rang) reste inexpliqué.
