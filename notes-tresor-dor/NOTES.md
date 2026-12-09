@@ -2870,3 +2870,11 @@ Inventaire des codes : 25.33.43.21.52.25 (→ ANTLIA, utilisé) ; 21.53 (→ L.L
 - Seuls restent partiellement inexploités : les pantins et « trente-huit ». Aucun ne tient sur un échiquier (chiffres 0 et 9).
 - La grille 5 × 5 du Feu sous la glace est déjà un « échiquier » à coordonnées ligne-colonne. Déplacements du code ANTLIA : 25(A)→33(N) cavalier ; 33→43(T) tour ; 43→21(L) fou ; 21→52(I) aucun ; 52→25(A) fou. 21→53 : Δ(3, 2), aucun. Pas de logique de pièce.
 - Conclusion : aucun code inutilisé ne donne un déplacement d'échecs.
+
+## 249. La TOUR, pas le cavalier (correction de l'utilisateur, 9 déc.)
+
+- Le cavalier est propre à la Haute-Savoie (« destriers montés d'hommes »). Ici le visuel est une tour : déplacement en ligne droite, horizontal ou vertical, sur n'importe quelle distance, jamais en diagonale ni en L.
+- Échos dans le texte : « Droit au but » (titre), « File tout droit ex-quadra » (Pas à pas : tout droit, puis à angle droit), et surtout le dernier vers de Droit au but : « Un peu d'astuce, de sagacité et LE TOUR EST JOUÉ » ↔ la tour est jouée.
+- Construction de la carte entièrement « en tour » : flèche droite, équerre, portée de parallèles, barre perpendiculaire, demi-pas perpendiculaire à la ligne 3, pointe du chevron à angle droit.
+- Pour la super solution : un coup de tour = une ligne droite dans une des quatre directions cardinales → « nord, un mètre » est un coup de tour ; écarte les lectures diagonales (nord-est, etc.) ; « quatre » = les quatre directions possibles de la tour ? Lecture interprétative, sans extraction.
+- Retiré : les zigzags du cavalier (§246) n'avaient pas lieu d'être.
