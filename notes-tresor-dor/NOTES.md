@@ -2754,3 +2754,13 @@ Document de la communauté de communes Val Guiers (2012), texte J.-P. Blazin. Te
 - Cadran occidental (Verseau) : italique, heures restant avant le coucher ; panneau sous le cadran : courbe des couchers et courbe des passages du soleil à l'azimut de Saint-Jacques-de-Compostelle. Rien sur une distance.
 - Divers : « les seuls cadrans solaires de l'œuvre d'Arcabas » ; renvoi à « Mnémosyne N°13, année 2011 » (le 13 : coïncidence, non retenu) ; 11 mai ↔ facteur 11 de 143 ? (spéculatif).
 - Rien ne change la consigne (rocher, nord, un mètre) ni le site.
+
+## 235. Autres usages possibles du 11 (9 déc.)
+
+- **Grille 5 × 5 du Feu sous la glace (celle qui donne 21.53 = L.L) : 11 = N** (ligne 1, colonne 1). 13 = B (ligne-colonne) ou S (colonne-ligne). Lecture : 143 = 11 × 13 = « N » × « 13e mot » → le nombre de Jeu donnerait à la fois la direction (nord) et le rang ; concorde avec le « n' » de la ligne du rang 13. ≈ 30 %. Répond à l'objection §229 (direction écrite ailleurs que dans la phrase).
+- Pages du livre : p. 11 = Des paroles en l'air (message), p. 13 = Droit au but (« dans un sens comme dans l'autre »). Faible.
+- 11e vers : Du blanc au vert « Où tout s'éclaircira » (dernier vers, reliquat jour / journées) ; Droit au but « Et surtout, sois le premier » ; Inventa « A l'embarcation perdue pour toujours » ; Pas à pas « Et n'oublie pas ». Rien d'exploitable.
+- 11 mai (date des deux événements, §234). Faible comme source du facteur.
+- Vocabulaire 1854 : 11-13 Ottoman ; 11-11 « cinquante et un » / FE ; 13-13 TU ; 11-3 bouche ; 11-55 « jusqu'à ce que ». Rien.
+- Constellations : 11 Camelopardalis, 13 Canes Venatici (chiens de chasse). Rien.
+- Rang 11 depuis la fin / le début : déjà négatifs (§220, §230).
