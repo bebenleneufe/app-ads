@@ -2725,3 +2725,16 @@ Règle corrigée (§227), 21.53 = deux mots.
 - Mais, lus à rebours (sens du comptage), les rangs 13 à 17 de Poursuis = n' – Mais – ici – or – d' → « n' … or d' » = NORD, à partir du mot exact du rang 13, les trois morceaux étant ceux que la règle des apostrophes isole. Vers : « Point de trésor d'or ici. / Mais n'abandonne pas / Des indices tu trouveras / Qui te montreront la bonne voie. »
 - Réserve : « d'or » est dans le titre du livre ; coïncidence possible. Répond en partie à l'objection §229 (l'auteur aurait écrit « nord »).
 - Estimation : n' = nord ≈ 55 %.
+
+## 232. Recherche large d'autres combinaisons (demande de l'utilisateur, 9 déc.) : aucune rivale
+
+≈ 6 000 schémas « un mot par énigme », règle de comptage corrigée, 21.53 = deux mots :
+- rang fixe (1 à 40, début / fin) ;
+- deux rangs alternés selon la parité dans le livre (1 à 20 × 1 à 20, début / fin) ;
+- rang progressif (k ± i, k ± 2i ; i = position dans le livre ou rang de résolution) ;
+- rang donné par une clé répétée (143, 73412, 4.5.6, 21.53, ordre IS 15 et son inverse, 11/13, 14/3…), décalages 0 à 13 ;
+- mélanges autour de 13 (13 fin pour certaines énigmes ; 11, 12, 14 fin ou 11, 13 début pour d'autres ; 1 022 mélanges par couple).
+Résultat : « fixe fin 13 » en tête ; progressifs et clés = bruit ; alternances lisibles seulement si l'un des rangs est 13 fin, et moins bonnes ; mélanges : seules variantes lisibles = un mot changé (Poursuis au rang 11 : « au rocher, pas, un mètre » ; En pleine terre 13 début : « Trouve, trace, chemin… »), non justifiées.
+Réserve : le tri automatique utilise un lexique de terrain inspiré de la ligne déjà trouvée → prouve l'absence de rivale du même genre, pas l'absence de tout autre message. Les 30 premières lignes de chaque famille ont été lues.
+Scripts conservés : sources/rows.py, sources/combinaisons_rangs.py.
+Consigne maintenue ≈ 70 %. Non résolus : rôle du 11 ; « n' ».
