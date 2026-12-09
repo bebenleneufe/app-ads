@@ -2445,3 +2445,10 @@ Règle vérifiée sur les solutions de Haute-Savoie (7 5 7 5… ; 8 × 8) : l', 
 3. « Tête couronnée » = personne réelle + date + lieu (Sissi, 29.04.1897) ↔ « Des têtes couronnées, tu croiseras » (Inventa) : gorges du Sierroz = monument de la reine Hortense ; visite de Napoléon III le 29 août 1860 (article journee-mondiale.com, non sourcé) → confirmation supplémentaire de Grésy.
 - Reliquats de Haute-Savoie liés par le sens : « Diaphane vaudra 41 » / « Maintenant, tout est limpide ». Chez nous : « un JOUR viendra, où tout s'éclaircira » (Du blanc au vert) / « depuis 143 JOURNÉES précisément » (Jeu) : même mot. 143 = nombre clé ≈ 65 %. Obstacle : aucune énigme n'a 143 mots (max 77) → lecture de 143 à trouver (341 ? 1-4-3 ? « dans un sens comme dans l'autre »).
 - Rappel du terrain en Haute-Savoie : poteau de randonnée → rochers → buses en béton (« repère gris ») → borne n° 213 ; boussole posée sur la borne ; « cinq mètres à l'est » ; coffre à ≈ 50 cm.
+
+## 202. Titres appariés par contraires (idée de l'utilisateur, 9 déc.)
+
+- Paires : En pleine terre / Des paroles en l'air (terre / air) ; Droit au but / Pas à pas ; Prélude / Jeu (prae-ludere = avant le jeu) ; Inventa (choses trouvées) / Poursuis… (continue à chercher) ; Le feu sous la glace / Du blanc au vert (deux titres à opposition interne). Positions dans le livre : (1, 2), (3, 10), (5, 7), (4, 8), (6, 9).
+- Thème des contraires dans le livre : Sade / Sales ; lumière / ombre ; PETIT / grande ; commence / finit ; deux flèches opposées ; « Trouve les extrêmes mélangés » (consigne de méthode ?) ; « dans un sens comme dans l'autre ». Paires voulues ≈ 50 %.
+- Tests de mélange (mot de même rang ; Nᵉ mot de l'une + Nᵉ depuis la fin de l'autre, N = 1 à 20 ; vers contre vers, premier mot / dernier mot ; rangs 1, 3, 4, 5, 7, 12, 13, 14, 31, 34, 35, 41, 43, 57, 75) : rien.
+- À retenir : Prélude (visuel des deux flèches, « surtout utile pour la super solution ») et Jeu (143, vers en 5 / 7, deux François) forment une paire → concentrer la recherche sur Jeu.
