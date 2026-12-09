@@ -1,0 +1,62 @@
+# Fiche de terrain — Le Trésor d'or en Savoie
+
+À utiliser devant une vidéo de randonnée, une vue aérienne, ou sur place.
+État au 9 décembre. Les pourcentages sont des estimations, pas des certitudes.
+
+## Ce qu'on cherche
+
+Consigne candidate (13ᵉ mot depuis la fin de chaque énigme, ordre du livre) :
+
+> quatre – trace – chemin – arbre – lianes – au – rocher – n' – un – maître
+
+Lecture retenue : « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. » (60 %)
+
+- **Arbre à lianes** : le site des Fils (dix fils de l'antenne de 1912), marqué par la stèle.
+- **Quatre** : les quatre symboles du dessin de « Droit au but ».
+- **Rocher** : à identifier. Candidats : Pierre qui Vire (40 %), rocher du belvédère (15 %), autre (45 %).
+- **N, un mètre** : un mètre au nord du rocher.
+
+## Les quatre symboles à reconnaître, dans l'ordre
+
+| N° | Dessin | Candidats |
+|---|---|---|
+| 1 | cadre rectangulaire avec une ouverture en arche | stèle du belvédère ? oratoire, abri, four, portail sur le sentier ? |
+| 2 | butte basse, dissymétrique | monticule du belvédère ? Mont Tournier ? |
+| 3 | bloc à pans, penché, plus large en haut | Pierre qui Vire (ressemblance validée) ; rocher près du monticule |
+| 4 | trait horizontal avec un creux en U | dalle à rigoles près de la Pierre qui Vire ? ou la cache elle-même |
+
+## Départ
+
+Bout de la route du Borgey, parking du belvédère des Fils, Saint-Maurice-de-Rotherens.
+Sentier balisé jaune : belvédère → Au Fay → Les Sérus → GR 9 / GR 65 (coquille) → Pierre qui Vire → Mont Tournier.
+
+## À noter en chemin
+
+1. **Au belvédère** : position de la stèle, du monticule, du rocher et du mât blanc les uns par rapport aux autres. Dans quel ordre les rencontre-t-on depuis le parking ? Y a-t-il une borne de pierre, un numéro gravé ou peint ?
+2. **Les chemins** : combien partent du parking ou du belvédère ? Lequel s'arrête ? (Test de la phrase douteuse « quitteras troisième chemin, il s'arrête ».)
+3. **Entre Au Fay et Les Sérus** : tout ce qui a une arche ou un cadre (four à pain, puits couvert, oratoire, abri, panneau).
+4. **À la Pierre qui Vire** : la pierre, la dalle à rigoles, le banc. Où est le nord (boussole) ? Qu'y a-t-il à un mètre au nord de la pierre : terre, herbe, roche nue, vide ?
+5. **Après la Pierre qui Vire** : le rocher du sommet du Mont Tournier (signal géodésique), la Pierre Chapeautée.
+
+## Ce qui confirmerait
+
+- Les quatre symboles reconnus dans l'ordre sur un même trajet.
+- À un mètre au nord du rocher : de la terre meuble, un endroit plat, discret, où l'on peut creuser cinquante centimètres.
+- Des repères proches (la FAQ dit qu'il y en a) et aucun repère sur la cache elle-même.
+
+## Ce qui infirmerait
+
+- Roche nue ou vide à un mètre au nord.
+- Aucun des deux premiers symboles sur le trajet.
+- Terrain clos ou manifestement privé (le règlement dit que le trésor n'est pas sur un terrain privé).
+
+## Matériel
+
+Boussole à aiguille (la FAQ dit qu'elle est nécessaire), mètre ruban, le dessin de « Droit au but », de quoi photographier.
+
+## Prudence
+
+- Le belvédère est au bord d'une falaise d'environ 500 m. Ne rien mesurer ni creuser près du bord.
+- Parcelle du belvédère : État. Propriétaire du terrain de la Pierre qui Vire : inconnu.
+- Ne creuser que si les symboles sont reconnus et que le point est plausible. Coffret annoncé à cinquante centimètres, enterré le 27 février 2021.
+- Aucune pelle sur un site naturel ou archéologique sans certitude : la Pierre qui Vire est un monument connu.
