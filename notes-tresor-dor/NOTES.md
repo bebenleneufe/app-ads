@@ -2632,3 +2632,10 @@ Comptage : message télégraphique mot codé par mot codé ; 21.53 = deux mots.
 - 11e depuis la fin : sont – le – Un – Il – une – Mais – lui – pas – vers – Et : rien.
 - 12e et 14e (début et fin) : rien.
 - Bilan : la seconde ligne (13e depuis la fin, ordre du livre) est commune aux deux combinaisons. Première ligne : 13e depuis le début ≈ 40 % ; 11e depuis le début ≈ 25 % (arguments : deux facteurs de 143, majuscule de MIEN) ; peut-être inutile.
+
+## 221. Rang 11 : tous les ordres, et titres inclus (question de l'utilisateur, 9 déc.)
+
+- L'utilisateur confirme sur le livre : MIEN = 11e mot de Du blanc au vert.
+- 11e depuis le début (à, ne, route, Les, emboîtent, suis, la, il, MIEN, File) : aucune phrase possible quel que soit l'ordre (verbe au pluriel sans sujet, « ne » sans « pas ») ; meilleur fragment « Suis la route, file… » (six mots sans emploi).
+- Titres inclus dans le comptage : rang 11 = un – sa – la – partiras – troisième – haut – vers – était – Mon – le ; rangs 8 à 16 : rien. → les titres ne comptent pas (Haute-Savoie : « corps d'énigmes »).
+- Bilan : rang 11 depuis le début ≈ 10 % ; « première phrase » du rang 13 depuis le début ≈ 30 % ; seule ligne passant le test de Haute-Savoie (dix mots, une phrase, aucun reste) = 13e depuis la fin, ordre du livre : « Quatre traces : chemin, arbre, lianes. Au rocher, N, un mètre. » Probablement une seule ligne, comme en Haute-Savoie.
