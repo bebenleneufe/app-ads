@@ -2391,3 +2391,13 @@ Non expliqué (trous) :
 - Saint-François-de-Sales = Jeu : « Il est temps d'AVANCER » (un pas), « regarde vers la lumière » (le long de la flèche), « l'oreille percée » (patron des sourds). ≈ 80 %. Grésy a un lieu à un pas de chaque côté : Molard Noir (énigme 7), Saint-François-de-Sales (énigme 8).
 - A, B (visuel de Du blanc au vert), C (« De C ») = la, si, do (notation en lettres ; Grand Sapin, forum). Sur la portée décalée (§175) : A = la flèche (« Ailes ») ; B = interligne 2,85 ; C = ligne 5,7 où se trouve le Molard Noir ; visuel d'En pleine terre = do sur ligne supplémentaire. Version décalée ≈ 50 %.
 - Grand Arc / Petit Arc ↔ « retrouve ton arc », « la petite ou la grande » (Pas à pas) : noté, non mesuré, non exploité.
+
+## 195. Mots par vers, comptés à la façon de l'auteur (9 déc.)
+
+Règle vérifiée sur les solutions de Haute-Savoie (7 5 7 5… ; 8 × 8) : l', d', s' comptent pour un mot ; le trait d'union sépare.
+- Jeu : 5, 7, 7 – 5, 5, 5 – 4, 7, 5 (total 50). Que des 5 et des 7 sauf « Descends-la du rocher » (4). Strophe du milieu (143 journées) = 5, 5, 5. Hasard ≈ 2 %. Rappel : en Haute-Savoie, 7 et 5 → pas de 7,5 km.
+- Poursuis… : 9 – 6, 6, 6 – 4, 6 – 4, 4, 6. Que des 4 et des 6 sauf le premier vers (9 ; c'est la 9e énigme).
+- Inventa : 5, 5, 7, 5 – 4, 5, 5, 5 – 5, 5, 6. Presque tout en 5 ; vers à 4 = « Deux océans, tu traverseras », à 6 = « À l'embarcation perdue pour toujours », à 7 = « Les yeux vers le ciel, tu chercheras » (↔ « 4.5.6. » ?).
+- Autres : En pleine terre 6, 7, 4, 6 – 4, 6, 3, 5 ; Droit au but 6, 7, 6, 4 – 6, 3, 5, 5, 7 – 4, 5 – 7, 11 ; Prélude 6, 7, 5, 8, 5, 10, 7, 5 – 7 ; Le feu 9, 5, 6, 4 – 4, 3, 6 ; Du blanc au vert 6, 5, 5, 7 – 6, 5, 4, 5 – 6, 4, 4 ; Pas à pas 6, 4, 5, 7 – 4, 4, 8, 7 – 6, 8, 4, 7. Rien.
+- Lettres par vers : aucune régularité.
+- Lecture : pas de structure franche ; Jeu = signal possible (exception unique, ou usage des nombres 5 et 7) → renforce Jeu comme « énigme en particulier » pour la super solution.
