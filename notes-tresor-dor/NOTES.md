@@ -2648,3 +2648,9 @@ Comptage : message télégraphique mot codé par mot codé ; 21.53 = deux mots.
 - Candidats : Pierre qui Vire (1,4 km par le sentier balisé belvédère → Au Fay → Les Sérus → GR ; monolithe ; 3e symbole reconnu par l'utilisateur ; dalle à rigoles = 4e symbole ; cul-de-sac ; « donnait l'heure » ; « descends-la du rocher ») ≈ 40 % ; rocher du belvédère ≈ 15 % ; autre ≈ 45 %.
 - Gênes pour la Pierre qui Vire : sol (lapiaz, peut-on creuser à 1 m au nord ?) ; deux premiers symboles non identifiés sur le sentier ; propriétaire inconnu.
 - À regarder : le sol à un mètre au nord de la Pierre qui Vire ; ce qu'on croise entre Les Sérus et la pierre.
+
+## 223. Contradiction relevée par l'utilisateur : « quatre tracent le chemin » vs Pierre qui Vire = 3e symbole (9 déc.)
+
+- Si quatre symboles jalonnent le trajet jusqu'au rocher, le rocher vient après le 4e ; la Pierre qui Vire (3e symbole) ne peut pas être la destination.
+- Sorties possibles : (1) rocher plus loin sur le sentier : rocher arrondi du sommet du Mont Tournier (signal géodésique, ≈ 170 m) ou Pierre Chapeautée (≈ 230 m plus loin) ≈ 25 % ; (2) le 4e symbole (trait + creux) = la cache elle-même → rocher = 3e symbole = Pierre qui Vire, creux à un mètre au nord (analogue à la borne de Haute-Savoie, dernier repère du dessin) ≈ 40 % ; (3) Pierre qui Vire mal identifiée, autre lieu ≈ 35 %.
+- Verrou : les deux premiers symboles (cadre à arche, butte) non identifiés entre le site des Fils et la Pierre qui Vire.
