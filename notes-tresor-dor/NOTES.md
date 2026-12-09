@@ -2369,3 +2369,10 @@ Non expliqué (trous) :
 - Enchaînement 7 → 8 : François de Sales (En pleine terre) puis François de Sade (Jeu, 143 jours, Miolans), comme La Mole / Le Môle.
 - Estimations : Saint-François-de-Sales = extrêmes mélangés ≈ 75 % ; = oreille percée ≈ 40 % ; C = Molard Noir ≈ 15 %.
 - Attention : le Molard Noir reste sur la ligne 2 de la portée (5,7), indépendamment de son rôle de « C ».
+
+## 192. Oreille percée = Saint-François-de-Sales (confirmation de l'utilisateur, 9 déc.)
+
+- L'utilisateur confirme : saint François de Sales est le patron des sourds. IS 14 remplie des deux côtés : château de Sales (naissance) + note (sur la flèche, ligne 1). ≈ 80 %.
+- Partage entre les énigmes : En pleine terre y conduit (« à un pas », extrêmes mélangés Sade / Sales) ; Jeu le nomme (« Il te faut trouver l'oreille percée. SUR PLACE, elle t'attend » = on y est déjà), puis bascule de Sales à Sade (143 jours, rocher, liberté → Miolans, le rocher de l'évasion).
+- Parcours révisé : extrêmes mélangés et oreille percée = Saint-François-de-Sales ; Miolans = le rocher ; point C à rouvrir (sur la flèche à deux pas de Grésy, 13,3 cm ; candidat Mont Colombier / Christophe Colomb, par calcul seulement) ; fin inchangée (Rochefort → demi-pas → ligne 3 → Borgey).
+- Mesure en attente : ce qu'il y a sur la flèche à 13,3 cm de Grésy ; position du Mont Colombier.
