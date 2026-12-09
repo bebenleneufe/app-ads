@@ -2594,3 +2594,12 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
 - Variante S2 (La Féclaz = extrêmes mélangés, feu + glace, à un pas et à mi-chemin ; C à deux pas : Mont Saint-Michel et / ou Chignin, chevron du blason, initiale C) ≈ 55 % ; Molard Noir comme C ≈ 30 % (il reste sur la ligne 2 de la portée).
 - Conséquence : « de C… fais ta salutation au soleil » = trait C – Grande Casse (passe par le Grand Filon) ; prolongé à l'ouest → Rochefort (alignement déjà vérifié) = « trace un rai vers l'ombre » partant du soleil. Rochefort atteint par un trait demandé par le texte.
 - Inchangé : Rochefort, demi-pas 3,33 cm → ligne 3, bout de la route du Borgey, phrases du rang 13, site des Fils.
+
+## 217. Pourquoi 13 ? (question de l'utilisateur, 9 déc.)
+
+- Rappel honnête : 13 a été trouvé par balayage des rangs 1 à 49, pas déduit. Ce qui valide la méthode est « Il se arrête » (trois énigmes consécutives), pas l'arithmétique.
+- Meilleure justification : « Non pas depuis un an [12 mois ; cf. arbre duodecim] / Mais depuis 143 journées précisément » ; 143 = 11 × 13 = (12 − 1)(12 + 1), décomposition unique. ≈ 60 %. (Extrêmes de 143 : ≈ 15 %.)
+- Usage du 11 : (a) la super solution = « 11e énigme » (question de la FAQ, réponse oui) faite des 13es mots ; (b) Droit au but = 13 vers, dernier vers de 11 mots (« Un peu d'astuce, de sagacité et le tour est joué »), le plus long du livre. Non départagé.
+- Vérifié : pas de onzième texte utile (13e mot de l'avant-propos : magique / dire ; La rencontre : que / chapeau ; Indications : mais / les ; suite des titres : Prélude / Poursuis).
+- Autres pistes écartées ou faibles : A et C majuscules (1 et 3) ; M = 13e lettre (recrue M) ; titres de 13 lettres (En pleine terre, Du blanc au vert) ; Treize Arbres (autre chasse).
+- Vers par énigme : En pleine terre 8, Des paroles 6, Droit au but 13, Inventa 11, Prélude 9, Le feu 7 (+ 21.53), Jeu 9, Poursuis 9, Du blanc au vert 11, Pas à pas 12.
