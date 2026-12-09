@@ -2919,3 +2919,10 @@ Bilan : les échecs n'apportent pas d'extraction ; ils désignent le code (tour 
 - Piste pour le 13 : Jeu donne 143 ; Du blanc au vert a 11 vers (le 11e et dernier = « Où tout s'éclaircira ») ; 143 ÷ 11 = 13. Faiblesses : rien n'indique une division ; Inventa a aussi 11 vers. ≈ 30 %.
 - Rang 11 depuis le début : déjà négatif (§221, §230) ; le 11 servirait plutôt de diviseur que de rang.
 - Consigne ≈ 62 %.
+
+## 254. Tour de Conspectus et jeu de piste « Sur les terres de Mandrin » (photos de l'utilisateur, 9 déc.)
+
+- Photo : tour ronde en ruine couverte de lierre (tour de Conspectus, Saint-Maurice-de-Rotherens). Utilisateur : sur un chemin qui s'arrête, à ≈ 3,33 cm du rond du village de Rochefort (contradiction avec la mesure du 8 déc. : 2,6 → remesure demandée). Échos : « le tour est joué », lianes (lierre), « lève la tête », château en ruine (IS 12). Contre : FAQ (route visible sur la 333), portée et chevron → Borgey ; tour ≈ 1,5 km au sud du belvédère.
+- Plaque près du château : « Sur les terres de Mandrin » ; pictogramme d'une clé ; « mots repères : Château primitif » ; « Ces indices sont à reporter sur la carte aux trésors (disponible au Repaire Louis Mandrin de St Genix Sur Guiers) ».
+- Recherche : jeu de piste du Repaire Louis Mandrin (musée, Saint-Genix) : après la visite, « la carte aux trésors de Louis Mandrin » ; 12 indices dans le Val Guiers (surprise à 6, puis à 12, à l'Office de tourisme) ; en voiture. Existe au moins depuis 2012-2015 (donc avant 2021). Liste des plaques, lieux, mots repères et pictogrammes : non publiée. Tél. 04 76 31 63 16 (même que l'OT Val Guiers) ; repaire-mandrin.fr.
+- ↔ Prélude « Mon dixième est un chemin de lianes et une carte aux trésors » ; FAQ « repères à proximité de la cache ». Hypothèse : l'auteur s'appuie sur ce jeu local (plaques = repères ? pictogrammes = symboles du dessin de Droit au but ?). Non vérifiable sans la carte aux trésors du Repaire.
