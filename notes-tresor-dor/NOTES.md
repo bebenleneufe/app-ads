@@ -3024,3 +3024,10 @@ Photos : chemin en sous-bois ; marches de pierre à l'entrée ; murs bas restaur
 - Lecture : depuis le bout de la route (« la route s'arrête »), « lève la tête » → la butte et ses tours au lierre ; aller « droit » vers elle (coup de tour, §249) ; 2e symbole du dessin = butte.
 - Réserve : toute colline se prête au jeu de mots ; terrain privé (§266) → la butte serait la visée ou un repère, la cache sur un terrain public voisin (chemin, accotement, parcelle communale).
 - Zone de la « Tour » ≈ 48 %.
+
+## 268. Vue aérienne du bout de la route de la « Tour » (capture de l'utilisateur, 9 déc.)
+
+- « Chemin de la Tour » : descend du nord en longeant la lisière ouest d'un bois et s'arrête abruptement près d'un petit bâtiment / d'une aire ; prés à l'est (privés probablement).
+- À proximité : « Tour Opérateur 3G 4G » (antenne de téléphonie, juste à l'est du bout de la route) ; « Ruines de Conspectus » (au nord-est, dans le bois) ; « Table d'orientation des Crozets » (au sud, point de vue public au bord du plateau).
+- Échos possibles : antenne = « tour » moderne, « Des paroles en l'air » ; mât à câbles / haubans = « arbre à lianes » ? (non vérifié) ; table d'orientation = lieu public, panorama (Conspectus = « Beauregard »).
+- Départ de l'approche à pied (FAQ : « le chemin, après l'arrêt de la route, menant à la cache ») = bout du chemin de la Tour. Terrains publics probables : le chemin, la table d'orientation, le site de Conspectus. À vérifier : ce qu'il y a exactement au bout (vue de rue), sentier qui continue ?, statut cadastral du bois et de la table d'orientation.
