@@ -2452,3 +2452,27 @@ Règle vérifiée sur les solutions de Haute-Savoie (7 5 7 5… ; 8 × 8) : l', 
 - Thème des contraires dans le livre : Sade / Sales ; lumière / ombre ; PETIT / grande ; commence / finit ; deux flèches opposées ; « Trouve les extrêmes mélangés » (consigne de méthode ?) ; « dans un sens comme dans l'autre ». Paires voulues ≈ 50 %.
 - Tests de mélange (mot de même rang ; Nᵉ mot de l'une + Nᵉ depuis la fin de l'autre, N = 1 à 20 ; vers contre vers, premier mot / dernier mot ; rangs 1, 3, 4, 5, 7, 12, 13, 14, 31, 34, 35, 41, 43, 57, 75) : rien.
 - À retenir : Prélude (visuel des deux flèches, « surtout utile pour la super solution ») et Jeu (143, vers en 5 / 7, deux François) forment une paire → concentrer la recherche sur Jeu.
+
+## 203. Le 13e mot de chaque énigme, depuis le début ET depuis la fin (9 déc.) — PISTE SÉRIEUSE pour la super solution
+
+Comptage de l'auteur (l', n', d', s' = un mot ; trait d'union sépare ; 143, 4.5.6, 21.53 = un mot ; message télégraphique en clair : « Ici le premier a laissé sa trace / Tu le trouveras et ne le quitteras pas / lui et son illustre maison » ; sans les titres). Ordre du livre.
+
+| Énigme | 13e depuis le début | 13e depuis la fin |
+|---|---|---|
+| En pleine terre | chemin | quatre |
+| Des paroles en l'air | le | Tu |
+| Droit au but | arrête | chemin |
+| Inventa | vers | arbre |
+| Prélude | pas | lianes |
+| Le feu sous la glace | sa | toi |
+| Jeu | Il | rocher |
+| Poursuis… | se | n' |
+| Du blanc au vert | troisième | un |
+| Pas à pas | droit | maître |
+
+- Depuis la fin : cinq noms concrets (chemin, arbre, lianes, rocher, maître) + quatre + un ; aucun autre rang (1 à 49, depuis la fin) n'en a plus de deux. « maître » ↔ « mettre » → « mètres » de Haute-Savoie ; vient de « sois le maître absolu » (vers jamais expliqué).
+- Depuis le début : chemin, arrête, vers, pas, troisième, droit.
+- Justifications : « dans un sens comme dans l'autre » = depuis le début et depuis la fin ; 13 = chiffres extrêmes de 143 (« extrêmes mélangés ») — trouvé après coup ; FAQ : trouver PUIS décrypter ; repères près de la cache ; Prélude : « un chemin de lianes ».
+- Autres ordres (résolution, inverse, fer à cheval) : aucun ne donne une phrase en clair. Lectures possibles : repères (chemin, rocher, arbre à lianes = lierre) ; mouvement (arrête, vers, droit, troisième) ; mesure (quatre / un mètre).
+- Réserves : trouvé par balayage (~100 lignes ; hasard ≈ 1 sur 10) ; rang dépendant de la formulation du message décodé ; ordre de lecture non établi.
+- Estimation ≈ 40 %. Script : rows.py (scratchpad) ; comptes : 41, 20, 76, 57, 60, 38, 50, 51, 57, 70 mots.
