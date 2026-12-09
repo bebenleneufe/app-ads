@@ -2863,3 +2863,10 @@ Pistes non chiffrables :
 - « Pars de la petite ou de la grande » : petit / grand roque (mais masculin) ou grande diagonale ? non tranché.
 - « garde le contrôle, sois le maître absolu », « file » (colonne aux échecs) : vocabulaire compatible, sans usage démontré.
 Conclusion : les échecs ont servi (au mieux) à la géométrie de Pas à pas ; aucune extraction de texte n'en sort.
+
+## 248. Codes restants et déplacements sur un échiquier (question de l'utilisateur, 9 déc.)
+
+Inventaire des codes : 25.33.43.21.52.25 (→ ANTLIA, utilisé) ; 21.53 (→ L.L / E.O, utilisé) ; 73412 (→ Rochefort, SOL MI, utilisé) ; 4.5.6 (→ constellations, utilisé ; FAQ : inutile ensuite) ; 143 (→ clé) ; message Chappe (utilisé) ; pantins 29.92 et 30.73 (→ publier, général en chef ; inversés : charroi, exemplaire ; sens non établi) ; 26.26 = « a » ou « trente-huit » ; IS 4 92.14.1012 (→ 12.10.1492).
+- Seuls restent partiellement inexploités : les pantins et « trente-huit ». Aucun ne tient sur un échiquier (chiffres 0 et 9).
+- La grille 5 × 5 du Feu sous la glace est déjà un « échiquier » à coordonnées ligne-colonne. Déplacements du code ANTLIA : 25(A)→33(N) cavalier ; 33→43(T) tour ; 43→21(L) fou ; 21→52(I) aucun ; 52→25(A) fou. 21→53 : Δ(3, 2), aucun. Pas de logique de pièce.
+- Conclusion : aucun code inutilisé ne donne un déplacement d'échecs.
