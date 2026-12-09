@@ -2979,3 +2979,10 @@ Mesures demandées : (1) Grésy → rond de Rochefort en direct (15,2 attendu ; 
 - Lecture littérale de Droit au but sur Conspectus : « De là [Rochefort], compte un demi-pas » → la tour ; « Lève la tête » → une tour ; « la route s'arrête » → bout de la route au pied ; « Ce n'est que le commencement de ton aventure pédestre » → marche sur place.
 - Borgey : ne garde que la ligne 3 de la portée, la route qui s'arrête (à 3,9 du village / 3,5 du Chau, pas un demi-pas) et les « lianes » (Fils).
 - Estimations : tour de Conspectus ≈ 35 % ; Borgey / Fils ≈ 25 % ; ailleurs ≈ 40 %. Reste à faire : relevé complet des bouts de route sur le cercle de 3,33 cm autour du village.
+
+## 262. Relevé du cercle de 3,33 cm autour du village de Rochefort (utilisateur, 9 déc. soir)
+
+- Deux bouts de route exactement sur le cercle : (1) la tour de Conspectus, au nord-ouest ; (2) à Marcieux, au nord-est, à côté d'un cimetière.
+- Marcieux : rien de notable trouvé (petite commune) ; à côté d'un cimetière, alors que la FAQ dit qu'il n'est pas nécessaire de se rendre près de monuments religieux ou de lieux de culte ; aucun écho dans le texte. Faible.
+- Conspectus : tour (« le tour est joué », « lève la tête »), couverte de lierre, ruine de château, au bout d'une route ; plaque du jeu « Sur les terres de Mandrin » avec renvoi à « la carte aux trésors » ↔ Prélude (ordre du parcours) « Mon dixième [Droit au but] est un chemin de lianes et une carte aux trésors ». Site archéologique (fouilles 2002-2005 selon l'avocat du diable) : statut du terrain et légalité de creuser à vérifier.
+- Estimations : Conspectus ≈ 45 % ; Borgey / Fils ≈ 20 % ; Marcieux ≈ 5 % ; ailleurs ≈ 30 %.

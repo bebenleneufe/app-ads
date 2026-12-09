@@ -1,6 +1,6 @@
 # Le Trésor d'or en Savoie — état au 9 décembre (révisé le soir après quatre audits, voir NOTES §260)
 
-> **Révision** : arrivée Borgey / Fils ≈ 30 %, tour de Conspectus ≈ 25 %, ailleurs ≈ 45 % ; consigne ≈ 45 % ; point exact ≈ 10 %. Le demi-pas de 3,33 cm le long du trait de Grésy est contredit par les autres mesures (≈ 2,95 attendu) : à remesurer. Oreille percée = Miolans (FAQ : « elle » = l'oreille percée, qui attend 143 jours). Ne pas creuser sur cette base.
+> **Révision (9 déc. soir, NOTES §261-262)** : demi-pas le long du trait réfuté (2,5 cm) ; deux bouts de route sur le cercle de 3,33 cm autour du village de Rochefort : tour de Conspectus (≈ 45 %) et Marcieux (≈ 5 %) ; Borgey / Fils ≈ 20 % ; ailleurs ≈ 30 %. Ancienne révision : arrivée Borgey / Fils ≈ 30 %, tour de Conspectus ≈ 25 %, ailleurs ≈ 45 % ; consigne ≈ 45 % ; point exact ≈ 10 %. Le demi-pas de 3,33 cm le long du trait de Grésy est contredit par les autres mesures (≈ 2,95 attendu) : à remesurer. Oreille percée = Miolans (FAQ : « elle » = l'oreille percée, qui attend 143 jours). Ne pas creuser sur cette base.
 
 Carte Michelin 333, 1 cm = 1,5 km. Détail : NOTES.md (sections 1 à 233). Mesures : MESURES.md. Terrain : TERRAIN.md.
 Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles en l'air, Du blanc au vert, En pleine terre, Jeu, Poursuis…, Droit au but.
