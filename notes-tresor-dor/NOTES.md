@@ -2669,3 +2669,10 @@ Comptage : message télégraphique mot codé par mot codé ; 21.53 = deux mots.
 - Plausibilité : discret (pas de repère sur la cache), terre et humus (creusable), loin du vide ; newsletter de septembre 2022 : changements sur la cache = « la nature reprend ses droits » (sous-bois).
 - Ne prouve pas que ce rocher est le bon (≈ 40 %). Produit des estimations : parcours 85 % × consigne 60 % × rocher 40 % ≈ 20 %.
 - Prochain appui possible : reconnaître stèle puis monticule puis rocher dans l'ordre du dessin (photo ou vidéo depuis le parking).
+
+## 226. Combien marchait-on en Haute-Savoie ? (question de l'utilisateur, 9 déc.)
+
+- Dernière énigme « De l'ombre vers la lumière » : toponymes (Ombre, Cons-Sainte-Colombe = la paix / colombe), « Change d'échelle, puis emprunte le chemin » → chemin du Pré de la Dame ; « Une fois sur place, cherche les panneaux ».
+- Sur place : poteau de randonnée trouvé « sans difficulté » ; rochers « derrière les panneaux » ; talus atteint « rapidement » ; ruisseau et deux buses ; on longe le ruisseau jusqu'à la borne 213 ; cinq mètres à l'est. → approche courte, chaque repère en vue du précédent.
+- Conséquences : l'échelle « site des Fils » (stèle, monticule, rocher, un mètre) est celle de l'auteur ; une marche de 1,4 km (Pierre qui Vire) ne lui ressemble pas ; « aventure pédestre » ≠ longue marche. Critère de terrain : les repères doivent se reconnaître en quelques minutes.
+- Phrase jumelle : Haute-Savoie « Ne te décourage pas, / La victoire est bientôt là. » ↔ En pleine terre « Ne te décourage pas / Les quatre victoires sont déjà là. » → « victoire » = on touche au but (pas quatre victoires historiques) ; le vers fournit le « quatre » de la consigne.
