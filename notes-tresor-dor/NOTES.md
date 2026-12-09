@@ -2639,3 +2639,12 @@ Comptage : message télégraphique mot codé par mot codé ; 21.53 = deux mots.
 - 11e depuis le début (à, ne, route, Les, emboîtent, suis, la, il, MIEN, File) : aucune phrase possible quel que soit l'ordre (verbe au pluriel sans sujet, « ne » sans « pas ») ; meilleur fragment « Suis la route, file… » (six mots sans emploi).
 - Titres inclus dans le comptage : rang 11 = un – sa – la – partiras – troisième – haut – vers – était – Mon – le ; rangs 8 à 16 : rien. → les titres ne comptent pas (Haute-Savoie : « corps d'énigmes »).
 - Bilan : rang 11 depuis le début ≈ 10 % ; « première phrase » du rang 13 depuis le début ≈ 30 % ; seule ligne passant le test de Haute-Savoie (dix mots, une phrase, aucun reste) = 13e depuis la fin, ordre du livre : « Quatre traces : chemin, arbre, lianes. Au rocher, N, un mètre. » Probablement une seule ligne, comme en Haute-Savoie.
+
+## 222. Seconde phrase relue : « trace » = verbe (objections de l'utilisateur, 9 déc.)
+
+- Objections : « arbre lianes » = un seul repère, ne ressemble à aucun symbole, et le mât aux dix fils n'existe plus ; « au rocher » sans rapport avec le 3e symbole ; « chemin » à la rigueur le 1er.
+- Relecture : « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. » → les quatre symboles JALONNENT le trajet entre le départ (arbre à lianes = site des Fils, marqué par la stèle) et l'arrivée (le rocher) ; ils ne représentent ni l'un ni l'autre. ≈ 55 %.
+- Conséquence : le rocher est au bout d'une marche (« aventure pédestre » ; FAQ « chemin menant à la cache »), pas à côté de la stèle.
+- Candidats : Pierre qui Vire (1,4 km par le sentier balisé belvédère → Au Fay → Les Sérus → GR ; monolithe ; 3e symbole reconnu par l'utilisateur ; dalle à rigoles = 4e symbole ; cul-de-sac ; « donnait l'heure » ; « descends-la du rocher ») ≈ 40 % ; rocher du belvédère ≈ 15 % ; autre ≈ 45 %.
+- Gênes pour la Pierre qui Vire : sol (lapiaz, peut-on creuser à 1 m au nord ?) ; deux premiers symboles non identifiés sur le sentier ; propriétaire inconnu.
+- À regarder : le sol à un mètre au nord de la Pierre qui Vire ; ce qu'on croise entre Les Sérus et la pierre.
