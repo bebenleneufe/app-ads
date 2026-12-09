@@ -2552,3 +2552,12 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
 - Jugement : pas notre arrivée (contre : tout le tracé ; borne sur la limite du département). À ne pas écarter trop vite : Granier sur la ligne 4 sans figurer dans les textes ; « commence et finit en Savoie » ; calcul (± 1 cm) ≈ 22 cm de la flèche pour 22,8 (ligne 5). ≈ 10 %. « Un quatre » = borne / marque 14 quelque part ≈ 25 %.
 - Mesure optionnelle : distance à la flèche du Grand Manti ou de l'Alpette.
 - Utile : avant 1860 la frontière suivait le Rhône puis le Guiers au pied du site des Fils (bornes 1 à 5).
+
+## 212. Vérification du comptage par l'utilisateur (9 déc.)
+
+- L'utilisateur confirme le comptage sur le livre pour toutes les énigmes, sauf une réserve sur Le feu sous la glace : il compterait 21.53 comme DEUX mots → 13e depuis la fin = « au » (au lieu de « toi »). Argument : l'erratum officiel écrit « tes L.L » (deux éléments). Autres variantes : 21.53 non compté → « Réchauffe » ; non compté et « Réchauffe-toi » en un mot → « département » (peu probables).
+- 13e depuis le début inchangé (« sa ») : première phrase intacte.
+- Seconde ligne avec « au », à rebours : chemin – n' – rocher – quatre – un – trace – maître – au – arbre – lianes → fin lisible : « trace… mètre au arbre lianes » (mesure rapportée à l'arbre aux lianes = site des Fils).
+- Lecture « dans un sens comme dans l'autre » : première ligne à l'endroit, seconde à rebours.
+- Estimations : « au » ≈ 55 %, « toi » ≈ 35 %. Début de la seconde ligne (« chemin, n', rocher, quatre, un ») non résolu : quatre puis un, 41, ou 4,1. Rocher = l'autre extrémité de la mesure ; à identifier sur le terrain.
+- Photos des fiches touristiques du belvédère (Cirkwi) : panoramas seulement, rampe en bois de l'aire d'envol ; rien sur le sol autour de la stèle.
