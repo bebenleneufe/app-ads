@@ -2896,3 +2896,18 @@ Agent « vocabulaire » :
 Agent « tests » (10 familles testées par programme) : nombres comme cases (25/36 valides ; coups de tour au niveau du hasard, p = 0,86) ; roque appliqué aux rangées de 8 ; spirale de la tour sur 6 × 6 ; colonnes de la mise en page réelle (4, 8, 4, 10, 4, 6) ; une paire sur 5 ou 8 (valeur de la tour) ; nombres du livre en paires Chappe (21-53 affaisser, 14-3 dénouer, 73-41 ayant eu, 5-6 Nord…) ; 32 mots des titres en position de départ (tours aux coins : EN / AIR / HÉSITATION / PAS) ; colonnes des poèmes, acrostiches, téléstiches ; lectures à rebours ; échiquier de lettres (79 lettres, pas de 8 × 8). Tout négatif. Densité du vocabulaire : 1 585 trous sur 9 604 paires → un mot ≈ 5 fois sur 6.
 - Pistes retenues par les deux : (1) tour = château → IS 12 (quatre tours par partie = quatre châteaux, à mi-parcours, 5e énigme) ; (2) tour Chappe. Source à trouver : F. Charpin, « Le télégraphe Chappe en Savoie et la ligne Lyon-Turin ».
 Bilan : les échecs n'apportent pas d'extraction ; ils désignent le code (tour Chappe) et l'énigme des châteaux.
+
+## 252. Le Prélude lu dans l'ordre du LIVRE (idée de l'utilisateur, 9 déc.)
+
+| Vers | Ordre du parcours | Ordre du livre |
+|---|---|---|
+| 1 fait régner l'ordre | Prélude | En pleine terre (gamme do→la dans l'ordre ; C, trière, extrêmes alignés) — bon |
+| 2-3 emboîtent le pas | Inventa, Le feu (pas de géant, PETIT pas) | Des paroles (« ne le quitteras pas ») + Droit au but (« demi-pas », « aventure pédestre ») — bon |
+| 4 ralentit le rythme | Pas à pas (« modère ton allure ») | Inventa (vers réguliers de 5 mots) — faible |
+| 5 et 8 sont des jeux | Des paroles (échecs), Jeu (421) | Prélude (un prélude se joue), Poursuis (« caché » : cache-cache) — moyen |
+| 6 change de couleur | Du blanc au vert | Le feu sous la glace (rouge → blanc) — bon |
+| 7 donne le tempo | En pleine terre (hymne) | Jeu (« Il est temps d'avancer », « 143 journées précisément ») — bon |
+| 9 donne l'heure | Poursuis (cadran) | Du blanc au vert (« Trace un rai vers l'ombre » = style d'un cadran) — bon |
+| 10 chemin de lianes, carte aux trésors | Droit au but | Pas à pas — faible |
+- 5 vers sur 8 tiennent bien dans l'ordre du livre → Prélude probablement construit pour les deux ordres ↔ deux flèches opposées, « dans un sens comme dans l'autre » : parcours dans l'ordre du Prélude, super solution dans l'ordre du livre (ce que nous faisons).
+- Répond en partie à l'objection §239 (« un seul sens utilisé »). Consigne ≈ 60 %.
