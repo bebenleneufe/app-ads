@@ -2542,3 +2542,13 @@ Ordre (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles
 - Phrase : « Lianes, arbre : toi, mètre, trace un-quatre, rocher, n', chemin. » ≈ 35 %.
 - Recherche en ligne (fiches du belvédère, dépliant) : aucune mention de borne. Non concluant.
 - Vérifications à distance : vue de rue 2019 (borne près du parking ou de la stèle) ; plan cadastral (limites de A 1485) ; coup de fil au Radio-Musée Galletti ou à la mairie de Saint-Maurice-de-Rotherens.
+
+## 211. Bornes frontière Dauphiné / Savoie (page trouvée par l'utilisateur, 9 déc.)
+
+Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (lue en entier).
+- Bornage de 1760-61 (PV du 4/04/1761), rétabli en 1822 (PV de Lyon, 1825), abandonné en 1860. Croix de Savoie d'un côté, lys de l'autre, numéro ; trait gravé sur le dessus donnant la limite et la direction des bornes voisines. Limite Isère / Savoie actuelle.
+- Numérotation : 1 à 4 dans l'Ain ; 5 Saint-Genix-sur-Guiers ; 6 Pont-de-Beauvoisin (pont du Guiers) ; 7 Les Échelles / Entre-deux-Guiers ; 8 pont Saint-Martin ; 9, 10 Saint-Pierre-d'Entremont ; 11 (socle au bord du précipice) ; 12 à 36 Hauts de Chartreuse (15 à 18 prairie de l'Alpettaz sous le Grand Manti ; 29-30 croix de l'Alpe ; 36 col de l'Alpette) ; 37-38 disparues ; 40 à 44 sous le Granier ; 45 à 49 le long du Glandon.
+- Borne n° 14 : « usure due aux frottements des vaches en pâture l'été » ; pas de coordonnées ; entre la 13 et la 15 → alpages des Hauts de Chartreuse, au-dessus de Saint-Pierre-d'Entremont, ≈ 30 km au sud du Borgey.
+- Jugement : pas notre arrivée (contre : tout le tracé ; borne sur la limite du département). À ne pas écarter trop vite : Granier sur la ligne 4 sans figurer dans les textes ; « commence et finit en Savoie » ; calcul (± 1 cm) ≈ 22 cm de la flèche pour 22,8 (ligne 5). ≈ 10 %. « Un quatre » = borne / marque 14 quelque part ≈ 25 %.
+- Mesure optionnelle : distance à la flèche du Grand Manti ou de l'Alpette.
+- Utile : avant 1860 la frontière suivait le Rhône puis le Guiers au pied du site des Fils (bornes 1 à 5).
