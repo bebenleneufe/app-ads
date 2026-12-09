@@ -25,6 +25,7 @@ Seules ces mesures font foi. Mes calculs par coordonnées se trompent d'environ 
 | Le Borgey / bout de la route | 11,4 (11,5 en première mesure) | ligne 3 |
 | Bout du chemin de la tour de Conspectus | 12,5 | tracé comme une route sur la 333 |
 | Tour de Conspectus | ≈ 12,6 | |
+| Symbole « Tour » (ruines, 3 points) = Conspectus / Mauchamp | 12,6 à 12,8 | symbole large ; un seul symbole sur la 333 pour les deux sites (≈ 300 m) |
 | Montmélian | 12,0 | |
 | Champagneux | 12,8 | étendu |
 | Château (« Chau ») de Rochefort | 14,0 | |
@@ -60,6 +61,8 @@ Barre de début : perpendiculaire à la flèche là où la flèche prolongée ve
 | Rochefort (village) → bout de la route du Borgey | 3,9 |
 | Rochefort → Tour (Conspectus) | 2,6 le 8 déc. ; 3,3 le 9 déc. ; 3e mesure (9 déc. soir) : **≈ 3,0 jusqu'au bout de la route, ≈ 3,33 jusqu'à la tour elle-même** |
 | Rochefort (village) → belvédère des Fils | ≈ 4 |
+| Rochefort (village) → bout du chemin de la « Tour » | 3,33 (mesure du 9 déc. soir, 2e série) |
+| Rochefort (village) → symbole « Tour » | ≈ 3,1 (2e série) ; mesures précédentes 2,6 / 3,3 / 3,33 |
 | Montbel → belvédère des Fils | 4,5 |
 | Montbel → bout de la route du Borgey | 4,2 |
 | La Féclaz → Rochefort | 14,5 |

@@ -3002,3 +3002,10 @@ Photos : chemin en sous-bois ; marches de pierre à l'entrée ; murs bas restaur
 - Non fouillé / non restauré apparemment (envahi de lierre), mais monument historique en bord de falaise : prudence.
 - Estimations : zone Mauchamp / Conspectus ≈ 50 % (Mauchamp en tête) ; Borgey / Fils ≈ 15 % ; Marcieux ≈ 3 % ; ailleurs ≈ 32 %.
 - À mesurer : Rochefort (village) → symbole ou nom de Mauchamp ; Mauchamp → flèche (portée ?) ; est-il imprimé sur la 333 ?
+
+## 265. Le symbole « Tour » sur la Michelin (utilisateur, 9 déc. soir)
+
+- Sur la 333 : le mot « Tour » avec le symbole de ruines (trois points), un seul symbole pour Conspectus et Mauchamp (≈ 300 m, 0,2 cm).
+- Rochefort (village) → bout du chemin : 3,33 ; → symbole : ≈ 3,1. Distance à la flèche : 12,6-12,8 (hors des lignes de la portée).
+- « le tour est joué » ↔ la carte imprime littéralement « Tour » au point d'un demi-pas, au bout d'une route.
+- Estimations : zone de la « Tour » (Mauchamp / Conspectus) ≈ 55 % ; Borgey / Fils ≈ 15 % ; ailleurs ≈ 30 %. Les mesures fluctuent de 2-3 mm d'une série à l'autre : ne pas surinterpréter les décimales.
