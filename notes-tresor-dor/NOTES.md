@@ -2850,3 +2850,16 @@ Savoie : même tour d'échecs sur Des paroles en l'air (36 nombres).
 - Zigzag du cavalier à travers les 10 poèmes (ligne = poème, colonne = rang du mot, ± 2), ordre du livre ou du parcours, depuis le début ou la fin, départ rang 1 à 3 (≈ 2 000 chemins) : rien (meilleur : « De premier demi-pas d' et suis regarde hors est File »).
 - Aucun poème de Savoie n'a un nombre carré de mots ni des vers égaux : pas d'échiquier de mots comme en Haute-Savoie.
 - Bilan : la lecture du cavalier ne se transpose pas mécaniquement. La tour sert sans doute à « mon cinquième… est un jeu » (Prélude) et aux châteaux (IS 12). Curiosité : « roc » = ancien nom de la tour aux échecs (d'où « roquer ») ↔ ROChefort ? Non retenu.
+
+## 247. Qu'a-t-on vraiment tiré des échecs ? (objection de l'utilisateur, 9 déc.)
+
+Objection juste : jusqu'ici, rien de concret, seulement une étiquette (« jeux » du Prélude, « château » de l'IS 12).
+Tests :
+- 36 nombres en 6 × 6 lus comme une tour (colonnes ↓, ↑, en boustrophédon ; lignes réelles en boustrophédon) puis décodés : bruit (« Brésil, éperon, flottille… »).
+- Notation numérique des échecs par correspondance (ICCF, chiffres 1 à 8) : impossible, 11 chiffres 0 ou 9 sur 72.
+- Les dix titres font exactement 32 mots (règle de l'auteur) = 32 pièces d'un jeu d'échecs, ou un demi-échiquier 8 × 4 ; zigzags du cavalier sur grilles 8 × 4 et 4 × 8 (ordre du livre et du parcours) : bruit.
+Pistes non chiffrables :
+- Pas à pas : « modère ton allure » (allures du cheval), « pas », « File tout droit ex-quadra et en trois pas » = un trajet en L (le long de la flèche puis à l'équerre) = le saut du cavalier ; comme en Haute-Savoie (« Rappelons-nous le cheval de l'énigme précédente »), le cheval serait dans l'énigme qui précède la tour (Pas à pas = étape 4, Des paroles = étape 5).
+- « Pars de la petite ou de la grande » : petit / grand roque (mais masculin) ou grande diagonale ? non tranché.
+- « garde le contrôle, sois le maître absolu », « file » (colonne aux échecs) : vocabulaire compatible, sans usage démontré.
+Conclusion : les échecs ont servi (au mieux) à la géométrie de Pas à pas ; aucune extraction de texte n'en sort.
