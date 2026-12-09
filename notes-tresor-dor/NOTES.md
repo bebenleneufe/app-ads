@@ -2835,3 +2835,9 @@ Savoie : énigme « JEU » ; « Plein d'espoir, regarde vers la LUMIÈRE » + «
 - « journées » : mot distinct mais apparenté à « jour » (« un jour viendra où tout s'éclaircira »), comme diaphane / limpide en Haute-Savoie ; journée = durée du jour, de la lumière (thème lumière / diaphane). Explication plausible du choix.
 - 222 : rangs 2 et 22 (début / fin) = bruit ; vocabulaire 1854 : 22-2 « ce que », 2-2 « quatre cents », 2-22 vide. Rien.
 - Curiosité : 365 = 5 × 73 (73 = Savoie, cf. 73412) contre 143 = 11 × 13 : « non pas 5 × 73 mais 11 × 13 ». Non exploitable.
+
+## 245. IS 12 (quatre châteaux) : rapprochement avec Des paroles en l'air ; rappel forum sur les deux flèches (9 déc.)
+
+- IS 12 « À mi-parcours, trouve les quatre châteaux » ; FAQ : même énigme, en Savoie, vrais châteaux ou ruines. 5e énigme sur 10 = Des paroles en l'air = mi-parcours exact ; visuel = tour d'échecs (rook, « castle » en anglais) ; Prélude « mon cinquième et mon huitième sont des jeux » (échecs, 421) ; message : « … lui et son illustre maison » → la Maison de Savoie → ses quatre résidences successives (Charbonnières/Aiguebelle, Montmélian, Le Bourget-du-Lac, Chambéry), déjà surlignées par l'utilisateur.
+- Réconciliation : les quatre châteaux viennent de la 5e énigme (message + tour), la charade de Du blanc au vert peut rester les quatre sommets du Mont du Chat. IS 12 ainsi expliquée ≈ 45 % (rôle : validation ; pas d'usage pour la super solution).
+- Rappel forum (§ ~1788) : « les deux flèches du visuel = on parcourt les énigmes à l'endroit (parcours sur la carte) puis à l'envers (extraction de la super solution) » (zarquos, jube, 2022) → appui pour « dans un sens comme dans l'autre » = parcours dans un sens, extraction dans l'autre (comptage depuis la fin).
