@@ -2360,3 +2360,12 @@ Non expliqué (trous) :
 - Miolans : château mais hors portée (3,66) → ne remplissait pas « et une note ». Lecture : Sade sert deux fois (histoire → Miolans ; nom → Saint-François-de-Sales).
 - Non expliqués avec ce lieu : « descends-la du rocher », « rends-lui sa liberté ».
 - Estimation : Saint-François-de-Sales = oreille percée ≈ 45 %.
+
+## 191. Saint-François-de-Sales à 6,7 cm de Grésy sur la flèche = un pas (utilisateur, 9 déc.) — RÉSULTAT FORT
+
+- En pleine terre : « À un pas et à mi-chemin, trouve les extrêmes mélangés » ; FAQ : un seul endroit, à la fois à un pas et à mi-chemin ; C, trière, extrêmes alignés.
+- Trière = bateau perdu (Grésy). Saint-François-de-Sales : sur la flèche, à un pas de Grésy. « Extrêmes mélangés » = François de SADE (le libertin) et François de SALES (le saint) dans un même nom. Remplace le X d'AIX.
+- Conséquence : C à deux pas de Grésy sur la flèche (13,3 cm). Candidat (calcul, ± 1 cm) : Mont Colombier (Bauges), sur ou près de la flèche, vers 11 cm → « De C(olombier), regarde vers la trière (Christophe COLOMB) ». À mesurer : ce qu'il y a à 13,3 cm de Grésy sur la flèche ; position du Colombier.
+- Enchaînement 7 → 8 : François de Sales (En pleine terre) puis François de Sade (Jeu, 143 jours, Miolans), comme La Mole / Le Môle.
+- Estimations : Saint-François-de-Sales = extrêmes mélangés ≈ 75 % ; = oreille percée ≈ 40 % ; C = Molard Noir ≈ 15 %.
+- Attention : le Molard Noir reste sur la ligne 2 de la portée (5,7), indépendamment de son rôle de « C ».
