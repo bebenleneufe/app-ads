@@ -16,7 +16,7 @@ Lecture retenue : « Quatre tracent le chemin, de l'arbre à lianes au rocher. N
 - **Arbre à lianes** : le site des Fils (dix fils de l'antenne de 1912), marqué par la stèle.
 - **Quatre** : les quatre symboles du dessin de « Droit au but ».
 - **Rocher** : à identifier. Il doit être petit, à dessus plat, de la taille d'une borne : en Haute-Savoie la boussole se posait au centre du repère. Candidats : rocher plat du belvédère, à droite du monticule, près du mât blanc (40 %) ; autre (50 %) ; Pierre qui Vire (10 %, trop grosse).
-- **N, un mètre** : un mètre au nord du rocher.
+- **N, un mètre** : un mètre au nord du rocher (45 %). Réserve : en Haute-Savoie l'auteur écrivait « est » en toutes lettres ; si « n' » n'est pas le nord, la direction serait l'est (25 %, par « Du blanc au vert », E.O, l'ombre de six heures du soir). À un mètre, nord et est ne sont séparés que d'un mètre et demi.
 
 ## Les quatre symboles à reconnaître, dans l'ordre
 

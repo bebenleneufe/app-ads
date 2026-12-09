@@ -2700,3 +2700,11 @@ Conséquences chez nous :
 - 6,36 = un seul nombre décimal (un mot) ; 21.53 = deux codes séparés par un point, comme les paires du message télégraphique ; erratum « L.L » (deux lettres) → 21.53 = deux mots → 13e depuis la fin du Feu sous la glace = « au ». Mon précédent (6,36) ne s'applique pas.
 - « au rocher » = français correct sans ajout. « au » ≈ 65 %, « toi » ≈ 30 %.
 - Consigne retenue : quatre – trace – chemin – arbre – lianes – au – rocher – n' – un – maître = « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. » Fin identique dans les deux versions. TERRAIN.md remis à jour.
+
+## 229. « n' » = nord ? Objection de l'utilisateur (tableau de la super solution de Haute-Savoie), 9 déc.
+
+- Haute-Savoie : « De là, tu pars cinq mètres à l'est » sort en toutes lettres (« à », « l' », « est ») ; la 10e énigme (texte décodé trop court) ne fournit rien. L'auteur aurait pu écrire « nord ».
+- Contre N : seul mot de la ligne à lire comme une lettre ; « maître » = jeu de sons, pas d'abréviation.
+- Pour N : FAQ « Il faut ensuite décrypter cette super solution » (rien à décrypter en Haute-Savoie) ; boussole « nécessaire à l'étape ultime » → un point cardinal doit figurer ; aucun « est / sud / ouest / nord » dans les dix mots, seul « n' » peut porter la direction.
+- Autres lectures : négation (pas de phrase) ; mot sans rôle (mais « n'un » ne veut rien dire) ; direction ailleurs (est : « Du blanc au vert », E.O, ombre de VI du soir).
+- Estimations : nord ≈ 45 % ; est ≈ 25 % ; autre ≈ 30 %. Rocher et « un mètre » inchangés ; à un mètre, nord et est sont distants d'≈ 1,4 m.
