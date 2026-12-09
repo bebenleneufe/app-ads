@@ -2616,3 +2616,11 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
 - Non compris : « pas vers sa droite » (un pas, ou pas à droite ? droite de quoi ?) ; « troisième chemin » (trois chemins sur place ?) ; au / toi ; quel rocher.
 - Direction : N (dans la consigne) remplace l'est déduit du cadran (§213, retiré).
 - Estimations : « Au rocher, N, un mètre » = consigne finale ≈ 60 % ; rocher du site des Fils (à droite du monticule) ≈ 45 % ; les deux ≈ 30 %.
+
+## 219. Doute de l'utilisateur sur la première ligne (9 déc.)
+
+- Objection : « Pas vers sa droite, quitteras troisième chemin, il s'arrête » paraît étrange et inutile, puisque la carte mène déjà au belvédère.
+- Réévaluation : la seconde ligne (depuis la fin, ordre du livre) se suffit, comme l'unique ligne de Haute-Savoie. La première : bancale, fait double emploi avec le dessin, demande un autre ordre (choix possiblement opportuniste) ; « Il / se / arrête » = trois mots courants.
+- Rôle possible si voulue : mode d'emploi de la marche entre le bout de la route et la cache (FAQ : « le chemin, après l'arrêt de la route, menant à la cache », non balisé).
+- Estimations : seconde ligne = super solution ≈ 60 % (inchangé) ; première ligne voulue ≈ 45 % (au lieu de 80 %). Sans effet sur la consigne finale (rocher, N, un mètre).
+- Test : plusieurs chemins partant du bout de la route, le troisième s'arrêtant au belvédère ?
