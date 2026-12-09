@@ -2815,3 +2815,9 @@ Mots (règle de l'auteur) : 40. Rangs : De1 C2 regarde3 vers4 la5 trière6 A7 un
 - **« De là, compte un demi-pas » = « De LA »** : de la note la (Rochefort) monter d'un cran → si (ligne 3) = notre construction (demi-pas de 3,33 cm jusqu'à la ligne 3). Borgey ≈ 88 %.
 - Gamme à travers le livre : do (« De C ») … la (En pleine terre) → « Si, rusé… » (premier mot de Poursuis) → « Droit au bUT » (dernier mot du dernier titre) : commence et finit sur do (« Mon tout commence et finit… »). Faible (trouvé après coup).
 - Super solution : rien de direct. Do = interligne 2-3 non mesuré près du belvédère.
+
+## 242. Rangs donnés par le solfège (note du lieu de chaque énigme sur la portée) : négatif (9 déc.)
+
+- Note de chaque énigme (clé de sol, flèche = fa ; do 1 … si 7) : Inventa, Le feu, Pas à pas, Des paroles, Jeu = fa (4) ; Du blanc au vert, En pleine terre = ré (2) ou C = do (1) ; Poursuis = la (6) ; Droit au but = si (7) ; Prélude sans lieu.
+- Rang = note × k (k = 1, 2, 3, 7, 13), depuis le début ou la fin : bruit dans tous les cas (ex. « C a la du · une d' caché premier modère »).
+- Dernière idée de lecture « solfège » mécanique écartée.
