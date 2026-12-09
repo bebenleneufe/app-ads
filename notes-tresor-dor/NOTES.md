@@ -2577,3 +2577,13 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
 - Avec les phrases : « troisième » = le rocher (3e repère) ; « rocher, quatre, mètre, arbre, lianes » ; direction est (§213) → du rocher, quatre mètres vers l'est (vers l'intérieur du plateau).
 - Estimations : dessin = site des Fils ≈ 60 % ; rocher = 3e symbole et départ de la mesure ≈ 45 % ; quatre mètres à l'est du rocher ≈ 30 %.
 - À vérifier : ordre réel des objets depuis le parking (stèle, monticule, rocher ?).
+
+## 215. « Magnus Blue » (Haute-Savoie) relu : blasons, traversées (9 déc.)
+
+- Procédé : visuel → blason d'une commune (trois chabots = Saint-Jorioz, ancien nom latin Macellum) ; comptage de traversées (« huit fois le fils de Jupiter » = Terminus, dieu des bornes → huit passages de frontière ; « à trois reprises Neptune » = trois lacs).
+- Armorial des communes de la Savoie (Wikipédia, lu) :
+  - Aix-les-Bains : « De gueules à une étoile d'or au point du chef » ↔ pentacle d'Inventa (départ = Grésy-sur-Aix, commune voisine). ≈ 60 %.
+  - Chignin : « De gueules au chevron d'hermine » ↔ chevron d'En pleine terre (moucheture d'hermine = le point barré ?) ; seul autre chevron : Villard-Léger (chevron renversé). Chignin commence par C ; tours de Chignin = ruines de château.
+  - Pas de blason connu : Rochefort, Grésy-sur-Aix, Gresin, Gerbaix, Loisieux. Aiguebelle : coupé de Savoie et trois anguilles.
+- Variante S2 renforcée : Grésy – La Féclaz = 6,6 cm (un pas, mesuré) ; « extrêmes mélangés » = FÉCLAZ (feu + glace) ; un seul endroit « à un pas et à mi-chemin » (FAQ) ; C à deux pas (13,3 cm) : Mont Saint-Michel (mesuré dans le prolongement) ou Chignin (voisin) ? Mesure demandée : alignement Grésy – La Féclaz – Chignin et distance Grésy – Chignin. S2 ≈ 45 %, Molard Noir ≈ 40 %.
+- « Deux océans, tu traverseras » / « têtes couronnées, tu croiseras » : possibles comptages de traversées (non mesuré).
