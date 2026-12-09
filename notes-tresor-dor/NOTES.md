@@ -2376,3 +2376,10 @@ Non expliqué (trous) :
 - Partage entre les énigmes : En pleine terre y conduit (« à un pas », extrêmes mélangés Sade / Sales) ; Jeu le nomme (« Il te faut trouver l'oreille percée. SUR PLACE, elle t'attend » = on y est déjà), puis bascule de Sales à Sade (143 jours, rocher, liberté → Miolans, le rocher de l'évasion).
 - Parcours révisé : extrêmes mélangés et oreille percée = Saint-François-de-Sales ; Miolans = le rocher ; point C à rouvrir (sur la flèche à deux pas de Grésy, 13,3 cm ; candidat Mont Colombier / Christophe Colomb, par calcul seulement) ; fin inchangée (Rochefort → demi-pas → ligne 3 → Borgey).
 - Mesure en attente : ce qu'il y a sur la flèche à 13,3 cm de Grésy ; position du Mont Colombier.
+
+## 193. Sur la flèche : une départementale à 13,3 cm, l'Isère à 20 cm (utilisateur, 9 déc.)
+
+- C à deux pas de Grésy sur la flèche : réfuté (rien de nommé à 13,3 cm). Saint-François-de-Sales inchangé.
+- FAQ (C, trière, extrêmes alignés) + Grésy et Saint-François sur la flèche → C est sur la droite de la flèche : Molard Noir et Mont Saint-Michel éliminés comme point C.
+- Lectures restantes : (1) C = autre lieu de la flèche, candidat Mont Colombier (Christophe Colomb), position à mesurer ≈ 35 % ; (2) C = la Grande Casse (C majuscule, cf. PETIT) : « du soleil, regarde vers Grésy » ≈ 25 % ; (3) « à mi-chemin » = sur le chemin du MI (flèche = ligne du mi, ligne du bas en clé de sol) ≈ 30 %.
+- L'Isère est à 20 cm (trois pas) de Grésy le long de la flèche : noté, sans emploi.

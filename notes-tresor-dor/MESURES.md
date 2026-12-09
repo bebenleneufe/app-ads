@@ -9,6 +9,8 @@ Seules ces mesures font foi. Mes calculs par coordonnées se trompent d'environ 
 |---|---|---|
 | Grésy-sur-Aix, Grande Casse | 0 | sur la flèche (52 cm de long) |
 | Saint-François-de-Sales | 0 | « EST sur la flèche », à 6,7 cm de Grésy (un pas) |
+| Sur la flèche à 13,3 cm de Grésy | 0 | une départementale, rien de nommé |
+| Sur la flèche à 20 cm de Grésy | 0 | l'Isère |
 | Miolans | 3,66 | |
 | Molard Noir | 5,7 | ligne 2 |
 | Crève-Tête | 5,7 | ligne 2 ; à 3-4 mm du trait à l'équerre |
