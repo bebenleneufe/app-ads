@@ -2484,3 +2484,7 @@ Comptage de l'auteur (l', n', d', s' = un mot ; trait d'union sépare ; 143, 4.5
 2. Titre = lieu par synonyme (aulne = verne → La Vernaz) ↔ Verthemex (« au vert »), La Féclaz (feu / glace) : à relire titre par titre.
 3. Visuel → blason (feuille = blason de La Vernaz) ↔ chevron d'En pleine terre (château de Chevron à Mercury, 6,5 cm de la flèche), ☉, pentacle, tour : comparer aux blasons des communes du parcours.
 - Autres : nombre repris de l'énigme précédente comme clé (13 − 10 = 3 → César + 3) ↔ signe moins devant ANTLIA (80 − 2).
+
+## 205. La Léchère : pas sur la flèche (utilisateur, 9 déc.)
+
+- Candidat L.L = La Léchère écarté. Le procédé (L.L = initiales, comme DD en Haute-Savoie) reste noté, sans candidat (≈ 15 %).
