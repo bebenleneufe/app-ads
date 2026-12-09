@@ -2955,3 +2955,9 @@ Carte : Mont Tournier, Saint-Maurice-de-Rotherens, Rochefort, col du Banchet, Av
 - Sites lisibles : 1 Croix de Sasseigne (près de Grésin, symbole croix) ; 2 … Galletti ; 4 BELVÉDÈRE DES CHENEVIÈRES (symbole soleil, entre Sainte-Marie-d'Alvey et Rochefort) ; 6 Avressieux (église) ; 7 église (près du Guiers) ; 8 chapelle de Pigneux ; 9 col du Banchet (symbole personnage) ; 10 église des Carmes ; 11 commanderie des Échelles (symbole pistolet) ; 12 Saint-Christophe-la-Grotte (symbole grotte). Une grotte et un autre symbole près de Verel-de-Montbel / Domessin. 3 = Conspectus (plaque vue).
 - Pas de plaque aux Fils. Nouveau lieu : belvédère des Chenevières (à situer et mesurer).
 - Vocabulaire commun avec notre chasse : « carte aux trésors » (Prélude), « repère » (FAQ : « repères à proximité de la cache »), « dessin gravé ». Lien d'auteur non démontré.
+
+## 259. Carte aux trésors Mandrin, 3e photo (plus nette), 9 déc.
+
+- 1 = croix près de Gresin ; 2 = Saint-Maurice-de-Rotherens, pictogramme d'antenne (ondes) = Radio-Musée Galletti ; 4 = belvédère des Chenevières, pictogramme soleil, près de Sainte-Marie-d'Alvey (au pied de la montagne, au nord-est de Rochefort, hors de notre zone d'arrivée) ; **5 = « Village de Rochefort »** (plaque dans le village, notre étape 9) ; 6 Avressieux ; 7 et 8 églises près du Guiers (8 près du Repaire Louis Mandrin, Saint-Genix) ; 9 col du Banchet ; grotte non numérotée près de Verel-de-Montbel ; 10 Pont-de-Beauvoisin ; 11 Les Échelles (pistolet) ; 12 Saint-Christophe-la-Grotte. 3 (Conspectus) hors cadre.
+- La clé et les pièces de la photo sont du décor (le pictogramme de Conspectus est aussi une clé).
+- À obtenir si possible : dessin gravé et mot repère de la plaque n° 5 (village de Rochefort) et des plaques du plateau (1, 2, 3).
