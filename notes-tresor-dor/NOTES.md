@@ -2911,3 +2911,11 @@ Bilan : les échecs n'apportent pas d'extraction ; ils désignent le code (tour 
 | 10 chemin de lianes, carte aux trésors | Droit au but | Pas à pas — faible |
 - 5 vers sur 8 tiennent bien dans l'ordre du livre → Prélude probablement construit pour les deux ordres ↔ deux flèches opposées, « dans un sens comme dans l'autre » : parcours dans l'ordre du Prélude, super solution dans l'ordre du livre (ce que nous faisons).
 - Répond en partie à l'objection §239 (« un seul sens utilisé »). Consigne ≈ 60 %.
+
+## 253. Prélude, vers 7, ordre du livre : Jeu (tempo) + Du blanc au vert (heure) = le montage de la super solution (9 déc.) — IMPORTANT
+
+- « Mon septième donne le tempo et mon neuvième l'heure » : ordre du livre → 7e = Jeu, 9e = Du blanc au vert = exactement les deux énigmes du montage repris de Haute-Savoie (§243) : Jeu porte le nombre (143 ↔ « Diaphane vaudra 41 », Terrain de jeu), Du blanc au vert porte l'appel (« un jour viendra où tout s'éclaircira » ↔ « Maintenant, tout est limpide »). Tempo = cadence de comptage ; heure = moment où tout s'éclaire. Dans l'ordre du parcours le même vers désigne l'hymne et le cadran : double emploi.
+- 143 = nombre-clé ≈ 85 %.
+- Piste pour le 13 : Jeu donne 143 ; Du blanc au vert a 11 vers (le 11e et dernier = « Où tout s'éclaircira ») ; 143 ÷ 11 = 13. Faiblesses : rien n'indique une division ; Inventa a aussi 11 vers. ≈ 30 %.
+- Rang 11 depuis le début : déjà négatif (§221, §230) ; le 11 servirait plutôt de diviseur que de rang.
+- Consigne ≈ 62 %.
