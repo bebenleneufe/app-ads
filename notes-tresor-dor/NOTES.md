@@ -2738,3 +2738,10 @@ Résultat : « fixe fin 13 » en tête ; progressifs et clés = bruit ; alternan
 Réserve : le tri automatique utilise un lexique de terrain inspiré de la ligne déjà trouvée → prouve l'absence de rivale du même genre, pas l'absence de tout autre message. Les 30 premières lignes de chaque famille ont été lues.
 Scripts conservés : sources/rows.py, sources/combinaisons_rangs.py.
 Consigne maintenue ≈ 70 %. Non résolus : rôle du 11 ; « n' ».
+
+## 233. 143 = 11 × 13 : « 11e énigme » × « 13e mot » (lecture de l'utilisateur, 9 déc.)
+
+- FAQ : « une 11ème énigme ou super solution » → réponse « Effectivement, il y a bien une super solution ». 11 = numéro de l'énigme (la super solution), 13 = rang du mot depuis la fin.
+- Appuis : décomposition unique de 143 ; « précisément » ; les 143 jours de Sade restent vrais (comme « Diaphane vaudra 41 » était un vrai score) ; explique que le rang 11 ne donne rien (MIEN au 11e mot = hasard).
+- Faiblesses : rien ne dit de factoriser ; attribution 11 / 13 à deviner ; comptage depuis la fin à déduire de « dans un sens comme dans l'autre ».
+- Estimations : cette lecture ≈ 45 % ; 11 × 13 sans rôle du 11 ≈ 15 % ; autre raison ≈ 30 % ; extrêmes de 143 ≈ 10 %. La consigne ne dépend pas de cette explication.
