@@ -2476,3 +2476,11 @@ Comptage de l'auteur (l', n', d', s' = un mot ; trait d'union sépare ; 143, 4.5
 - Autres ordres (résolution, inverse, fer à cheval) : aucun ne donne une phrase en clair. Lectures possibles : repères (chemin, rocher, arbre à lianes = lierre) ; mouvement (arrête, vers, droit, troisième) ; mesure (quatre / un mètre).
 - Réserves : trouvé par balayage (~100 lignes ; hasard ≈ 1 sur 10) ; rang dépendant de la formulation du message décodé ; ordre de lecture non établi.
 - Estimation ≈ 40 %. Script : rows.py (scratchpad) ; comptes : 41, 20, 76, 57, 60, 38, 50, 51, 57, 70 mots.
+
+## 204. « Proche de l'aulne » (Haute-Savoie) relu : sigles, titres-synonymes, blasons (9 déc.)
+
+1. Mot prononcé comme une lettre → initiale : « Lance deux fois ton dé » = DD ; « Pentagramme Des Géants » = PDG ; DDPDG retourné (flèche bidirectionnelle du visuel) = GDPDD = Gorges Du Pont Du Diable.
+   Chez nous : « tes Ailes » = « tes L.L » (erratum officiel), 21.53 = L.L → initiales d'un lieu ? Candidat : LA LÉCHÈRE (station thermale ↔ « Le feu sous la glace »), par calcul ≈ sur la flèche vers 32 cm (48 km) de Grésy ↔ « À la cinquantaine » → point de départ de l'équerre ? « Ne brûle pas ENCORE tes ailes » = s'arrêter avant le soleil. À mesurer. ≈ 30 %. (Autre L.L. : La Lattaz, près du col du Mont Tournier.)
+2. Titre = lieu par synonyme (aulne = verne → La Vernaz) ↔ Verthemex (« au vert »), La Féclaz (feu / glace) : à relire titre par titre.
+3. Visuel → blason (feuille = blason de La Vernaz) ↔ chevron d'En pleine terre (château de Chevron à Mercury, 6,5 cm de la flèche), ☉, pentacle, tour : comparer aux blasons des communes du parcours.
+- Autres : nombre repris de l'énigme précédente comme clé (13 − 10 = 3 → César + 3) ↔ signe moins devant ANTLIA (80 − 2).
