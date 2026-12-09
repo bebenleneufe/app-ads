@@ -2773,3 +2773,10 @@ Document de la communauté de communes Val Guiers (2012), texte J.-P. Blazin. Te
 - Lecture : depuis le sud-est, on longe le bord ouest : stèle (symbole 1), puis point de vue avec monticule (2) et rocher (3), puis le sentier entre en forêt. Ordre compatible avec le dessin. Le nord du rocher = la lisière, près de l'entrée du sentier dans le bois.
 - Nouveau candidat pour « l'arbre à lianes » : le mât du relais hertzien actuel (haubans = lianes ?), au nord-est de la clairière. Ne change pas le site.
 - Aucun rocher marqué sur la carte. L'IGN ne permet pas d'aller plus loin.
+
+## 237. Mélodie de la portée lue d'ouest en est (proposition de l'utilisateur, 9 déc.)
+
+- Proposition : belvédère 3, Rochefort 3,5, Grésy 1, Saint-François 1, Montmélian 3 ?, Grand Arc 1 ?. Corrections : Montmélian 12,0 (hors ligne, 6 mm) ; Grand Arc « pas loin » de la flèche (pas dessus) → non comptés.
+- Suite complète des lieux mesurés sur la portée, ouest → est : belvédère 3, Rochefort 3,5, Molard Noir 2, Grésy 1, Saint-François 1, Granier 4, Crève-Tête 2, Saint-Jean 4,5, col du Télégraphe 5, Grande Casse 1.
+- Clé de sol : si la ré fa fa sol ré fa mi fa (B A D F F G D F E F) ; clé de fa : ré do fa la la si fa la sol la ; clé d'ut (ligne 1 = sol) : do si mi sol sol la mi sol fa sol. Aucun air reconnu (ni Allobroges), aucun mot.
+- Conclusion : la portée sert de figure de validation (comme la cible de Haute-Savoie), pas de message musical.
