@@ -2993,3 +2993,12 @@ Texte (Rhône Médiéval) : vestiges « dissimulés dans la végétation », lie
 Photos : chemin en sous-bois ; marches de pierre à l'entrée ; murs bas restaurés, intérieur carré au sol de gravier (une pierre plate posée au milieu, avec de petits objets dessus) ; plaque « Sur les terres de Mandrin » scellée dans la maçonnerie (clé, « Château primitif ») ; à la sortie, prairie avec un poteau en bois « Sur les terres de Mandrin » et une rangée de piquets.
 - IMPORTANT : Conspectus n'a PAS de haute tour ronde couverte de lierre. La photo envoyée par l'utilisateur (§254) montre donc un autre site (à identifier : Mauchamp ? autre ?).
 - Site archéologique fouillé et restauré : creuser dans ou contre les ruines est exclu.
+
+## 264. La tour ronde au lierre = ruines du château de MAUCHAMP (précision de l'utilisateur, 9 déc.) — PISTE FORTE
+
+- Sources (OT Val Guiers / dépliant des Balcons ; Savoie Mont Blanc ; courchevel.com) : château bâti par le COMTE DE SAVOIE entre 1343 et 1359 pour remplacer la tour de Conspectus (≈ 300 m) ; perché sur la falaise, il surveillait la frontière Dauphiné / Savoie ; détruit par Lesdiguières en 1595 (selon une source) ; « il ne reste plus que deux tours, envahies par le lierre » ; accès libre ; une petite route y mène depuis le village.
+- 1343-1359 = règne d'AMÉDÉE VI, LE COMTE VERT (comte de 1343 à 1383). → « Du blanc au vert » = d'Humbert aux Blanches Mains (le « premier », Saint-Jean) au Comte Vert (son château de Mauchamp, à la fin du parcours) ; « son illustre maison » (message Chappe).
+- Échos : deux tours couvertes de lierre (« arbre à lianes », « chemin de lianes ») ; « Lève la tête » ; « le tour est joué » ; « la route s'arrête » (petite route) ; frontière (« commence et finit en Savoie ») ; un demi-pas du village de Rochefort (Conspectus à 3,33 ; Mauchamp à ≈ 0,2 cm de là).
+- Non fouillé / non restauré apparemment (envahi de lierre), mais monument historique en bord de falaise : prudence.
+- Estimations : zone Mauchamp / Conspectus ≈ 50 % (Mauchamp en tête) ; Borgey / Fils ≈ 15 % ; Marcieux ≈ 3 % ; ailleurs ≈ 32 %.
+- À mesurer : Rochefort (village) → symbole ou nom de Mauchamp ; Mauchamp → flèche (portée ?) ; est-il imprimé sur la 333 ?
