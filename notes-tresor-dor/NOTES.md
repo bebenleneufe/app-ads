@@ -3048,3 +3048,11 @@ Photos : chemin en sous-bois ; marches de pierre à l'entrée ; murs bas restaur
 - Belvédère des Crozets : sentier herbeux au bord de la falaise, structure en bois au bout (pupitre / table d'orientation ?).
 - Deux ouvrages en béton dans les prés : (a) un bassin / abreuvoir à côté d'une mare, avec un mur-pignon ; (b) un enclos rectangulaire ouvert à trois murs, une lanterne fixée dessus. Emplacements à préciser.
 - Candidats pour le dessin (à confirmer) : 1 cadre + arche = porte dans le mur de Conspectus ou mur-pignon de l'abreuvoir ? ; 2 butte = butte boisée de Mauchamp ; 3 bloc à pans penché, plus large en haut = pupitre de la table d'orientation ou panneau incliné ? ; 4 trait + creux en U = bassin vu de profil ?
+
+## 271. Pupitres de Conspectus et belvédère des Crozets (captures de l'utilisateur, 9 déc.)
+
+- Panneau archéologique de Conspectus : pupitre incliné, plus large en haut, sur pieds ; deux versions (récente sur pieds métalliques ; ancienne dans un cadre de bois aux montants arrondis). Profil d'un pupitre incliné ↔ 3e symbole (bloc à pans, penché, plus large en haut) ; ancien cadre de bois aux bouts arrondis ↔ 1er symbole (cadre avec arche) ?
+- Belvédère des Crozets : sentier herbeux au bord de la falaise ; au bout, une petite structure en bois (à lattes) dont on ne voit pas le dessus.
+- Les ouvrages en béton (bassin / abreuvoir, enclos à lanterne) sont « entre les deux sites » (Conspectus et Mauchamp), d'après la balade de l'utilisateur en vue de rue.
+- Ordre du dessin non établi (les objets ne se suivent pas de façon évidente depuis le bout du chemin de la Tour). Pupitres d'information = mobilier courant de sentier : indice faible seul.
+- Limite atteinte à distance ; visite sans pelle recommandée (Conspectus, Crozets, chemin vers Mauchamp), dessin en main.
