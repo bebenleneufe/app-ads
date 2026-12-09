@@ -55,7 +55,8 @@ Barre de début : perpendiculaire à la flèche là où la flèche prolongée ve
 | Grésy → triangle 1482 | 8,3 |
 | Chau de Rochefort → bout de la route du Borgey | 3,5 |
 | Rochefort (village) → bout de la route du Borgey | 3,9 |
-| Rochefort → Tour (Conspectus) | 2,6 |
+| Rochefort → Tour (Conspectus) | 2,6 le 8 déc. ; **3,3 « vraiment précisément » depuis le rond du village** le 9 déc. (fait foi) |
+| Rochefort (village) → belvédère des Fils | ≈ 4 |
 | Montbel → belvédère des Fils | 4,5 |
 | Montbel → bout de la route du Borgey | 4,2 |
 | La Féclaz → Rochefort | 14,5 |

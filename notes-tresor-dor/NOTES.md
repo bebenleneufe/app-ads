@@ -2926,3 +2926,10 @@ Bilan : les échecs n'apportent pas d'extraction ; ils désignent le code (tour 
 - Plaque près du château : « Sur les terres de Mandrin » ; pictogramme d'une clé ; « mots repères : Château primitif » ; « Ces indices sont à reporter sur la carte aux trésors (disponible au Repaire Louis Mandrin de St Genix Sur Guiers) ».
 - Recherche : jeu de piste du Repaire Louis Mandrin (musée, Saint-Genix) : après la visite, « la carte aux trésors de Louis Mandrin » ; 12 indices dans le Val Guiers (surprise à 6, puis à 12, à l'Office de tourisme) ; en voiture. Existe au moins depuis 2012-2015 (donc avant 2021). Liste des plaques, lieux, mots repères et pictogrammes : non publiée. Tél. 04 76 31 63 16 (même que l'OT Val Guiers) ; repaire-mandrin.fr.
 - ↔ Prélude « Mon dixième est un chemin de lianes et une carte aux trésors » ; FAQ « repères à proximité de la cache ». Hypothèse : l'auteur s'appuie sur ce jeu local (plaques = repères ? pictogrammes = symboles du dessin de Droit au but ?). Non vérifiable sans la carte aux trésors du Repaire.
+
+## 255. Tour de Conspectus à 3,3 cm « vraiment précisément » du rond du village de Rochefort (utilisateur, 9 déc.)
+
+- Remplace la mesure du 8 déc. (2,6). Belvédère ≈ 4 cm du village (bout de route du Borgey : 3,9 du village, 3,5 du Chau).
+- Conspectus = un demi-pas EXACT depuis le village (lecture directe, en rayon) ; chemin qui s'arrête à la tour ; « le tour est joué » ; lierre (lianes) ; « lève la tête » ; château en ruine (IS 12) ; plaque du jeu « Sur les terres de Mandrin » (« carte aux trésors », Prélude) ; « Château primitif » = motte castrale ? ↔ 2e symbole (butte).
+- Borgey / site des Fils : demi-pas le long du trait de Grésy jusqu'à la ligne 3 (méthode de Haute-Savoie : 6,36 pas comptés le long d'une tangente), tête de la ligne, pointe du chevron, Fils = lianes. Conspectus ≈ 1,5 km au sud.
+- Estimations provisoires : Borgey / Fils ≈ 50 % ; Conspectus ≈ 35 %. À mesurer : distance de la tour à la flèche (sur une ligne de la portée ?) ; la voie qui y mène est-elle tracée en route sur la 333 (FAQ) ?
