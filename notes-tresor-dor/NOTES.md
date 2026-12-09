@@ -2526,3 +2526,11 @@ Ordre (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles
 - Méthode = 13e mot de chaque énigme, depuis le début et depuis la fin (« dans un sens comme dans l'autre »), dans l'ordre donné par le Prélude : ≈ 80 %.
 - Aucun autre rang (1 à 20, vérifié dans cet ordre) ne donne de phrase.
 - À faire : ponctuer la seconde ligne ; faire vérifier le comptage sur le livre papier (Le feu : « sa » / « toi » ; Du blanc au vert : « troisième » / « un »).
+
+## 209. « Lianes, arbre » = le site des Fils (idée de l'utilisateur, 9 déc.)
+
+- Prélude : « Mon dixième est un chemin de lianes » (dix fils de l'antenne harpe) ; FAQ : « l'arbre » d'Inventa n'est pas végétal → « arbre à lianes » = le support des dix fils, au belvédère des Fils ; stèle gravée d'un éventail de fils ; = bout de la route du Borgey (résultat de la carte). ≈ 65 %.
+- Seconde ligne (ordre du parcours) = repère en tête, comme « De là » en Haute-Savoie : « Lianes, arbre : toi, maître, trace un quatre, rocher, n', chemin. »
+- Lectures du reste : (1) « trace quatre mètres » vers / depuis un rocher ; (2) « un des quatre rochers » (quatre symboles du dessin ?) ; (3) « n' chemin » = hors du chemin ou au nord du chemin.
+- Manque : la direction ; la configuration du sol autour de la stèle (rochers, blocs : combien ?). Demandé à l'utilisateur.
+- Rappels : parcelle de l'État en bord de falaise ; ne pas se déplacer sans consigne complète.
