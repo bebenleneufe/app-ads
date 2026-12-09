@@ -2717,3 +2717,11 @@ Règle corrigée (§227), 21.53 = deux mots.
 - 13 début + 11 fin, 11 + 11 : rien.
 - Avec la règle corrigée, 11e depuis le début = à – ne – s' – Les – emboîtent – suis – la – il – MIEN – File (« route » remplacé par « s' ») → rang 11 ≈ 5 %.
 - Bilan : aucun entrelacement ne passe le test de Haute-Savoie (dix mots, une phrase, aucun reste). La ligne seule (13e depuis la fin, ordre du livre) reste la meilleure. Le rôle du 11 (143 = 11 × 13 ; MIEN au 11e rang) reste inexpliqué.
+
+## 231. « or » et « hors » dans les poèmes ; n' – or – d' à rebours (idée de l'utilisateur, 9 déc.)
+
+- « hors » : Poursuis, « caché hors de portée », 7e mot depuis le début. « or » : Poursuis, « Point de trésor d'or ici », 16e depuis la fin. « n' » : Poursuis, « Mais n'abandonne pas », 13e depuis la fin. Aucun autre poème ne contient « or » ni « hors ».
+- Pas de règle unique : rangs 13 et 16 dans la même énigme ; rangs 16 (fin) et 7 (début) ne donnent rien ailleurs.
+- Mais, lus à rebours (sens du comptage), les rangs 13 à 17 de Poursuis = n' – Mais – ici – or – d' → « n' … or d' » = NORD, à partir du mot exact du rang 13, les trois morceaux étant ceux que la règle des apostrophes isole. Vers : « Point de trésor d'or ici. / Mais n'abandonne pas / Des indices tu trouveras / Qui te montreront la bonne voie. »
+- Réserve : « d'or » est dans le titre du livre ; coïncidence possible. Répond en partie à l'objection §229 (l'auteur aurait écrit « nord »).
+- Estimation : n' = nord ≈ 55 %.
