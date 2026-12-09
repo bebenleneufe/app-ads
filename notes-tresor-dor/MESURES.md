@@ -23,6 +23,8 @@ Seules ces mesures font foi. Mes calculs par coordonnées se trompent d'environ 
 | Chambéry (château des ducs) | 10,7 | « je crois » |
 | Belvédère des Fils | 11,4 | ligne 3 |
 | Le Borgey / bout de la route | 11,4 (11,5 en première mesure) | ligne 3 |
+| Bout du chemin de la tour de Conspectus | 12,5 | tracé comme une route sur la 333 |
+| Tour de Conspectus | ≈ 12,6 | |
 | Montmélian | 12,0 | |
 | Champagneux | 12,8 | étendu |
 | Château (« Chau ») de Rochefort | 14,0 | |

@@ -2933,3 +2933,10 @@ Bilan : les échecs n'apportent pas d'extraction ; ils désignent le code (tour 
 - Conspectus = un demi-pas EXACT depuis le village (lecture directe, en rayon) ; chemin qui s'arrête à la tour ; « le tour est joué » ; lierre (lianes) ; « lève la tête » ; château en ruine (IS 12) ; plaque du jeu « Sur les terres de Mandrin » (« carte aux trésors », Prélude) ; « Château primitif » = motte castrale ? ↔ 2e symbole (butte).
 - Borgey / site des Fils : demi-pas le long du trait de Grésy jusqu'à la ligne 3 (méthode de Haute-Savoie : 6,36 pas comptés le long d'une tangente), tête de la ligne, pointe du chevron, Fils = lianes. Conspectus ≈ 1,5 km au sud.
 - Estimations provisoires : Borgey / Fils ≈ 50 % ; Conspectus ≈ 35 %. À mesurer : distance de la tour à la flèche (sur une ligne de la portée ?) ; la voie qui y mène est-elle tracée en route sur la 333 (FAQ) ?
+
+## 256. Conspectus et la portée (mesures utilisateur, 9 déc.)
+
+- Bout du chemin : 12,5 cm de la flèche ; tour : ≈ 12,6. Ni sur une ligne (11,4 ; 17,1) ni sur un interligne (14,25) : 4,4 degrés de 2,86 cm.
+- La voie est tracée comme une route sur la 333 → compatible avec la FAQ.
+- IS 13 (« Note tes trouvailles sur la carte et tu sauras où porter ta pelle ») : la portée doit désigner l'endroit → favorise le Borgey (ligne 3).
+- Estimations : Borgey / site des Fils ≈ 55 % ; Conspectus ≈ 30 %. Conspectus peut rester un repère du plateau.
