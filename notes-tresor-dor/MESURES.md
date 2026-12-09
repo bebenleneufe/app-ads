@@ -75,6 +75,7 @@ Ne jamais mélanger ces deux repères.
 - Saint-Jean – Chambéry – triangle 1482 – Pierre-Châtel.
 - Grande Casse – Grand Filon – Mont Saint-Michel – Rochefort.
 - Grande Casse – Miolans – Molard Noir (le rai) ; il traverse Aiguebelle.
+- Grésy – La Féclaz – Chignin : alignés « en gros » (Chignin n'a pas de point précis) ; Grésy – La Féclaz = 6,6 cm ; Mont Saint-Michel dans le prolongement à deux pas.
 - Grande Casse → Saint-Jean : rien de notable (la Chollière, Roc des Trois Marches, la Gratte).
 
 ## Constats sur la carte

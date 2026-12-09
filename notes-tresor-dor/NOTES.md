@@ -2587,3 +2587,10 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
   - Pas de blason connu : Rochefort, Grésy-sur-Aix, Gresin, Gerbaix, Loisieux. Aiguebelle : coupé de Savoie et trois anguilles.
 - Variante S2 renforcée : Grésy – La Féclaz = 6,6 cm (un pas, mesuré) ; « extrêmes mélangés » = FÉCLAZ (feu + glace) ; un seul endroit « à un pas et à mi-chemin » (FAQ) ; C à deux pas (13,3 cm) : Mont Saint-Michel (mesuré dans le prolongement) ou Chignin (voisin) ? Mesure demandée : alignement Grésy – La Féclaz – Chignin et distance Grésy – Chignin. S2 ≈ 45 %, Molard Noir ≈ 40 %.
 - « Deux océans, tu traverseras » / « têtes couronnées, tu croiseras » : possibles comptages de traversées (non mesuré).
+
+## 216. Grésy – La Féclaz – Chignin alignés « en gros » (utilisateur, 9 déc.)
+
+- Chignin n'a pas de point précis sur la carte ; alignement approximatif confirmé.
+- Variante S2 (La Féclaz = extrêmes mélangés, feu + glace, à un pas et à mi-chemin ; C à deux pas : Mont Saint-Michel et / ou Chignin, chevron du blason, initiale C) ≈ 55 % ; Molard Noir comme C ≈ 30 % (il reste sur la ligne 2 de la portée).
+- Conséquence : « de C… fais ta salutation au soleil » = trait C – Grande Casse (passe par le Grand Filon) ; prolongé à l'ouest → Rochefort (alignement déjà vérifié) = « trace un rai vers l'ombre » partant du soleil. Rochefort atteint par un trait demandé par le texte.
+- Inchangé : Rochefort, demi-pas 3,33 cm → ligne 3, bout de la route du Borgey, phrases du rang 13, site des Fils.
