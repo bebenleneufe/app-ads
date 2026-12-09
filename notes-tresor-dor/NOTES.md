@@ -2561,3 +2561,11 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
 - Lecture « dans un sens comme dans l'autre » : première ligne à l'endroit, seconde à rebours.
 - Estimations : « au » ≈ 55 %, « toi » ≈ 35 %. Début de la seconde ligne (« chemin, n', rocher, quatre, un ») non résolu : quatre puis un, 41, ou 4,1. Rocher = l'autre extrémité de la mesure ; à identifier sur le terrain.
 - Photos des fiches touristiques du belvédère (Cirkwi) : panoramas seulement, rampe en bois de l'aire d'envol ; rien sur le sol autour de la stèle.
+
+## 213. La date et l'heure, lecture simple : six heures du soir = soleil à l'ouest, ombre à l'est (9 déc.)
+
+- Photo de l'utilisateur (bord du belvédère) : monticule herbeux, un rocher à sa droite avec un mât blanc (manche à air ?), falaise et Rhône à l'ouest ; pas de borne visible.
+- Étoile du cadran de Rochefort = 17 h 55 ≈ VI du soir : soleil à l'ouest, ombre vers l'est (sans calcul). « Trace un rai vers l'ombre… un jour viendra où tout s'éclaircira » → vers l'est ; « regarde vers la lumière » → vers l'ouest.
+- Concordances : 21.53 lu dans l'autre sens de la grille = E.O (§105) ; « Du blanc au vert » = d'ouest en est (cinq éléments : blanc = ouest, vert = est, §106) ; Haute-Savoie : « De l'ombre vers la lumière », « cinq mètres à l'est ».
+- Date et heure = une seule donnée : 17 h 55 = 1755 ; acrostiche DATE et « donne l'heure » renvoient à la même étoile. Rien d'autre à en tirer.
+- Synthèse provisoire : repère = arbre aux lianes (site des Fils, ≈ 60 %) ; distance = quatre mètres (≈ 40 %) ; direction = est (≈ 45 %), ce qui éloigne de la falaise. Non réglé : point de départ exact (stèle, rocher…), rôle du « rocher » de la seconde phrase.
