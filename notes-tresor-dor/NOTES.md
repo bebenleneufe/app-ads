@@ -2430,3 +2430,10 @@ Règle vérifiée sur les solutions de Haute-Savoie (7 5 7 5… ; 8 × 8) : l', 
 - Pistes pour la super solution (boussole + mesure de distance, FAQ) : (a) date (acrostiche DATE, 11 mai : hymne 1856, Mandrin 1755) + heure → direction de l'ombre ; calcul : 11 mai, 17 h 55 solaire, latitude 45,58° → soleil ≈ 282°, hauteur ≈ 13,5°, ombre ≈ 102° (à vérifier) ; (b) tempo de l'hymne (fiche utilisateur : noire = 120-136) → un nombre (distance ?). ≈ 45 % que la super solution combine ces deux données.
 - Autres données du croquis de P. Gagnaire : cadran sud déclinant 0°30' SE, cadran ouest 89° SW ; passage du soleil à l'azimut 89° puis 269°30'.
 - Inconnus : repère de départ, distance, lecture exacte de 17 h 55 (heure solaire ou nombre).
+
+## 200. Retour à la simplicité (objection de l'utilisateur, 9 déc.) ; recherche inverse dans le vocabulaire
+
+- Objection retenue : pas de calcul d'azimut solaire, pas de distance tirée d'un tempo. Super solution de Haute-Savoie : « De là, tu pars cinq mètres à l'est. » → la nôtre = un nombre + une direction, depuis un repère sur place.
+- « Donne le tempo » / « donne l'heure » (Prélude) = simples descriptions pour ranger les énigmes (hymne ; cadran solaire). 17 h 55 = confirmation de Rochefort / Mandrin, rien de plus. Retiré : azimut 282°, tempo 120-136. 17-55 = « confiance », 55-17 = « attendre des détails ».
+- Recherche inverse : paires nécessaires pour une consigne simple (mètre 52-70 ; nord 37-70 ; nord-est 87-55 ; sud 91-20 ; sud-est 23-61 ; est 14-62 ; là 89-87 ; depuis 32-17 ; compter 87-4 ; marcher 60-82 ; avancer 67-85 ; quatre 9-9 ; cinq 65-65 ; six 77-77 ; huit 70-70 ; neuf 28-28 ; dix 52-62 ; onze 12-12 ; douze 41-41 ; quinze 44-44 ; vingt 82-82 ; trente 20-20 ; direction 26-5 ; boussole 4-70 ; distance 29-80). Aucune n'apparaît dans le livre → la super solution n'est pas écrite en paires visibles.
+- Les nombres s'écrivent en paires doublées ; la seule paire doublée du message est 26-26 = « a » OU « trente-huit » : seul nombre caché du livre (« le premier trente-huit », noté au début). Candidat distance ≈ 20 %, sans unité ni direction.
