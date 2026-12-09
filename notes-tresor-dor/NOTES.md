@@ -2886,3 +2886,13 @@ Inventaire des codes : 25.33.43.21.52.25 (→ ANTLIA, utilisé) ; 21.53 (→ L.L
 - Colonne 4 (79 73 08 08 27 75) par paires : explicable, milliard, surnuméraire ; extrémités 75-79 : ancône. Rien. La grille 6 × 6 est un rangement de notre fait (le message a des lignes de 4, 8, 4, 10, 4, 6 nombres).
 - Au passage : dans le vocabulaire, 11-69 = « tour », 43-78 = « échec ».
 - Source possible de « belvédère » : un autre décodeur (dictionnaire différent) ? À préciser avec l'utilisateur.
+
+## 251. Deux agents sur la tour et les échecs (9 déc.)
+
+Agent « vocabulaire » :
+- Idée principale : TOUR + code Chappe = « tour Chappe » (poste du télégraphe aérien) → le visuel dit quel code employer ; cohérent avec Pas à pas (signaux Chappe, « sommet de la colline », « admire la vue ») ; le col du Télégraphe est sur la ligne 5 de la portée (mesuré).
+- « petit / grand roque » = masculin → « Pars de la petite ou de la grande » ne peut pas être le roque ; candidats féminins : grande diagonale, aile, Ourse… Les deux « tour » du texte (« tour du monde », « le tour est joué ») sont masculins : clins d'œil sonores, pas la pièce. « Tempo » = terme d'échecs ET de musique. « traverse » = ancien nom de la rangée (« tu traverseras »).
+- Verdict : les échecs ne cachent pas de niveau supplémentaire ; étiquette « jeu » + rébus « tour Chappe ».
+Agent « tests » (10 familles testées par programme) : nombres comme cases (25/36 valides ; coups de tour au niveau du hasard, p = 0,86) ; roque appliqué aux rangées de 8 ; spirale de la tour sur 6 × 6 ; colonnes de la mise en page réelle (4, 8, 4, 10, 4, 6) ; une paire sur 5 ou 8 (valeur de la tour) ; nombres du livre en paires Chappe (21-53 affaisser, 14-3 dénouer, 73-41 ayant eu, 5-6 Nord…) ; 32 mots des titres en position de départ (tours aux coins : EN / AIR / HÉSITATION / PAS) ; colonnes des poèmes, acrostiches, téléstiches ; lectures à rebours ; échiquier de lettres (79 lettres, pas de 8 × 8). Tout négatif. Densité du vocabulaire : 1 585 trous sur 9 604 paires → un mot ≈ 5 fois sur 6.
+- Pistes retenues par les deux : (1) tour = château → IS 12 (quatre tours par partie = quatre châteaux, à mi-parcours, 5e énigme) ; (2) tour Chappe. Source à trouver : F. Charpin, « Le télégraphe Chappe en Savoie et la ligne Lyon-Turin ».
+Bilan : les échecs n'apportent pas d'extraction ; ils désignent le code (tour Chappe) et l'énigme des châteaux.
