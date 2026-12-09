@@ -2401,3 +2401,9 @@ Règle vérifiée sur les solutions de Haute-Savoie (7 5 7 5… ; 8 × 8) : l', 
 - Autres : En pleine terre 6, 7, 4, 6 – 4, 6, 3, 5 ; Droit au but 6, 7, 6, 4 – 6, 3, 5, 5, 7 – 4, 5 – 7, 11 ; Prélude 6, 7, 5, 8, 5, 10, 7, 5 – 7 ; Le feu 9, 5, 6, 4 – 4, 3, 6 ; Du blanc au vert 6, 5, 5, 7 – 6, 5, 4, 5 – 6, 4, 4 ; Pas à pas 6, 4, 5, 7 – 4, 4, 8, 7 – 6, 8, 4, 7. Rien.
 - Lettres par vers : aucune régularité.
 - Lecture : pas de structure franche ; Jeu = signal possible (exception unique, ou usage des nombres 5 et 7) → renforce Jeu comme « énigme en particulier » pour la super solution.
+
+## 196. Super solution : essais négatifs avec le comptage de l'auteur (9 déc.)
+
+- Nᵉ mot de chaque énigme (ordre du livre, message télégraphique en clair), N = 1 à 57, depuis le début et depuis la fin ; un mot tous les 50, 57, 75, 143 sur le texte entier (528 mots avec cette règle) : aucune phrase.
+- Comptes de mots par vers (neuf poèmes) et totaux par énigme (42, 20, 77, 58, 61, 39, 51, 52, 58, 70) lus par paires dans le vocabulaire de 1854 et dans la grille 5 × 5, avec et sans décalage : rien de cohérent (longitude, Lazaret, Thomas, Valachie…).
+- Bilan : la méthode « reliquats » de Haute-Savoie ne se transpose pas mécaniquement. Pistes restantes : plaquette des cadrans de Rochefort ; sens de « dans un sens comme dans l'autre » (comparer encore avec les solutions de Haute-Savoie, source des trois déblocages du 8-9 déc. : « remonte le temps », La Mole / Le Môle, comptage des mots).
