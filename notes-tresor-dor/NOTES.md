@@ -2498,3 +2498,22 @@ Comptage de l'auteur (l', n', d', s' = un mot ; trait d'union sépare ; 143, 4.5
 - Aucun ordre simple (livre, résolution, inverses, fer à cheval) ne donne la phrase en clair → « trouver puis décrypter » (FAQ) ; rôle probable du visuel aux deux flèches.
 - Estimations : dix mots = super solution brute ≈ 55 % ; quatre mètres ≈ 40 % ; repère = rocher + arbre à lianes (lierre) ≈ 40 % ; direction inconnue (N ≈ 20 %).
 - Terrain : bout de la route du Borgey → chemin → Pierre qui Vire (rocher) ; 3e symbole du dessin = bloc penché.
+
+## 207. Les deux lignes du rang 13, message télégraphique pris mot codé par mot codé (9 déc.)
+
+| Énigme | 13e depuis le début | 13e depuis la fin |
+|---|---|---|
+| En pleine terre | chemin | quatre |
+| Des paroles en l'air | quitteras | trace |
+| Droit au but | arrête | chemin |
+| Inventa | vers | arbre |
+| Prélude | pas | lianes |
+| Le feu sous la glace | sa | toi |
+| Jeu | Il | rocher |
+| Poursuis… | se | n' |
+| Du blanc au vert | troisième | un |
+| Pas à pas | droit | maître |
+
+- Début = approche (chemin, quitteras, arrête, vers, pas, troisième, droit) ; fin = point précis (trace, quatre, mètre, rocher, arbre, lianes, chemin). Sept mots utiles sur dix dans chaque colonne. ≈ 55 %.
+- Lecture approximative : quitter le chemin, s'arrêter au troisième repère, aller droit ; du rocher, quatre mètres vers l'arbre aux lianes (ou l'inverse). Ordre et direction non établis.
+- Ne suffit pas pour se déplacer (FAQ). À faire : ordre des mots (paires de titres, visuel des deux flèches) ; rocher / troisième repère ↔ 3e symbole du dessin (bloc penché, Pierre qui Vire ?) ; faire vérifier le comptage sur le livre papier (« maître » dans Pas à pas, « rocher » dans Jeu).
