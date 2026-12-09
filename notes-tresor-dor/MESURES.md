@@ -45,7 +45,8 @@ Lignes : 0 – 5,7 – 11,4 – 17,1 – 22,8. Interlignes : 2,85 – 8,55 – 1
 Barre de début : perpendiculaire à la flèche là où la flèche prolongée vers l'ouest sort du département.
 - Rochefort (village) à 2,75 cm de la barre et à 2,75 cm de la ligne 3.
 - La barre coupe la ligne 3 au bout de la route du Borgey.
-- Trait Grésy – Rochefort : de Rochefort (village) à la ligne 3, le long du trait = 3,33 cm (un demi-pas pile). Ce croisement = carrefour de la D921 et de la route de Gerbaix ; aucune route ne s'y arrête.
+- Trait Grésy – Rochefort : de Rochefort (village) à la ligne 3, le long du trait = 3,33 cm (mesure du 9 déc. après-midi) ; **remesuré le 9 déc. au soir : 2,5 cm** (fait foi ; la première mesure était fausse).
+- Grésy → rond du village de Rochefort, en ligne droite : 15,2 cm (9 déc. soir). Ce croisement = carrefour de la D921 et de la route de Gerbaix ; aucune route ne s'y arrête.
 - À 3,3 cm de Rochefort le long des traits : trait de Grésy prolongé au-delà de Rochefort → limite du département ; trait Grande Casse – Rochefort vers la Grande Casse → rien ; prolongé au-delà de Rochefort → la barre de début.
 - Ligne 4 : coupe l'Arc à Saint-Étienne-de-Cuines et à Modane ; depuis le point sous le km 50 : 4,5 cm vers Cuines, 18,9 cm vers Modane.
 
@@ -57,7 +58,7 @@ Barre de début : perpendiculaire à la flèche là où la flèche prolongée ve
 | Grésy → triangle 1482 | 8,3 |
 | Chau de Rochefort → bout de la route du Borgey | 3,5 |
 | Rochefort (village) → bout de la route du Borgey | 3,9 |
-| Rochefort → Tour (Conspectus) | 2,6 le 8 déc. ; **3,3 « vraiment précisément » depuis le rond du village** le 9 déc. (fait foi) |
+| Rochefort → Tour (Conspectus) | 2,6 le 8 déc. ; 3,3 le 9 déc. ; 3e mesure (9 déc. soir) : **≈ 3,0 jusqu'au bout de la route, ≈ 3,33 jusqu'à la tour elle-même** |
 | Rochefort (village) → belvédère des Fils | ≈ 4 |
 | Montbel → belvédère des Fils | 4,5 |
 | Montbel → bout de la route du Borgey | 4,2 |
