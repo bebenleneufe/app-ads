@@ -2829,3 +2829,9 @@ Savoie : énigme « JEU » ; « Plein d'espoir, regarde vers la LUMIÈRE » + «
 - Quatre correspondances sur quatre → 143 = nombre-clé, Jeu = « l'énigme en particulier » (FAQ) ≈ 75 %.
 - Différence : 143 > longueur max (75 mots) → doit être « décrypté » (FAQ : trouver puis décrypter). Découpages testés (1, 3, 4, 14, 31, 41, 43, 34, clé cyclique 1-4-3) : bruit ; seul 13 (= 11 × 13, ou extrêmes 1 et 3) donne une ligne.
 - Le rang n'est plus choisi parmi 98 : il découle du nombre de l'auteur ; reste l'aléa du passage 143 → 13. Consigne ≈ 55 %.
+
+## 244. « journées » plutôt que « jours » ; 365 − 143 = 222 (remarques de l'utilisateur, 9 déc.)
+
+- « journées » : mot distinct mais apparenté à « jour » (« un jour viendra où tout s'éclaircira »), comme diaphane / limpide en Haute-Savoie ; journée = durée du jour, de la lumière (thème lumière / diaphane). Explication plausible du choix.
+- 222 : rangs 2 et 22 (début / fin) = bruit ; vocabulaire 1854 : 22-2 « ce que », 2-2 « quatre cents », 2-22 vide. Rien.
+- Curiosité : 365 = 5 × 73 (73 = Savoie, cf. 73412) contre 143 = 11 × 13 : « non pas 5 × 73 mais 11 × 13 ». Non exploitable.
