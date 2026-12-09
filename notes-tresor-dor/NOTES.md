@@ -2662,3 +2662,10 @@ Comptage : message télégraphique mot codé par mot codé ; 21.53 = deux mots.
 - Mon objection « trop près pour quatre jalons » ne valait rien : en Haute-Savoie tout le dessin tenait en quelques dizaines de mètres (poteau, rochers, talus, buses, borne).
 - Lecture à l'échelle du site des Fils : 1 stèle (arbre à lianes) ; 2 monticule ; 3 rocher plat (près du mât blanc) ; 4 la cache, un mètre au nord. Rocher du belvédère ≈ 40 % ; autre ≈ 50 %.
 - À voir : sol à un mètre au nord du rocher plat (herbe, pied des arbres, vide ?) ; position de la stèle par rapport au monticule. TERRAIN.md corrigé.
+
+## 225. Vue aérienne du rocher du belvédère (capture de l'utilisateur, 9 déc.)
+
+- Si le rocher est le petit point gris, un mètre au nord = la lisière de la forêt ; la falaise est à l'ouest.
+- Plausibilité : discret (pas de repère sur la cache), terre et humus (creusable), loin du vide ; newsletter de septembre 2022 : changements sur la cache = « la nature reprend ses droits » (sous-bois).
+- Ne prouve pas que ce rocher est le bon (≈ 40 %). Produit des estimations : parcours 85 % × consigne 60 % × rocher 40 % ≈ 20 %.
+- Prochain appui possible : reconnaître stèle puis monticule puis rocher dans l'ordre du dessin (photo ou vidéo depuis le parking).
