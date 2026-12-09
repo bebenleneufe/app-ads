@@ -2534,3 +2534,11 @@ Ordre (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles
 - Lectures du reste : (1) « trace quatre mètres » vers / depuis un rocher ; (2) « un des quatre rochers » (quatre symboles du dessin ?) ; (3) « n' chemin » = hors du chemin ou au nord du chemin.
 - Manque : la direction ; la configuration du sol autour de la stèle (rochers, blocs : combien ?). Demandé à l'utilisateur.
 - Rappels : parcelle de l'État en bord de falaise ; ne pas se déplacer sans consigne complète.
+
+## 210. « Trace un quatre » = une borne n° 14 ? (idée de l'utilisateur, 9 déc.)
+
+- Précédent : Haute-Savoie, borne n° 213 (numéro en vert), boussole posée dessus, « cinq mètres à l'est ».
+- Appuis : 143 = 14 + 3 (« borne 14, trois mètres » ? « précisément ») ; 14-3 = « dénouer / dénouement » dans le vocabulaire de 1854 ; parcelle A 1485 = État (Défense) depuis 1914 → bornes de terrain militaire numérotées plausibles.
+- Phrase : « Lianes, arbre : toi, mètre, trace un-quatre, rocher, n', chemin. » ≈ 35 %.
+- Recherche en ligne (fiches du belvédère, dépliant) : aucune mention de borne. Non concluant.
+- Vérifications à distance : vue de rue 2019 (borne près du parking ou de la stèle) ; plan cadastral (limites de A 1485) ; coup de fil au Radio-Musée Galletti ou à la mairie de Saint-Maurice-de-Rotherens.
