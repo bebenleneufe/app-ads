@@ -3017,3 +3017,10 @@ Photos : chemin en sous-bois ; marches de pierre à l'entrée ; murs bas restaur
 - Échos : la butte boisée basse au milieu des prés ↔ 2e symbole du dessin (butte basse) ; tours au lierre ↔ lianes.
 - CONTRE (fort) : règlement art. 8 / FAQ : le trésor n'est pas sur un terrain privé → pas dans les ruines de Mauchamp ni, probablement, dans les prés qui l'entourent. Seuls des terrains publics voisins (route, chemin, site de Conspectus, apparemment entretenu par la collectivité) resteraient possibles.
 - Estimations révisées : zone de la « Tour » ≈ 45 % (Mauchamp lui-même exclu comme cache) ; Borgey / Fils ≈ 18 % ; ailleurs ≈ 37 %.
+
+## 267. « Droit au but » = droit à la BUTTE de Mauchamp (remarque de l'utilisateur, 9 déc.)
+
+- Mauchamp est bâti sur une butte (motte entourée de fossés), isolée dans les prés. Titre « Droit au but » ↔ « droit à la butte » (idée déjà émise par l'utilisateur le 8 déc., §156, alors appliquée au Mollard et au Mont Chaffaron sans succès).
+- Lecture : depuis le bout de la route (« la route s'arrête »), « lève la tête » → la butte et ses tours au lierre ; aller « droit » vers elle (coup de tour, §249) ; 2e symbole du dessin = butte.
+- Réserve : toute colline se prête au jeu de mots ; terrain privé (§266) → la butte serait la visée ou un repère, la cache sur un terrain public voisin (chemin, accotement, parcelle communale).
+- Zone de la « Tour » ≈ 48 %.
