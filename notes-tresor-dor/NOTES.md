@@ -2948,3 +2948,10 @@ Carte trilingue (« Treasure Hunt Mandrin territories », « Schattenjacht In de
 Carte : Mont Tournier, Saint-Maurice-de-Rotherens, Rochefort, col du Banchet, Avressieux, Belmont-Tramonet, Verel-de-Montbel, lac d'Aiguebelette, Pont-de-Beauvoisin, Les Échelles, Saint-Christophe-la-Grotte.
 - Pas de plaque au belvédère des Fils lui-même ; Croix de Sasseigne (limite Champagneux / Gresin) et Conspectus sont sur le plateau.
 - Hypothèse : les quatre symboles du dessin de Droit au but = pictogrammes de quatre plaques ? (Conspectus = clé : ne correspond à aucun.) Prélude « une carte aux trésors ». À vérifier : obtenir la carte complète (Repaire Mandrin / OT Val Guiers, 04 76 31 63 16) avec les 12 pictogrammes et mots repères.
+
+## 258. Carte aux trésors « Sur les terres de Mandrin », version française (photo de l'utilisateur, 9 déc.)
+
+- Mode d'emploi : « Trouvez chaque site numéroté… Cherchez la plaque… avec ma silhouette. Griffonnez le dessin gravé et écrivez le mot repère dans la case correspondant au site. Remplissez au moins 6 cases > Retournez au Repaire récupérer un trésor. Remplissez les 12 cases > … deux trésors. 1 seule carte aux trésors par famille ! Vos outils indispensables : un moyen de locomotion, la carte touristique de l'Avant-pays savoyard et un crayon à papier ! » (logos UE / LEADER).
+- Sites lisibles : 1 Croix de Sasseigne (près de Grésin, symbole croix) ; 2 … Galletti ; 4 BELVÉDÈRE DES CHENEVIÈRES (symbole soleil, entre Sainte-Marie-d'Alvey et Rochefort) ; 6 Avressieux (église) ; 7 église (près du Guiers) ; 8 chapelle de Pigneux ; 9 col du Banchet (symbole personnage) ; 10 église des Carmes ; 11 commanderie des Échelles (symbole pistolet) ; 12 Saint-Christophe-la-Grotte (symbole grotte). Une grotte et un autre symbole près de Verel-de-Montbel / Domessin. 3 = Conspectus (plaque vue).
+- Pas de plaque aux Fils. Nouveau lieu : belvédère des Chenevières (à situer et mesurer).
+- Vocabulaire commun avec notre chasse : « carte aux trésors » (Prélude), « repère » (FAQ : « repères à proximité de la cache »), « dessin gravé ». Lien d'auteur non démontré.
