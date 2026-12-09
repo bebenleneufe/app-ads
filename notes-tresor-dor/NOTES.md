@@ -2352,3 +2352,11 @@ Non expliqué (trous) :
 - Chez nous (Jeu) : « elle », un personnage à identifier (FAQ), Sade trouvé par les 143 jours mais utilisé pour son histoire (Miolans), pas pour son nom.
 - Candidat par le nom : Donatien Alphonse FRANÇOIS DE SADE ↔ SAINT-FRANÇOIS-DE-SALES (commune de Savoie, plateau du Revard). Calcul (± 1 cm) : presque sur la flèche, ≈ 6 cm de Grésy (≈ un pas ?). Mesure demandée.
 - Contre : pas un château (IS 14) ; Miolans explique déjà tout le texte ; Sales ≠ Sade. ≈ 15 % avant mesure.
+
+## 190. Saint-François-de-Sales EST sur la flèche (utilisateur, 9 déc.)
+
+- Mesure : sur la flèche (ligne 1 de la portée). Distance à Grésy non mesurée (calcul ≈ 6 cm, à vérifier).
+- Accroches : François de SADE ↔ François de SALES (procédé Mathilde de La Mole → Le Môle, lieu sur un trait déjà tracé) ; saint François de Sales = patron des sourds (de mémoire, à sourcer) ↔ « l'oreille percée » ; né au château de Sales (Thorens, Haute-Savoie) ↔ IS 14 « un château » ; sur la flèche ↔ « et une note » ; « regarde vers la lumière » (FAQ : la lumière vient du soleil) = le long de la flèche.
+- Miolans : château mais hors portée (3,66) → ne remplissait pas « et une note ». Lecture : Sade sert deux fois (histoire → Miolans ; nom → Saint-François-de-Sales).
+- Non expliqués avec ce lieu : « descends-la du rocher », « rends-lui sa liberté ».
+- Estimation : Saint-François-de-Sales = oreille percée ≈ 45 %.
