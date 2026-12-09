@@ -3009,3 +3009,11 @@ Photos : chemin en sous-bois ; marches de pierre à l'entrée ; murs bas restaur
 - Rochefort (village) → bout du chemin : 3,33 ; → symbole : ≈ 3,1. Distance à la flèche : 12,6-12,8 (hors des lignes de la portée).
 - « le tour est joué » ↔ la carte imprime littéralement « Tour » au point d'un demi-pas, au bout d'une route.
 - Estimations : zone de la « Tour » (Mauchamp / Conspectus) ≈ 55 % ; Borgey / Fils ≈ 15 % ; ailleurs ≈ 30 %. Les mesures fluctuent de 2-3 mm d'une série à l'autre : ne pas surinterpréter les décimales.
+
+## 266. Photos et histoire de Mauchamp (Rhône Médiéval, 2014, 2019, 2023), 9 déc.
+
+- Histoire (Rhône Médiéval, sources locales) : construit 1343-1359 pour remplacer Conspectus (qui aurait été incendié volontairement) ; surveillait la frontière sur le Guiers ; siège d'une châtellenie (1358) ; détruit partiellement par Lesdiguières en 1595 (siège de 3 mois) ; ruiné en 1758 (carte de Cassini) ; ruines utilisées comme carrière au XIXe s. ; **1897 : achat de la propriété englobant les ruines par une famille du lieu, dont un descendant est l'actuel propriétaire** → les ruines sont sur un TERRAIN PRIVÉ.
+- Photos : une butte boisée isolée au milieu des prés, d'où émergent deux tours rondes en ruine couvertes de lierre ; plan ancien : plateforme quadrangulaire entourée de fossés / terrasses concentriques (motte), « emplacement probable d'une basse-cour » ; un petit édicule de pierre couvert de végétation dans un pré ; ferme de Mauchamp à côté.
+- Échos : la butte boisée basse au milieu des prés ↔ 2e symbole du dessin (butte basse) ; tours au lierre ↔ lianes.
+- CONTRE (fort) : règlement art. 8 / FAQ : le trésor n'est pas sur un terrain privé → pas dans les ruines de Mauchamp ni, probablement, dans les prés qui l'entourent. Seuls des terrains publics voisins (route, chemin, site de Conspectus, apparemment entretenu par la collectivité) resteraient possibles.
+- Estimations révisées : zone de la « Tour » ≈ 45 % (Mauchamp lui-même exclu comme cache) ; Borgey / Fils ≈ 18 % ; ailleurs ≈ 37 %.
