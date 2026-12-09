@@ -2745,3 +2745,12 @@ Consigne maintenue ≈ 70 %. Non résolus : rôle du 11 ; « n' ».
 - Appuis : décomposition unique de 143 ; « précisément » ; les 143 jours de Sade restent vrais (comme « Diaphane vaudra 41 » était un vrai score) ; explique que le rang 11 ne donne rien (MIEN au 11e mot = hasard).
 - Faiblesses : rien ne dit de factoriser ; attribution 11 / 13 à deviner ; comptage depuis la fin à déduire de « dans un sens comme dans l'autre ».
 - Estimations : cette lecture ≈ 45 % ; 11 × 13 sans rôle du 11 ≈ 15 % ; autre raison ≈ 30 % ; extrêmes de 143 ≈ 10 %. La consigne ne dépend pas de cette explication.
+
+## 234. La plaquette des cadrans de Rochefort (fournie par l'utilisateur, 9 déc.)
+
+Document de la communauté de communes Val Guiers (2012), texte J.-P. Blazin. Texte conservé : sources/plaquette_cadrans_rochefort.txt.
+- Énigme du cadran méridional : « Il faut être observateur et perspicace pour en découvrir le sens. » Réponse imprimée À L'ENVERS, « à l'aide d'un miroir » : « Une étoile est placée à 17h55. Un clin d'oeil à l'enlèvement du célèbre contrebandier Mandrin, la nuit du 11 mai 1755 au château de Rochefort. »
+- Conséquences : (1) 17 h 55 = 1755 confirmé (§199) ; (2) la DATE est le 11 mai : Prélude « mon septième donne le tempo et mon neuvième l'heure » relie En pleine terre (acrostiche DATE, hymne créé le 11 mai 1856) et Poursuis (Mandrin, nuit du 11 mai 1755, étoile à 17 h 55) ; (3) lecture en miroir dans la source même que l'auteur a utilisée ↔ « dans un sens comme dans l'autre », comptage depuis la fin.
+- Cadran occidental (Verseau) : italique, heures restant avant le coucher ; panneau sous le cadran : courbe des couchers et courbe des passages du soleil à l'azimut de Saint-Jacques-de-Compostelle. Rien sur une distance.
+- Divers : « les seuls cadrans solaires de l'œuvre d'Arcabas » ; renvoi à « Mnémosyne N°13, année 2011 » (le 13 : coïncidence, non retenu) ; 11 mai ↔ facteur 11 de 143 ? (spéculatif).
+- Rien ne change la consigne (rocher, nord, un mètre) ni le site.
