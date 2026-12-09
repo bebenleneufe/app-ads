@@ -2940,3 +2940,11 @@ Bilan : les échecs n'apportent pas d'extraction ; ils désignent le code (tour 
 - La voie est tracée comme une route sur la 333 → compatible avec la FAQ.
 - IS 13 (« Note tes trouvailles sur la carte et tu sauras où porter ta pelle ») : la portée doit désigner l'endroit → favorise le Borgey (ligne 3).
 - Estimations : Borgey / site des Fils ≈ 55 % ; Conspectus ≈ 30 %. Conspectus peut rester un repère du plateau.
+
+## 257. La carte aux trésors du jeu « Sur les terres de Mandrin » (photo trouvée par l'utilisateur, 9 déc.)
+
+Carte trilingue (« Treasure Hunt Mandrin territories », « Schattenjacht In de streek van Mandrin »), 12 cases à remplir par frottage des pictogrammes des plaques + « mot repère » écrit dessous. Lisible (photo basse résolution) :
+1 Croix de Sasseigne (mot ≈ « Agricultu… ? ») · 2 Radio-Musée Galletti (Saint-Maurice-de-Rotherens) · 3 Tour de Conspectus (plaque vue : clé, « Château primitif ») · 4 près de Sainte-Marie-d'Alvey (mot ≈ « Passe… ») · 5 ? (« …collette ? ») · 6 Avressieux (église ?) · 7 château de Tramonet (Belmont-Tramonet) — « Ferme » · 8 chapelle de Prunieux — « Vers Compostelle » · 9 col du Banchet, chapelle — « …mal ? » · 10 église des Carmes (Pont-de-Beauvoisin) — « Cité frontière » · 11 commanderie des Échelles — « Béatrice de Savoie » · 12 grottes de Saint-Christophe — ?
+Carte : Mont Tournier, Saint-Maurice-de-Rotherens, Rochefort, col du Banchet, Avressieux, Belmont-Tramonet, Verel-de-Montbel, lac d'Aiguebelette, Pont-de-Beauvoisin, Les Échelles, Saint-Christophe-la-Grotte.
+- Pas de plaque au belvédère des Fils lui-même ; Croix de Sasseigne (limite Champagneux / Gresin) et Conspectus sont sur le plateau.
+- Hypothèse : les quatre symboles du dessin de Droit au but = pictogrammes de quatre plaques ? (Conspectus = clé : ne correspond à aucun.) Prélude « une carte aux trésors ». À vérifier : obtenir la carte complète (Repaire Mandrin / OT Val Guiers, 04 76 31 63 16) avec les 12 pictogrammes et mots repères.
