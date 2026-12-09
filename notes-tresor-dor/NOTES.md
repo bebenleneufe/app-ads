@@ -2603,3 +2603,16 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
 - Vérifié : pas de onzième texte utile (13e mot de l'avant-propos : magique / dire ; La rencontre : que / chapeau ; Indications : mais / les ; suite des titres : Prélude / Poursuis).
 - Autres pistes écartées ou faibles : A et C majuscules (1 et 3) ; M = 13e lettre (recrue M) ; titres de 13 lettres (En pleine terre, Du blanc au vert) ; Treize Arbres (autre chasse).
 - Vers par énigme : En pleine terre 8, Des paroles 6, Droit au but 13, Inventa 11, Prélude 9, Le feu 7 (+ 21.53), Jeu 9, Poursuis 9, Du blanc au vert 11, Pas à pas 12.
+
+## 218. Seconde ligne dans l'ORDRE DU LIVRE : « Au rocher, N, un mètre » (9 déc.) — RÉSULTAT FORT
+
+- Défauts de la lecture précédente : « n' » ne précédait pas une voyelle ; « un quatre » collés ; l'ordre du livre (FAQ : utile pour la super solution) n'était pas employé.
+- 13e mot depuis la FIN, ordre du livre (En pleine terre, Des paroles en l'air, Droit au but, Inventa, Prélude, Le feu, Jeu, Poursuis, Du blanc au vert, Pas à pas) :
+  quatre – trace – chemin – arbre – lianes – au – rocher – n' – un – maître
+  → « Quatre traces : chemin, arbre, lianes. Au rocher, N, un mètre. » (« au » si 21.53 = deux mots ; sinon « toi » : « toi, rocher, N, un mètre »).
+- Forme identique à la Haute-Savoie (« De là, tu pars cinq mètres à l'est ») : repère (rocher), direction (N = nord, à « décrypter »), distance (un mètre).
+- 13e mot depuis le DÉBUT, ordre de résolution : « Pas vers sa droite. Quitteras troisième chemin. Il s'arrête. » → deux lignes, deux ordres (Prélude / livre) ↔ deux flèches opposées, « dans un sens comme dans l'autre ».
+- « Quatre traces » = les quatre symboles du dessin de Droit au but (« carte aux trésors »).
+- Non compris : « pas vers sa droite » (un pas, ou pas à droite ? droite de quoi ?) ; « troisième chemin » (trois chemins sur place ?) ; au / toi ; quel rocher.
+- Direction : N (dans la consigne) remplace l'est déduit du cadran (§213, retiré).
+- Estimations : « Au rocher, N, un mètre » = consigne finale ≈ 60 % ; rocher du site des Fils (à droite du monticule) ≈ 45 % ; les deux ≈ 30 %.
