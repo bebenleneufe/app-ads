@@ -2764,3 +2764,12 @@ Document de la communauté de communes Val Guiers (2012), texte J.-P. Blazin. Te
 - Vocabulaire 1854 : 11-13 Ottoman ; 11-11 « cinquante et un » / FE ; 13-13 TU ; 11-3 bouche ; 11-55 « jusqu'à ce que ». Rien.
 - Constellations : 11 Camelopardalis, 13 Canes Venatici (chiens de chasse). Rien.
 - Rang 11 depuis la fin / le début : déjà négatifs (§220, §230).
+
+## 236. Vue aérienne et carte détaillée du site des Fils (captures de l'utilisateur, 9 déc.)
+
+- Clairière (prairie) bordée de forêt à l'ouest et au nord ; falaise sur le bord ouest (hachures).
+- Carte : « Site panoramique des Fils » (symbole point de vue) au coin nord-ouest de la clairière, au bord de la falaise ; « Site de l'historique "Antenne Harpe" » (symbole de stèle) plus au sud, sur le bord ouest ; symbole d'antenne (relais hertzien moderne, cf. Wikipédia : « à cet emplacement sera construit le relais hertzien ») et petit bâtiment au bord nord-est ; chemin en pointillé en diagonale ; zone colorée = parcelle.
+- Tracé de randonnée : arrive par le sud-est à travers la clairière et entre dans la forêt au coin nord-ouest (point 4), juste au-delà du point de vue.
+- Lecture : depuis le sud-est, on longe le bord ouest : stèle (symbole 1), puis point de vue avec monticule (2) et rocher (3), puis le sentier entre en forêt. Ordre compatible avec le dessin. Le nord du rocher = la lisière, près de l'entrée du sentier dans le bois.
+- Nouveau candidat pour « l'arbre à lianes » : le mât du relais hertzien actuel (haubans = lianes ?), au nord-est de la clairière. Ne change pas le site.
+- Aucun rocher marqué sur la carte. L'IGN ne permet pas d'aller plus loin.
