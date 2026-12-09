@@ -7,11 +7,11 @@
 
 Consigne candidate (13ᵉ mot depuis la fin de chaque énigme, ordre du livre) :
 
-> quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître
+> quatre – trace – chemin – arbre – lianes – au – rocher – n' – un – maître
 
-(« toi » si 21.53 compte pour un mot, comme « 6,36 » en Haute-Savoie ; « au » s'il compte pour deux.)
+(« au » si 21.53 compte pour deux mots, lecture retenue ; « toi » s'il compte pour un. La fin est la même dans les deux cas.)
 
-Lecture retenue : « Quatre tracent le chemin de l'arbre à lianes. Toi, rocher, nord, un mètre. » (70 %)
+Lecture retenue : « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. » (70 %)
 
 - **Arbre à lianes** : le site des Fils (dix fils de l'antenne de 1912), marqué par la stèle.
 - **Quatre** : les quatre symboles du dessin de « Droit au but ».

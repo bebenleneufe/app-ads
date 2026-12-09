@@ -2694,3 +2694,9 @@ Conséquences chez nous :
 - Balayage refait (rangs 1 à 40, début et fin, ordre du livre, règle corrigée) : aucune autre ligne à plus de trois mots utiles, aucune phrase. Rang 13 depuis la fin = seul.
 - Comptes corrigés : 40, 19, 75, 57, 60, 38, 50, 51, 57, 69 mots.
 - Estimations : consigne ≈ 70 % ; reste fragile : raison du 13, identité du rocher.
+
+## 228. « au » plutôt que « toi » (avis de l'utilisateur, 9 déc.)
+
+- 6,36 = un seul nombre décimal (un mot) ; 21.53 = deux codes séparés par un point, comme les paires du message télégraphique ; erratum « L.L » (deux lettres) → 21.53 = deux mots → 13e depuis la fin du Feu sous la glace = « au ». Mon précédent (6,36) ne s'applique pas.
+- « au rocher » = français correct sans ajout. « au » ≈ 65 %, « toi » ≈ 30 %.
+- Consigne retenue : quatre – trace – chemin – arbre – lianes – au – rocher – n' – un – maître = « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. » Fin identique dans les deux versions. TERRAIN.md remis à jour.
