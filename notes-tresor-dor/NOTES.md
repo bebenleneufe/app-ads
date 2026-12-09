@@ -2488,3 +2488,13 @@ Comptage de l'auteur (l', n', d', s' = un mot ; trait d'union sépare ; 143, 4.5
 ## 205. La Léchère : pas sur la flèche (utilisateur, 9 déc.)
 
 - Candidat L.L = La Léchère écarté. Le procédé (L.L = initiales, comme DD en Haute-Savoie) reste noté, sans candidat (≈ 15 %).
+
+## 206. 13e mot depuis la fin : correction et test de robustesse (9 déc.)
+
+- Correction : le « Tu » de notre phrase n'est pas codé (signaux : ici / le premier / a / laisser / sa / trace / trouver-futur / le / et / ne / le / quitter-futur / pas / lui / et / son / illustre / maison). 13e depuis la fin = « trace ».
+- Ligne (ordre du livre) : quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître.
+- Robustesse (8 façons de compter : apostrophes, traits d'union, nombres) : avec la règle de l'auteur, rang 13 = 7 mots pleins sur 10, meilleur autre rang = 3 ; sans séparation aux apostrophes, la ligne disparaît (pas, trace, un, choisis, lianes…). L'effet n'existe qu'avec le comptage de l'auteur.
+- Les dix mots s'assemblent en une consigne sans reste : « Toi, trace un chemin : quatre mètres, du rocher à l'arbre aux lianes » (+ n' = négation ou N = nord). Assemblage de ma main : ne vaut pas preuve.
+- Aucun ordre simple (livre, résolution, inverses, fer à cheval) ne donne la phrase en clair → « trouver puis décrypter » (FAQ) ; rôle probable du visuel aux deux flèches.
+- Estimations : dix mots = super solution brute ≈ 55 % ; quatre mètres ≈ 40 % ; repère = rocher + arbre à lianes (lierre) ≈ 40 % ; direction inconnue (N ≈ 20 %).
+- Terrain : bout de la route du Borgey → chemin → Pierre qui Vire (rocher) ; 3e symbole du dessin = bloc penché.
