@@ -2878,3 +2878,11 @@ Inventaire des codes : 25.33.43.21.52.25 (→ ANTLIA, utilisé) ; 21.53 (→ L.L
 - Construction de la carte entièrement « en tour » : flèche droite, équerre, portée de parallèles, barre perpendiculaire, demi-pas perpendiculaire à la ligne 3, pointe du chevron à angle droit.
 - Pour la super solution : un coup de tour = une ligne droite dans une des quatre directions cardinales → « nord, un mètre » est un coup de tour ; écarte les lectures diagonales (nord-est, etc.) ; « quatre » = les quatre directions possibles de la tour ? Lecture interprétative, sans extraction.
 - Retiré : les zigzags du cavalier (§246) n'avaient pas lieu d'être.
+
+## 250. Grille 6 × 6 du message : colonne 4 et paire 79-75 (remarque de l'utilisateur, 9 déc.)
+
+- Idée : en rangeant les 36 nombres en 6 × 6, 79 (ligne 1) et 75 (ligne 6) sont aux deux bouts de la colonne 4 ; la colonne 4 serait celle du roque (grand roque : la tour va de a1 à d1, 4e colonne) ; l'utilisateur lit 79-75 = « belvédère ».
+- Vérification sur le scan du vocabulaire de 1854 (page 79, ligne 75, vue PDF n° 93, agrandie) : « Deux points ( : ) ». « belvédère » n'apparaît nulle part dans notre table. (Même page, ligne 70 : « Blanc ».)
+- Colonne 4 (79 73 08 08 27 75) par paires : explicable, milliard, surnuméraire ; extrémités 75-79 : ancône. Rien. La grille 6 × 6 est un rangement de notre fait (le message a des lignes de 4, 8, 4, 10, 4, 6 nombres).
+- Au passage : dans le vocabulaire, 11-69 = « tour », 43-78 = « échec ».
+- Source possible de « belvédère » : un autre décodeur (dictionnaire différent) ? À préciser avec l'utilisateur.
