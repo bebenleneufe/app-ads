@@ -2676,3 +2676,21 @@ Comptage : message télégraphique mot codé par mot codé ; 21.53 = deux mots.
 - Sur place : poteau de randonnée trouvé « sans difficulté » ; rochers « derrière les panneaux » ; talus atteint « rapidement » ; ruisseau et deux buses ; on longe le ruisseau jusqu'à la borne 213 ; cinq mètres à l'est. → approche courte, chaque repère en vue du précédent.
 - Conséquences : l'échelle « site des Fils » (stèle, monticule, rocher, un mètre) est celle de l'auteur ; une marche de 1,4 km (Pierre qui Vire) ne lui ressemble pas ; « aventure pédestre » ≠ longue marche. Critère de terrain : les repères doivent se reconnaître en quelques minutes.
 - Phrase jumelle : Haute-Savoie « Ne te décourage pas, / La victoire est bientôt là. » ↔ En pleine terre « Ne te décourage pas / Les quatre victoires sont déjà là. » → « victoire » = on touche au but (pas quatre victoires historiques) ; le vers fournit le « quatre » de la consigne.
+
+## 227. Consolidation : la règle de comptage vérifiée sur la Haute-Savoie (9 déc.) — IMPORTANT
+
+Test : retrouver les 41es mots officiels à partir des textes complets.
+- Premier tour de piste (8 × 8 mots) : 41e = « Part » → apostrophe sépare (d'hommes, s'y) ; « Aide-toi » = deux mots.
+- Magnus Blue : 41e = « À » ✓.
+- Le chemin de ronde : 41e = « de » → « porte-bonheur » = UN mot.
+- Premier rayon : 41e = « l' » → « là-bas » = un mot ; « 6,36 » = un mot.
+- À cœur ouvert (7 5 7 5…) : 41e = « la » → « Haute-Savoie » = un mot.
+RÈGLE DE L'AUTEUR : apostrophe sépare ; verbe-pronoun à trait d'union = deux mots ; mot composé = un mot ; nombre en chiffres = un mot.
+Erreur antérieure : je coupais tous les traits d'union (mi-chemin, demi-pas, ex-quadra comptés pour deux).
+
+Conséquences chez nous :
+- 13e depuis la FIN, ordre du livre : inchangé → quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître (« toi » : 21.53 = un mot comme 6,36 ≈ 60 % ; « au » ≈ 35 %). « Quatre tracent le chemin de l'arbre à lianes. Toi, rocher, nord, un mètre. »
+- 13e depuis le DÉBUT : devient pas – vers – sa – droit – quitteras – troisième – Trouve – Il – se – Ce (ordre du parcours) → « Il s'arrête » disparaît. La « première phrase » (§208) était un artefact de comptage : ABANDONNÉE (l'utilisateur l'avait jugée étrange).
+- Balayage refait (rangs 1 à 40, début et fin, ordre du livre, règle corrigée) : aucune autre ligne à plus de trois mots utiles, aucune phrase. Rang 13 depuis la fin = seul.
+- Comptes corrigés : 40, 19, 75, 57, 60, 38, 50, 51, 57, 69 mots.
+- Estimations : consigne ≈ 70 % ; reste fragile : raison du 13, identité du rocher.

@@ -7,9 +7,11 @@
 
 Consigne candidate (13ᵉ mot depuis la fin de chaque énigme, ordre du livre) :
 
-> quatre – trace – chemin – arbre – lianes – au – rocher – n' – un – maître
+> quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître
 
-Lecture retenue : « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. » (60 %)
+(« toi » si 21.53 compte pour un mot, comme « 6,36 » en Haute-Savoie ; « au » s'il compte pour deux.)
+
+Lecture retenue : « Quatre tracent le chemin de l'arbre à lianes. Toi, rocher, nord, un mètre. » (70 %)
 
 - **Arbre à lianes** : le site des Fils (dix fils de l'antenne de 1912), marqué par la stèle.
 - **Quatre** : les quatre symboles du dessin de « Droit au but ».
@@ -33,7 +35,7 @@ Sentier balisé jaune : belvédère → Au Fay → Les Sérus → GR 9 / GR 65 (
 ## À noter en chemin
 
 1. **Au belvédère** : position de la stèle, du monticule, du rocher et du mât blanc les uns par rapport aux autres. Dans quel ordre les rencontre-t-on depuis le parking ? Y a-t-il une borne de pierre, un numéro gravé ou peint ?
-2. **Les chemins** : combien partent du parking ou du belvédère ? Lequel s'arrête ? (Test de la phrase douteuse « quitteras troisième chemin, il s'arrête ».)
+2. **Les chemins** : combien partent du parking ou du belvédère, et où mènent-ils ?
 3. **Entre Au Fay et Les Sérus** : tout ce qui a une arche ou un cadre (four à pain, puits couvert, oratoire, abri, panneau).
 4. **À la Pierre qui Vire** : la pierre, la dalle à rigoles, le banc. Où est le nord (boussole) ? Qu'y a-t-il à un mètre au nord de la pierre : terre, herbe, roche nue, vide ?
 5. **Après la Pierre qui Vire** : le rocher du sommet du Mont Tournier (signal géodésique), la Pierre Chapeautée.
