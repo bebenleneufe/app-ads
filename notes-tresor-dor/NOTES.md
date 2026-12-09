@@ -3031,3 +3031,11 @@ Photos : chemin en sous-bois ; marches de pierre à l'entrée ; murs bas restaur
 - À proximité : « Tour Opérateur 3G 4G » (antenne de téléphonie, juste à l'est du bout de la route) ; « Ruines de Conspectus » (au nord-est, dans le bois) ; « Table d'orientation des Crozets » (au sud, point de vue public au bord du plateau).
 - Échos possibles : antenne = « tour » moderne, « Des paroles en l'air » ; mât à câbles / haubans = « arbre à lianes » ? (non vérifié) ; table d'orientation = lieu public, panorama (Conspectus = « Beauregard »).
 - Départ de l'approche à pied (FAQ : « le chemin, après l'arrêt de la route, menant à la cache ») = bout du chemin de la Tour. Terrains publics probables : le chemin, la table d'orientation, le site de Conspectus. À vérifier : ce qu'il y a exactement au bout (vue de rue), sentier qui continue ?, statut cadastral du bois et de la table d'orientation.
+
+## 269. Vue de rue au bout du chemin de la Tour (captures de l'utilisateur, 9 déc.)
+
+- Poteau de randonnée : « Tour de Conspectus » ; « ← 100 m Site archéologique de la Tour — Merci de ne pas grimper sur les vestiges ! » ; « Belvédère des Crozets 150 m → » ; « Belvédère des Fils 2,5 km → » ; « Vers St-Maurice-de-Rotherens, Gresin → ». (≈ le « poteau indicateur » de départ de Haute-Savoie.)
+- En arrivant : pré en pente à gauche ; poteaux électriques et fils le long du chemin ; à droite, petit local technique gris (porte, toit à deux pans) puis enclos grillagé avec pylône de téléphonie en treillis ; plus loin deux petits bâtiments blancs (réservoir d'eau ?) clôturés ; au bord gauche du chemin, près d'un poteau, un petit bloc blanc rectangulaire (borne ?) ; balise à flèche jaune ; le goudron finit en herbe.
+- Correspondances avec le dessin : butte = le pré bombé ou la butte boisée de Mauchamp ? bloc = la petite borne blanche ? cadre / arche et trait / creux : rien d'évident. « Lianes » = les fils électriques et le pylône ? (lecture large).
+- Installations publiques (eau, télécom) → terrain probablement public autour du bout du chemin.
+- Le chemin balisé mène en 100 m au site archéologique et en 150 m au belvédère des Crozets (table d'orientation) : échelle compatible avec la Haute-Savoie. À regarder : photos du sentier vers Conspectus et du belvédère des Crozets ; nature du petit bloc blanc.
