@@ -11,6 +11,8 @@ Seules ces mesures font foi. Mes calculs par coordonnées se trompent d'environ 
 | Saint-François-de-Sales | 0 | « EST sur la flèche », à 6,7 cm de Grésy (un pas) |
 | Sur la flèche à 13,3 cm de Grésy | 0 | une départementale, rien de nommé |
 | Sur la flèche à 20 cm de Grésy | 0 | l'Isère |
+| Sur la flèche à 26 cm et à 29,3 cm de Grésy | 0 | rien ; 26 cm « vraiment pas loin » du Grand Arc |
+| Mont Colombier (Bauges) | — | pas sur la flèche |
 | Miolans | 3,66 | |
 | Molard Noir | 5,7 | ligne 2 |
 | Crève-Tête | 5,7 | ligne 2 ; à 3-4 mm du trait à l'équerre |

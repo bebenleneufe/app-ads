@@ -2383,3 +2383,11 @@ Non expliqué (trous) :
 - FAQ (C, trière, extrêmes alignés) + Grésy et Saint-François sur la flèche → C est sur la droite de la flèche : Molard Noir et Mont Saint-Michel éliminés comme point C.
 - Lectures restantes : (1) C = autre lieu de la flèche, candidat Mont Colombier (Christophe Colomb), position à mesurer ≈ 35 % ; (2) C = la Grande Casse (C majuscule, cf. PETIT) : « du soleil, regarde vers Grésy » ≈ 25 % ; (3) « à mi-chemin » = sur le chemin du MI (flèche = ligne du mi, ligne du bas en clé de sol) ≈ 30 %.
 - L'Isère est à 20 cm (trois pas) de Grésy le long de la flèche : noté, sans emploi.
+
+## 194. Correction : « En pleine terre » revient à sa solution d'origine ; Saint-François-de-Sales = Jeu seulement (9 déc.)
+
+- Mesures utilisateur : Mont Colombier pas sur la flèche ; rien à 26 cm (milieu) ni à 29,3 cm (un pas + moitié du reste) ; 26 cm proche du Grand Arc.
+- Les §191-193 déplaçaient à tort les extrêmes mélangés. La FAQ dit seulement qu'ils sont « à un seul endroit » (pas que cet endroit est à la fois à un pas et à mi-chemin). Solution d'origine conforme : C = Molard Noir (6,7 cm de Grésy = un pas), X d'AIX à mi-chemin, alignés. ≈ 65 %.
+- Saint-François-de-Sales = Jeu : « Il est temps d'AVANCER » (un pas), « regarde vers la lumière » (le long de la flèche), « l'oreille percée » (patron des sourds). ≈ 80 %. Grésy a un lieu à un pas de chaque côté : Molard Noir (énigme 7), Saint-François-de-Sales (énigme 8).
+- A, B (visuel de Du blanc au vert), C (« De C ») = la, si, do (notation en lettres ; Grand Sapin, forum). Sur la portée décalée (§175) : A = la flèche (« Ailes ») ; B = interligne 2,85 ; C = ligne 5,7 où se trouve le Molard Noir ; visuel d'En pleine terre = do sur ligne supplémentaire. Version décalée ≈ 50 %.
+- Grand Arc / Petit Arc ↔ « retrouve ton arc », « la petite ou la grande » (Pas à pas) : noté, non mesuré, non exploité.
