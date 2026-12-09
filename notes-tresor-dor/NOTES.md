@@ -2624,3 +2624,11 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
 - Rôle possible si voulue : mode d'emploi de la marche entre le bout de la route et la cache (FAQ : « le chemin, après l'arrêt de la route, menant à la cache », non balisé).
 - Estimations : seconde ligne = super solution ≈ 60 % (inchangé) ; première ligne voulue ≈ 45 % (au lieu de 80 %). Sans effet sur la consigne finale (rocher, N, un mètre).
 - Test : plusieurs chemins partant du bout de la route, le troisième s'arrêtant au belvédère ?
+
+## 220. Test « 11 depuis le début, 13 depuis la fin » (idée de l'utilisateur, 9 déc.)
+
+Comptage : message télégraphique mot codé par mot codé ; 21.53 = deux mots.
+- 11e depuis le début, ordre du livre : à – ne – route – Les – emboîtent – suis – la – il – MIEN – File ; ordre du parcours : emboîtent – Les – suis – File – ne – MIEN – à – la – il – route. Pas de phrase ; thème de poursuite (route, emboîter, suivre, filer) ; **MIEN (mot en capitales) est exactement le 11e mot de Du blanc au vert**.
+- 11e depuis la fin : sont – le – Un – Il – une – Mais – lui – pas – vers – Et : rien.
+- 12e et 14e (début et fin) : rien.
+- Bilan : la seconde ligne (13e depuis la fin, ordre du livre) est commune aux deux combinaisons. Première ligne : 13e depuis le début ≈ 40 % ; 11e depuis le début ≈ 25 % (arguments : deux facteurs de 143, majuscule de MIEN) ; peut-être inutile.
