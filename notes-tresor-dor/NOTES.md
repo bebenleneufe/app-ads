@@ -2806,3 +2806,12 @@ Mots (règle de l'auteur) : 40. Rangs : De1 C2 regarde3 vers4 la5 trière6 A7 un
 - « mi-chemin » des 40 mots = 20e « salutation » ; rang 20 : bruit. Positions de la gamme (do 2, ré 3, mi 12, fa 18, sol 22, la 32) comme rangs : bruit. Extrêmes de chaque vers (De/trière, A/mi-chemin, Trouve/mélangés, Et/soleil, Ne/pas, Les/là, Poursuis/raisonnement, Jusqu'/retentissant) : rien.
 - « Poursuis ton raisonnement jusqu'à l'hymne retentissant » + 143 = 11 × 13 → l'hymne des Allobroges = « 11e texte », 13e mot ? Couplet 1 : « un » (début), « foyer » (fin) ; refrain : « Car » / « aime » ; hymne entier : « un » / « aime ». Rien.
 - Bilan : un seul apport (« Trouve » au rang 13) ; consigne ≈ 45-50 %.
+
+## 241. SI et DO après la gamme d'En pleine terre (question de l'utilisateur, 9 déc.)
+
+- Hymne à saint Jean-Baptiste (Guido d'Arezzo) : UT queant laxis / REsonare fibris / MIra gestorum / FAmuli tuorum / SOLve polluti / LAbii reatum / Sancte Iohannes → noms des notes ; SI = initiales de Sancte Iohannes (ajout tardif) ; UT = do. « resonare » = faire retentir.
+- En pleine terre : gamme do (C) ré mi fa sol la, puis « Poursuis ton raisonnement jusqu'à l'hymne retentissant » → continuer la gamme jusqu'à l'hymne de saint Jean : SI = saint Jean (Saint-Jean-de-Maurienne, Humbert). « L'hymne retentissant » = hymne à saint Jean ou Allobroges (ou les deux), à égalité.
+- Sur la portée (clé de sol, flèche = fa, ligne du haut) : la = interligne 3-4 (Rochefort) ; si = ligne 3 (Borgey, belvédère) ; do = interligne 2-3 (8,55 cm, rien de mesuré).
+- **« De là, compte un demi-pas » = « De LA »** : de la note la (Rochefort) monter d'un cran → si (ligne 3) = notre construction (demi-pas de 3,33 cm jusqu'à la ligne 3). Borgey ≈ 88 %.
+- Gamme à travers le livre : do (« De C ») … la (En pleine terre) → « Si, rusé… » (premier mot de Poursuis) → « Droit au bUT » (dernier mot du dernier titre) : commence et finit sur do (« Mon tout commence et finit… »). Faible (trouvé après coup).
+- Super solution : rien de direct. Do = interligne 2-3 non mesuré près du belvédère.
