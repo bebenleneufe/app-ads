@@ -2841,3 +2841,12 @@ Savoie : énigme « JEU » ; « Plein d'espoir, regarde vers la LUMIÈRE » + «
 - IS 12 « À mi-parcours, trouve les quatre châteaux » ; FAQ : même énigme, en Savoie, vrais châteaux ou ruines. 5e énigme sur 10 = Des paroles en l'air = mi-parcours exact ; visuel = tour d'échecs (rook, « castle » en anglais) ; Prélude « mon cinquième et mon huitième sont des jeux » (échecs, 421) ; message : « … lui et son illustre maison » → la Maison de Savoie → ses quatre résidences successives (Charbonnières/Aiguebelle, Montmélian, Le Bourget-du-Lac, Chambéry), déjà surlignées par l'utilisateur.
 - Réconciliation : les quatre châteaux viennent de la 5e énigme (message + tour), la charade de Du blanc au vert peut rester les quatre sommets du Mont du Chat. IS 12 ainsi expliquée ≈ 45 % (rôle : validation ; pas d'usage pour la super solution).
 - Rappel forum (§ ~1788) : « les deux flèches du visuel = on parcourt les énigmes à l'endroit (parcours sur la carte) puis à l'envers (extraction de la super solution) » (zarquos, jube, 2022) → appui pour « dans un sens comme dans l'autre » = parcours dans un sens, extraction dans l'autre (comptage depuis la fin).
+
+## 246. Lecture du cavalier transposée (idée de l'utilisateur, d'après « Premier tour de piste », 9 déc.)
+
+Haute-Savoie : visuel = tour d'échecs ; texte de 8 vers × 8 mots = échiquier ; « destriers montés d'hommes » = cavalier ; parcours en zigzag (une case par ligne, colonne ± 2 : 0, 2, 4, 2, 0, 2, 4, 6) → « LE jeune hommes est Le centre de tout ».
+Savoie : même tour d'échecs sur Des paroles en l'air (36 nombres).
+- 36 nombres = 6 × 6 : rangés en grille, zigzag du cavalier (ligne par ligne, colonne ± 2 ; aussi en colonnes, inversé, miroir ; paires dans les deux sens) → mots décodés sans suite (« celui, mûrier, imputer », « manteau, ni, boursier »…). Le vocabulaire est si dense (≈ 8 000 paires) que presque toute paire donne un mot : aucun signal.
+- Zigzag du cavalier à travers les 10 poèmes (ligne = poème, colonne = rang du mot, ± 2), ordre du livre ou du parcours, depuis le début ou la fin, départ rang 1 à 3 (≈ 2 000 chemins) : rien (meilleur : « De premier demi-pas d' et suis regarde hors est File »).
+- Aucun poème de Savoie n'a un nombre carré de mots ni des vers égaux : pas d'échiquier de mots comme en Haute-Savoie.
+- Bilan : la lecture du cavalier ne se transpose pas mécaniquement. La tour sert sans doute à « mon cinquième… est un jeu » (Prélude) et aux châteaux (IS 12). Curiosité : « roc » = ancien nom de la tour aux échecs (d'où « roquer ») ↔ ROChefort ? Non retenu.
