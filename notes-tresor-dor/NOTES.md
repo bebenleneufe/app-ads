@@ -2797,3 +2797,12 @@ Estimations révisées : consigne = super solution ≈ 45 % (au lieu de 70 %) ; 
 - Gamme montante cachée dans En pleine terre, dans l'ordre : C (do), REgarde, MI-chemin, FAis, SOLeil, déjà LÀ — seul poème à le faire ; + « Ne te décourage pas, les quatre victoires sont déjà là » (presque la phrase précédant la super solution en Haute-Savoie) → candidat pour « l'énigme en particulier » de la FAQ.
 - « Dans un sens comme dans l'autre » : la ligne depuis le début ne donne rien (règle corrigée) → on n'utilise qu'un sens. Explications : (1) les deux sens = les deux ordres (parcours dans l'ordre du Prélude, super solution dans l'ordre du livre ; deux flèches de la p. 16) — préférée ; (2) « un sur deux, aller puis retour » — testé sans résultat ; (3) lecture fausse.
 - Consigne maintenue à ≈ 45 %. Piste : reprendre En pleine terre sous l'angle de la super solution.
+
+## 240. En pleine terre repris pour la super solution (9 déc.)
+
+Mots (règle de l'auteur) : 40. Rangs : De1 C2 regarde3 vers4 la5 trière6 A7 un8 pas9 et10 à11 mi-chemin12 Trouve13 les14 extrêmes15 mélangés16 Et17 fais18 ta19 salutation20 au21 soleil22 Ne23 te24 décourage25 pas26 Les27 quatre28 victoires29 sont30 déjà31 là32 Poursuis33 ton34 raisonnement35 Jusqu'36 à37 l'38 hymne39 retentissant40.
+- **13e mot depuis le début = « Trouve »**, premier mot de « Trouve les extrêmes mélangés » ; 13e depuis la fin = « quatre » (1er mot de notre ligne). Pointeur possible vers le rang 13 dans le poème même (trouvé en connaissant déjà 13 : poids modéré).
+- « Trouve les extrêmes mélangés » comme méthode : extrêmes = compter depuis les deux bouts ; extrêmes de 143 = 1 et 3 → 13, « mélangés » → 31. Rang 31 (début / fin) : bruit (« déjà · creuser pas couleur prudent depuis pays te de »).
+- « mi-chemin » des 40 mots = 20e « salutation » ; rang 20 : bruit. Positions de la gamme (do 2, ré 3, mi 12, fa 18, sol 22, la 32) comme rangs : bruit. Extrêmes de chaque vers (De/trière, A/mi-chemin, Trouve/mélangés, Et/soleil, Ne/pas, Les/là, Poursuis/raisonnement, Jusqu'/retentissant) : rien.
+- « Poursuis ton raisonnement jusqu'à l'hymne retentissant » + 143 = 11 × 13 → l'hymne des Allobroges = « 11e texte », 13e mot ? Couplet 1 : « un » (début), « foyer » (fin) ; refrain : « Car » / « aime » ; hymne entier : « un » / « aime ». Rien.
+- Bilan : un seul apport (« Trouve » au rang 13) ; consigne ≈ 45-50 %.
