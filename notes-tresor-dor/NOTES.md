@@ -2569,3 +2569,11 @@ Source : ch-perrier.pages-perso.free.fr/chartreuse/bornes_dauphine_savoie.html (
 - Concordances : 21.53 lu dans l'autre sens de la grille = E.O (§105) ; « Du blanc au vert » = d'ouest en est (cinq éléments : blanc = ouest, vert = est, §106) ; Haute-Savoie : « De l'ombre vers la lumière », « cinq mètres à l'est ».
 - Date et heure = une seule donnée : 17 h 55 = 1755 ; acrostiche DATE et « donne l'heure » renvoient à la même étoile. Rien d'autre à en tirer.
 - Synthèse provisoire : repère = arbre aux lianes (site des Fils, ≈ 60 %) ; distance = quatre mètres (≈ 40 %) ; direction = est (≈ 45 %), ce qui éloigne de la falaise. Non réglé : point de départ exact (stèle, rocher…), rôle du « rocher » de la seconde phrase.
+
+## 214. Le dessin de Droit au but comparé au site des Fils (photos de l'utilisateur, 9 déc.)
+
+- Seconde photo : monticule herbeux large et bas, dissymétrique ; à sa droite un rocher plat, mât blanc court à côté, en lisière d'arbres ; pas de borne.
+- Correspondance proposée : 1 cadre à arche = la stèle (plaque gravée de l'éventail de fils) ; 2 butte basse dissymétrique = le monticule ; 3 bloc à pans penché = le rocher ; 4 trait avec un creux en U = le sol avec un trou = la cache (« une carte aux trésors », Prélude).
+- Avec les phrases : « troisième » = le rocher (3e repère) ; « rocher, quatre, mètre, arbre, lianes » ; direction est (§213) → du rocher, quatre mètres vers l'est (vers l'intérieur du plateau).
+- Estimations : dessin = site des Fils ≈ 60 % ; rocher = 3e symbole et départ de la mesure ≈ 45 % ; quatre mètres à l'est du rocher ≈ 30 %.
+- À vérifier : ordre réel des objets depuis le parking (stèle, monticule, rocher ?).
