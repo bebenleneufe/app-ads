@@ -3216,3 +3216,13 @@ Aucune étymologie trouvée reliant le Grand Bec à une dent. Grand Bec reste le
   - Gresin : « La Tour », ferme fortifiée du XVIe siècle avec tour ronde (une des deux « Grosses maisons ») : autre « Tour » possible, à situer.
   - Gerbaix : château fort en ruine aux Brets, lieu-dit « le Château » (680 m).
 - « Maison forte de la Tour » (Gresin, impasse du Château) : OSM 45,60978 / 5,68198, à 1,14 km au SSO de Conspectus, en contrebas de la falaise. Écart à la flèche 13,17 cm (Conspectus 12,41 ; symbole « Tour » mesuré 12,6-12,8) ; Rochefort → 2,88 cm (symbole mesuré ≈ 3,1, Conspectus 3,20). Non tranchable à 1/150 000 (l'utilisateur). Arguments pour Conspectus : symbole de ruines (3 points) alors que la maison forte est habitée ; le chemin de la Tour (OSM) monte des Rives vers Conspectus, pas vers Gresin ; la barre et le cercle tombent sur le plateau, pas en contrebas.
+
+## 290. Rhône Médiéval, fiche « Tour de Conspectus » (lien de l'utilisateur, 10 déc.)
+
+Texte (d'après le panneau du site) :
+- « au lieu-dit **la Tour**, à 731 m d'altitude », dans le triangle Champagneux – Gresin – Saint-Maurice ; « le panorama exceptionnel… lui valut d'être appelé **Conspectus, l'équivalent latin et savant de Beauregard ou Beauvoir** » → « Lève la tête » / admirer la vue.
+- XIe s. : aula (13,70 × 8,80 m), porte au sud ; castrum de Conspectus (1061/1070), Engelbotta, vicomtes de Vienne.
+- XIIIe s. : le seigneur de **Gerbaix** abat l'aula et bâtit une **tour carrée** ; drain extérieur comblé par le **mur d'enceinte** (fondations visibles).
+- **1280 : traité de paix signé dans ce château entre Thomas III de Savoie et le marquis de Montferrat**, son prisonnier → la Maison de Savoie (« lui et son illustre maison », énigme 5) ; Thomas = un prénom (charade ?) ; « quatre victoires » (En pleine terre) ?
+- XIVe s. : incendie ; les Ravais construisent Mauchamp à 500 m au sud.
+Photos de drone 2023 (33 nouvelles) : la tour carrée est au **bord nord d'un bosquet**, entourée de prés ; au nord, prairie ouverte et chemin à l'ouest ; dans la tour, un petit tas de pierres et une pierre claire au centre ; panneau en bois à l'ouest ; enceinte et vestiges de l'aula à l'est de la tour. Un mètre au nord d'un rocher en lisière nord = encore dans le bosquet ou au bord du pré (à voir sur place).
