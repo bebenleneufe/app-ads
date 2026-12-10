@@ -3165,3 +3165,11 @@ Script : `sources/verif_osm.py`. Écarts = OSM − mesure Michelin.
 - Mont Chaffaron : long −6,04, perp 11,99 (0,6 cm sous la ligne 3).
 - **Confirmation de l'utilisateur (10 déc.)** : sur la Michelin, le rai coupe bien la 3e ligne vers Gerbaix (« je pense oui »).
 - Ligne 3 ∩ barre (début de la portée) sur OSM : 45,63096 / 5,69799, ≈ 360 m au NNE du Borgey (sur la Michelin, l'utilisateur la met au bout de la route du Borgey). Points de croisement ajoutés à la carte interactive.
+
+## 285. Lecture des lieux comme notes sur la portée (10 déc.)
+
+Hypothèse : portée vue comme sur la carte (flèche = ligne du haut), clef de sol → ligne 1 FA, interligne MI, ligne 2 RÉ, DO, ligne 3 SI, LA, ligne 4 SOL, FA, ligne 5 MI. Degré = écart / 2,85 cm.
+- Bien centrés (≤ 0,25 cm) : Molard Noir, Grand Filon, **Pierre-Châtel (0,09 cm)** sur la ligne 2 (RÉ) ; Fils, Borgey, Montmélian, Chignin sur la ligne 3 (SI) ; **Rochefort au milieu de l'interligne 3-4 (LA)** ; Granier sur la ligne 4 (SOL).
+- Charade : « le MIEN » = MI = Miolans (interligne 1-2, et MI-olans) ; « lui a donné sa voix » = donner le LA = Rochefort ; « un prénom » = Pierre(-Châtel) ou Thomas (II, château du Bourget), tous deux sur la ligne 2 (RÉ) ; 1er (« a perdu sa dent ») non trouvé (Charbonnières/Aiguebelle = MI, château rasé ?). Quatre châteaux (IS 12) = quatre notes.
+- Du blanc au vert : Saint-Jean (Humbert aux Blanches Mains) dans l'interligne 4-5 (FA, 0,31 cm) ; Pierre-Châtel (Comte Vert) sur la ligne 2 (0,09 cm).
+- Garde-fou : un lieu quelconque tombe à ± 0,2 cm d'un degré avec une probabilité ≈ 14 %. Pierre-Châtel n'avait pas été choisi pour sa position : c'est la seule coïncidence « gratuite ». ≈ 20 %.
