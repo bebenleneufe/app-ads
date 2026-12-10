@@ -3184,3 +3184,13 @@ Idée de l'utilisateur : le symbole du rond est associé à « Poursuis… », q
 - Le cercle seul (5 km) recoupe la barre à 0,45 km de Conspectus ; il ne passe pas par le Borgey (3,63 cm) ni par les Fils (4,10).
 - Confiance : convergence rai/barre/cercle ≈ 50 % de ne pas être fortuite (trois constructions indépendantes, mais le plateau était déjà visé) ; chemin de la Tour ≈ 50 %.
 - **Confirmé par l'utilisateur sur la Michelin (10 déc.)** : le cercle de 3,33 cm autour du rond de Rochefort croise la barre et le rai au même endroit, sur le chemin de la Tour. Estimations : chemin de la Tour / Conspectus ≈ 60 % ; Borgey / Fils ≈ 15 % ; Marcieux ≈ 5 %.
+
+## 287. « Mon premier a perdu sa dent » le long du rai (10 déc.)
+
+Sommets nommés (OSM) à moins de 2 km du rai, entre la Grande Casse et le Grand Filon :
+- km 6,3 **Le Grand Bec** (3399 m) à 0,42 km (nœud OSM ; 0,06 km avec l'ancien point) ; voisins : Becca Motta (1,37 km), Becquetta (1,48 km) — famille des « becs » ; bec = bouche sans dents (oiseaux) ;
+- km 11,9 **Dent du Villard** (2284 m) à 1,53 km — le seul « Dent » près du rai ;
+- km 10,1 Tour du Merle (1,23 km) — un oiseau, donc sans dents ;
+- km 36,8 **Pointe Saint-Jacques** (2531 m) à **0,02 km** (+ col des Paris Saint-Jacques 0,10) — prénom pile sur le rai, mais avant le Grand Filon (ordre de la charade inversé : prénom avant MIEN).
+- Autre lecture : la Grande CASSE (« se casser une dent ») = soleil et premier élément à la fois ? Contre : la FAQ fait partir le rai du soleil, pas de « mon premier ».
+Aucune étymologie trouvée reliant le Grand Bec à une dent. Grand Bec reste le meilleur (≈ 50 %) ; Saint-Jacques à garder pour « un prénom » si l'ordre n'est pas celui du rai.
