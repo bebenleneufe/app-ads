@@ -3206,3 +3206,12 @@ Aucune étymologie trouvée reliant le Grand Bec à une dent. Grand Bec reste le
 7. **Dernière énigme = « Change d'échelle, puis emprunte le chemin »** : nom d'un chemin (chemin du Pré de la Dame) trouvé hors Michelin, puis poteau de randonnée → rochers → buses → borne 213 ; super solution appliquée depuis la borne, boussole posée dessus. Chez nous : « Ce n'est que le commencement de ton aventure pédestre » ; chemin nommé = **chemin de la Tour** (« le tour est joué ») ; poteau au bout = point de départ des quatre repères.
 8. **Blasons et noms latins** (Saint-Jorioz = Macellum ; feuille = blason de La Vernaz) : non exploités ici pour Rochefort, Gerbaix, Saint-Genix, Saint-Maurice-de-Rotherens.
 9. **Château de Rochefort** (« Château de Mandrin », OSM 45,58482 / 5,71815) : Borgey à 3,39 cm, Conspectus 2,95, Crozets 2,92, Mauchamp 2,65, Marcieux 3,14. Depuis le village : Conspectus 3,20, Borgey 3,63. Centre du cercle = rond du village (symbole) d'après l'utilisateur.
+
+## 289. Tests du § 288 (10 déc.)
+
+- **Cercle d'En pleine terre (« Poursuis ton raisonnement jusqu'à l'hymne retentissant »)** : 18 cercles testés (centres Grande Casse, Grésy, Molard Noir, La Féclaz, MSM, Miolans, Saint-François, Grand Filon, Rochefort ; rayon jusqu'à Saint-Jean ou au château des ducs). Touches à < 0,6 km : Grésy→Chambéry passe à 0,40 km de Marcieux ; Molard Noir→Chambéry à 0,16 km de Champagneux ; La Féclaz→Chambéry à 0,13 km du MSM ; Miolans→Saint-Jean à 0,5-0,6 km de Chaffaron et Rochefort. Avec autant d'essais, c'est le niveau du hasard : rien de retenu.
+- **Wikipédia (agent)** : aucune des communes du plateau n'a de blason décrit (sauf Avressieux, armes adoptées en 2020). Mais :
+  - **nom latin de Conspectus** : « Ecclesia Sancti Mauricii sita juxta castrum nomine Conspectum » (v. 1061-1070, cartulaire de Saint-André-le-Bas de Vienne). *Conspectus* = « la vue, le regard » en latin → « Lève la tête » / belvédère ; procédé « nom latin » de Haute-Savoie (Macellum = Saint-Jorioz). ≈ 40 %.
+  - **au XIIIe siècle, Conspectus est transformé en « tour » par le seigneur de GERBAIX** ; Mauchamp construit ≈ 500 m plus loin par les Ravais après un incendie (XIVe). Or le rai coupe la ligne 3 à Gerbaix (§284) : Gerbaix → la Tour.
+  - Gresin : « La Tour », ferme fortifiée du XVIe siècle avec tour ronde (une des deux « Grosses maisons ») : autre « Tour » possible, à situer.
+  - Gerbaix : château fort en ruine aux Brets, lieu-dit « le Château » (680 m).
