@@ -3174,3 +3174,12 @@ Hypothèse : portée vue comme sur la carte (flèche = ligne du haut), clef de s
 - Du blanc au vert : Saint-Jean (Humbert aux Blanches Mains) dans l'interligne 4-5 (FA, 0,31 cm) ; Pierre-Châtel (Comte Vert) sur la ligne 2 (0,09 cm).
 - Garde-fou : un lieu quelconque tombe à ± 0,2 cm d'un degré avec une probabilité ≈ 14 %. Pierre-Châtel n'avait pas été choisi pour sa position : c'est la seule coïncidence « gratuite ». ≈ 20 %.
 - **Recherche des châteaux (OSM, historic=castle, ≈ 175 sites)** : ≈ 30 tombent à ≤ 0,35 cm d'une ligne ou d'un milieu d'interligne (MI : Château Rochette, Billième, Roche du Roi ; RÉ : **Choisel 0,01**, Chamoux, Volontaz, La Forest ; DO : Candie 0,02, Peyrieu, Grand Cour, Monterminod ; SI : Salins, Martinel, citadelle de Montmélian, fort de Malamot ; LA : château de Mandrin (Rochefort), fort Marie-Christine ; SOL : tour d'Avalon ; FA : tour d'Aquin, Château Vieux). Aucun lien évident avec « a perdu sa dent ». Conclusion : les châteaux sont trop denses, la position sur la portée ne permet pas de trier ; la lecture « notes » ne vaut que si la charade fixe les lieux autrement. ≈ 15 %.
+
+## 286. Le rond de « Poursuis… » : cercle d'un demi-pas autour de Rochefort (10 déc.)
+
+Idée de l'utilisateur : le symbole du rond est associé à « Poursuis… », qui mène à Rochefort ; tracer un rond autour de Rochefort. Rayon = demi-pas = 5 km (3,33 cm).
+- **Côté ouest, triple convergence** : cercle ∩ barre (45,62238 / 5,69190), cercle ∩ rai (45,62365 / 5,69568), rai ∩ barre (45,62414 / 5,69315, à 5,13 km de Rochefort). Triangle de ≈ 200 m de côté (1,4 mm sur la Michelin), au hameau des Rives / Marais des Rives, entre le Borgey (≈ 0,5 km) et Conspectus (≈ 0,45 km).
+- Cercle ∩ barre tombe au **départ du chemin de la Tour** (croisement chemin du Terraillier / chemin de la Tour, aux Rives) : le chemin de la Tour mène de là à Conspectus (poteau, belvédère des Crozets). Lecture : « Quatre tracent le chemin » = rai + barre + cercle (+ ligne 3 ?) désignent le chemin de la Tour.
+- Côté est : le cercle coupe le trait de Grésy à 0,36 km de Marcieux et le rai à 0,9 km (deuxième convergence plus lâche).
+- Le cercle seul (5 km) recoupe la barre à 0,45 km de Conspectus ; il ne passe pas par le Borgey (3,63 cm) ni par les Fils (4,10).
+- Confiance : convergence rai/barre/cercle ≈ 50 % de ne pas être fortuite (trois constructions indépendantes, mais le plateau était déjà visé) ; chemin de la Tour ≈ 50 %.
