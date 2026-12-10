@@ -3056,3 +3056,13 @@ Photos : chemin en sous-bois ; marches de pierre à l'entrée ; murs bas restaur
 - Les ouvrages en béton (bassin / abreuvoir, enclos à lanterne) sont « entre les deux sites » (Conspectus et Mauchamp), d'après la balade de l'utilisateur en vue de rue.
 - Ordre du dessin non établi (les objets ne se suivent pas de façon évidente depuis le bout du chemin de la Tour). Pupitres d'information = mobilier courant de sentier : indice faible seul.
 - Limite atteinte à distance ; visite sans pelle recommandée (Conspectus, Crozets, chemin vers Mauchamp), dessin en main.
+
+## 272. Revérification mot par mot du 13e mot depuis le DÉBUT, ordre du parcours (demande de l'utilisateur, 10 déc.)
+
+Variables testées : mots composés (mi-chemin, demi-pas, ex-quadra) en 1 ou 2 mots ; verbe-pronom (Réchauffe-toi…) en 1 ou 2 ; message Chappe (A : « le premier » = 2 mots, sans Tu ; B : « le premier » = 1 code ; C : avec « Tu »). « 21.53 » est en fin de poème : sans effet depuis le début. Le verbe-pronom est sans effet (aucun avant le rang 13 dans les poèmes concernés).
+- Prélude « pas » (emboîtent le pas) ; Inventa « vers » (Les yeux vers le ciel) ; Le feu « sa » (suis rapidement sa trajectoire) ; Pas à pas « droit » (File tout droit) ; Jeu « Il » (… vers la lumière / Il te faut) ; Poursuis « se » (Jamais il ne se serait) ; Du blanc au vert « troisième » : stables dans toutes les variantes.
+- Des paroles : A « quitteras » ; B « pas » ; C « le ».
+- En pleine terre : composés en 1 mot → « Trouve » (mi-chemin = 12e) ; en 2 mots → « chemin ».
+- Droit au but : composés en 1 mot → « Ce » (« arrête » = 12e) ; en 2 mots → « arrête ».
+Lignes : règle de l'auteur (composés = 1) : « pas vers sa droit quitteras|pas|le troisième Trouve Il se Ce » (pas de phrase). Composés coupés : « Pas vers sa droit(e). Quitteras|Pas troisième chemin. Il s'arrête. » — avec la variante B : « Pas vers sa droite. Pas troisième chemin. Il s'arrête. »
+- La phrase lisible exige de couper mi-chemin et demi-pas, contraire à la règle vérifiée en Haute-Savoie (porte-bonheur, là-bas, Haute-Savoie = 1 mot). ≈ 10-15 %.
