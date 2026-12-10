@@ -3311,3 +3311,12 @@ Couches IGN disponibles ici : ORTHO-ASP_PAC2021 (zoom 18, été 2021 : l'état a
 
 - **Plaques « Sur les terres de Mandrin »** : déjà présentes en **2014** (photos Rhône Médiéval 2014_018 : plaque « Château primitif » scellée dans le mur ; 2014_022 : poteau au chapeau le long de la clôture). Elles existaient donc en 2021 et pouvaient servir de repères à l'auteur. Le jeu du Repaire (rénové en 2018) promet « sa carte aux trésors » ↔ Prélude « et une carte aux trésors ». Date de création exacte non trouvée.
 - **Mont Chaffaron** : open data ANFR / data.gouv injoignables depuis ici ; la nature et la date du mât (support ANFR 402840) restent à vérifier sur cartoradio.fr (consultation manuelle).
+- **Mont Chaffaron (Cartoradio, vérifié par l'utilisateur) : émetteur FM depuis 2009** → la radio « lui a donné sa voix » ; présent en 2021. Mont Chaffaron comme 4e élément de la charade : ≈ 55 %.
+
+## 301. Énigmes restantes, passe du 10 déc.
+
+- **73412** : déjà résolu (jeritch 2023, §… ligne « 73412 = une date ») : 12/1772 → 4/1773 = séjour de Sade à Miolans, cohérent avec les 143 journées. À considérer comme acquis (auto-validation de Jeu).
+- Numéros de parcelles (A 73, 143, 341, 412, 734, 1412) : aucun près de la Tour → piste « nombres = cadastre » écartée.
+- **IS 12 (quatre châteaux)** : châteaux OSM à < 12 km de la Tour listés (Mandrin/Rochefort, l'Épine, la Barre, Tavolle, Peyrieu, Beyrin, Choisel…) ; Conspectus et Mauchamp n'y sont pas tagués « castle ». Rien de concluant ; candidats locaux plausibles : Chau de Rochefort, Montbel, Conspectus, château de Gerbaix (les Brets, XIIIe, seigneur de Gerbaix = bâtisseur de la tour). Non testé géométriquement (positions de Montbel et des Brets à obtenir).
+- **« Mon premier a perdu sa dent »** : variante « la Grande CASSE » (dent cassée ; « casse » = éboulis ?) — étymologie non sourcée (un blog : « the Great Cracking ») ; Grand Bec reste devant (≈ 45 % / Grande Casse ≈ 20 %).
+- PETIT (petit pas = 78 km) et 21.53 (compte pour deux mots) sont déjà employés ; « Ailes » (L.L) reste sans emploi propre.
