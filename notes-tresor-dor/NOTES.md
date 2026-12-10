@@ -3101,3 +3101,10 @@ Lexique : 40 000 mots français les plus fréquents (bibliothèque wordfreq) + m
 - Charade sur le rai Grande Casse → Rochefort : 1 ? (« a perdu sa dent ») ; 2 MINE = Grand Filon ; 3 prénom = Mont Saint-MICHEL ; 4 voix = Saint-SULPICE (à confirmer). Lecture ≈ 60 %.
 - Reste : le 1er élément, entre la Grande Casse et le Grand Filon.
 - Source fournie par l'utilisateur (saintsulpicesurlezepatrimoine.com, page « Saint Sulpice le Pieux ») : « Il accomplit plusieurs miracles entre 625 et 647 en guérissant des aveugles, des sourds, des paralytiques, des muets, en ramenant à la vie deux morts et en stoppant plusieurs incendies par la prière. » → guérison de muets attestée par la tradition hagiographique (énumération générale, sans récit). Fêté le 17 janvier ; † 647 ; archevêque de Bourges (624).
+
+## 278. 1er élément de la charade : le Grand Bec (utilisateur, 10 déc.)
+
+- Seul sommet vu sur le trait entre la Grande Casse et le Grand Filon : le Grand Bec (Vanoise, ≈ 3 400 m).
+- « Mon premier a perdu sa dent » ↔ un BEC : les oiseaux ont perdu leurs dents au cours de l'évolution (« quand les poules auront des dents ») ; un bec est une bouche sans dents.
+- Charade complète le long du rai Grande Casse → Rochefort : Grand BEC (a perdu sa dent) → MINE du Grand Filon (MIEN) → Mont Saint-MICHEL (prénom) → Saint-SULPICE (rend la voix aux muets) → Rochefort (cadrans : « vers l'ombre », « tout s'éclaircira »). Quatre lieux du même trait, dans l'ordre depuis le soleil (FAQ : même nature).
+- Charade ≈ 70 % ; rai Grande Casse → Rochefort ≈ 75 % (remplace le rai vers Miolans / Molard Noir ; Miolans reste l'oreille percée de Jeu).
