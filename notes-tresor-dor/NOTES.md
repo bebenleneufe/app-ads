@@ -3320,3 +3320,17 @@ Couches IGN disponibles ici : ORTHO-ASP_PAC2021 (zoom 18, été 2021 : l'état a
 - **IS 12 (quatre châteaux)** : châteaux OSM à < 12 km de la Tour listés (Mandrin/Rochefort, l'Épine, la Barre, Tavolle, Peyrieu, Beyrin, Choisel…) ; Conspectus et Mauchamp n'y sont pas tagués « castle ». Rien de concluant ; candidats locaux plausibles : Chau de Rochefort, Montbel, Conspectus, château de Gerbaix (les Brets, XIIIe, seigneur de Gerbaix = bâtisseur de la tour). Non testé géométriquement (positions de Montbel et des Brets à obtenir).
 - **« Mon premier a perdu sa dent »** : variante « la Grande CASSE » (dent cassée ; « casse » = éboulis ?) — étymologie non sourcée (un blog : « the Great Cracking ») ; Grand Bec reste devant (≈ 45 % / Grande Casse ≈ 20 %).
 - PETIT (petit pas = 78 km) et 21.53 (compte pour deux mots) sont déjà employés ; « Ailes » (L.L) reste sans emploi propre.
+
+## 302. Relecture intégrale de la FAQ (116 questions) — texte sauvegardé dans `sources/faq_officielle.txt` (10 déc.)
+
+Aucune contradiction avec l'état actuel. Réponses sous-exploitées :
+- **Q35** : dans Inventa, « l'arbre n'est pas de nature végétale ». Le mot « arbre » de la super solution vient d'Inventa → « l'arbre à lianes » n'est peut-être pas un arbre : **un poteau qui porte des fils** (idée de l'utilisateur). Et le Prélude : « **Mon dixième est un chemin de lianes** et une carte aux trésors » → Droit au but = un chemin sous des fils + le dessin aux quatre symboles. ≈ 40 %.
+- **Q99** : « le chemin (après l'arrêt de la route) menant à la cache » existe et n'a pas été balisé par l'équipe. **Q83** : la route qui s'arrête est sur la 333.
+- **Q30** : terre « restée relativement facile à creuser » ; **Q65** (sept. 2022) : « la nature reprend ses droits » → sol meuble et végétation qui pousse : plutôt lisière ou sous-bois que pré fauché ou lapiaz affleurant.
+- **Q92** : aucun déplacement près d'un monument religieux → éviter les croix (Vieille Cure, Borgey, Rives).
+- **Q69** : aucune mesure à faire sur les illustrations (le dessin aux quatre symboles n'est pas à l'échelle).
+- **Q32** : détecteur de métaux rendu inutile. **Q9/Q22** : pas de repère sur la cache, des repères à proximité.
+- Toujours ouverts : **Q107-108** (les quatre châteaux de l'IS 12 se découvrent tous dans UNE même énigme, en Savoie) ; **Q67** (les deux océans existent réellement).
+
+### Ligne électrique (OSM, 20 kV)
+Une ligne de poteaux suit le chemin des Brosses vers l'ouest (portées de 100 à 140 m, alignement parfait) ; **son dernier poteau (45,62006 / 5,68818) est au coin du chemin, en haut du pré communal A 880 / A 888**. De là, la limite de parcelle (clôture) descend tout droit au sud-sud-est vers la tour (≈ 120 m), le long du bosquet allongé et d'un arbre isolé. Lecture candidate : « l'arbre à lianes » = ce dernier poteau ; le « chemin de lianes » = le sentier sous / depuis les fils ; à vérifier si c'est le « portique » vu par l'utilisateur sur Street View. Image : `ortho_ligne_electrique.jpg` (jaune = poteaux, rouge = prolongement de la ligne).
