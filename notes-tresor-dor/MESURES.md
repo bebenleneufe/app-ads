@@ -85,6 +85,8 @@ Ne jamais mélanger ces deux repères.
 - Grésy – La Féclaz – Chignin : alignés « en gros » (Chignin n'a pas de point précis) ; Grésy – La Féclaz = 6,6 cm ; Mont Saint-Michel dans le prolongement à deux pas.
 - Grande Casse → Saint-Jean : rien de notable (la Chollière, Roc des Trois Marches, la Gratte).
 
+- **Barre ⟂ flèche par le Borgey : Pierre Chapautée (45 m), Pierre qui Vire (49 m), Borgey (5 m), Conspectus (60 m), Crozets (95 m) alignés (OSM). Déjà trouvé par l'utilisateur ; ne plus le reproposer comme nouveau.**
+
 ## Constats sur la carte
 
 - Pas de symbole de château à Aiguebelle (Charbonnières rasé, non imprimé) ni à Grésy.
