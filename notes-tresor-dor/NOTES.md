@@ -3072,3 +3072,10 @@ Lignes : règle de l'auteur (composés = 1) : « pas vers sa droit quitteras|pas
 - Depuis le début, ordre du parcours : emboîtent – Les – suis – File – ne|le|et – MIEN – à – la – il – s' (composés coupés : « route » au lieu de « s' »). Ordre du livre : à – ne – s'|route – Les – emboîtent – suis – la – il – MIEN – File.
 - Depuis la fin : une – Il – Mais – Et – le|trouveras – vers – sont – lui – pas – Un (parcours) ; aucune phrase.
 - Aucune variante ne donne de phrase. Seul fragment : « suis… la… route » (Le feu, Jeu, Droit au but avec composés coupés), sans grammaire d'ensemble. Rang 11 écarté (≈ 5 %).
+
+## 274. 11e (et 13e) LETTRE de chaque énigme, début et fin (10 déc.) : négatif
+
+Lettres sans accents, avec ou sans chiffres, message décodé avec ou sans « Tu », ordre du livre et du parcours, à l'endroit et à l'envers :
+- 11e lettre : début veudfndtat (livre) / fdnteavdtu (parcours) ; fin eutonotlsv / noovusetlt. Rien.
+- 13e lettre : début radmifviei / imfiaervid ; fin ellefnlnue / feneluelnl. Seule curiosité : « ELLE… » en tête de la 13e lettre depuis la fin (livre), suite illisible → hasard.
+- 43e lettre (contrôle) : rien.
