@@ -3285,3 +3285,15 @@ Rien d'autre d'inexploité pour l'étape finale.
 - Latin : *sagax* = chien de chasse qui flaire ; *ruse* en vénerie = le gibier revient sur ses pas → écho à « dans un sens comme dans l'autre » (≈ 35 %, non démontrable).
 - **Toponyme** : francoprovençal *cros / croz* = creux ; **Crozets = « petits creux »** → écho avec « aller creuser » et le **4e symbole (trait avec un creux)** ; le belvédère des Crozets est sur la barre (95 m). ≈ 20 %, à creuser.
 - Rejeté (apophénie) : anagrammes, acrostiches (S-E-C-U), lettres de rang, lecture à rebours, « tour EST », DD.
+
+## 298. Deux vérifications (10 déc.)
+
+**1. Calage du 13e mot depuis la fin, énigme par énigme** (règles : apostrophe sépare, composé = 1, verbe-pronom = 2) :
+En pleine terre « quatre » (vers 6 sur 8) ; Des paroles « Tu » (variante message sans « Tu » : « trace ») ; **Droit au but « chemin » (dernier vers rallongé à 11 mots)** ; Inventa « arbre » (« 4.5.6. choisis l'arbre adéquat ») ; **Prélude « lianes » (vers coupé : « …un chemin de lianes / et une carte aux trésors », seule ligne du livre commençant par une minuscule avec Des paroles)** ; Le feu « toi » / « au » (selon 21.53) ; Jeu « rocher » ; Poursuis « n' » ; Du blanc au vert « un » ; **Pas à pas « maître » (« sois le maître absolu », vers jamais expliqué)**. Trois fins d'énigme ont l'air arrangées pour placer le mot (Droit au but, Prélude, Pas à pas). Indice favorable, pas une preuve.
+
+**2. Cadastre et propriétaires** (API cadastre IGN ; fichier DGFiP des parcelles des personnes morales, 2024 ; les particuliers ne sont pas publiés) :
+- **Tour de Conspectus : parcelle A 888 (4 365 m²), propriété de la COMMUNE de Saint-Maurice-de-Rotherens** ; le bosquet de la tour (A 885, 887, 888…) est communal, du chemin des Brosses jusqu'au sud de la tour. La grande forêt de falaise à l'ouest est aussi communale.
+- Belvédère des Crozets (A 875), croisement cercle/barre aux Rives (A 842), Borgey (A 558) : aucune personne morale → **particuliers (privé)**. Prés autour du bosquet : particuliers. Mauchamp : privé (confirmé).
+- Marais des Rives : commune + Conservatoire d'espaces naturels (zone protégée). Mâts télécom près des Crozets : TOTEM France, SFR, TDF.
+- **Conséquence (règlement art. 8 : pas de terrain privé)** : autour de la Tour, la cache ne peut être que dans le **bosquet communal de la tour** (hors ruines) ou dans la **forêt communale de la falaise**. Les prés et le chemin le long de la clôture sont privés (passage seulement).
+Carte : `cadastre_tour.png`.
