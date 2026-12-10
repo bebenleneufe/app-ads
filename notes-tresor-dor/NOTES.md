@@ -3143,3 +3143,16 @@ Méthode : coordonnées Nominatim (OSM) ; Grande Casse sommet 45,4047 N / 6,8289
   - **km 89,1 Mont Chaffaron (854 m, Gerbaix) à 0,58 km du rai, avec un « Site d'émission du Mont Chaffaron » (mât 20 m, ANFR 402840)**.
 - Lecture : Grand Bec → Grand Filon → Mont Saint-Michel → **Mont Chaffaron** : quatre monts dans l'ordre du rai, le dernier porte un émetteur (« lui a donné sa voix », même type de lecture que zarquos avec le Signal du Mont du Chat). Chaffaron est à 2,8 km du Borgey, 2,9 km de Conspectus, 3,4 km de Rochefort : c'est le dernier sommet avant le plateau.
 - Réserves : beaucoup de mâts le long du rai (près de Chambéry surtout) ; nature exacte du mât de Chaffaron non vérifiée (téléphonie ? radio ?) ; concurrence des Monts (Bassens). Confiance ≈ 45 %.
+
+## 283. Revérification de toutes les énigmes sur OSM (10 déc.)
+
+Script : `sources/verif_osm.py`. Écarts = OSM − mesure Michelin.
+
+- **Inventa / Le feu sous la glace** : Grésy → Grande Casse = 52,14 cm (78,2 km) ✔.
+- **Pas à pas** : équerre au km 50, 3 pas → finit à ≈ 1 km du centre de Saint-Jean (Saint-Jean : long 33,86 cm, perp 19,64) ✔.
+- **Portée** : Molard Noir 5,67 ✔ ; Crève-Tête 5,37 (−0,33) ; Borgey 11,64 / Fils 11,52 ✔ ; Granier 17,07 ✔ ; col du Télégraphe 22,26 (−0,54 ; fort 21,70) ; Saint-André 18,29 (−0,61). Lignes 1-3-4 très bonnes, 2 et 5 à ≈ 5 mm.
+- **Jeu** : Saint-François-de-Sales à 7,20 cm de Grésy et 0,44 cm de la flèche (mesure 6,7 / 0) ; Miolans 3,38 (mesure 3,66).
+- **En pleine terre** : Grésy – **Mont Saint-Michel – Chignin alignés à 0,24 km** ; La Féclaz est à 1,6 km de ce trait (Grésy – La Féclaz – Chignin non confirmé : c'est le Mont Saint-Michel qui est aligné).
+- **Du blanc au vert** : rai Grande Casse → Grand Filon : Grand Bec 0,06 km, Mont Saint-Michel 1,33 km, **Rochefort 3,89 km (alignement GC–Grand Filon–MSM–Rochefort non confirmé)**, Mont Chaffaron 0,58 km. Rai Grande Casse → Molard Noir : Miolans 0,41 km ✔, Aiguebelle 1,25 km.
+- **Signal du Mont du Chat** : OSM (1496 m, tour TDF) à 6,63 cm de la flèche et 7,32 cm de Grésy, contre 7,7 / 8,3 mesurés : le triangle « 1482 » mesuré n'est peut-être pas le même point (≈ 1,6 km d'écart). À revérifier sur la carte. Il est à 0,93 km du trait Grésy – Rochefort ; Montfleury est sur ce trait à 0,11 km ✔. Chambéry (château des ducs) à 0,79 km du trait Saint-Jean – Pierre-Châtel ; le Signal à 1,42 km.
+- **Poursuis / Droit au but** : Grésy → Rochefort 15,00 (mesure 15,2) ; Rochefort → barre du Borgey 2,69 et → ligne 3 (à l'équerre) 2,67 (≈ 2,75) ✔ ; **le long du trait de Grésy, Rochefort → ligne 3 = 2,85 cm, exactement l'interligne (demi-pas)** (mesure 2,5) ; Rochefort → Conspectus 3,20, Mauchamp 2,90, Borgey 3,63, Fils 4,10, Chaffaron 2,25 (mesure 2,3 ✔) ; Champagneux à 3,85 cm du trait Grésy – Rochefort (mesure 3,3).
