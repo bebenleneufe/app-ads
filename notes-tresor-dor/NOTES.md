@@ -3108,3 +3108,9 @@ Lexique : 40 000 mots français les plus fréquents (bibliothèque wordfreq) + m
 - « Mon premier a perdu sa dent » ↔ un BEC : les oiseaux ont perdu leurs dents au cours de l'évolution (« quand les poules auront des dents ») ; un bec est une bouche sans dents.
 - Charade complète le long du rai Grande Casse → Rochefort : Grand BEC (a perdu sa dent) → MINE du Grand Filon (MIEN) → Mont Saint-MICHEL (prénom) → Saint-SULPICE (rend la voix aux muets) → Rochefort (cadrans : « vers l'ombre », « tout s'éclaircira »). Quatre lieux du même trait, dans l'ordre depuis le soleil (FAQ : même nature).
 - Charade ≈ 70 % ; rai Grande Casse → Rochefort ≈ 75 % (remplace le rai vers Miolans / Molard Noir ; Miolans reste l'oreille percée de Jeu).
+
+## 279. Anagrammes de PETIT et de « Ailes » (10 déc.)
+
+- PETIT : aucune anagramme en un mot courant (« ptite ») ; noms propres : famille PICTET, écrite à l'origine « Pitet » / « Pittet » (Wikipédia), originaire de Neydens (Haute-Savoie), bourgeoise de Genève en 1474. PITET = anagramme exacte de PETIT, mais aucun lieu « Pitet / Pittet » sur la 333 (vérifié par l'utilisateur) → coïncidence, sans emploi. Rôle de PETIT inchangé (78 km ; « grande casse »).
+- « Ailes » (majuscule en milieu de vers, reprise par la FAQ) → ASILE ↔ refrain des Allobroges (« Accordez-moi toujours asile et sûreté ») et Mandrin réfugié en Savoie ; écho seulement.
+- Aucune autre majuscule inexploitée dans les corps d'énigmes (titres en capitales ; « De C » ; trois « A » sans accent expliqués par la FAQ).
