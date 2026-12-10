@@ -3163,3 +3163,5 @@ Script : `sources/verif_osm.py`. Écarts = OSM − mesure Michelin.
 - Le trait Grésy → Rochefort coupe la ligne 3 à 45,6086 / 5,7613 (Chandelan, Marcieux, route de Yenne), à 2,85 cm de Rochefort (= le demi-pas exact), ≈ 1,2 km de Gerbaix. Les deux constructions atteignent la ligne 3 au même endroit, puis la ligne 3 mène vers l'ouest au Borgey.
 - Rochefort est au milieu de l'interligne 3-4 (14,07 pour 14,25). Clef de sol avec la flèche en ligne du bas : ligne 1 = MI, ligne 2 = SOL, ligne 3 = SI, interligne 3-4 = **DO (UT)** → Rochefort = UT, et « Droit au bUT ». Spéculatif (≈ 15 %).
 - Mont Chaffaron : long −6,04, perp 11,99 (0,6 cm sous la ligne 3).
+- **Confirmation de l'utilisateur (10 déc.)** : sur la Michelin, le rai coupe bien la 3e ligne vers Gerbaix (« je pense oui »).
+- Ligne 3 ∩ barre (début de la portée) sur OSM : 45,63096 / 5,69799, ≈ 360 m au NNE du Borgey (sur la Michelin, l'utilisateur la met au bout de la route du Borgey). Points de croisement ajoutés à la carte interactive.
