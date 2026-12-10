@@ -1,66 +1,80 @@
 # Fiche de terrain — Le Trésor d'or en Savoie
 
-À utiliser devant une vidéo de randonnée, une vue aérienne, ou sur place.
-État au 9 décembre. Les pourcentages sont des estimations, pas des certitudes.
+État au 10 décembre. Cible : le site de la Tour de Conspectus, à Saint-Maurice-de-Rotherens (Saint-Genix-les-Villages).
+Les pourcentages sont des estimations, pas des certitudes. L'ancienne fiche, qui visait le belvédère des Fils, est dans l'historique git.
 
-## Ce qu'on cherche
+## Pourquoi ici
 
-Consigne candidate (13ᵉ mot depuis la fin de chaque énigme, ordre du livre) :
+Trois tracés de trois énigmes différentes se croisent au départ du chemin de la Tour, aux Rives, à environ 200 m près :
+- le rai de Du blanc au vert ;
+- la barre de la portée, perpendiculaire à la flèche, qui passe par le Borgey ;
+- le cercle d'un demi-pas (5 km) autour de Rochefort, soit le « rond » de Poursuis.
 
-> quatre – trace – chemin – arbre – lianes – au – rocher – n' – un – maître
+Ce croisement est confirmé sur la Michelin. Autres appuis :
+- « le tour est joué » renvoie à la Tour ;
+- Conspectus veut dire « Beauregard », ce qui va avec « Lève la tête » ;
+- le seigneur de Gerbaix a fait construire la tour, et le rai coupe la 3ᵉ ligne à Gerbaix.
 
-(« au » si 21.53 compte pour deux mots, lecture retenue ; « toi » s'il compte pour un. La fin est la même dans les deux cas.)
+Zone : environ 60 %. Point exact : inconnu.
 
-Lecture retenue : « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. » (70 %)
+## La consigne
 
-- **Arbre à lianes** : le site des Fils (dix fils de l'antenne de 1912), marqué par la stèle.
-- **Quatre** : les quatre symboles du dessin de « Droit au but ».
-- **Rocher** : à identifier. Il doit être petit, à dessus plat, de la taille d'une borne : en Haute-Savoie la boussole se posait au centre du repère. Candidats : rocher plat du belvédère, à droite du monticule, près du mât blanc (40 %) ; autre (50 %) ; Pierre qui Vire EXCLUE (la mesure part du centre du repère : à 1 m du centre de la Pierre qui Vire on n'atteint pas le sol).
-- **N, un mètre** : un mètre au nord du rocher (45 %). Réserve : en Haute-Savoie l'auteur écrivait « est » en toutes lettres ; si « n' » n'est pas le nord, la direction serait l'est (25 %, par « Du blanc au vert », E.O, l'ombre de six heures du soir). À un mètre, nord et est ne sont séparés que d'un mètre et demi.
+> « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. »
 
-## Les quatre symboles à reconnaître, dans l'ordre
+- La destination est **un rocher** de la taille d'une borne. On pose la boussole au centre du rocher, on mesure depuis le pied du rocher, en son milieu, **un mètre au nord**, et on creuse à environ 50 cm. C'était la méthode de la Haute-Savoie.
+- **Les quatre symboles tracent le chemin** vers ce rocher, en partant de l'arbre à lianes. Ils sont dessinés en ligne, de gauche à droite. Le 3ᵉ symbole n'est **pas** le rocher.
+- Les symboles sont des objets **proches**, visibles l'un depuis l'autre, sur 200 m au plus. Ni des monts, ni la Pierre qui Vire.
 
-> Mise à jour 10 déc. (§295) : les quatre symboles tracent le chemin vers le rocher ; le 3e symbole n'est PAS le rocher ; le rocher (petit) vient après, et la cache est un mètre au nord de son centre. Le tableau ci-dessous date du 9 déc. et est à revoir.
+Dessin (`sources/symboles_droit_au_but.png`) :
 
-| N° | Dessin | Candidats |
+| N° | Dessin | Piste actuelle |
 |---|---|---|
-| 1 | cadre rectangulaire avec une ouverture en arche | stèle du belvédère et sa plaque (lecture principale) ; sinon oratoire, abri, four sur le sentier |
-| 2 | butte basse, dissymétrique | monticule du belvédère (lecture principale) ; sinon Mont Tournier |
-| 3 | bloc à pans, penché, plus large en haut | rocher plat près du monticule (lecture principale) ; Pierre qui Vire (ressemblance validée, mais trop grosse pour servir de repère) |
-| 4 | trait horizontal avec un creux en U | la cache elle-même, un mètre au nord du rocher (lecture principale) ; sinon dalle à rigoles |
+| 1 | rectangle avec une bosse en arche qui monte du bas | portique formé par les deux poteaux électriques et le fil, au-dessus du sentier qui part vers la Tour (idée de l'utilisateur ; présents en 2023) |
+| 2 | butte basse et dissymétrique | le bosquet ou monticule de la Tour, vu depuis le sentier ; la tour est sur une butte, avec des marches en bois |
+| 3 | bloc à pans, penché, plus large en haut | à trouver : un bloc sur le trajet |
+| 4 | trait horizontal avec un creux en U | à trouver ; Crozets = « petits creux » en francoprovençal (piste faible) |
 
-## Départ
+« Arbre à lianes » : un arbre couvert de lierre du bosquet, ou un poteau électrique en bois qui porte des câbles.
 
-Bout de la route du Borgey, parking du belvédère des Fils, Saint-Maurice-de-Rotherens.
-Sentier balisé jaune : belvédère → Au Fay → Les Sérus → GR 9 / GR 65 (coquille) → Pierre qui Vire → Mont Tournier.
+## Où l'on a le droit de chercher (cadastre)
 
-## À noter en chemin
+Le règlement (art. 8) exclut le terrain privé. Carte : `cadastre_tour.png`.
+- **Communal (possible)** :
+  - **A 888**, le pré-bois au nord de la tour, du chemin des Brosses jusqu'à la tour : un bosquet allongé, trois arbres isolés, un lapiaz affleurant et de nombreuses pierres blanches (photos aériennes `ortho_pre_tour_*.jpg`) ;
+  - **A 880**, le pré à l'ouest ;
+  - le bosquet de la tour ;
+  - la forêt de la falaise.
+- **Privé (passage seulement, ne pas creuser)** : les prés à l'est (A 889…), le belvédère des Crozets (A 875), les Rives, le Borgey, **Mauchamp (entièrement privé)**.
+- **Interdit** : à l'intérieur des ruines (site archéologique fouillé de 2002 à 2005) et dans le Marais des Rives (Conservatoire d'espaces naturels).
 
-1. **Au belvédère** : position de la stèle, du monticule, du rocher et du mât blanc les uns par rapport aux autres. Dans quel ordre les rencontre-t-on depuis le parking ? Y a-t-il une borne de pierre, un numéro gravé ou peint ?
-2. **Les chemins** : combien partent du parking ou du belvédère, et où mènent-ils ?
-3. **Entre Au Fay et Les Sérus** : tout ce qui a une arche ou un cadre (four à pain, puits couvert, oratoire, abri, panneau).
-4. **À la Pierre qui Vire** : la pierre, la dalle à rigoles, le banc. Où est le nord (boussole) ? Qu'y a-t-il à un mètre au nord de la pierre : terre, herbe, roche nue, vide ?
-5. **Après la Pierre qui Vire** : le rocher du sommet du Mont Tournier (signal géodésique), la Pierre Chapeautée.
+## Trajet
+
+1. Se garer aux Rives (chemin de la Tour). Regarder le croisement chemin de la Tour / chemin du Terraillier : c'est le point où les tracés se rejoignent.
+2. Aller jusqu'au bout du chemin de la Tour. Le panneau « Site archéologique de la Tour » date d'après 2023 : ce n'est pas un repère de 2021.
+3. Repérer le portique (deux poteaux électriques et le fil) au-dessus du sentier vers la Tour (symbole 1 ?).
+4. Suivre le sentier le long de la clôture vers le bosquet (symbole 2 ?). Le poteau Mandrin est une plaque d'un jeu local, à dater.
+5. Dans le pré communal A 888 et en lisière du bosquet : chercher un bloc penché (symbole 3), puis un creux ou une marque (symbole 4), puis **un rocher isolé de la taille d'une borne**.
+6. Avant de creuser : vérifier que l'on est sur A 888, A 880 ou dans le bosquet communal, et que les symboles ont été reconnus dans l'ordre.
 
 ## Ce qui confirmerait
 
-- Les quatre symboles reconnus dans l'ordre sur un même trajet.
-- À un mètre au nord du rocher : de la terre meuble, un endroit plat, discret, où l'on peut creuser cinquante centimètres.
-- Des repères proches (la FAQ dit qu'il y en a) et aucun repère sur la cache elle-même.
+- Les quatre symboles reconnus dans l'ordre, alignés vers un même rocher.
+- Un rocher isolé et de taille modeste, avec de la terre meuble à un mètre au nord de son centre.
+- Un endroit discret (« sois discret »), hors du passage.
 
 ## Ce qui infirmerait
 
-- Roche nue ou vide à un mètre au nord.
-- Aucun des deux premiers symboles sur le trajet.
-- Terrain clos ou manifestement privé (le règlement dit que le trésor n'est pas sur un terrain privé).
+- Aucun alignement de quatre objets vers un rocher.
+- Roche nue (lapiaz) à un mètre au nord du rocher candidat.
+- Le point tombe sur une parcelle privée.
 
 ## Matériel
 
-Boussole à aiguille (la FAQ dit qu'elle est nécessaire), mètre ruban, le dessin de « Droit au but », de quoi photographier.
+Boussole à aiguille (la FAQ dit qu'elle est nécessaire), mètre ruban, le dessin de Droit au but, le plan cadastral, une pelle, de quoi photographier.
 
 ## Prudence
 
-- Le belvédère est au bord d'une falaise d'environ 500 m. Ne rien mesurer ni creuser près du bord.
-- Parcelle du belvédère : État. Propriétaire du terrain de la Pierre qui Vire : inconnu.
-- Ne creuser que si les symboles sont reconnus et que le point est plausible. Coffret annoncé à cinquante centimètres, enterré le 27 février 2021.
-- Aucune pelle sur un site naturel ou archéologique sans certitude : la Pierre qui Vire est un monument connu.
+- La falaise borde le plateau à l'ouest (Crozets, belvédère) : rester loin du bord.
+- Ne pas toucher aux ruines ni au marais protégé.
+- Reboucher tout trou, refermer les clôtures, respecter les prés fauchés.
+- Ne creuser que si les repères se reconnaissent dans l'ordre. Le coffret a été enterré le 27 février 2021, à 50 cm.
