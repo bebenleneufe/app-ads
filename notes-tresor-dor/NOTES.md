@@ -3093,3 +3093,10 @@ Lexique : 40 000 mots français les plus fréquents (bibliothèque wordfreq) + m
 - Charade lue le long de ce rai, depuis le soleil : 1 « a perdu sa dent » = ? (entre la Grande Casse et le Grand Filon) ; 2 « est le MIEN » = la MINE (Grand Filon) ; 3 « est un prénom » = (Mont Saint-)MICHEL ; 4 « lui a donné sa voix » = ? (entre le Mont Saint-Michel et Rochefort, ou Rochefort). FAQ : quatre éléments de même nature (lieux du rai ?) ; « mon tout » = « tout ».
 - Conséquence : renforce la variante S2 (rai vers Rochefort) contre le rai Miolans → Molard Noir ; Rochefort atteint par un trait demandé par le texte. Ne change pas l'arrivée.
 - À vérifier sur la carte : ce que le trait traverse entre la Grande Casse et le Grand Filon (une « Dent » ?) et entre le Mont Saint-Michel et Rochefort (lié à une « voix » : cloche, chant, émetteur ?).
+
+## 277. 4e élément de la charade : Saint-Sulpice ? (utilisateur, 10 déc.)
+
+- L'utilisateur : Saint-Sulpice (commune, entre le Mont Saint-Michel et Rochefort, sur le trait) ; saint Sulpice serait crédité d'avoir rendu la voix à des muets ↔ « Mon quatrième lui a donné sa voix ».
+- Vérification en ligne (sources anglaises et catholiques sur Sulpice le Pieux, évêque de Bourges, † 646) : présenté comme évêque thaumaturge, mais aucune source trouvée citant une guérison de muet. À sourcer (hagiographie française).
+- Charade sur le rai Grande Casse → Rochefort : 1 ? (« a perdu sa dent ») ; 2 MINE = Grand Filon ; 3 prénom = Mont Saint-MICHEL ; 4 voix = Saint-SULPICE (à confirmer). Lecture ≈ 60 %.
+- Reste : le 1er élément, entre la Grande Casse et le Grand Filon.
