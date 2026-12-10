@@ -3297,3 +3297,4 @@ En pleine terre « quatre » (vers 6 sur 8) ; Des paroles « Tu » (variante mes
 - Marais des Rives : commune + Conservatoire d'espaces naturels (zone protégée). Mâts télécom près des Crozets : TOTEM France, SFR, TDF.
 - **Conséquence (règlement art. 8 : pas de terrain privé)** : autour de la Tour, la cache ne peut être que dans le **bosquet communal de la tour** (hors ruines) ou dans la **forêt communale de la falaise**. Les prés et le chemin le long de la clôture sont privés (passage seulement).
 Carte : `cadastre_tour.png`.
+- **Mauchamp (vérifié au cadastre)** : les 24 parcelles dans un rayon de 150 m autour des ruines n'appartiennent à aucune personne morale → **toutes à des particuliers**. Cohérent avec le panneau (ruines rachetées en 1897, propriétaire actuel descendant). Mauchamp exclu (règlement art. 8).
