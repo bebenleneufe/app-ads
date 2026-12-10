@@ -103,6 +103,11 @@ const halves=[2.85,8.55,14.25,19.95].map(cm=>lineLayer([fromFrame(-12,cm),fromFr
 addGroup('Portée (5 lignes, pas 5,7 cm)','#5b8cff',L.layerGroup(staff));
 addGroup('Interlignes (demi-pas 2,85 cm)','#9db7ff',L.layerGroup(halves),false);
 addGroup('Barre ⟂ par le Borgey (−7,88 cm)','#8b3fd9',L.layerGroup([lineLayer([fromFrame(-7.88,-2),fromFrame(-7.88,25)],'#8b3fd9',{tip:'Barre perpendiculaire par le Borgey'})]));
+const KM50=50/CM,PAS=10/CM;
+const squareLine=lineLayer([fromFrame(KM50,0),fromFrame(KM50,3*PAS)],'#00a05a',{w:3,tip:'À la cinquantaine (km 50), ex-quadra : 3 pas de 10 km à l\'équerre'});
+const squareTicks=[1,2,3].map(k=>L.circleMarker(fromFrame(KM50,k*PAS),{radius:4,color:'#00a05a',weight:2,fillColor:'#fff',fillOpacity:1}).bindTooltip(`${k} pas · ${k*10} km · ${fmt(k*PAS,2)} cm`));
+const squareStart=L.circleMarker(fromFrame(KM50,0),{radius:4,color:'#00a05a',weight:2,fillColor:'#00a05a',fillOpacity:1}).bindTooltip(`Km 50 de la flèche (${fmt(KM50,2)} cm de Grésy)`);
+addGroup('Équerre au km 50 : ex-quadra, 3 pas (30 km)','#00a05a',L.layerGroup([squareLine,squareStart,...squareTicks]));
 addGroup('Rai Grande Casse → Grand Filon (95 km)','#e6261f',L.layerGroup([lineLayer([raiFrom,raiEnd],'#e6261f',{w:3,tip:'Rai : Grande Casse → Grand Bec → Grand Filon → …'})]));
 addGroup('Grande Casse → Rochefort','#777',L.layerGroup([lineLayer([P.GrandeCasse,P.Rochefort],'#777',{w:2,dash:'8 6',tip:'Grande Casse → Rochefort'})]),false);
 addGroup('Cercle 5 km autour de Rochefort','#ff7a00',L.layerGroup([L.circle(P.Rochefort,{radius:5000,color:'#ff7a00',weight:2,fill:false})]),false);
