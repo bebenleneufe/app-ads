@@ -3306,3 +3306,8 @@ Couches IGN disponibles ici : ORTHO-ASP_PAC2021 (zoom 18, été 2021 : l'état a
 - Dans A 888, le sol montre un **lapiaz affleurant** (dalles calcaires en damier) et **de nombreuses pierres blanches éparses**, surtout autour des arbres isolés : beaucoup de « rochers » de taille borne possibles.
 - Mêmes arbres en 2021 et aujourd'hui (repères stables). Un sentier en diagonale traverse le pré privé à l'est (vers les Rives / chemin de la Tour).
 - Lecture possible (non vérifiée) : « Quatre tracent le chemin » = quatre groupes d'arbres (le bosquet allongé + trois arbres isolés) qui jalonnent la descente vers la tour ; le rocher serait une des pierres du pré communal. À contrôler sur place ; ne rien conclure d'une photo aérienne.
+
+## 300. Points ouverts traités (10 déc.)
+
+- **Plaques « Sur les terres de Mandrin »** : déjà présentes en **2014** (photos Rhône Médiéval 2014_018 : plaque « Château primitif » scellée dans le mur ; 2014_022 : poteau au chapeau le long de la clôture). Elles existaient donc en 2021 et pouvaient servir de repères à l'auteur. Le jeu du Repaire (rénové en 2018) promet « sa carte aux trésors » ↔ Prélude « et une carte aux trésors ». Date de création exacte non trouvée.
+- **Mont Chaffaron** : open data ANFR / data.gouv injoignables depuis ici ; la nature et la date du mât (support ANFR 402840) restent à vérifier sur cartoradio.fr (consultation manuelle).
