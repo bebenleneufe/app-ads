@@ -3066,3 +3066,9 @@ Variables testées : mots composés (mi-chemin, demi-pas, ex-quadra) en 1 ou 2 m
 - Droit au but : composés en 1 mot → « Ce » (« arrête » = 12e) ; en 2 mots → « arrête ».
 Lignes : règle de l'auteur (composés = 1) : « pas vers sa droit quitteras|pas|le troisième Trouve Il se Ce » (pas de phrase). Composés coupés : « Pas vers sa droit(e). Quitteras|Pas troisième chemin. Il s'arrête. » — avec la variante B : « Pas vers sa droite. Pas troisième chemin. Il s'arrête. »
 - La phrase lisible exige de couper mi-chemin et demi-pas, contraire à la règle vérifiée en Haute-Savoie (porte-bonheur, là-bas, Haute-Savoie = 1 mot). ≈ 10-15 %.
+
+## 273. Rang 11, mêmes variantes de comptage (10 déc.)
+
+- Depuis le début, ordre du parcours : emboîtent – Les – suis – File – ne|le|et – MIEN – à – la – il – s' (composés coupés : « route » au lieu de « s' »). Ordre du livre : à – ne – s'|route – Les – emboîtent – suis – la – il – MIEN – File.
+- Depuis la fin : une – Il – Mais – Et – le|trouveras – vers – sont – lui – pas – Un (parcours) ; aucune phrase.
+- Aucune variante ne donne de phrase. Seul fragment : « suis… la… route » (Le feu, Jeu, Droit au but avec composés coupés), sans grammaire d'ensemble. Rang 11 écarté (≈ 5 %).
