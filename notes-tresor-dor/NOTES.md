@@ -3265,3 +3265,4 @@ Départ candidat : le poteau de randonnée au bout du chemin de la Tour (OSM : g
 - **Les quatre symboles tracent le chemin (un trait ?) vers ce rocher** : ils sont des repères de direction, alignés ou successifs, de l'arbre à lianes jusqu'au rocher.
 - **Le 3e symbole n'est PAS le rocher.** Le rocher vient après les quatre symboles (ou au bout du trait qu'ils forment).
 - Contraintes déjà notées : objets proches et visibles l'un depuis l'autre (§294) ; rocher petit, de la taille d'une borne (Pierre qui Vire exclue) ; hors des ruines (rocher de la tour exclu) ; terrain non privé.
+- Dessin enregistré dans `sources/symboles_droit_au_but.png` (référencé dans ETAT.md, ne plus le redemander). Les quatre symboles sont dessinés **en ligne droite, de gauche à droite** : lecture « trait » privilégiée, le rocher se trouverait dans le prolongement, après le 4e.
