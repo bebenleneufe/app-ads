@@ -3085,3 +3085,11 @@ Lettres sans accents, avec ou sans chiffres, message décodé avec ou sans « Tu
 Lexique : 40 000 mots français les plus fréquents (bibliothèque wordfreq) + mots de terrain (nord, sud, est, ouest, mètre(s), pas, pierre, rocher, borne…), jusqu'à 4 mots.
 - 11e lettre début (VEUDFNDTAT) : 103 solutions (« du vent daft », « tant feu »…) ; 11e fin (EUTONOTLSV) : 886 (« souvent lot », « tous volent », « volet tonus » ; contient OUEST mais le reste NOTLV ne fait rien) ; 13e début (RADMIFVIEI) : 757 (« dire mai vif », « midi via fer »…) ; 13e fin (ELLEFNLNUE) : 104 (« une elle », « le nulle nef »…).
 - Des centaines d'anagrammes par série, aucune consigne : avec 10 lettres on trouve toujours des mots. Piste close.
+
+## 276. MIEN en majuscules = anagramme de MINE → la charade de Du blanc au vert sur le rai Grande Casse → Rochefort (idée de l'utilisateur, 10 déc.)
+
+- FAQ : certains mots sont volontairement en majuscules (PETIT, MIEN) ; PETIT = jeu typographique (« grande casse »). MIEN → MINE (anagramme ; déjà noté §~828 sans suite).
+- Rai vérifié par l'utilisateur (§146) : Grande Casse (soleil) → GRAND FILON ★ (ancienne MINE de fer, Saint-Georges-d'Hurtières) → MONT SAINT-MICHEL ★ (Curienne) → Rochefort (cadrans : « Trace un rai vers l'OMBRE », « un jour viendra où tout s'éclaircira » ↔ « Le temps est sage, il révèle tout »).
+- Charade lue le long de ce rai, depuis le soleil : 1 « a perdu sa dent » = ? (entre la Grande Casse et le Grand Filon) ; 2 « est le MIEN » = la MINE (Grand Filon) ; 3 « est un prénom » = (Mont Saint-)MICHEL ; 4 « lui a donné sa voix » = ? (entre le Mont Saint-Michel et Rochefort, ou Rochefort). FAQ : quatre éléments de même nature (lieux du rai ?) ; « mon tout » = « tout ».
+- Conséquence : renforce la variante S2 (rai vers Rochefort) contre le rai Miolans → Molard Noir ; Rochefort atteint par un trait demandé par le texte. Ne change pas l'arrivée.
+- À vérifier sur la carte : ce que le trait traverse entre la Grande Casse et le Grand Filon (une « Dent » ?) et entre le Mont Saint-Michel et Rochefort (lié à une « voix » : cloche, chant, émetteur ?).
