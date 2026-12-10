@@ -3079,3 +3079,9 @@ Lettres sans accents, avec ou sans chiffres, message décodé avec ou sans « Tu
 - 11e lettre : début veudfndtat (livre) / fdnteavdtu (parcours) ; fin eutonotlsv / noovusetlt. Rien.
 - 13e lettre : début radmifviei / imfiaervid ; fin ellefnlnue / feneluelnl. Seule curiosité : « ELLE… » en tête de la 13e lettre depuis la fin (livre), suite illisible → hasard.
 - 43e lettre (contrôle) : rien.
+
+## 275. Anagrammes des 11es et 13es lettres (demande de l'utilisateur, 10 déc.) : négatif
+
+Lexique : 40 000 mots français les plus fréquents (bibliothèque wordfreq) + mots de terrain (nord, sud, est, ouest, mètre(s), pas, pierre, rocher, borne…), jusqu'à 4 mots.
+- 11e lettre début (VEUDFNDTAT) : 103 solutions (« du vent daft », « tant feu »…) ; 11e fin (EUTONOTLSV) : 886 (« souvent lot », « tous volent », « volet tonus » ; contient OUEST mais le reste NOTLV ne fait rien) ; 13e début (RADMIFVIEI) : 757 (« dire mai vif », « midi via fer »…) ; 13e fin (ELLEFNLNUE) : 104 (« une elle », « le nulle nef »…).
+- Des centaines d'anagrammes par série, aucune consigne : avec 10 lettres on trouve toujours des mots. Piste close.
