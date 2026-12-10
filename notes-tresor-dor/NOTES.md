@@ -3277,3 +3277,11 @@ Ce que la solution HS dit de la fin, et l'équivalent ici :
 5. Méthode de mesure : boussole à aiguille posée **au centre** du repère ; ruban posé **au pied du repère, en son milieu** ; cinq mètres ; creuser ≈ 50 cm. Coffre en bois protégé (plastique, polystyrène) : peu de métal.
 6. La super solution HS était une phrase claire qui commençait par « De là » (le repère du visuel) ; la nôtre nomme elle-même son départ (« l'arbre à lianes ») et son arrivée (« le rocher »), et doit être « décryptée » (FAQ).
 Rien d'autre d'inexploité pour l'étape finale.
+
+## 297. « Un peu d'astuce, de sagacité et le tour est joué » : avis de deux agents (10 déc.)
+
+- **Rôle structurel (vérifié)** : le vers fait 11 mots ; le vers précédent « Ce n'est pas un chemin compliqué » en fait 7 ; le 13e mot depuis la fin de Droit au but tombe donc exactement sur « **chemin** », le mot de la super solution. Le vers le plus long du livre servirait à placer « chemin » au bon rang (≈ 40 %). Appuie la méthode du 13e mot depuis la fin.
+- « Le tour est joué » = la Tour (≈ 30-35 %) ; confirme le lieu, pas de consigne.
+- Latin : *sagax* = chien de chasse qui flaire ; *ruse* en vénerie = le gibier revient sur ses pas → écho à « dans un sens comme dans l'autre » (≈ 35 %, non démontrable).
+- **Toponyme** : francoprovençal *cros / croz* = creux ; **Crozets = « petits creux »** → écho avec « aller creuser » et le **4e symbole (trait avec un creux)** ; le belvédère des Crozets est sur la barre (95 m). ≈ 20 %, à creuser.
+- Rejeté (apophénie) : anagrammes, acrostiches (S-E-C-U), lettres de rang, lecture à rebours, « tour EST », DD.
