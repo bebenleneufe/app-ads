@@ -3183,3 +3183,4 @@ Idée de l'utilisateur : le symbole du rond est associé à « Poursuis… », q
 - Côté est : le cercle coupe le trait de Grésy à 0,36 km de Marcieux et le rai à 0,9 km (deuxième convergence plus lâche).
 - Le cercle seul (5 km) recoupe la barre à 0,45 km de Conspectus ; il ne passe pas par le Borgey (3,63 cm) ni par les Fils (4,10).
 - Confiance : convergence rai/barre/cercle ≈ 50 % de ne pas être fortuite (trois constructions indépendantes, mais le plateau était déjà visé) ; chemin de la Tour ≈ 50 %.
+- **Confirmé par l'utilisateur sur la Michelin (10 déc.)** : le cercle de 3,33 cm autour du rond de Rochefort croise la barre et le rai au même endroit, sur le chemin de la Tour. Estimations : chemin de la Tour / Conspectus ≈ 60 % ; Borgey / Fils ≈ 15 % ; Marcieux ≈ 5 %.
