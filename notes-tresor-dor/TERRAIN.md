@@ -20,6 +20,8 @@ Lecture retenue : « Quatre tracent le chemin, de l'arbre à lianes au rocher. N
 
 ## Les quatre symboles à reconnaître, dans l'ordre
 
+> Mise à jour 10 déc. (§295) : les quatre symboles tracent le chemin vers le rocher ; le 3e symbole n'est PAS le rocher ; le rocher (petit) vient après, et la cache est un mètre au nord de son centre. Le tableau ci-dessous date du 9 déc. et est à revoir.
+
 | N° | Dessin | Candidats |
 |---|---|---|
 | 1 | cadre rectangulaire avec une ouverture en arche | stèle du belvédère et sa plaque (lecture principale) ; sinon oratoire, abri, four sur le sentier |

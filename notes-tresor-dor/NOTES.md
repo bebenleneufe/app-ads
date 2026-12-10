@@ -3257,3 +3257,11 @@ Départ candidat : le poteau de randonnée au bout du chemin de la Tour (OSM : g
 - Pas de Street View sur le sentier du bosquet (utilisateur). Revue des photos Rhône Médiéval 2014 (approche) : sentier le long de la clôture (poteau Mandrin, 2014_022) → sentier en sous-bois (001-002) → **marches en bois qui montent sur le monticule de la tour** (003 : la tour est sur une butte) → portillon en bois dans le mur d'enceinte → intérieur de la tour (sol de gravier).
 - **Dans la tour, un rocher isolé, arrondi, ≈ 50-60 cm, posé sur le sol** (2014_004/005/012/014) ; toujours là en 2023 (drone : pierre claire au centre + petit tas de pierres). Seul objet « de la taille d'une borne » vu sur le site. Réserves fortes : site archéologique fouillé (2002-2005), sol gravillonné, creuser y serait une dégradation de vestiges ; forme à comparer au 3e symbole (bloc à pans, penché, plus large en haut).
 - **Rejeté (utilisateur)** : le rocher au milieu de la tour comme repère final (on ne creuse pas au milieu d'une tour fouillée). Le repère final est à chercher hors des ruines.
+
+## 295. Lecture de la consigne fixée par l'utilisateur (10 déc.)
+
+« Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. »
+- **La destination est un rocher** (le point de mesure : on part de son centre, un mètre au nord).
+- **Les quatre symboles tracent le chemin (un trait ?) vers ce rocher** : ils sont des repères de direction, alignés ou successifs, de l'arbre à lianes jusqu'au rocher.
+- **Le 3e symbole n'est PAS le rocher.** Le rocher vient après les quatre symboles (ou au bout du trait qu'ils forment).
+- Contraintes déjà notées : objets proches et visibles l'un depuis l'autre (§294) ; rocher petit, de la taille d'une borne (Pierre qui Vire exclue) ; hors des ruines (rocher de la tour exclu) ; terrain non privé.
