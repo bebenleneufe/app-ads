@@ -3266,3 +3266,14 @@ Départ candidat : le poteau de randonnée au bout du chemin de la Tour (OSM : g
 - **Le 3e symbole n'est PAS le rocher.** Le rocher vient après les quatre symboles (ou au bout du trait qu'ils forment).
 - Contraintes déjà notées : objets proches et visibles l'un depuis l'autre (§294) ; rocher petit, de la taille d'une borne (Pierre qui Vire exclue) ; hors des ruines (rocher de la tour exclu) ; terrain non privé.
 - Dessin enregistré dans `sources/symboles_droit_au_but.png` (référencé dans ETAT.md, ne plus le redemander). Les quatre symboles sont dessinés **en ligne droite, de gauche à droite** : lecture « trait » privilégiée, le rocher se trouverait dans le prolongement, après le 4e.
+
+## 296. Relecture Haute-Savoie pour l'étape finale (10 déc.)
+
+Ce que la solution HS dit de la fin, et l'équivalent ici :
+1. Visuel final = frise de pictogrammes **en ligne**, objets rencontrés dans l'ordre ; **le dernier pictogramme (« x 213 ») est le point d'application** de la super solution (« Là représente la borne 213 »). → Ici, le 4e symbole (trait à creux) serait, par analogie, le lieu d'application ou ce qui le désigne ; à concilier avec « au rocher » (rocher = après le 4e ? ou 4e = creux à côté du rocher ?).
+2. Départ = **poteau indicateur de randonnée** trouvé en suivant un **chemin nommé** (« change d'échelle » : on quitte la Michelin pour un nom de chemin). → chemin de la Tour (nom sur OSM / cadastre) ; le panneau actuel de la Tour est postérieur à 2023 (pas un repère de 2021).
+3. Les objets se suivent de très près (« derrière les panneaux se trouvent les rochers », « rapidement en haut d'un petit talus », « longeons le cours d'eau »). → §294.
+4. Couleurs du visuel (repère gris, numéro vert, pointillés rouges) ; **notre dessin est tout noir** : pas d'indice de couleur.
+5. Méthode de mesure : boussole à aiguille posée **au centre** du repère ; ruban posé **au pied du repère, en son milieu** ; cinq mètres ; creuser ≈ 50 cm. Coffre en bois protégé (plastique, polystyrène) : peu de métal.
+6. La super solution HS était une phrase claire qui commençait par « De là » (le repère du visuel) ; la nôtre nomme elle-même son départ (« l'arbre à lianes ») et son arrivée (« le rocher »), et doit être « décryptée » (FAQ).
+Rien d'autre d'inexploité pour l'étape finale.
