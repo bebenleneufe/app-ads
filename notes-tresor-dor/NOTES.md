@@ -3132,3 +3132,14 @@ Méthode : coordonnées Nominatim (OSM) ; Grande Casse sommet 45,4047 N / 6,8289
 - « Du blanc au vert » : du glacier de la Grande Casse au plateau ; « un jour viendra où tout s'éclaircira ». Le rai désigne directement la zone d'arrivée, indépendamment du demi-pas depuis Rochefort.
 - Réserves : coordonnées Nominatim (Grand Filon = site / musée de La Minière ; sommets) ; tolérance ≈ 0,5-1,3 km ; Mont Saint-Michel moins bien aligné.
 - Estimations : zone Borgey / Conspectus (tête de la portée, bout du rai) ≈ 65 % au total ; entre les deux : Tour ≈ 40 %, Borgey / Fils ≈ 25 %.
+
+## 282. Carte interactive + « Mon quatrième lui a donné sa voix » (10 déc.)
+
+- Carte interactive publiée (artefact « Carte du trésor — constructions ») ; source dans `carte/` (fonds OSM z11/z13/z16 + tracés : flèche, portée, interlignes, barre du Borgey, rai, cercle 5 km ; clic = abscisse/écart à la flèche + distance au rai ; outil de mesure km/cm).
+- Remarque de l'utilisateur : les quatre éléments sont de même nature → on cherche un **mont**, pas un village.
+- Sommets et mâts (Overpass, miroir maps.mail.ru) à moins de 2,5 km du rai Grande Casse → Grand Filon :
+  - km 7,7 Grand Bec (0,06 km) · km 44,3 Grand Filon (0) · km 66,5 Mont Saint-Michel (1,33) ;
+  - km 73 émetteur TDF/Towercast « des Monts / Côte Rousse » (Bassens, grand émetteur de Chambéry) à 0,72 km, mais son sommet (« Sommet des Monts », 560 m) est à 1,89 km ;
+  - **km 89,1 Mont Chaffaron (854 m, Gerbaix) à 0,58 km du rai, avec un « Site d'émission du Mont Chaffaron » (mât 20 m, ANFR 402840)**.
+- Lecture : Grand Bec → Grand Filon → Mont Saint-Michel → **Mont Chaffaron** : quatre monts dans l'ordre du rai, le dernier porte un émetteur (« lui a donné sa voix », même type de lecture que zarquos avec le Signal du Mont du Chat). Chaffaron est à 2,8 km du Borgey, 2,9 km de Conspectus, 3,4 km de Rochefort : c'est le dernier sommet avant le plateau.
+- Réserves : beaucoup de mâts le long du rai (près de Chambéry surtout) ; nature exacte du mât de Chaffaron non vérifiée (téléphonie ? radio ?) ; concurrence des Monts (Bassens). Confiance ≈ 45 %.
