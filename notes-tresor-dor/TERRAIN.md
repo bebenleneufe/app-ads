@@ -42,6 +42,7 @@ Le règlement (art. 8) exclut le terrain privé. Carte : `cadastre_tour.png`.
 - **Communal (possible)** :
   - **A 888**, le pré-bois au nord de la tour, du chemin des Brosses jusqu'à la tour : un bosquet allongé, trois arbres isolés, un lapiaz affleurant et de nombreuses pierres blanches (photos aériennes `ortho_pre_tour_*.jpg`) ;
   - **A 880**, le pré à l'ouest ;
+  - **A 1686**, le pré entre le bout du chemin de la Tour et le bosquet, et **A 881**, le bosquet au sud-ouest de la tour : du poteau d'arrêt en A, au bout du chemin, jusqu'à la tour, tout est communal ;
   - le bosquet de la tour ;
   - la forêt de la falaise.
 - **Privé (passage seulement, ne pas creuser)** : les prés à l'est (A 889…), le belvédère des Crozets (A 875), les Rives, le Borgey, **Mauchamp (entièrement privé)**.
@@ -50,7 +51,7 @@ Le règlement (art. 8) exclut le terrain privé. Carte : `cadastre_tour.png`.
 ## Trajet
 
 1. Se garer aux Rives (chemin de la Tour). Regarder le croisement chemin de la Tour / chemin du Terraillier : c'est le point où les tracés se rejoignent.
-2. Aller jusqu'au bout du chemin de la Tour. Le panneau « Site archéologique de la Tour » date d'après 2023 : ce n'est pas un repère de 2021.
+2. Aller jusqu'au bout du chemin de la Tour (au sud) : poteau d'arrêt en A, double, avec une gaine blanche (« arbre à lianes » ?). Un petit chemin part entre le pré (A 1686) et le bosquet vers la tour. Le panneau « Site archéologique de la Tour » date d'après 2023 : ce n'est pas un repère de 2021.
 3. Repérer le portique (deux poteaux électriques et le fil) au-dessus du sentier vers la Tour (symbole 1 ?).
 4. Suivre le sentier le long de la clôture vers le bosquet (symbole 2 ?). Le poteau Mandrin est une plaque d'un jeu local, à dater.
 5. Dans le pré communal A 888 et en lisière du bosquet : chercher un bloc penché (symbole 3), puis un creux ou une marque (symbole 4), puis **un rocher isolé de la taille d'une borne**.
