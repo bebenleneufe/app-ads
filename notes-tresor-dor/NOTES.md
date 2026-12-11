@@ -3783,3 +3783,32 @@ Meilleure correspondance, qui respecte l'ordre des mots de la phrase :
 - Coïncidence notée : la tête ouest est à ≈ 200 m de la grotte de Mandrin et sous le col du Banchet et le belvédère du Grand Bec (groupe déjà évalué au §320-321, ≈ 3 %).
 - Objection de fond : à l'entrée d'un tunnel, la route ne « s'arrête » pas, elle continue sous terre. Sur la carte, on la voit seulement disparaître.
 - Plausibilité ≈ 3 %.
+
+## §345 — Les mots de la super solution appliqués au chemin de la Tour (11 déc.)
+
+Phrase lue : « Quatre tracent le chemin : arbre (à) lianes, toi(t), rocher. Nord, un mètre. » ; Feu = « toi » si 21.53 compte pour 1 mot.
+Elle recouvre presque exactement l'alignement VISIBLE du §310, sans recourir aux repères cachés sur le toit (objection de l'utilisateur).
+
+| Mot | Objet au bout du chemin de la Tour | Écart à la ligne plein nord |
+|---|---|---|
+| (1er des quatre) | table d'orientation des Crozets | 5 m O, 165 m au sud |
+| arbre à lianes | pylône télécom en treillis : « arbre » non végétal (FAQ Q35), câbles = lianes | ≈ 1-2 m, 41-53 m au sud |
+| toit | petit bâtiment télécom ; « terrasse » = toit plat dans le vocabulaire IGN | 0,3 m, 32,5 m au sud |
+| rocher | borne en granit IGN 7326003-01 | 0 |
+| Nord, un mètre | **45,6193631 N / 5,6873962 E** | — |
+
+Correspondance avec le dessin :
+- symbole 1 (cadre avec un profil ∩) = une table d'orientation : panneau encadré avec la silhouette des montagnes ;
+- symbole 2 (butte dissymétrique) = toit ;
+- symbole 3 (bloc penché) = rocher / borne ;
+- symbole 4 (creux) = le trou.
+Le pylône, lui, n'est pas dessiné.
+
+Problèmes :
+- la borne n'est plus là (constat de l'utilisateur) ; on ne sait pas si elle manquait déjà en février 2021 (dernière visite IGN en 2003) ;
+- le point est au pied du fourré, en lisière de la forêt communale A 907, à ≈ 6 m. Le cadastre place la borne sur A 1676 (TOTEM, privé), à 1,2 m d'une limite ; le plan est précis à quelques mètres ;
+- ce n'est pas le bord même de la falaise (bande d'herbe en haut d'un talus), mais ce n'en est pas loin.
+
+Procédé sans la borne : à la table des Crozets, se tourner plein nord, viser le pylône puis le milieu du bâtiment, continuer 32,5 m au-delà du centre du bâtiment, puis encore 1 m.
+
+Estimation : ≈ 20 % (contre ≈ 10 % avant §340), à condition que 21.53 compte pour 1 mot.
