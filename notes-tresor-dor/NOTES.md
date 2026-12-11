@@ -3648,3 +3648,13 @@ Les 3 agents n'avaient accès qu'au livre, à la FAQ et aux solutions de Haute-S
   - FAQ Q81 : une énigme en particulier aide à trouver la super solution ;
   - la clé pourrait être un autre nombre donné par une solution, comme le « vaudra 41 » de Haute-Savoie ;
   - remarque : « De » (premier mot du livre) + « là » (dernier mot de Pas à pas) = « De là », qui est aussi le début de la super solution de Haute-Savoie (≈ 15 %, peut-être une coïncidence).
+
+## §334 — Deuxième test à l'aveugle (« insiste »), 2 agents (11 déc.)
+
+Toujours négatif : aucune dérivation de 143 ne fait mieux que le hasard, quel que soit le critère de score.
+- Agent qui note les mots de terrain plutôt que les phrases : 80 % des nombres témoins font aussi bien que 143 quand on prend pour chacun sa meilleure dérivation.
+- Agent qui cherche la méthode dans les vers : comptage circulaire 143 ou 341, rien.
+  - En comptant « Jusqu'à » pour 2 mots, En pleine terre a exactement 41 mots.
+  - 341 depuis la fin, modulo 41, tombe sur « quatre ». C'est une coïncidence et ça ne marche pas pour les autres énigmes.
+- J'ai passé notre 13e mot depuis la fin dans le score neutre de l'agent : il sort 2e sur 38 rangs (score strict), juste derrière le « 3e mot depuis le début » (regarde, premier, compte, tour…), qui est surtout fait de verbes. Il faut le comptage de l'auteur (qu' séparé, Jusqu'à = 2 mots) ; sinon on obtient « Les » au lieu de « quatre » et « du » au lieu de « rocher ».
+- Bilan : le rang 13 est en tête mais n'est pas le seul. Le lien 143 → 13 n'est pas retrouvé à l'aveugle. La super solution « 13e depuis la fin » reste notre meilleure lecture, mais la règle qui y mène n'est pas établie : j'abaisse la méthode de ≈ 80 % à ≈ 60 %. Pistes indiquées par la FAQ : illustration de la page 16 (Q33) et « une énigme aide » (Q81).
