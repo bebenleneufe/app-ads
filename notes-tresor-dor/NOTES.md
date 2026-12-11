@@ -3933,3 +3933,23 @@ Sources :
   - les terrains communaux hors forêt (prés A 880 / A 888) ne sont pas dans la BD TOPO forêts ;
   - OSM ne recense pas tous les poteaux (le poteau en A manque).
 - Conclusion : si l'« arbre à lianes » est un poteau ou un mât (FAQ Q35 : « pas de nature végétale »), la recherche systématique ramène au bout du chemin de la Tour. Le versant nord-est (demi-pas de 2,85) n'a aucun candidat.
+
+## §353 — S'éloigner de la Tour : dans quelle direction ? (11 déc.)
+
+Tracés : « arbre à lianes » = poteau Enedis de fin de ligne, avec transformateur (45,620059 / 5,688179) → « toit » = l'un des trois petits bâtiments télécom (B3 au nord, B1 près du mât SFR, B2 près du mât TDF) → on prolonge la ligne.
+- Les trois tracés partent au sud-sud-ouest (caps 190-209°).
+- Juste après chaque bâtiment, le terrain plonge : −10 à −20 m d'altitude en 20 à 40 m (falaise).
+- On tombe sur les parcelles A 876, A 872, A 875 et A 434 (particuliers ou État ; aucune n'est communale).
+- Aucun prolongement ne donne un point plat et public.
+
+Pourtour de la zone communale (A 888, A 880, A 881, A 1686, forêt communale A 907) :
+- **nord** : la borne IGN, en rebord de pente (§347) ;
+- **ouest** : la falaise et la forêt communale en pente forte ;
+- **sud** : les Crozets et A 872 (privés) ;
+- **est** : des prés privés.
+
+L'utilisateur a fouillé toute la zone praticable : rien. Deux possibilités :
+1. la cache est dans la zone communale, sans rocher visible (repère sous les feuilles, ou rocher disparu) ;
+2. **la destination n'est pas le bout du chemin de la Tour.**
+
+Je retiens plutôt la 2 : la route qui « s'arrête » (Droit au but) et la valeur du pas sont à reprendre.
