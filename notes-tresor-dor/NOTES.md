@@ -3566,3 +3566,16 @@ Réserve : test en partie circulaire (l'écart de 5,7 a été trouvé à partir 
 - **Autre lecture (déjà notée §2257 par l'utilisateur)** : « ex-quadra, trois pas » = descendre de trois lignes de la portée ; « retrouve ton arc » = la 4e ligne rejoint l'Arc. OSM : la ligne 4 (17,1 cm) passe **pile sur Modane (17,02)** et près de Saint-Étienne-de-Cuines (16,62), deux points de l'Arc. Alors **pas = écart des lignes = 5,7 cm = 8,55 km**, ce qui satisfait la FAQ Q116 (« la valeur du pas a une importance dans le tracé de la portée ») et toute la portée vérifiée.
 - Conséquence : **demi-pas = 2,85 cm = 4,28 km** (et non 3,33). Depuis Rochefort : le trait de Grésy coupe la ligne 3 à exactement 2,85 cm (Chandelan, Marcieux, 2175 route de Yenne) ; Mauchamp à 2,90 (privé) ; entrée du rai dans la forêt communale, au bout d'une piste, à 2,80 ; ta mesure de 2,75. Le cercle de 3,33 cm (convergence au chemin de la Tour) perd sa justification si le pas vaut 5,7 cm.
 - Faiblesse : IS 10 (« en partant du pas de géant, détermine la mesure du pas ») ; 80 km → 8,55 km ? (pas de lien évident ; 80 / 8,55 ≈ 9,36).
+
+## 328. Comment passer du pas de géant (80) au pas ? (11 déc.)
+
+Pas à pas : « À la cinquantaine, modère ton allure / Déplace le séparateur tranquillement. / File tout droit ex-quadra / Et en trois pas, retrouve ton arc. » IS 10 : « en partant du pas de géant, détermine la mesure du pas ». FAQ : pas précis (Q61), plus petit que le PETIT pas de géant (Q106), important pour la portée (Q116).
+Écart de portée le mieux ajusté (moindres carrés sur 9 lieux : Molard Noir, Grand Filon, Pierre-Châtel, Borgey, Fils, Montmélian, Chignin, Granier, Modane) : **5,707 cm = 8,56 km**.
+| dérivation | pas | sur la carte | erreur moyenne de la portée |
+|---|---|---|---|
+| 80 − 50 (« cinquantaine ») = 30 = 3 pas | 10 km | 6,67 cm | 1,81 cm |
+| 80 → 8,0 (on déplace la virgule) | 8 km | 5,33 cm | 0,72 cm |
+| 78 (PETIT pas) → 7,8 | 7,8 km | 5,20 cm | 0,96 cm |
+| « cinquantaine » → 5,0 (§256) | 5 km | 3,33 cm | — (ne colle pas) |
+| **Mercure (le pas de géant) → distance de Mercure au Soleil : 57,9 millions de km (« dans la cinquantaine »), virgule déplacée → 5,79** | 8,69 km | **5,79 cm** | **0,16 cm** |
+Lecture nouvelle : le pas de géant est Mercure ; la chasse vise le Soleil ; l'« allure » de Mercure, planète la plus rapide, se « modère » ; sa distance au Soleil (57,9 Gm, « à la cinquantaine ») devient 5,79 en déplaçant le séparateur. Plus proche de la portée mesurée (5,71) que toutes les autres. Faiblesses : unité (5,79 cm sur la carte et non 5,79 km), et 5,71 reste un peu meilleur que 5,79. ≈ 30 %.
