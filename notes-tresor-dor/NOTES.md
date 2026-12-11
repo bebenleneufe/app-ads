@@ -3404,3 +3404,14 @@ Lecture : « **Quatre tracent le chemin** [les quatre repères du site, en ligne
 **Procédé de terrain (même si la borne est introuvable)** : trouver la croix gravée sur la terrasse du petit bâtiment (point c) ; avec la boussole, viser le nord ; mesurer **32,5 m** → emplacement de la borne ; **33,5 m** → point de la cache. Déclinaison magnétique ≈ 3° est en 2026 : sur 32,5 m, le nord de la boussole s'écarte d'≈ 1,5 m vers l'est du nord géographique → contrôler avec le pylône (b) dans le dos : pylône, croix et borne doivent rester alignés.
 - Précision : dans le vocabulaire IGN, « terrasse » = **toit plat**. Les repères c (croix gravée) et d (axe et sommet) sont **sur le toit du petit bâtiment** (altitude 731,6 m contre 725,5 m pour la borne), donc invisibles depuis le sol. Le croquis IGN dessine le bâtiment hachuré avec c et d vers le **centre du toit**. Procédé au sol : partir du milieu du bâtiment (ou de l'angle nord-est du pylône, au pied), viser plein nord, en gardant pylône et milieu du bâtiment alignés derrière soi : borne à ≈ 32,5 m du centre du toit (≈ 29-30 m du mur nord si le bâtiment fait ≈ 6 m), à 40,8 m de l'angle NE du pylône.
 - **Objection de l'utilisateur (retenue)** : l'auteur ne ferait pas se repérer sur des repères invisibles (croix et axe sur le toit, sommet du pylône). L'alignement nord-sud des quatre points IGN est sans doute un choix de géomètre (borne posée plein nord du pylône), pas un indice de la chasse. Lecture §309 ramenée à ≈ 15 % ; la borne elle-même reste un candidat « rocher » (≈ 20 %) seulement si elle est retrouvée.
+
+## 310. Quatre objets VISIBLES alignés plein nord : table d'orientation des Crozets → pylône → petit bâtiment → borne (11 déc.)
+
+La table d'orientation des Crozets (OSM 45,6178631 / 5,6873281) est sur le même méridien que les repères IGN : cap table → borne = **1,8°** (écart 5 m sur 165 m).
+| objet visible | écart à la ligne nord passant par la borne | au sud de la borne |
+|---|---|---|
+| table d'orientation des Crozets | 5,3 m O | 165 m |
+| pylône en treillis | ≈ 0,2-1,9 m | 41-53 m |
+| petit bâtiment (centre) | 0,3 m | 32,5 m |
+| borne en granit | 0 | 0 |
+Lecture : « Quatre tracent le chemin » = table d'orientation (faite pour s'orienter), pylône, bâtiment, borne, tous visibles, alignés vers le nord ; « au rocher » = la borne ; « Nord, un mètre ». Procédé : à la table des Crozets, se tourner plein nord, viser le pylône puis le milieu du bâtiment, continuer tout droit ≈ 32 m au-delà du centre du bâtiment (≈ 165 m depuis la table). ≈ 30 % (alignement en partie dû au géomètre IGN ; la table est un objet touristique choisi par l'auteur ? ; borne non retrouvée).
