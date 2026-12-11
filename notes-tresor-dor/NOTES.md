@@ -3844,3 +3844,14 @@ Estimation : ≈ 20 % (contre ≈ 10 % avant §340), à condition que 21.53 comp
   - « Nord, un mètre » depuis la borne tombe DANS la pente raide : aucun auteur ne ferait creuser là (règle : pas de cache en bord de pente ou de falaise) ;
   - la borne a pu glisser ou être emportée par l'érosion de ce rebord.
 - La lecture « rocher = borne IGN » retombe à ≈ 5 %. L'alignement table / pylône / bâtiment (§310, §345) ne mène donc pas à un point où l'on puisse creuser.
+
+## §348 — Pierre Chapautée : terrain (11 déc.)
+
+- OSM : pierre en 45,6424 / 5,70548, à 832 m d'altitude. Un panneau d'information « Pierre Chapautée » est à 6 m. Le sommet du Mont Tournier (point de vue) est à 243 m, avec deux repères IGN du site « Saint-Maurice-de-Rotherens II » (borne en granit et plaquette avec mire, « vus en place en 2003 »).
+- Cadastre : parcelle A 4 de Saint-Maurice-de-Rotherens (46 ha), absente du fichier des personnes morales. Elle est DANS la Forêt communale de Saint-Genix-les-Villages / Saint-Maurice-de-Rotherens (BD TOPO), donc sur un terrain public : compatible avec l'article 8.
+- Relief (RGE ALTI) : quasi plat, ± 0,2 m sur 5 m dans les quatre directions. Un mètre au nord reste sur le plat.
+- Photo aérienne : forêt dense, rien de visible (`chapautee_ortho.png`).
+- Aucune ligne électrique ni aucun mât à moins de 400 m (OSM) : pas d'« arbre à lianes » non végétal évident.
+- Taille et forme de la pierre : non trouvées en ligne. Elle avait été écartée pour sa forme, mais la source de cet argument est à revoir.
+- Objection de l'utilisateur, retenue : le « chapeau » n'a joué aucun rôle en Haute-Savoie. Le nom ne vaut donc pas indice.
+- Bilan : la pierre est sur la barre (tête de strophe), sur un terrain communal plat en forêt, et c'est l'un des deux seuls rochers nommés à moins de 3 km. Rien n'y représente l'« arbre à lianes ». Plausibilité ≈ 8 %.
