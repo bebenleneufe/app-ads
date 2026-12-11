@@ -3512,3 +3512,13 @@ Critères tirés du livre, de la FAQ et du règlement :
 6. Repères sur place (quatre objets alignés, rocher) : inconnu.
 Bilan : trois critères sur six en défaut à distance → **≈ 3 %**.
 Contrôle sur le site de la Tour : la **forêt communale de Saint-Genix-les-Villages / Saint-Maurice-de-Rotherens** (forêt publique gérée par l'ONF) commence à **≈ 7 m de l'emplacement de la borne IGN** et à ≈ 29 m du poteau en A ; la tour et le bosquet sont à ≈ 100 m de sa limite (le bosquet, lui, est communal au cadastre, hors régime forestier).
+
+## 322. Rétro-ingénierie du point de départ du « Nord, un mètre » (11 déc.)
+
+**Portrait-robot du repère** (règles cumulées) : objet de la taille d'une borne, fixe et durable depuis 2021, au centre duquel on pose une boussole ; appelé « rocher » (pierre, bloc, borne de pierre) ; terrain public ; un mètre au nord : terre meuble (Q30), végétation qui repousse (Q65), discret ; pas en bord de falaise, ni dans les ruines, ni près d'une croix ; accessible à pied après la fin de la route ; « quatre » objets visibles qui y mènent. Précédent : borne n° 213 en Haute-Savoie (numéro peint en vert, au bord d'un cours d'eau, en forêt) = très probablement une **borne de parcelle forestière**.
+**Candidats par type :**
+1. **Bornes de la forêt communale (ONF)** : la forêt communale de Saint-Genix-les-Villages / Saint-Maurice-de-Rotherens touche le bout du chemin de la Tour. Coins de son périmètre (BD TOPO, précision de quelques mètres) les plus proches du poteau en A : **45,619523 / 5,687412** (29 m ; 19 m au nord de l'ancienne borne IGN), 45,619613 / 5,68746 et 45,61963 / 5,68746 (31-32 m), **45,619306 / 5,687265** (40 m ; à ≈ 5 m de l'ancienne borne IGN), 45,61999 / 5,68747 (67-75 m), 45,61924 / 5,68666 (87-97 m). Les limites de forêt publique sont matérialisées par des bornes ou des pierres marquées (peinture, lettres, numéros).
+2. **Bornes de bornage cadastral** aux coins des parcelles communales (A 1686, A 881, A 880, A 888).
+3. **Rocher naturel isolé** en lisière (bosquet ou forêt communale).
+4. Borne IGN (disparue).
+Hypothèse « quatre » : les poteaux électriques du chemin de la Tour, dont le prolongement au-delà du poteau en A (« l'arbre à lianes ») file vers le nord-nord-ouest, vers la lisière de la forêt communale et les coins ci-dessus.
