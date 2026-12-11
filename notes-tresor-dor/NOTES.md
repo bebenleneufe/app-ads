@@ -3687,3 +3687,15 @@ Résultat : quatre agents sur cinq désignent, chacun de leur côté, **Droit au
    - La ligne du bas se lit presque telle quelle : « (un) mètre, un, N(ord), rocher… » ≈ « un mètre au nord du rocher », puis « lianes, arbre, chemin, trace, quatre ». C'est la première fois qu'un ordre DONNÉ PAR LE LIVRE (la flèche ← sur l'ordre du livre) met « mètre / un / nord / rocher » côte à côte, sans réarrangement de ma part.
    - La ligne du haut reste peu claire. Lecture possible : « le chemin, tu le quitteras, arrête-toi vers le pas…, il se (trouve) troisième, à droite ». Elle décrirait l'approche, la ligne du bas le point final. C'est une interprétation, pas une lecture directe.
    - Plausibilité : ≈ 40 % pour la lecture ← ; ≈ 15 % pour la ligne du haut comme consigne d'approche.
+
+## §337 — Relecture des 17 IS sur le site officiel (11 déc.)
+
+- Texte exact de l'IS 13 (juillet 2023) : « Note tes trouvailles sur la carte et tu sauras où porter ta pelle. » Elle fait 13 mots.
+  - Ce n'est pas un signal : l'IS 12 fait aussi 13 mots, l'IS 14 en fait 14 et l'IS 11 en fait 11. Le nombre de mots égale souvent le numéro par hasard. Écarté.
+- IS 2 : le texte de chaque énigme est en page de droite, son illustration en page de gauche. Droit au but est imprimée page 13 (page de droite) : cohérent avec la piste des « 13 vers / page 13 » (§335).
+- IS 3 : « Tout devient possible avec l'arbre du haut des cimes ». Déjà exploité pour la Grande Casse. Pas de lien nouveau avec l'« arbre » de la super solution.
+- Rien d'autre dans les IS ne désigne 13 ou la lecture depuis la fin.
+- Ordre de lecture des deux lignes de mots (§336) :
+  - la plus lisible des lignes « depuis le début » est dans l'ordre de résolution : « Pas vers sa droite. Quitteras troisième chemin. Il s'arrête. » ;
+  - la plus lisible des lignes « depuis la fin » est dans l'ordre du livre lu à rebours : « mètre, un, nord, rocher… ».
+  - Mélanger les deux ordres n'est pas justifié. Retenir seulement que la consigne finale reste « un mètre au nord du rocher ».
