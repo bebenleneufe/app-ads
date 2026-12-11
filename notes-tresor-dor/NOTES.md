@@ -3675,3 +3675,15 @@ Résultat : quatre agents sur cinq désignent, chacun de leur côté, **Droit au
 - **Statistique (avocat du diable)** : en balayant les rangs 1 à 60 avec 48 règles de comptage, seul le rang 13 depuis la fin donne 5 mots-repères stricts ; aucun autre rang ne dépasse 3. Contre les textes témoins, P ≈ 0,2-0,7 % ; ≈ 1 % au total, 5 % au pire. Réserves : le lexique a été choisi après coup ; avec un lexique large, l'effet disparaît.
 - Verdict de l'avocat du diable : la méthode est juste à ≈ 88 %. Ma propre estimation remonte de ≈ 60 % (§334) à ≈ 75 %.
 - **Correction d'ETAT.md** : le 6e mot (Feu) est « toi », pas « au ». « n' » et « maître » ne se lisent « nord » et « mètre » que par homophonie.
+
+## §336 — Après la source du 13 : tests suivants (11 déc.)
+
+1. **Chaque énigme a-t-elle son propre rang ?** Test : prendre comme rang le nombre de vers de l'énigme, ou son numéro de page, en comptant depuis le début ou depuis la fin.
+   - Résultat : rien de lisible, sauf pour Droit au but (13 vers, page 13 : « arrête » depuis le début, « chemin » depuis la fin).
+   - Conclusion : 13 est une constante donnée par Droit au but, et non un rang propre à chaque énigme.
+2. **Lecture selon l'illustration de la page 16** (flèche → au-dessus de la flèche ←).
+   - Ligne du haut (→) : 13e mot depuis le début, dans l'ordre du livre : *chemin – quitteras – arrête – vers – pas – sa – Il – se – troisième – droit*.
+   - Ligne du bas (←) : 13e mot depuis la fin, en lisant l'ordre du livre de droite à gauche : *maître – un – n' – rocher – toi – lianes – arbre – chemin – trace – quatre*.
+   - La ligne du bas se lit presque telle quelle : « (un) mètre, un, N(ord), rocher… » ≈ « un mètre au nord du rocher », puis « lianes, arbre, chemin, trace, quatre ». C'est la première fois qu'un ordre DONNÉ PAR LE LIVRE (la flèche ← sur l'ordre du livre) met « mètre / un / nord / rocher » côte à côte, sans réarrangement de ma part.
+   - La ligne du haut reste peu claire. Lecture possible : « le chemin, tu le quitteras, arrête-toi vers le pas…, il se (trouve) troisième, à droite ». Elle décrirait l'approche, la ligne du bas le point final. C'est une interprétation, pas une lecture directe.
+   - Plausibilité : ≈ 40 % pour la lecture ← ; ≈ 15 % pour la ligne du haut comme consigne d'approche.
