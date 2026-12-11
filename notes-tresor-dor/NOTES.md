@@ -3349,3 +3349,12 @@ Message : « Ici le premier a laissé sa trace. Tu le trouveras et ne le quitter
 - **La tour d'échecs** se déplace en ligne droite, en lignes et colonnes : « Nord, un mètre » est un coup de tour ; « Droit au but » aussi.
 Lecture : ≈ 35 % (cohérente, non vérifiable à distance). Conséquence pour le terrain : chercher le rocher dans les abords immédiats de la tour (lisière nord du bosquet, abords de l'enceinte et de l'aula), dans les parcelles communales A 888 / A 880 / A 881.
 - **Idée de l'utilisateur : le code 26-26 se lit « a » OU « trente-huit » (vocabulaire de 1854)** ; « Ici le premier trente-huit… » pourrait servir sur place. Pistes à vérifier sur le terrain : (1) **un numéro 38 inscrit sur un repère**, comme la borne n° 213 peinte en vert en Haute-Savoie : plaque d'identification d'un poteau électrique (les poteaux portent des plaques numérotées), borne de propriété ou forestière, piquet, marque peinte ; (2) **38 = l'Isère**, département que l'on voit depuis le rebord (au-delà du Guiers, ancienne frontière Savoie-Dauphiné fixée en 1355, rappelée par le panneau de Mauchamp) ; bornes frontière sardes numérotées ailleurs (n° 37 col du Frêne, n° 45 Saint-André), secteur du Guiers non documenté ; (3) une distance (38 m, 38 pas). À noter sur la fiche de terrain.
+
+## 304. Bornes autour de Conspectus et de Mauchamp (OSM, repères géodésiques IGN, 11 déc.)
+
+Site géodésique IGN **7326003** (fiche : fiches-geodesie.ign.fr, sit_no=7326003), au bout du chemin de la Tour, ≈ 100 m à l'ouest de la tour :
+- **A : « Borne en granit gravée IGN », vue en place en 2003**, alt. 725,5 m, OSM 45,619354 / 5,687396 — une vraie borne, du type de la borne 213 de Haute-Savoie ;
+- B : pylône téléphone (angle NE du sommet) ; C et D : petit bâtiment, « croix gravée dans la terrasse » et axe de la terrasse (1980).
+- Cadastre : la borne A tombe sur **A 1676 (TOTEM France, société des pylônes)**, à 1,2 m de la limite avec A 1677 (TOTEM), **à ≈ 6 m de la forêt communale A 907 (7,2 ha)** et à ≈ 36 m du pré communal A 880. Position OSM à quelques mètres près : à vérifier sur place (où est la borne par rapport aux clôtures des pylônes ?).
+- Mauchamp : aucune borne ni repère dans OSM dans un rayon de 500 m (seulement le clocher de l'église, à 650 m).
+Lecture : candidat sérieux pour « le rocher » / point d'application (borne de la taille d'un repère, au bout de la route, près du poteau d'arrêt), mais terrain d'une société privée → contradiction avec l'art. 8 sauf si un mètre au nord tombe hors de la parcelle TOTEM. ≈ 20 %.
