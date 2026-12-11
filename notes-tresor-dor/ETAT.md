@@ -32,7 +32,7 @@ Portée : cinq lignes parallèles à la flèche, à 0 – 5,7 – 11,4 – 17,1 
 
 Méthode (comme en Haute-Savoie, règle de comptage vérifiée sur leurs solutions) : 13e mot depuis la fin de chaque énigme, ordre du livre. 143 = 11 × 13 (« 11e énigme » × 13e mot ?).
 
-> quatre – trace – chemin – arbre – lianes – au – rocher – n' – un – maître
+> quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître
 
 « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. » — 70 %.
 Isolée parmi ≈ 6 000 schémas testés. « n' » = nord ≈ 55 % (à rebours dans Poursuis : n' … or d').

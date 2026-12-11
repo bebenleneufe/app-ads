@@ -3658,3 +3658,20 @@ Toujours négatif : aucune dérivation de 143 ne fait mieux que le hasard, quel 
   - 341 depuis la fin, modulo 41, tombe sur « quatre ». C'est une coïncidence et ça ne marche pas pour les autres énigmes.
 - J'ai passé notre 13e mot depuis la fin dans le score neutre de l'agent : il sort 2e sur 38 rangs (score strict), juste derrière le « 3e mot depuis le début » (regarde, premier, compte, tour…), qui est surtout fait de verbes. Il faut le comptage de l'auteur (qu' séparé, Jusqu'à = 2 mots) ; sinon on obtient « Les » au lieu de « quatre » et « du » au lieu de « rocher ».
 - Bilan : le rang 13 est en tête mais n'est pas le seul. Le lien 143 → 13 n'est pas retrouvé à l'aveugle. La super solution « 13e depuis la fin » reste notre meilleure lecture, mais la règle qui y mène n'est pas établie : j'abaisse la méthode de ≈ 80 % à ≈ 60 %. Pistes indiquées par la FAQ : illustration de la page 16 (Q33) et « une énigme aide » (Q81).
+
+## §335 — Cinq agents cherchent où l'auteur donne « 13 » (11 déc.)
+
+Résultat : quatre agents sur cinq désignent, chacun de leur côté, **Droit au but** comme l'énigme qui donne la clé.
+- **13 vers** : c'est la seule énigme qui en compte 13 (4 + 5 + 2 + 2, vérifié). Les autres en comptent 3, 8, 8, 9, 9, 9, 11, 11 et 12.
+- **Page 13** : c'est son numéro de page (la FAQ Q5 cite « p.13 … À présent »).
+- **Le sens** : « décrypter entièrement les énigmes / Dans un sens comme dans l'autre », d'où le comptage depuis la fin. Les deux flèches de l'illustration de la page 16 (→ au-dessus de ←) disent la même chose (FAQ Q33 : cette illustration est « surtout utile » pour la super solution).
+- **L'énigme qui aide** : la FAQ Q81 dit qu'« une énigme en particulier » aide à trouver la super solution. Droit au but est la 10e et dernière à résoudre, comme « De l'ombre vers la lumière » en Haute-Savoie.
+- **Bonus** : « De là, compte un demi-pas / Lève la tête, la route s'arrête ». Le 13e mot depuis le début est « arrête » : on compte, et la route s'arrête au rang 13.
+- Plausibilité de cette source du 13 : ≈ 30-35 % selon les agents. C'est une source plus naturelle que 143. Elle reste notée après coup : un joueur n'a pas de raison évidente de compter les vers.
+- Autres pistes :
+  - 143 = 11 × 13, avec la « 11e énigme » de la FAQ Q23 : ≈ 12-20 % ;
+  - MIEN : M = 13e lettre, et M + I + E + N = 41 : ≈ 5 %.
+- **Parallèle avec la Haute-Savoie** : le Prélude reprend le Préambule de Haute-Savoie (« mon cinquième et mon huitième sont des jeux »). « Jeu » est donc bien l'homologue de « Terrain de jeu », d'où venait le 41. Mais 143 est un fait historique (la détention de Sade), pas un reliquat comme « vaudra 41 ».
+- **Statistique (avocat du diable)** : en balayant les rangs 1 à 60 avec 48 règles de comptage, seul le rang 13 depuis la fin donne 5 mots-repères stricts ; aucun autre rang ne dépasse 3. Contre les textes témoins, P ≈ 0,2-0,7 % ; ≈ 1 % au total, 5 % au pire. Réserves : le lexique a été choisi après coup ; avec un lexique large, l'effet disparaît.
+- Verdict de l'avocat du diable : la méthode est juste à ≈ 88 %. Ma propre estimation remonte de ≈ 60 % (§334) à ≈ 75 %.
+- **Correction d'ETAT.md** : le 6e mot (Feu) est « toi », pas « au ». « n' » et « maître » ne se lisent « nord » et « mètre » que par homophonie.
