@@ -3390,3 +3390,15 @@ Repères numérotés **38** : aucun près du site. Les plus proches : R'.BC-38 (
 Le croquis officiel IGN de la borne 7326003-01 dit exactement cela : on retrouve la borne **dans le prolongement de l'alignement de la ligne électrique** (p. e. avec T.F. → « poteau électrique »), **28,1 m après le poteau**, à **2,1 m** de cet alignement. Lecture : « Quatre [poteaux] tracent le chemin, de l'arbre à lianes [le dernier poteau, qui porte les fils] au rocher [la borne en granit]. Nord, un mètre. »
 Estimation de la position du « poteau électrique » du croquis : ≈ 28 m à l'est-nord-est de la borne, vers 45,61942 / 5,68775 (bord du chemin, au nord des bâtiments) — c'est vraisemblablement le poteau d'arrêt en A vu par l'utilisateur.
 Procédé sur place : au poteau en A, viser l'alignement des poteaux qui arrivent (de l'est-nord-est), le prolonger vers l'ouest-sud-ouest sur ≈ 28 m : la borne doit être à ≈ 2 m de cette ligne, en bord de pré au pied du fourré. ≈ 40 % (cohérence forte entre la consigne, le croquis IGN et la méthode de Haute-Savoie ; existence actuelle de la borne non vérifiée).
+
+## 309. QUATRE repères IGN alignés plein nord vers la borne (11 déc.)
+
+Le site géodésique 7326003 compte **exactement quatre points** (a, b, c, d) et ils sont **alignés sur un même méridien, à 32 cm près, sur 41 m** :
+| point | objet | écart est-ouest / borne | distance au sud de la borne |
+|---|---|---|---|
+| b (-03) | pylône téléphone, angle NE du sommet | 23 cm | 40,8 m |
+| d (-05) | petit bâtiment, terrasse, axe et sommet | 13 cm | 33,0 m |
+| c (-04) | petit bâtiment, **croix gravée dans la terrasse** | 32 cm | 32,5 m |
+| a (-01) | **borne en granit** (« le rocher ») | 0 | 0 |
+Lecture : « **Quatre tracent le chemin** [les quatre repères du site, en ligne droite] … **au rocher** [la borne] . **Nord, un mètre** » [on continue la même ligne, vers le nord, d'un mètre]. Et « Ici **le premier** a laissé sa trace » : la borne est le point **-01** du site (le premier), un repère (« trace »). ≈ 45 %.
+**Procédé de terrain (même si la borne est introuvable)** : trouver la croix gravée sur la terrasse du petit bâtiment (point c) ; avec la boussole, viser le nord ; mesurer **32,5 m** → emplacement de la borne ; **33,5 m** → point de la cache. Déclinaison magnétique ≈ 3° est en 2026 : sur 32,5 m, le nord de la boussole s'écarte d'≈ 1,5 m vers l'est du nord géographique → contrôler avec le pylône (b) dans le dos : pylône, croix et borne doivent rester alignés.
