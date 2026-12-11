@@ -1,3 +1,5 @@
+> **Règle (utilisateur, 11 déc.)** : pas de cache au pied d'une curiosité nommée ou balisée, ni sur un sentier fréquenté (Pierre qui Vire, Pierre Chapautée, signal du Mont Tournier, stèle des Fils : exclus).
+
 > **LECTURE DE L'UTILISATEUR À NE PLUS OUBLIER (Droit au but)** : « De là, compte un demi-pas » = de Rochefort (milieu de l'interligne 3-4), remonter d'un demi-pas jusqu'à la ligne du dessus (ligne 3) ; « Lève la tête » = regarder en tête de strophe, au début de la portée (la barre qui passe par le Borgey et Conspectus) ; « la route s'arrête » = le chemin de la Tour, qui s'arrête sur cette barre. Cette lecture ne dépend PAS de la valeur exacte du pas (5,7 ou 6,67 cm) : elle mène au bout du chemin de la Tour dans tous les cas.
 
 > **Visite du 11 déc.** : borne IGN absente ; rien de remarquable autour de la Tour. Site de la Tour ≈ 35 % ; reconsidérer les autres bouts de route (Borgey / Fils, Marcieux).

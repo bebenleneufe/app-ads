@@ -3908,3 +3908,13 @@ Sources :
   - ne colle à aucun demi-pas depuis Rochefort (4,36 cm) ;
   - forme du symbole 3 (bloc anguleux et penché) contre une pierre pointue et arrondie.
 - Plausibilité ≈ 15 %.
+
+## §351 — Rejeté (utilisateur, 11 déc.) : Mont Tournier et Pierre Chapautée
+
+- L'auteur ne ferait pas creuser un trou de 50 cm juste à côté d'un repère régional connu et fréquenté (signal du sommet, Pierre Chapautée sur le sentier balisé).
+- Règle générale à retenir : **pas de cache au pied d'un monument, d'une curiosité nommée ou balisée, ni sur un sentier de randonnée fréquenté**. Cette règle exclut aussi la Pierre qui Vire, la stèle des Fils et la Tour elle-même.
+
+## §351 — Rejeté (utilisateur, 11 déc.) : Mont Tournier et Pierre Chapautée
+
+- L'auteur ne ferait pas creuser un trou de 50 cm juste à côté d'un repère régional connu et fréquenté (signal du sommet, Pierre Chapautée sur le sentier balisé).
+- Règle générale à retenir : **pas de cache au pied d'un monument, d'une curiosité nommée ou balisée, ni sur un sentier de randonnée fréquenté**. Cette règle exclut aussi la Pierre qui Vire, la stèle des Fils et la Tour elle-même.
