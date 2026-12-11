@@ -3754,3 +3754,17 @@ Meilleure correspondance, qui respecte l'ordre des mots de la phrase :
 - 4 trait avec un creux = rocher : ne colle pas.
 - Avec la flèche ←, en lisant les symboles de droite à gauche (rocher, toit, lianes, arbre), seul le bloc colle encore. Ce n'est pas mieux.
 - Verdict : la correspondance stricte un mot / un symbole colle mal (≈ 10 %). Celle du §341 reste meilleure : trois repères (arbre à lianes, toit, rocher) et un trou à un mètre au nord.
+
+## §343 — Le mot de Feu est incertain (« toi », « au » ou « Réchauffe ») ; vérification aux Fils (11 déc.)
+
+- L'utilisateur a raison : le 13e mot depuis la fin de Le feu sous la glace dépend de la façon de compter « 21.53 », imprimé sous le poème (livre, ligne 347).
+  - « 21.53 » compté pour 1 mot → **toi**.
+  - « 21.53 » compté pour 2 mots (21 / 53) → **au**.
+  - « 21.53 » non compté → **Réchauffe** (ou « Réchauffe-toi » si le trait d'union ne sépare pas).
+- Les solutions de Haute-Savoie ne tranchent pas : aucune de leurs énigmes ne contenait de nombre dans le décompte.
+- Conséquence : la lecture « toi → toit » (§340-341) ne tient que si 21.53 compte pour 1 mot. Elle descend à ≈ 15 %. « au » donnerait « de l'arbre à lianes **au** rocher », ce qui est aussi naturel. Indécidable pour l'instant.
+- Confirmation utile, tirée des solutions de Haute-Savoie : le décryptage par HOMOPHONIE est la méthode officielle (« mettre » → mètres, « Part » → pars). « maître » → mètre est donc solide.
+- **Belvédère des Fils.** Hypothèse de l'utilisateur : « arbre à lianes » = poteau Enedis (45,632276 / 5,68906, avec transformateur) et « toit » = bâtiment à côté du mât (45,632756 / 5,688635).
+  - Le trait poteau → bâtiment part au nord-nord-ouest et tombe tout de suite dans la forêt et la falaise : pas de rocher, comme l'a constaté l'utilisateur.
+  - Autre trait, stèle de l'antenne harpe → bâtiment : il part au nord-est, dans le bois, loin de la falaise. Non vérifié.
+  - Image : fils_alignements.png (rouge : poteau → bâtiment ; cyan : stèle → bâtiment ; orange : ligne électrique).
