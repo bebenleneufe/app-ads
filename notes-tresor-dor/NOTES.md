@@ -3699,3 +3699,13 @@ Résultat : quatre agents sur cinq désignent, chacun de leur côté, **Droit au
   - la plus lisible des lignes « depuis le début » est dans l'ordre de résolution : « Pas vers sa droite. Quitteras troisième chemin. Il s'arrête. » ;
   - la plus lisible des lignes « depuis la fin » est dans l'ordre du livre lu à rebours : « mètre, un, nord, rocher… ».
   - Mélanger les deux ordres n'est pas justifié. Retenir seulement que la consigne finale reste « un mètre au nord du rocher ».
+
+## §338 — « Quatre » et 143 (question de l'utilisateur, 11 déc.)
+
+Hypothèse : 143 = 1 | 4 | 3.
+- Les chiffres extrêmes (1 et 3) donnent 13, le rang des mots.
+- Le chiffre du milieu (4) donne « Quatre » (tracent le chemin).
+- Le 1 se retrouve dans « un mètre ».
+- Le 3 renverrait à « troisième », le 13e mot depuis le début de Du blanc au vert, ou au 3e symbole.
+
+C'est cohérent, mais tout a été ajusté après coup. 143 est imposé par l'histoire (la détention de Sade). ≈ 10 %.
