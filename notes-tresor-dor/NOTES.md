@@ -3559,3 +3559,10 @@ Réserve : test en partie circulaire (l'écart de 5,7 a été trouvé à partir 
   - L5 (26,67) : Chartreuse (Saint-Laurent-du-Pont, Saint-Pierre-de-Chartreuse), La Terrasse, Theys, Arves, Albiez, Névache.
   - Interligne 1-2 (3,33) : **Miolans** (3,38 ; IS 14 « château et note »).
   Échos thématiques (émetteur du Chat, mines d'Hurtières, télégraphes, Miolans) mais lignes larges et très peuplées : rien de décisif ; Rochefort (14,07) et le plateau ne sont sur aucune ligne.
+
+## 327. Pourquoi 6,67 cm ? Remise en cause du pas de 10 km (11 déc.)
+
+- Le pas de 10 km repose sur **une seule lecture** de Pas à pas : « au km 50, à l'équerre, trois pas → l'Arc / Saint-Jean » = 30 km. OSM : Saint-Jean à 29,5 km, l'Arc à ≈ 29 km de la flèche → 9,7-9,8 km, arrondi à 10.
+- **Autre lecture (déjà notée §2257 par l'utilisateur)** : « ex-quadra, trois pas » = descendre de trois lignes de la portée ; « retrouve ton arc » = la 4e ligne rejoint l'Arc. OSM : la ligne 4 (17,1 cm) passe **pile sur Modane (17,02)** et près de Saint-Étienne-de-Cuines (16,62), deux points de l'Arc. Alors **pas = écart des lignes = 5,7 cm = 8,55 km**, ce qui satisfait la FAQ Q116 (« la valeur du pas a une importance dans le tracé de la portée ») et toute la portée vérifiée.
+- Conséquence : **demi-pas = 2,85 cm = 4,28 km** (et non 3,33). Depuis Rochefort : le trait de Grésy coupe la ligne 3 à exactement 2,85 cm (Chandelan, Marcieux, 2175 route de Yenne) ; Mauchamp à 2,90 (privé) ; entrée du rai dans la forêt communale, au bout d'une piste, à 2,80 ; ta mesure de 2,75. Le cercle de 3,33 cm (convergence au chemin de la Tour) perd sa justification si le pas vaut 5,7 cm.
+- Faiblesse : IS 10 (« en partant du pas de géant, détermine la mesure du pas ») ; 80 km → 8,55 km ? (pas de lien évident ; 80 / 8,55 ≈ 9,36).
