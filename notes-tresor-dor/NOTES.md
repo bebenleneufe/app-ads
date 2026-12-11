@@ -3588,3 +3588,11 @@ Lecture nouvelle : le pas de géant est Mercure ; la chasse vise le Soleil ; l'�
 - **Analyste du style** : comme 75 → 7,5 en Haute-Savoie, **80 → 8,0 = 8 km** (≈ 40 %), auto-validé par un « arc » physique (FAQ Q53) à 24 km sur l'équerre ; 10 km (≈ 25 %) ; 8,56 km (≈ 35 %, sans dérivation visible).
 **Mes contrôles** : portée avec décalage libre de la 1re ligne : 5,707 cm → 1,2 mm d'erreur moyenne ; 5,79 → 1,4 mm ; 5,333 → 2,8 mm (mais il faut décaler la 1re ligne de 0,7 cm, sans raison) ; 6,67 → 5,8 mm. Sur l'équerre du km 50 : 22-26 km = versant du Châtel (Villaret d'en Haut à 24 km, L'Échaillon à 25,7 km), **l'Arc est franchi vers 27 km (Hermillon, autoroute)**, Saint-Jean à 28-30 km.
 Bilan : pas de consensus ; deux camps — dérivation simple du texte (8 ou 10 km) contre ajustement à la portée (5,7-5,8 cm) ; la distance Mercure-Soleil (5,79) est la seule qui concilie un peu les deux.
+
+## 330. Destination avec le demi-pas de 2,85-2,89 cm (4,28-4,34 km) (11 déc.)
+
+Intersections du cercle centré sur le rond de Rochefort avec les constructions (OSM) :
+- **Est (Chandelan, Marcieux)** : trait de Grésy ∩ ligne 3 ∩ cercle (45,6087 / 5,7614, par construction) ; rai ∩ cercle à ≈ 0,5 km (45,6117 / 5,7574) ; bout d'un autre « Chemin de la Tour » (Marcieux) à 360 m. **Tout privé** (Marcieux A 757, A 920 ; Gerbaix A 52, propriétaire Veuillet).
+- **Ouest (Gresin, sous la falaise)** : barre ∩ cercle (45,6107 / 5,6836), à 90-150 m de la **Maison forte de la Tour** (Gresin) — privé.
+- **Nord-est (versant boisé du Mont Châtel, à l'est du Borgey)** : **rai ∩ cercle (45,6206 / 5,7116) dans la forêt communale de Saint-Maurice (A 21, 17,2 ha)**, à côté du bout de piste (45,61993 / 5,71491) ; **ligne 3 ∩ cercle (45,6211 / 5,7254) dans une parcelle communale de Saint-Pierre-d'Alvey (A 39, 26,4 ha)**, au bord de la D 40. Les deux sont en terrain public, à 1,1 km l'un de l'autre, à ≈ 1 km du Mont Chaffaron. Image : `demi_pas_285.jpg` (rai rouge, ligne 3 bleue, cercles 2,85 et 2,89 cm orange et jaune, parcelles communales en vert).
+Avec ce demi-pas, la seule zone publique est donc ce versant boisé au nord-est. ≈ 20 % (dépend du pas de 5,7-5,8 cm).
