@@ -3500,3 +3500,15 @@ Recherche « arbre / chemin de lianes ↔ Mandrin » : aucune légende de Mandri
 - Château de Montbel tout près (candidat des quatre châteaux).
 Position sur la portée : grotte long −3,73 / perp 15,51 cm (entre l'interligne LA et la ligne 4). Distances à Rochefort ≠ demi-pas. Grappe thématique remarquable (Mandrin + Grand Bec + voie + grotte), mais hors de nos constructions et en bord de falaise (grotte). ≈ 10 %, à garder en tête.
 - Géométrie du groupe Banchet (OSM) : **la droite Borgey → Rochefort (village), prolongée, passe à 140 m de la grotte de Mandrin** (Borgey → Rochefort 3,63 cm ; Rochefort → grotte 2,05 cm) ; Conspectus → Rochefort passe à 0,56 km du belvédère du Grand Bec et 0,71 km de la grotte. Sur la portée, col, belvédère et grotte sont dans l'interligne 3-4 (« LA », degrés 5,2-5,4), comme Rochefort. Coïncidences possibles (alignement trouvé après coup parmi plusieurs essais).
+
+## 321. Validation du groupe Banchet / Grand Bec / grotte de Mandrin (11 déc.)
+
+Critères tirés du livre, de la FAQ et du règlement :
+1. Route tracée sur la 333 qui s'arrête près du lieu (Q83) : plusieurs impasses et voies de service à 230-300 m de la grotte (OSM) — à vérifier sur la carte.
+2. Demi-pas depuis « là » (Rochefort) : **non** (1,4 à 2,1 cm).
+3. Terrain public (règlement art. 8) : grotte (Verel-de-Montbel A 212) et belvédère (Dullin B 1041) absents du fichier des personnes morales ET **hors forêt publique** (BD TOPO « foret_publique » : forêt communale d'Ayn à 650 m et 1 km ; le col du Banchet la touche) → **probablement privé**.
+4. FAQ Q92 (pas de lieu de culte) : on accède à la grotte par le sentier « derrière la croix » du col, près d'une chapelle → **contraire**.
+5. Pas de bord de falaise : la grotte est dans une barre rocheuse → **contraire**.
+6. Repères sur place (quatre objets alignés, rocher) : inconnu.
+Bilan : trois critères sur six en défaut à distance → **≈ 3 %**.
+Contrôle sur le site de la Tour : la **forêt communale de Saint-Genix-les-Villages / Saint-Maurice-de-Rotherens** (forêt publique gérée par l'ONF) commence à **≈ 7 m de l'emplacement de la borne IGN** et à ≈ 29 m du poteau en A ; la tour et le bosquet sont à ≈ 100 m de sa limite (le bosquet, lui, est communal au cadastre, hors régime forestier).
