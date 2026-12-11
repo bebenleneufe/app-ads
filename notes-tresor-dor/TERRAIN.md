@@ -59,7 +59,7 @@ Le règlement (art. 8) exclut le terrain privé. Carte : `cadastre_tour.png`.
 
 ## À relever aussi
 
-- **Borne en granit gravée IGN** (site géodésique 7326003-A, vue en 2003), au bout du chemin de la Tour près des pylônes, ≈ 100 m à l'ouest de la tour : sa position exacte par rapport aux clôtures des pylônes (parcelle TOTEM, privée) et à la forêt communale (A 907, à ≈ 6 m) ; ce qu'il y a à un mètre au nord de son centre ; un éventuel numéro.
+- **PRIORITÉ : borne en granit gravée IGN 7326003-01** (45,6193541 N / 5,6873962 E, < 10 cm ; photo et croquis dans `sources/ign_borne_7326003/` : à 28,1 m d'un poteau électrique, à 2,1 m de l'alignement de la ligne, au pied d'un fourré en bord de falaise). Boussole au centre de la borne, un mètre au nord. Vérifier d'abord le terrain (forêt communale A 907 ou parcelle TOTEM ?). (Ancienne note : site géodésique 7326003-A, vue en 2003), au bout du chemin de la Tour près des pylônes, ≈ 100 m à l'ouest de la tour : sa position exacte par rapport aux clôtures des pylônes (parcelle TOTEM, privée) et à la forêt communale (A 907, à ≈ 6 m) ; ce qu'il y a à un mètre au nord de son centre ; un éventuel numéro.
 
 - Tout **numéro 38** inscrit sur place (plaque de poteau électrique, borne, piquet, marque peinte) : le code 26-26 du message Chappe se lit « a » ou « trente-huit ».
 - Les plaques « Sur les terres de Mandrin » (mot repère « Château primitif » sur la tour).
