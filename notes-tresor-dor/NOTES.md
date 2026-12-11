@@ -3727,3 +3727,21 @@ C'est cohérent, mais tout a été ajusté après coup. 143 est imposé par l'hi
 - Variante : « arbre à lianes » forme un seul repère. On aurait alors arbre-lianes, toit, rocher, plus le chemin lui-même = 4.
 - Sur le terrain : chercher un TOIT (cabane, abri, appentis, toit d'un réservoir, d'un transformateur, d'une table d'orientation couverte…) entre un arbre couvert de lierre et un rocher, le long du dernier chemin.
 - Plausibilité : toi = toit ≈ 35 % ; lecture littérale en quatre repères ≈ 30 %.
+
+## §341 — Un mot par symbole (11 déc.)
+
+Le dessin compte quatre symboles, de gauche à droite : 1 cadre avec une arche ∩ ; 2 butte basse dissymétrique ; 3 bloc penché à pans ; 4 trait horizontal avec un creux en U.
+
+Meilleure correspondance, qui respecte l'ordre des mots de la phrase :
+
+| Symbole | Mot | Pourquoi | Confiance |
+|---|---|---|---|
+| 1 cadre + arche | arbre à lianes | le seul symbole « composé » (deux éléments : le cadre et la boucle) pour l'expression composée ; arche = liane en boucle ou branche arquée | faible, ≈ 25 % |
+| 2 butte dissymétrique | toit | profil de toit, plus long d'un côté (appentis, toit à un pan, cabane, abri) | ≈ 40 % |
+| 3 bloc penché | rocher | dessin d'un rocher | ≈ 60 % |
+| 4 trait avec un creux | le trou (« Nord, un mètre ») | le sol avec un creux : pictogramme classique de « creuser ici », à un mètre au nord du rocher | ≈ 50 % |
+
+- Lecture : arbre à lianes → toit → rocher → creuse un mètre au nord. Les quatre symboles se suivent dans l'ordre exact des mots et « tracent le chemin ».
+- Variante : 4 = lianes (une liane qui pend en U) et 1 = arbre. L'ordre devient arbre, toit, rocher, lianes, contraire à la phrase. Moins bon (≈ 20 %).
+- Ensemble ≈ 30 %.
+- Sur le terrain, il faudrait voir, l'un après l'autre et à courte distance : un arbre couvert de lierre ou de clématite, un toit bas à un pan (cabane, abri, appentis), un petit rocher penché. La cache est à 1 m au nord du centre du rocher.
