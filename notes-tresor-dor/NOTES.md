@@ -3628,3 +3628,23 @@ Ces avis sont des hypothèses. Aucun n'a été vérifié sur le terrain.
   - X = Molard Noir ≈ 40 % ou Pierre-Châtel ≈ 25 %.
   - Reste à vérifier sur la 333 si Pierre-Châtel est imprimé.
 - **Convergence.** Trois agents sur quatre font intervenir les châteaux de la Maison de Savoie, et deux citent Pierre-Châtel et Miolans. Aucun ne remet en cause la destination (Conspectus / chemin de la Tour) ni la super solution.
+
+## §333 — Test à l'aveugle : 3 agents cherchent la super solution à partir de 143, sans qu'on leur parle du 13 (11 déc.)
+
+Les 3 agents n'avaient accès qu'au livre, à la FAQ et aux solutions de Haute-Savoie, sans nos notes. Résultat négatif pour les trois.
+
+- Méthodes essayées :
+  - N-ième mot ou lettre de chaque énigme ;
+  - cycles 1-4-3 ;
+  - découpages 14/3, 1/43 et permutations ;
+  - sauts de 143 mots ou lettres sur le texte continu ;
+  - coordonnées (strophe, vers, mot) ;
+  - ordre des « extrêmes mélangés » (énigme 1, puis 10, puis 2, puis 9…).
+- Contrôles : nombres témoins de 1 à 499 et triplets de chiffres. Aucun ne fait ressortir 143.
+- Le 13e mot depuis la fin n'a été retrouvé par aucun des trois, alors qu'ils ont balayé les rangs. Leur évaluation par paires de mots ne repère pas une liste de mots-repères non ordonnée.
+- **Conséquence :** la justification « 13 = chiffres extrêmes de 143 » n'est pas assez naturelle pour qu'on la découvre sans la connaître. Elle reste un appui trouvé après coup (déjà dit au §203). Le rang 13 tient toujours par la qualité des mots qu'il donne, pas par 143.
+- Pistes qu'ils proposent :
+  - FAQ Q33 : l'illustration de la page 16 sert « surtout » à la super solution, et elle donnerait la règle d'extraction ;
+  - FAQ Q81 : une énigme en particulier aide à trouver la super solution ;
+  - la clé pourrait être un autre nombre donné par une solution, comme le « vaudra 41 » de Haute-Savoie ;
+  - remarque : « De » (premier mot du livre) + « là » (dernier mot de Pas à pas) = « De là », qui est aussi le début de la super solution de Haute-Savoie (≈ 15 %, peut-être une coïncidence).
