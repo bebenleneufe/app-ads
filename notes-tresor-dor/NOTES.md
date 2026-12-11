@@ -3918,3 +3918,18 @@ Sources :
 
 - L'auteur ne ferait pas creuser un trou de 50 cm juste à côté d'un repère régional connu et fréquenté (signal du sommet, Pierre Chapautée sur le sentier balisé).
 - Règle générale à retenir : **pas de cache au pied d'un monument, d'une curiosité nommée ou balisée, ni sur un sentier de randonnée fréquenté**. Cette règle exclut aussi la Pierre qui Vire, la stèle des Fils et la Tour elle-même.
+
+## §352 — Recherche systématique : bout de route + « arbre à lianes » (poteau ou mât) + terrain public (11 déc.)
+
+- Données :
+  - OSM : 440 bouts de route, voies sans issue entre 2,55 et 3,6 cm de Rochefort (couvre les demi-pas de 2,85-2,89 et de 3,33) ;
+  - OSM : 2 236 poteaux, pylônes, mâts et transformateurs ;
+  - BD TOPO : 16 forêts publiques.
+- Filtre : une forêt publique à moins de 150 m.
+  - Dix bouts de route passent ce filtre.
+  - **Un seul a un poteau ou un mât à moins de 100 m : le bout du Chemin des Brosses / chemin de la Tour (3,19 cm), avec les mâts télécom à 13 m.**
+  - Tous les autres (versant nord-est : forêts communales de Saint-Maurice et de Saint-Pierre-d'Alvey) sont à plus de 470 m du moindre poteau.
+- Limites :
+  - les terrains communaux hors forêt (prés A 880 / A 888) ne sont pas dans la BD TOPO forêts ;
+  - OSM ne recense pas tous les poteaux (le poteau en A manque).
+- Conclusion : si l'« arbre à lianes » est un poteau ou un mât (FAQ Q35 : « pas de nature végétale »), la recherche systématique ramène au bout du chemin de la Tour. Le versant nord-est (demi-pas de 2,85) n'a aucun candidat.
