@@ -3544,3 +3544,11 @@ Question de l'utilisateur : de quels « quatre » parle la super solution ? Cand
 - **Droite d'En pleine terre (Grésy → Molard Noir)** prolongée : passe à 1,4-1,9 km du plateau (OSM) → ne converge pas (l'ancienne mesure « 3 mm » était fausse).
 - **Quatre éléments de la charade** : ce sont quatre monts **alignés sur le rai**, qui « tracent » donc littéralement le chemin (le rai part du soleil vers l'ombre). Lecture retenue ≈ 35 %.
 Suivi du rai au sol après le Mont Chaffaron (cadastre + forêts publiques) : sur le plateau, presque tout est privé, **sauf km 89,9-90,34 : parcelles communales A 20 (2,9 ha) et A 21 (17,2 ha, forêt publique ONF « forêt communale de Saint-Genix-les-Villages / Saint-Maurice-de-Rotherens »)**, à l'est du Borgey (≈ 45,6200 / 5,7145). **Une piste s'y arrête à 35 m de l'entrée du rai dans la forêt (45,61993 / 5,71491), à 2,80 cm de Rochefort** — proche des autres valeurs du demi-pas (2,75 mesuré ; 2,85 = demi-interligne). Image : `rai_foret_communale.jpg` (rai en rouge, limites communales en vert, cercle de 2,85 cm en orange). Réserves : piste probablement absente de la Michelin (FAQ Q83) ; forêt vaste. ≈ 15 %.
+
+## 326. Écart des lignes de portée : 5,7 cm contre 6,67 cm (pas de 10 km) (11 déc.)
+
+28 lieux clés (OSM), tolérance ± 3 mm :
+- **5,7 cm** : 8 lieux sur une ligne (Molard Noir, Grand Filon, Pierre-Châtel sur L2 ; Borgey, Fils, Montmélian, Chignin sur L3 ; Granier sur L4) + Rochefort et son château au milieu de l'interligne 3-4.
+- **6,67 cm** (pas = 10 km) : 1 seul lieu sur une ligne (Signal du Mont du Chat, L2 à 6,63) ; Miolans au milieu de l'interligne 1-2 (3,38 ; « oreille percée = château et note », IS 14) ; tout le reste tombe à côté (Borgey 11,64 et Rochefort 14,07 loin de 13,33).
+- Balayage de 4 à 8 cm : maximum net entre 5,6 et 5,9 cm (7-8 lieux), creux autour de 6,6-6,8 (1).
+Réserve : test en partie circulaire (l'écart de 5,7 a été trouvé à partir de ces lieux). Conclusion : la portée « à 10 km » ne porte presque rien ; la portée de 5,7 cm reste la bonne lecture empirique ; le lien entre le pas (10 km) et l'écart (8,55 km), exigé par la FAQ Q116, reste inexpliqué.
