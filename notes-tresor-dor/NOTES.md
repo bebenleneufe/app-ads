@@ -3455,3 +3455,9 @@ Pistes : le talus droit chemin → tour (« le chemin » tracé ?) ; les amas du
 - Borne IGN 7326003-01 : absente.
 - Abords de la Tour (talus, amas du pré, lisière) : « rien d'aussi remarquable sur place » que ce que suggéraient le LiDAR et les photos aériennes.
 - Conséquence : la zone de la Tour n'est pas exclue (rien n'a été fouillé, et le rocher peut être banal), mais aucun repère convaincant n'y a été trouvé. Estimation revue : site de la Tour ≈ 35 %, autres bouts de route du plateau (Borgey / Fils, Marcieux) à reconsidérer ; lecture de la consigne (« Quatre tracent le chemin… ») ≈ 40 %.
+
+## 316. Option 1 : les autres bouts de route du plateau (11 déc.)
+
+- **Borgey / Fils** : la route s'arrête au parking du belvédère (45,63148 / 5,69045), à **3,97 cm** de Rochefort (pas un demi-pas) ; parcelle A 0281 (particulier ou État) ; le belvédère lui-même est en bord de falaise (exclu). Impasse de Berlan (bout, au Borgey) : 3,55 cm, A 0423 (particulier ou État).
+- **Marcieux** (image `marcieux_bouts.jpg`, limites communales en vert, sociétés en jaune) : trois bouts de route près du cercle de 5 km, **tous dans le village, entre des maisons** : Chemin des Drevets (3,30 cm ; parcelle d'une société « LEON »), Impasse de la Grand Vy (3,25 cm ; parcelle de la COMMUNE DE MARCIEUX, 803 m², au milieu des habitations), et… un **autre « Chemin de la Tour »** (bout à 2,99 cm, parcelle privée). Cimetière communal à 200 m (FAQ Q92 : pas de lieu de culte). Cadre résidentiel → peu compatible avec une cache discrète (≈ 5 %).
+- Conclusion : aucun autre bout de route n'offre l'ensemble « demi-pas + terrain public + repères + discrétion » mieux que le chemin de la Tour de Saint-Maurice.
