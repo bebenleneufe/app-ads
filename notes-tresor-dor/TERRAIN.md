@@ -57,6 +57,11 @@ Le règlement (art. 8) exclut le terrain privé. Carte : `cadastre_tour.png`.
 5. Dans le pré communal A 888 et en lisière du bosquet : chercher un bloc penché (symbole 3), puis un creux ou une marque (symbole 4), puis **un rocher isolé de la taille d'une borne**.
 6. Avant de creuser : vérifier que l'on est sur A 888, A 880 ou dans le bosquet communal, et que les symboles ont été reconnus dans l'ordre.
 
+## À relever aussi
+
+- Tout **numéro 38** inscrit sur place (plaque de poteau électrique, borne, piquet, marque peinte) : le code 26-26 du message Chappe se lit « a » ou « trente-huit ».
+- Les plaques « Sur les terres de Mandrin » (mot repère « Château primitif » sur la tour).
+
 ## Ce qui confirmerait
 
 - Les quatre symboles reconnus dans l'ordre, alignés vers un même rocher.
