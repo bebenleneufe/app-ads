@@ -3600,3 +3600,31 @@ Avec ce demi-pas, la seule zone publique est donc ce versant boisé au nord-est.
 ## 331. Rappel (utilisateur) : lecture « portée » de Droit au but, indépendante du pas
 
 « De là, compte un demi-pas » = de Rochefort (au milieu de l'interligne 3-4), remonter d'un demi-pas = jusqu'à la ligne du dessus (ligne 3) ; « Lève la tête » = regarder en tête de strophe (début de la portée = la barre par le Borgey et Conspectus) ; « la route s'arrête » = le chemin de la Tour, qui s'arrête sur la barre (poteau en A et Conspectus à ≈ 60 m de la barre). Cette lecture (déjà notée §2337, oubliée depuis) ne dépend pas de la valeur du pas : elle reste valable avec 5,7 ou 6,67 cm et maintient le bout du chemin de la Tour comme destination, quel que soit le cercle. Inscrite en tête d'ETAT.md.
+
+## §332 — Avis de 4 agents experts sur les énigmes les moins sûres (11 déc.)
+
+Ces avis sont des hypothèses. Aucun n'a été vérifié sur le terrain.
+
+- **En pleine terre.**
+  - C = le do central (le point barré sur une ligne supplémentaire du visuel) ≈ 45 %, ou Chambéry ≈ 30 %. Chambéry est à 17,57 km de Grésy, soit 2 pas de 8,56 km à 2,6 % près : c'est une coïncidence, pas une preuve.
+  - La trière serait le vapeur de Grésy (≈ 70 %).
+  - Salutation au soleil = jeu sur la note sol, le rai fixant l'orientation de la portée.
+  - Les 4 victoires seraient les 4 châteaux de l'IS12 (≈ 45 %).
+  - L'hymne serait l'Ut queant laxis, d'où Saint-Jean-de-Maurienne (≈ 35 %), ou le Chant des Allobroges, d'où Chambéry (≈ 25 %).
+  - Les « extrêmes mélangés » restent le maillon faible.
+- **IS12, les 4 châteaux.**
+  - Ils appartiendraient à « Des paroles en l'air » (≈ 55 %) : les résidences de la Maison de Savoie, Charbonnières → Montmélian → Le Bourget → Chambéry (variante : Pierre-Châtel).
+  - Sinon, ils appartiendraient à « Du blanc au vert » (≈ 30 %).
+  - Idée : les châteaux seraient des notes sur la portée. Positions déjà mesurées (§285) : Pierre-Châtel 5,61, Bourget 6,21, Miolans 3,38, Aiguebelle 3,78, Chambéry 10,66, Montmélian 11,57 cm.
+- **Inventa et Feu sous la glace.**
+  - Nouvelle piste : Lacaille (≈ 45 %). Il part pour le cap de Bonne-Espérance (« plein d'espoir »), traverse l'Atlantique puis l'océan Indien (les deux océans), passe par l'île Bourbon et l'île de France (« têtes couronnées »), et invente 14 constellations dont Antlia, Fornax, Norma et Mensa. Cela rejoint Fourneaux, La Norma et La Table sur la 333.
+  - Colomb reste valable pour le vapeur.
+  - « L.L / 21.53 » = « tes Ailes », un exemple de Polybe (≈ 85 %), donc sans autre rôle.
+  - Coïncidence notée : n° 21 = Compas et n° 53 = Microscope (liste française), toutes deux de Lacaille. Rôle réel ≈ 10 %.
+- **Du blanc au vert.**
+  - Lecture Mont du Chat ≈ 35 % : rai Grande Casse → Molard Noir, avec Miolans à 0,10 km, le Grand Bec à 0,19 km et la Dent du Chat à 0,46 km. Prolongé, le rai passe à 1,0 km de Pierre-Châtel (km 93, Comte Vert, d'où « au vert »).
+  - Châteaux ≈ 25 %. Quatre monts ≈ 15 % : le Grand Filon est une mine, ce qui casse la « même nature ».
+  - Hybride ≈ 15 % : Grand Bec (« a perdu sa dent ») → Miolans (« mio » = MIEN) → Saint-Paul-sur-Yenne → Pierre-Châtel.
+  - X = Molard Noir ≈ 40 % ou Pierre-Châtel ≈ 25 %.
+  - Reste à vérifier sur la 333 si Pierre-Châtel est imprimé.
+- **Convergence.** Trois agents sur quatre font intervenir les châteaux de la Maison de Savoie, et deux citent Pierre-Châtel et Miolans. Aucun ne remet en cause la destination (Conspectus / chemin de la Tour) ni la super solution.
