@@ -3855,3 +3855,29 @@ Estimation : ≈ 20 % (contre ≈ 10 % avant §340), à condition que 21.53 comp
 - Taille et forme de la pierre : non trouvées en ligne. Elle avait été écartée pour sa forme, mais la source de cet argument est à revoir.
 - Objection de l'utilisateur, retenue : le « chapeau » n'a joué aucun rôle en Haute-Savoie. Le nom ne vaut donc pas indice.
 - Bilan : la pierre est sur la barre (tête de strophe), sur un terrain communal plat en forêt, et c'est l'un des deux seuls rochers nommés à moins de 3 km. Rien n'y représente l'« arbre à lianes ». Plausibilité ≈ 8 %.
+
+## §349 — Sommet du Mont Tournier : site IGN 7326002 « Saint-Maurice-de-Rotherens II » (11 déc.)
+
+Sources : fiches et croquis IGN dans `sources/ign_mont_tournier/` ; OSM.
+- **Point a** : borne en granit gravée IGN « au sommet », 45,6401483 / 5,7052504, altitude 876,9 m. Vue en place en 2003 ; état « bon ».
+- **Point b** : trou dans une plaquette scellée, surmonté d'une **mire métallique** (trépied portant une cible en sablier), posée sur une **butte de rochers**. 45,6402161 / 5,7051232, à ≈ 12 m au nord-ouest de la borne.
+- **Croquis IGN** :
+  - le sommet est un replat boisé bordé au nord-ouest par un escarpement ;
+  - le chemin d'accès (véhicules tout terrain) monte du sud-est et **s'arrête en raquette au sommet** ;
+  - en vue du sud-est, on voit la borne (petit rectangle au sol), puis la butte dissymétrique avec la mire.
+- **Photo IGN de 2003** : borne blanche au ras des feuilles, dans un sous-bois clair. Au fond, au bout de l'allée, un tas de rochers et le signal métallique.
+- **Terrain** :
+  - parcelle A 4, dans la Forêt communale de Saint-Genix / Saint-Maurice : terrain public ;
+  - plat (± 0,2 m sur 5 m autour de la borne) ; un mètre au nord de la borne reste sur le plat ;
+  - à 69 m de la barre Borgey / Chapautée (tête de strophe).
+- **Ce qui colle avec la super solution** :
+  - « la route s'arrête » : le chemin finit au sommet ;
+  - « arbre à lianes » : la mire, un « arbre » métallique non végétal sur trépied ; la correspondance reste faible ;
+  - « rocher » : la butte de rochers, ou la borne en granit ;
+  - le symbole 2 (butte dissymétrique) ressemble à la butte du croquis.
+- **Ce qui ne colle pas** :
+  - aucun « toit » ;
+  - le symbole 1 n'a pas d'équivalent clair ;
+  - la mire est peut-être tombée depuis 2003 ;
+  - le sommet est à 4,36 cm de Rochefort, ce qui ne correspond à aucun demi-pas.
+- Plausibilité ≈ 10 %. À vérifier en priorité : la mire et la borne sont-elles encore là, et y a-t-il un rocher isolé de la taille d'un repère ?
