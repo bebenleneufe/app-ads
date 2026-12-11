@@ -3468,3 +3468,15 @@ Remarque de l'utilisateur : la cache n'est pas forcément sur le plateau. En lis
 Terrain : l'impasse finit devant une maison (privé) ; la route passe entre deux bois (particuliers ou État) ; parcelles communales de Saint-Genix éparses à proximité (C 1409-1411, 1567, 1638, 1842, 1861). Origine du nom « 4 Pierres » non trouvée (souvent : quatre bornes d'un carrefour de limites). À vérifier : la route est-elle tracée sur la Michelin 333 ? y a-t-il quatre pierres / bornes sur place ? ≈ 15 % (coïncidence de nom possible).
 - Vérifications « 4 Pierres » : carte d'état-major (1820-1866, `etatmajor_4pierres.jpg`) : secteur nommé **« Joudin » / « Sur Joudin »**, point coté **568** juste à côté du bout de l'impasse (petit sommet), « Tell. Bachelin » plus au sud-est ; aucun « Quatre Pierres » sur l'ancienne carte (nom de voie récent ?). LiDAR (`lidar_4pierres.jpg`) : l'impasse finit à une maison posée sur un léger relief, entourée d'un talus en arc ; la route des 4 Pierres longe des bois ; aucun bloc isolé net. Une société « La Ferme de Joudin » possède des parcelles sur Saint-Genix. Pas de confirmation à distance ; ≈ 10-15 %, à voir sur place (quatre pierres ou bornes au carrefour ?).
 - **Cadastre « 4 Pierres »** : lieu-dit cadastral du secteur = **JOUDIN** (et « Joudin Sud ») ; aucun lieu-dit « Quatre Pierres » dans le fichier DGFiP (nom de voie récent). Toutes les parcelles à moins de 200 m de la jonction (C 1977, 522, 1121, 704, 520, 523, 1974, 703…) sont **absentes du fichier des personnes morales → particuliers (ou État, peu probable ici)**. Parcelles publiques les plus proches : Département « Joudin Sud » (C 1253-1263, petites bandes de 60-170 m², bord de route départementale) et quelques parcelles communales de Saint-Genix à > 200 m. → Terrain privé autour des 4 Pierres : piste ≈ 5 % (le règlement exclut le terrain privé).
+
+## 318. Tous les bouts de route sur le cercle de 5 km avec terrain public à proximité (11 déc.)
+
+38 bouts de route (OSM, hors autoroutes) à 5 km ± 80 m du rond de Rochefort. Avec une parcelle publique (commune, communauté de communes, Département) à ≈ 60 m :
+- Belmont-Tramonet (45,57269 / 5,65873 et 45,57387 / 5,65837, voies de service) : petites parcelles de la communauté de communes Val Guiers / commune ;
+- **Domessin** (45,53906 / 5,70348, piste) : parcelles communales de 1 700 à 5 400 m² ; (45,53706 / 5,71189, piste) ;
+- Novalaise, Chemin du Carroz (45,60185 / 5,77811) ; Allée du Clos de l'Épine ;
+- Belmont-Tramonet (45,56632 / 5,66176, piste) : deux parcelles communales ≈ 1 400 m² ;
+- **Saint-Genix, piste au sud-est du Borgey (45,62594 / 5,70263)** : parcelle communale A 395 (1 040 m²) ;
+- Chemin de la Sable (Gresin, 45,61628 / 5,68000) : parcelle de la commune de Champagneux ;
+- Impasse Berlioz (Gresin), Chemin des Drevets (Marcieux), Impasse de la Falaise (Dullin), Impasse du Revillet (Domessin) : une petite parcelle publique chacune.
+Le chemin de la Tour n'apparaît pas (OSM ne le traite pas comme une impasse). Filtre manquant : la route doit être tracée sur la Michelin 333 (FAQ Q83) — à vérifier par l'utilisateur.
