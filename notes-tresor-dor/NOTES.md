@@ -3449,3 +3449,9 @@ Couche IGNF_LIDAR-HD_MNT (ombrage du terrain, zoom 18). Fichiers : `lidar_tour_l
 - Au nord-est de la tour, dans le pré communal : **deux petites buttes / amas** isolés (sous les arbres isolés et les pierres blanches vus sur la photo aérienne) : tas d'épierrement (« murgers ») ou affleurements.
 - Côté chemin et pylônes : bord de la falaise et éboulis à l'ouest ; l'emplacement de la borne IGN est en haut d'un talus, au bord du chemin.
 Pistes : le talus droit chemin → tour (« le chemin » tracé ?) ; les amas du pré communal comme « rocher » candidats ; éviter le bosquet rocailleux au sud du talus.
+
+## 315. Bilan de la visite du 11 déc. (utilisateur sur place)
+
+- Borne IGN 7326003-01 : absente.
+- Abords de la Tour (talus, amas du pré, lisière) : « rien d'aussi remarquable sur place » que ce que suggéraient le LiDAR et les photos aériennes.
+- Conséquence : la zone de la Tour n'est pas exclue (rien n'a été fouillé, et le rocher peut être banal), mais aucun repère convaincant n'y a été trouvé. Estimation revue : site de la Tour ≈ 35 %, autres bouts de route du plateau (Borgey / Fils, Marcieux) à reconsidérer ; lecture de la consigne (« Quatre tracent le chemin… ») ≈ 40 %.
