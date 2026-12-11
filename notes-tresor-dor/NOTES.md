@@ -3714,3 +3714,16 @@ C'est cohérent, mais tout a été ajusté après coup. 143 est imposé par l'hi
 
 - « Le 3e symbole n'est pas le rocher » n'est plus une contrainte : retirée d'ETAT.md et barrée au §295. Ce qui reste de la consigne : la destination est un rocher et les quatre symboles tracent le chemin. Aucune hypothèse sur le rôle d'un symbole en particulier.
 - Le §338 s'appuyait en partie sur cette contrainte : la lecture 1-4-3 n'est plus affaiblie pour cette raison.
+
+## §340 — « Décrypter » par homophonie : toi → toit (11 déc.)
+
+- Les dix mots dans l'ordre du livre : quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître.
+- Le décryptage (FAQ : trouver PUIS décrypter) se fait par homophonie : maître → mètre, n' → N (nord). Appliquée de façon cohérente, la même règle donne **toi → toit**. Jusqu'ici, « toi » était le seul mot laissé de côté dans la phrase.
+- Lecture littérale, dans l'ordre du livre, sans rien déplacer : **« Quatre tracent le chemin : arbre, lianes, toit, rocher. N(ord), un mètre. »** Après « chemin », il y a exactement QUATRE noms (arbre, lianes, toit, rocher), ce qui répond à « Quatre ».
+- Comparaison avec les 4 symboles du dessin :
+  - 3 (bloc penché) ≈ rocher ;
+  - 1 (cadre avec une arche) pourrait être un toit ou un abri ;
+  - correspondance de rang imparfaite (le toit est 3e dans la liste, 1er dans le dessin). Ne pas forcer.
+- Variante : « arbre à lianes » forme un seul repère. On aurait alors arbre-lianes, toit, rocher, plus le chemin lui-même = 4.
+- Sur le terrain : chercher un TOIT (cabane, abri, appentis, toit d'un réservoir, d'un transformateur, d'une table d'orientation couverte…) entre un arbre couvert de lierre et un rocher, le long du dernier chemin.
+- Plausibilité : toi = toit ≈ 35 % ; lecture littérale en quatre repères ≈ 30 %.
