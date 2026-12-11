@@ -3831,3 +3831,16 @@ Estimation : ≈ 20 % (contre ≈ 10 % avant §340), à condition que 21.53 comp
 - Probabilité qu'elle soit encore en place ≈ 65 % (destruction lors des travaux de pylônes ≈ 35 %).
 - La piste borne (§345) remonte à ≈ 25 %.
 - Pour la retrouver : depuis le centre du petit bâtiment, aller 32,5 m plein nord (boussole corrigée de ≈ 3° de déclinaison), puis chercher au sol, en écartant l'herbe et les ronces, une petite borne blanche en granit gravée « IGN » de ≈ 15-20 cm de côté. Elle se trouve 2,1 m à côté de l'alignement des poteaux électriques et à 28,1 m du poteau électrique indiqué sur le croquis IGN.
+
+## §347 — Emplacement de la borne : rupture de pente juste derrière (utilisateur, 11 déc.)
+
+- Sur place, il n'y a pas de lisière : à ≈ 20 cm derrière le point de la borne, le terrain plonge, presque comme une falaise.
+- Le RGE ALTI (IGN, maille ≈ 1-5 m) le confirme. Altitude au point : 724,0 m.
+  - Au nord : 722,5 m à 1 m, 720,1 m à 5 m.
+  - À l'ouest : 724,0 m jusqu'à 3 m, puis 720,2 m à 5 m et 716,4 m à 8 m.
+  - Au sud et à l'est, le terrain monte (725-726 m).
+  - Le point est donc sur l'arête d'un talus abrupt qui tombe vers le nord et le nord-ouest.
+- Conséquences :
+  - « Nord, un mètre » depuis la borne tombe DANS la pente raide : aucun auteur ne ferait creuser là (règle : pas de cache en bord de pente ou de falaise) ;
+  - la borne a pu glisser ou être emportée par l'érosion de ce rebord.
+- La lecture « rocher = borne IGN » retombe à ≈ 5 %. L'alignement table / pylône / bâtiment (§310, §345) ne mène donc pas à un point où l'on puisse creuser.
