@@ -3579,3 +3579,12 @@ Pas à pas : « À la cinquantaine, modère ton allure / Déplace le séparateur
 | « cinquantaine » → 5,0 (§256) | 5 km | 3,33 cm | — (ne colle pas) |
 | **Mercure (le pas de géant) → distance de Mercure au Soleil : 57,9 millions de km (« dans la cinquantaine »), virgule déplacée → 5,79** | 8,69 km | **5,79 cm** | **0,16 cm** |
 Lecture nouvelle : le pas de géant est Mercure ; la chasse vise le Soleil ; l'« allure » de Mercure, planète la plus rapide, se « modère » ; sa distance au Soleil (57,9 Gm, « à la cinquantaine ») devient 5,79 en déplaçant le séparateur. Plus proche de la portée mesurée (5,71) que toutes les autres. Faiblesses : unité (5,79 cm sur la carte et non 5,79 km), et 5,71 reste un peu meilleur que 5,79. ≈ 30 %.
+
+## 329. Le pas : avis de quatre agents experts (11 déc.)
+
+- **Énigmiste** : préfère 80 − 50 = 30 = 3 pas → **10 km** (≈ 45 %) ; alternative 60/7 = 8,57 km = 5,71 cm via « allure » = 7 min/km (≈ 30 %) ; 8 km (≈ 15 %).
+- **Astronome** : **distance moyenne de Mercure au Soleil 57,909 Mkm → 5,79 cm** (≈ 35 %, seule grandeur « dans la cinquantaine » proche de 5,71) ; rotation 58,646 j → 5,86 cm (≈ 20 %) ; 80 → 8,0 (≈ 15 %) ; 80 − 50 (≈ 10 %).
+- **Mathématicien** : 80 km = 53,33 cm → virgule → **5,33 cm = 8 km** (≈ 40 %), 10 km (≈ 20 %), 60/7 ou 80/14 = numérologie (≈ 15 %) ; les deux lectures (10 km jusqu'à l'Arc / 5,71 cm jusqu'à la ligne 4) ne sont pas conciliables.
+- **Analyste du style** : comme 75 → 7,5 en Haute-Savoie, **80 → 8,0 = 8 km** (≈ 40 %), auto-validé par un « arc » physique (FAQ Q53) à 24 km sur l'équerre ; 10 km (≈ 25 %) ; 8,56 km (≈ 35 %, sans dérivation visible).
+**Mes contrôles** : portée avec décalage libre de la 1re ligne : 5,707 cm → 1,2 mm d'erreur moyenne ; 5,79 → 1,4 mm ; 5,333 → 2,8 mm (mais il faut décaler la 1re ligne de 0,7 cm, sans raison) ; 6,67 → 5,8 mm. Sur l'équerre du km 50 : 22-26 km = versant du Châtel (Villaret d'en Haut à 24 km, L'Échaillon à 25,7 km), **l'Arc est franchi vers 27 km (Hermillon, autoroute)**, Saint-Jean à 28-30 km.
+Bilan : pas de consensus ; deux camps — dérivation simple du texte (8 ou 10 km) contre ajustement à la portée (5,7-5,8 cm) ; la distance Mercure-Soleil (5,79) est la seule qui concilie un peu les deux.
