@@ -3953,3 +3953,29 @@ L'utilisateur a fouillé toute la zone praticable : rien. Deux possibilités :
 2. **la destination n'est pas le bout du chemin de la Tour.**
 
 Je retiens plutôt la 2 : la route qui « s'arrête » (Droit au but) et la valeur du pas sont à reprendre.
+
+## §354 — Recherches sur Mandrin : ce qu'on avait raté (2 agents, 11 déc.)
+
+Sources :
+- Funck-Brentano, *Mandrin* (1908), chapitre « Rochefort-en-Novalaise » (Wikisource / archive.org) ;
+- avressieux.com ;
+- histoire-de-la-douane.org ;
+- 123savoie.com ;
+- tourisme.ccvalguiers.fr ;
+- grottomap.org ;
+- visorando (« Autour de Rochefort depuis Avressieux ») ;
+- CNRTL (« arbre »).
+
+**Faits**
+- **Capture** : Mandrin n'était PAS caché. Il dormait dans la chambre de la tour d'angle, avec Saint-Pierre cadet, et les soldats y sont montés par l'escalier de pierre. La version « caché sous des fagots de sarments, les pieds dépassant » est une légende, née des coups de fusil tirés dans le grenier. Elle correspond à « Si, rusé, il s'était caché hors de portée… ». Il a été dénoncé par une lettre d'un ecclésiastique anonyme à La Morlière.
+- **Aller** : environ 500 hommes déguisés en paysans, gué « de la Rive » près d'Avaux (le Pilon, Romagnieu), vallée du Paluel. Ils arrivent vers 3 h par une allée de noyers. L'entrée du château est une **porte charretière basse en plein cintre**, fermée par une grille, suivie d'une voûte.
+- **Retour** : par Avressieux (route de la Massette), Sainte-Colombe, Saint-Genix, puis le Guiers au bac des Pécher. Ensuite Voiron, Romans et Valence (roué le 26 mai).
+- **« Arbre »** (CNRTL) : mât (marine), axe, arbre de la potence, arbre de mai. Les « lianes » se lisent bien comme des haubans ou des câbles.
+
+**Nouveau, et à peser**
+1. **Légende du TRÉSOR DE MANDRIN** : selon 123savoie et l'office de tourisme Val Guiers, Mandrin aurait caché son trésor dans la **grotte de Mandrin** (45,555928 / 5,733901, sous le col du Banchet, à 3 km au sud-sud-est de Rochefort, 2,05 cm sur la carte). C'est la seule légende de trésor localisée.
+   - Accès : par la RD 36 près de la tête ouest du tunnel A43 de Dullin (§344), ou depuis le col du Banchet.
+   - Randonnée : « la route monte jusqu'à l'antenne » au Banchet, puis le sentier continue. Une route qui s'arrête à une antenne (« arbre à lianes » ?), puis un parcours à pied.
+   - Contre : chemin de la grotte FERMÉ (accès interdit depuis 2010) ; curiosité nommée (règle §351) ; croix et chapelle au col (Q92) ; 2,05 cm, ce qui ne correspond à aucun demi-pas. Le groupe avait été évalué à ≈ 3 % (§320-321). La légende du trésor remonte un peu l'intérêt thématique, pas la géométrie : ≈ 5 %.
+2. **Symbole 1 du dessin = la porte en plein cintre du château de Rochefort** (rectangle contenant une arche) : premier sens concret pour ce symbole. Les quatre symboles partiraient alors du château (« De là »), et le chemin commencerait à la porte. ≈ 20 %, non vérifiable sans connaître les trois autres.
+3. Le jeu « Sur les terres de Mandrin » : la liste des 12 sites n'est pas en ligne. L'office de tourisme Val Guiers peut la donner.
