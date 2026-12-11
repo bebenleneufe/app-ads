@@ -3979,3 +3979,13 @@ Sources :
    - Contre : chemin de la grotte FERMÉ (accès interdit depuis 2010) ; curiosité nommée (règle §351) ; croix et chapelle au col (Q92) ; 2,05 cm, ce qui ne correspond à aucun demi-pas. Le groupe avait été évalué à ≈ 3 % (§320-321). La légende du trésor remonte un peu l'intérêt thématique, pas la géométrie : ≈ 5 %.
 2. **Symbole 1 du dessin = la porte en plein cintre du château de Rochefort** (rectangle contenant une arche) : premier sens concret pour ce symbole. Les quatre symboles partiraient alors du château (« De là »), et le chemin commencerait à la porte. ≈ 20 %, non vérifiable sans connaître les trois autres.
 3. Le jeu « Sur les terres de Mandrin » : la liste des 12 sites n'est pas en ligne. L'office de tourisme Val Guiers peut la donner.
+
+## §355 — Demi-pas depuis la grotte de Mandrin (question de l'utilisateur, 11 déc.)
+
+- Centre : grotte de Mandrin (45,555928 / 5,733901). Bouts de route OSM entre 2,80 et 2,95 cm, puis entre 3,25 et 3,40 cm, avec une forêt publique à moins de 150 m.
+  - Demi-pas de 2,85-2,89 cm : aucun.
+  - Demi-pas de 3,33 cm : **un seul**, un bout de piste à 45,599357 / 5,723088 (3,25 cm), DANS la forêt communale de Sainte-Marie-d'Alvey, sur une pente douce (≈ 5 m pour 20 m), à 1,9 km au nord du village de Rochefort.
+  - Mât SFR de 45 m (ANFR 2649881) à 280 m au sud ; ligne Enedis à 435 m ou plus.
+- Limite : les routes OSM ne couvrent que jusqu'à 45,524° N ; la partie sud du cercle n'est pas testée.
+- Objection de fond : « De là » suit l'énigme 9, dont la réponse est le lieu de l'ARRESTATION (Rochefort, le cadran à 17 h 55). Mandrin n'a pas été caché dans la grotte ; le trésor y est seulement une légende. La grotte n'apparaît dans aucune énigme.
+- Plausibilité ≈ 4 %. Le bout de piste de Sainte-Marie-d'Alvey reste noté comme candidat secondaire (mât à 280 m : loin pour un « arbre à lianes » qui doit être tout proche).
