@@ -3812,3 +3812,22 @@ Problèmes :
 Procédé sans la borne : à la table des Crozets, se tourner plein nord, viser le pylône puis le milieu du bâtiment, continuer 32,5 m au-delà du centre du bâtiment, puis encore 1 m.
 
 Estimation : ≈ 20 % (contre ≈ 10 % avant §340), à condition que 21.53 compte pour 1 mot.
+
+## §346 — Borne IGN 7326003-01 : a-t-elle été enlevée ? (11 déc.)
+
+- **Fiche IGN, interrogée de nouveau aujourd'hui** (WFS GEODESIE:data_geod) :
+  - « BON ETAT », dernière action « VISITE » le 24/09/2003, mise à jour administrative du 22/03/2023 ;
+  - aucune remarque, aucun signalement de destruction ;
+  - les autres points du site (pylône 1980 / 2003, croix gravée et axe de la terrasse 1980) sont aussi en « bon état ».
+- **Photos aériennes IGN, année par année** (2001, 2005, 2006, 2009, 2013, 2016, 2022, 2024, 2026 ; les autres années n'ont pas d'image ici). Planche : `borne_ign_historique.jpg`, cercle rouge = coordonnées de la borne, carré de 90 m.
+  - 2001-2009 : le point est en BORDURE DE PRÉ, au pied de la lisière, à ≈ 9 m à l'ouest du chemin. C'est la situation de la photo IGN de 2003 (« au pied d'un fourré »).
+  - 2013 et après : le point est SOUS LE HOUPPIER, la lisière ayant avancé vers l'est. En 2022 (un an après l'enfouissement de la cache), 2024 et 2026, il est à ≈ 10-15 m à l'ouest du chemin, sous les arbres.
+  - Aucune trace de travaux de terrassement à cet endroit sur les images (les travaux visibles concernent le chemin et le pied des pylônes, au sud).
+- **Conclusion :**
+  - rien n'indique que la borne ait été enlevée ;
+  - le plus probable est qu'elle soit toujours là, au ras du sol, sous la végétation, à 10-15 m à l'ouest du chemin, dans la lisière ;
+  - un GPS de téléphone (± 5 m) depuis le chemin ne suffit pas pour la retrouver.
+  - « La nature reprend ses droits » (FAQ Q65).
+- Probabilité qu'elle soit encore en place ≈ 65 % (destruction lors des travaux de pylônes ≈ 35 %).
+- La piste borne (§345) remonte à ≈ 25 %.
+- Pour la retrouver : depuis le centre du petit bâtiment, aller 32,5 m plein nord (boussole corrigée de ≈ 3° de déclinaison), puis chercher au sol, en écartant l'herbe et les ronces, une petite borne blanche en granit gravée « IGN » de ≈ 15-20 cm de côté. Elle se trouve 2,1 m à côté de l'alignement des poteaux électriques et à 28,1 m du poteau électrique indiqué sur le croquis IGN.
