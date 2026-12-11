@@ -3552,3 +3552,10 @@ Suivi du rai au sol après le Mont Chaffaron (cadastre + forêts publiques) : su
 - **6,67 cm** (pas = 10 km) : 1 seul lieu sur une ligne (Signal du Mont du Chat, L2 à 6,63) ; Miolans au milieu de l'interligne 1-2 (3,38 ; « oreille percée = château et note », IS 14) ; tout le reste tombe à côté (Borgey 11,64 et Rochefort 14,07 loin de 13,33).
 - Balayage de 4 à 8 cm : maximum net entre 5,6 et 5,9 cm (7-8 lieux), creux autour de 6,6-6,8 (1).
 Réserve : test en partie circulaire (l'écart de 5,7 a été trouvé à partir de ces lieux). Conclusion : la portée « à 10 km » ne porte presque rien ; la portée de 5,7 cm reste la bonne lecture empirique ; le lien entre le pas (10 km) et l'écart (8,55 km), exigé par la FAQ Q116, reste inexpliqué.
+- **Portée à 6,67 cm (pas 10 km), relue sans s'appuyer sur nos lieux validés** (communes traversées, Nominatim ; châteaux OSM à ± 3 mm) :
+  - L2 (6,67) : Brens, Saint-Paul-sur-Yenne, **Signal du Mont du Chat (émetteur)**, Saint-Jean-d'Arvey, Puygros, Saint-Jean-de-la-Porte, château du Bettonnet, **Saint-Georges-d'Hurtières (mines, secteur du Grand Filon)**, Argentine, Valmorel, Les Allues, Courchevel, **Pralognan (secteur du Grand Bec)**, Termignon.
+  - L3 (13,33) : Cordon, Novalaise, Aiguebelette, Vimines, Montagnole, Porte-de-Savoie, Villaroux, Arvillard, château de la Barre, Saint-Rémy-de-Maurienne, Saint-Martin-de-Belleville, **Modane, Villarodin-Bourget, Aussois (télégraphes Chappe)**.
+  - L4 (20,00) : Les Abrets, Pressins, Saint-Jean-de-Couz, Entremont-le-Vieux, La Buissière, tour d'Aquin, Château Vieux, Saint-Colomban-des-Villards, Jarrier, **Saint-Jean-de-Maurienne** (par construction : 3 pas), Saint-Martin-de-la-Porte, **Saint-Michel-de-Maurienne, Orelle**.
+  - L5 (26,67) : Chartreuse (Saint-Laurent-du-Pont, Saint-Pierre-de-Chartreuse), La Terrasse, Theys, Arves, Albiez, Névache.
+  - Interligne 1-2 (3,33) : **Miolans** (3,38 ; IS 14 « château et note »).
+  Échos thématiques (émetteur du Chat, mines d'Hurtières, télégraphes, Miolans) mais lignes larges et très peuplées : rien de décisif ; Rochefort (14,07) et le plateau ne sont sur aucune ligne.
