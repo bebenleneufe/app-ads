@@ -3263,7 +3263,7 @@ Départ candidat : le poteau de randonnée au bout du chemin de la Tour (OSM : g
 « Quatre tracent le chemin, de l'arbre à lianes au rocher. Nord, un mètre. »
 - **La destination est un rocher** (le point de mesure : on part de son centre, un mètre au nord).
 - **Les quatre symboles tracent le chemin (un trait ?) vers ce rocher** : ils sont des repères de direction, alignés ou successifs, de l'arbre à lianes jusqu'au rocher.
-- **Le 3e symbole n'est PAS le rocher.** Le rocher vient après les quatre symboles (ou au bout du trait qu'ils forment).
+- [RETIRÉ à la demande de l'utilisateur, 11 déc. : la règle « le 3e symbole n'est pas le rocher » ne veut rien dire en soi ; ne plus l'utiliser comme contrainte.]
 - Contraintes déjà notées : objets proches et visibles l'un depuis l'autre (§294) ; rocher petit, de la taille d'une borne (Pierre qui Vire exclue) ; hors des ruines (rocher de la tour exclu) ; terrain non privé.
 - Dessin enregistré dans `sources/symboles_droit_au_but.png` (référencé dans ETAT.md, ne plus le redemander). Les quatre symboles sont dessinés **en ligne droite, de gauche à droite** : lecture « trait » privilégiée, le rocher se trouverait dans le prolongement, après le 4e.
 
@@ -3709,3 +3709,8 @@ Hypothèse : 143 = 1 | 4 | 3.
 - Le 3 renverrait à « troisième », le 13e mot depuis le début de Du blanc au vert, ou au 3e symbole.
 
 C'est cohérent, mais tout a été ajusté après coup. 143 est imposé par l'histoire (la détention de Sade). ≈ 10 %.
+
+## §339 — Contrainte retirée (utilisateur, 11 déc.)
+
+- « Le 3e symbole n'est pas le rocher » n'est plus une contrainte : retirée d'ETAT.md et barrée au §295. Ce qui reste de la consigne : la destination est un rocher et les quatre symboles tracent le chemin. Aucune hypothèse sur le rôle d'un symbole en particulier.
+- Le §338 s'appuyait en partie sur cette contrainte : la lecture 1-4-3 n'est plus affaiblie pour cette raison.
