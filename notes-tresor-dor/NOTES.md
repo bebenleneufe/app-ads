@@ -3768,3 +3768,18 @@ Meilleure correspondance, qui respecte l'ordre des mots de la phrase :
   - Le trait poteau → bâtiment part au nord-nord-ouest et tombe tout de suite dans la forêt et la falaise : pas de rocher, comme l'a constaté l'utilisateur.
   - Autre trait, stèle de l'antenne harpe → bâtiment : il part au nord-est, dans le bois, loin de la falaise. Non vérifié.
   - Image : fils_alignements.png (rouge : poteau → bâtiment ; cyan : stèle → bâtiment ; orange : ligne électrique).
+
+## §344 — Piste de l'utilisateur : la sortie du tunnel de l'A43, à environ 2,75 cm de Rochefort (11 déc.)
+
+- OSM : tunnel de Dullin sur l'A43.
+  - Tête ouest : 45,5574 / 5,7320, à 1,90 cm de Rochefort.
+  - Tête est : 45,5539 / 5,7510, à **2,60 cm** de Rochefort (3,9 km). Sur la Michelin, l'utilisateur mesure 2,75 cm.
+  - Tunnel de l'Épine, pour comparer : têtes à 4,33 et 6,42 cm.
+- Écart avec le demi-pas : 2,60 cm contre 2,85-2,89 cm (demi-pas de 5,7-5,8 cm), soit ≈ 375 m de trop peu. Le demi-pas de 3,33 cm est encore plus loin.
+- Ce qu'il y a autour de la tête est :
+  - le village de Dullin : aire de jeux et bike park (80 m), Impasse du Château (140 m), « Les Quatres Saisons » (270 m), salle des fêtes ;
+  - c'est un secteur habité, sur des terrains en grande partie privés ;
+  - la tête du tunnel elle-même est clôturée (emprise de l'autoroute).
+- Coïncidence notée : la tête ouest est à ≈ 200 m de la grotte de Mandrin et sous le col du Banchet et le belvédère du Grand Bec (groupe déjà évalué au §320-321, ≈ 3 %).
+- Objection de fond : à l'entrée d'un tunnel, la route ne « s'arrête » pas, elle continue sous terre. Sur la carte, on la voit seulement disparaître.
+- Plausibilité ≈ 3 %.
