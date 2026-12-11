@@ -3480,3 +3480,10 @@ Terrain : l'impasse finit devant une maison (privé) ; la route passe entre deux
 - Chemin de la Sable (Gresin, 45,61628 / 5,68000) : parcelle de la commune de Champagneux ;
 - Impasse Berlioz (Gresin), Chemin des Drevets (Marcieux), Impasse de la Falaise (Dullin), Impasse du Revillet (Domessin) : une petite parcelle publique chacune.
 Le chemin de la Tour n'apparaît pas (OSM ne le traite pas comme une impasse). Filtre manquant : la route doit être tracée sur la Michelin 333 (FAQ Q83) — à vérifier par l'utilisateur.
+
+## 319. Relecture des poèmes pour l'étape finale : Mandrin comme guide (11 déc.)
+
+- **Poursuis** : « Rends-lui **hommage** » (à Mandrin) ; « Cherche dans le **pays** » (l'Avant-**Pays** savoyard) ; « **Point de trésor d'or ici** » (pas à Rochefort même) ; « Mais n'abandonne pas / **Des indices tu trouveras / Qui te montreront la bonne voie** ». Or le jeu « Sur les terres de Mandrin » (Avant-Pays, depuis ≈ 2012) est fait d'**indices** (plaques à mots repères) qui mènent à une « **carte aux trésors** » — mot repris par le Prélude (« Mon dixième est un chemin de lianes / et une carte aux trésors »). Lecture : les poteaux et plaques Mandrin indiquent la voie finale.
+- **Droit au but** : « **Lève la tête**, la route s'arrête » → le poteau Mandrin du sentier de la Tour porte à son sommet une **tête de Mandrin (silhouette au chapeau)** : lever la tête = regarder le haut du poteau ; il est planté **au départ du sentier le long de la clôture** (photos 2014 et 2022), là où la route s'arrête et où commence « l'aventure pédestre ».
+- « Quatre tracent le chemin » : les piquets de la clôture qui longe le sentier vers le bosquet ? (ligne droite visible sur la photo du poteau Mandrin).
+- Vérification sur place proposée : depuis le poteau Mandrin (chapeau), suivre la clôture vers le bosquet de la tour ; noter où elle s'arrête, quel arbre (lierre) et quel rocher sont dans son prolongement. ≈ 20 %.
