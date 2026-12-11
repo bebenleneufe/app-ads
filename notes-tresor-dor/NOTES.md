@@ -3881,3 +3881,30 @@ Sources : fiches et croquis IGN dans `sources/ign_mont_tournier/` ; OSM.
   - la mire est peut-être tombée depuis 2003 ;
   - le sommet est à 4,36 cm de Rochefort, ce qui ne correspond à aucun demi-pas.
 - Plausibilité ≈ 10 %. À vérifier en priorité : la mire et la borne sont-elles encore là, et y a-t-il un rocher isolé de la taille d'un repère ?
+
+## §350 — Mont Tournier : signal et Pierre Chapautée en photos (11 déc.)
+
+Sources :
+- Valromey Rando (sortie de mai 2013), https://valromeyrando.over-blog.com/le-mont-tournier ;
+- Sentier-nature (16/05/2025), https://www.sentier-nature.com/montagne/post/2025/05/16/mont-tournier-magne.
+
+- **Signal du sommet**
+  - Photo de 2013 : grand **trépied métallique** (la mire IGN, cible en haut) planté sur la butte de rochers au bout du chemin, sous les arbres.
+  - Le texte de 2025 dit « passé le signal du Mont Tournier » : il est donc encore debout en 2025.
+- **Pierre Chapautée** (photo de 2013) :
+  - un bloc calcaire moussu, pointu, d'≈ 1 m de haut et ≈ 1 m de large, posé seul au bord d'un sentier en sous-bois clair, près d'un panneau en bois « PIERRE CHAPEAUTÉE » ;
+  - elle porte sur le sommet un petit tas de cailloux, son « chapeau ». Les randonneurs y déposent une petite pierre (même blog) ;
+  - un rocher de la taille d'un repère, isolé, nommé et signalé. Un mètre au nord du centre tombe ≈ 0,5 m au-delà de son bord : on peut y creuser.
+- **Géométrie** : la pierre est à **242 m presque plein nord du signal** (cap ≈ 8°). Partir du signal (l'« arbre » métallique), aller vers le nord jusqu'au rocher, puis continuer 1 m vers le nord : c'est « de l'arbre … au rocher. Nord, un mètre », dans une seule direction.
+- **Autres points en faveur** :
+  - forêt communale (terrain public), terrain plat, sur la barre (tête de strophe, 45 m) ;
+  - même chemin balisé que la Pierre qui Vire ;
+  - « la route s'arrête » : le chemin des véhicules tout terrain finit au signal.
+- **Points contre** :
+  - « lianes » n'est pas expliqué (haubans du trépied ? lierre ?) ;
+  - pas de « toit » (il faut lire « au ») ;
+  - les « quatre » ne sont pas identifiés ;
+  - creuser au bord d'un sentier fréquenté ;
+  - ne colle à aucun demi-pas depuis Rochefort (4,36 cm) ;
+  - forme du symbole 3 (bloc anguleux et penché) contre une pierre pointue et arrondie.
+- Plausibilité ≈ 15 %.
