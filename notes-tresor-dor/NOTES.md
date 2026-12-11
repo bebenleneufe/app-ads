@@ -3439,3 +3439,13 @@ Remarque : « molaire » vient du latin *mola*, la meule (du moulin) → « Pont
 **Expert Savoie** : meilleure correspondance symboles ↔ charade = **les sommets du Mont du Chat** (lecture de zarquos, §… 1737) : 1 gencive sans dent → **Dent du Chat** ; 2 butte = « mont » (MIEN → MON → mont / molard) → **Molard Noir** ; 3 pierre (prénom Pierre) → **Pierre Gravée** (1441 m) ; 4 parabole → **Signal du Mont du Chat** (émetteur TDF). ≈ 60 % selon lui ; notre lecture Grand Bec / Grand Filon / Mont Saint-Michel / Chaffaron ≈ 15 % (le symbole 3 ne dit pas « Michel »). Réserve : la crête est nord-sud ; le rai Grande Casse → Molard Noir (Miolans à 0,41 km) passe bien par le Molard Noir (« l'ombre » = NOIR) mais ne longe pas la crête ; prolongé, il file vers Belley, pas vers le plateau → la destination n'en dépend pas. Symboles Michelin : 1 ≈ grotte / tunnel ? (à comparer à la légende de la 333), 4 ≈ col (faible).
 **Expert notation musicale et cartographie** : aucun signe musical ou de légende standard exact ; le n° 3 ressemble le plus à une note losangée penchée (punctum inclinatum / semi-brève, 30 %) ; lecture « paysage » (portail → colline → rocher → creux) comme intention globale ≈ 40 % ; lecture en silences ≈ 15 %.
 Synthèse : le symbole 3 = « Pierre » fait pencher la charade vers le Mont du Chat (Pierre Gravée) plutôt que vers le Mont Saint-Michel ; à faire valider par l'utilisateur sur sa carte (Pierre Gravée imprimée ?).
+
+## 314. LiDAR HD IGN (relief sans végétation) autour de la Tour (11 déc.)
+
+Couche IGNF_LIDAR-HD_MNT (ombrage du terrain, zoom 18). Fichiers : `lidar_tour_large.jpg`, `lidar_tour_zoom.jpg`.
+- **Un talus rectiligne est-ouest** part du chemin (où arrive un petit sentier, visible en double trait) et file **droit jusqu'à la tour**, puis au-delà : rebord de terrasse ou ancien rempart / limite d'enceinte. La tour est posée sur ce talus. « Droit au but » ?
+- Au nord de la tour : **contours rectangulaires** (fondations de l'aula et de l'enceinte, cf. fouilles 2002-2005), et un grand rectangle plus effacé entre la tour et le bosquet allongé (ancien enclos ou drain ?).
+- Au sud du talus : le bosquet = **terrain chaotique de blocs** (lapiaz / éboulis), très rocailleux → peu propice à creuser 50 cm.
+- Au nord-est de la tour, dans le pré communal : **deux petites buttes / amas** isolés (sous les arbres isolés et les pierres blanches vus sur la photo aérienne) : tas d'épierrement (« murgers ») ou affleurements.
+- Côté chemin et pylônes : bord de la falaise et éboulis à l'ouest ; l'emplacement de la borne IGN est en haut d'un talus, au bord du chemin.
+Pistes : le talus droit chemin → tour (« le chemin » tracé ?) ; les amas du pré communal comme « rocher » candidats ; éviter le bosquet rocailleux au sud du talus.
