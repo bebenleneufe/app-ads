@@ -3489,3 +3489,13 @@ Le chemin de la Tour n'apparaît pas (OSM ne le traite pas comme une impasse). F
 - Vérification sur place proposée : depuis le poteau Mandrin (chapeau), suivre la clôture vers le bosquet de la tour ; noter où elle s'arrête, quel arbre (lierre) et quel rocher sont dans son prolongement. ≈ 20 %.
 - **Visite (utilisateur) : le poteau Mandrin à chapeau n'est plus sur place** près du sentier de la Tour (vu sur les photos de 2014 et 2022). Recherche de la date de création / démontage du jeu « Sur les terres de Mandrin » en cours.
 - **Date du jeu « Sur les terres de Mandrin »** (agent web) : Repaire ouvert en juillet 2008 ; jeu à 12 indices et carte aux trésors **attesté le 15 juillet 2015** (ballad-et-vous.fr) et le 13 juillet 2023 ; toujours proposé fin 2026 (repaire-mandrin.fr, page « chasse au trésor » ; sélection « On the lands of Mandrin » sur carte.ccvalguiers.fr, mise à jour le 9 déc. 2026, qui liste Conspectus et Sasseigne). Date de création exacte et de pose des poteaux : non trouvées ; aucune trace de démontage. → **Le parcours existait très probablement en février 2021.** Le poteau à chapeau du sentier de la Tour (photos 2014, 2022) a disparu depuis ; la carte Cirkwi actuelle donne peut-être la position du point « Conspectus ».
+
+## 320. Mandrin et le « chemin » : col du Banchet, belvédère du Grand Bec, grotte de Mandrin, voie romaine (11 déc.)
+
+Recherche « arbre / chemin de lianes ↔ Mandrin » : aucune légende de Mandrin caché dans un arbre ou des lianes. En revanche, à **≈ 2,7-3 km au sud de Rochefort** (1,4 à 2,1 cm sur la Michelin) :
+- **Col du Banchet** (45,56562 / 5,73386, commune d'Ayn) : poteau n° 9 du jeu « Sur les terres de Mandrin » (chapelle, pictogramme « personnage ») ;
+- **Belvédère du Grand Bec** (45,55919 / 5,7333, Le Banchet, Verel-de-Montbel ; parcelle Dullin B 1041, particulier ou État) : un **autre « Grand Bec »**, local → « Mon premier a perdu sa dent » ;
+- **Grotte de Mandrin** (45,55591 / 5,73391 ; parcelle Verel-de-Montbel A 212, particulier ou État) : la cachette de Mandrin → Poursuis « **Si, rusé, il s'était caché** hors de portée… » ;
+- l'accès se fait par le sentier balisé derrière la croix du col **ou par la « voie romaine »** (visugpx) → Poursuis « des indices… qui te montreront **la bonne voie** » ;
+- Château de Montbel tout près (candidat des quatre châteaux).
+Position sur la portée : grotte long −3,73 / perp 15,51 cm (entre l'interligne LA et la ligne 4). Distances à Rochefort ≠ demi-pas. Grappe thématique remarquable (Mandrin + Grand Bec + voie + grotte), mais hors de nos constructions et en bord de falaise (grotte). ≈ 10 %, à garder en tête.
