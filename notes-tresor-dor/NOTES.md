@@ -3745,3 +3745,12 @@ Meilleure correspondance, qui respecte l'ordre des mots de la phrase :
 - Variante : 4 = lianes (une liane qui pend en U) et 1 = arbre. L'ordre devient arbre, toit, rocher, lianes, contraire à la phrase. Moins bon (≈ 20 %).
 - Ensemble ≈ 30 %.
 - Sur le terrain, il faudrait voir, l'un après l'autre et à courte distance : un arbre couvert de lierre ou de clématite, un toit bas à un pan (cabane, abri, appentis), un petit rocher penché. La cache est à 1 m au nord du centre du rocher.
+
+## §342 — Test : quatre mots, un par symbole (arbre / lianes / toit / rocher) (11 déc.)
+
+- 1 cadre + arche = arbre : faible.
+- 2 butte = lianes : ne colle pas.
+- 3 bloc penché = toit : possible (« bloc à pans », un toit vu de biais), mais le symbole ressemble surtout à un rocher.
+- 4 trait avec un creux = rocher : ne colle pas.
+- Avec la flèche ←, en lisant les symboles de droite à gauche (rocher, toit, lianes, arbre), seul le bloc colle encore. Ce n'est pas mieux.
+- Verdict : la correspondance stricte un mot / un symbole colle mal (≈ 10 %). Celle du §341 reste meilleure : trois repères (arbre à lianes, toit, rocher) et un trou à un mètre au nord.
