@@ -4055,3 +4055,9 @@ Sources :
 ## §359 — Correction (utilisateur, 12 déc.) : « arbre à lianes » n'est pas forcément un poteau
 
 - La lecture « poteau ou mât avec ses fils » reste une hypothèse. Les filtres « poteau à moins de 100 m » (§352, §355, dossiers A, B et C) ne doivent pas servir à éliminer un lieu. Un arbre réel couvert de lierre ou de clématite reste possible.
+
+## §360 — Source de la Lavanche : photo aérienne (12 déc.)
+
+- La source est au départ d'une haie d'arbres le long du ruisseau, au milieu de prés de fauche, à ≈ 60-80 m de trois maisons du hameau (Oncieux / Le Collet) et de leur route.
+- Tout autour, ce sont des parcelles privées (§358). Aucun rocher visible ; la haie est trop dense pour voir le sol.
+- Verdict : c'est un hameau habité, sur des terrains agricoles privés, ce qui contredit l'article 8. ≈ 3 %. Image : `source_lavanche_ortho.jpg`.
