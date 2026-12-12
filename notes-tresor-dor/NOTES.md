@@ -4277,3 +4277,17 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 
 - L'agent D l'a « redécouverte » (§379) : c'est la troisième fois. Elle figure aux §239-241 avec ses suites (SI = « Si, rusé », UT = « Droit au bUT », de LA à SI = le demi-pas). Rien de nouveau, sinon le contrôle statistique : la suite n'apparaît jamais dans 84 693 fenêtres de 41 mots de prose et de poésie françaises.
 - Mesure prise : un encart « DÉJÀ TROUVÉ » en tête d'ETAT.md, et la règle de vérifier NOTES.md avant d'annoncer quoi que ce soit.
+
+## §381 — La gamme sur la carte ; état de la chasse ; forum (12 déc.)
+
+**La gamme sur la carte**
+- Portée en clé de sol, flèche = fa (§241) : Rochefort = LA (2,47 interlignes), ligne 3 = SI, interligne 2-3 = DO / UT (« Droit au bUT »).
+- LA → SI en ligne droite (perpendiculaire à la portée) : depuis l'église, on arrive à 45,61431 / 5,74517, à 2,66 cm, au nord de Gerbaix : hameau, routes, rien de remarquable.
+- LA → UT (1,5 interligne) : 45,64888 / 5,76972, à 5,51 cm (Santagneux, au pied du Mont du Chat) : hameaux et bois, rien de remarquable, et trop loin pour « un demi-pas ».
+- Rien de concret de ce côté. La gamme confirme le passage de LA à SI (déjà exploité), sans désigner de lieu nouveau.
+
+**État de la chasse**
+- Le site officiel (12 déc. 2026) indique toujours « Chasse en cours » pour la Savoie. La chasse de Haute-Savoie aurait été trouvée le 11 juillet 2026 (résumé de recherche web, non vérifié sur la page).
+
+**Forum**
+- Forum Ultima Forsan (zarquos.net) : les fils « SUPERSOLUTION » (tid 1940) et « Une supersolution littéraire » (tid 2379) répondent « Le sujet demandé n'existe pas » aux visiteurs. Ils sont supprimés ou réservés aux membres.
