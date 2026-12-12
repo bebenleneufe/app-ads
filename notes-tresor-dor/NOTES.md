@@ -4660,3 +4660,23 @@ Aucun des trois ne résout tout. Ils convergent sur l'essentiel.
 - Curiosité : DESTIN = DENT + SI (« ton destin » qui perd sa dent laisse SI). Sans suite.
 
 **Bilan** : la charade est résolue de façon vraisemblable (≈ 50-55 %) comme le cycle des cinq éléments écrit en notes, complété par le ré. Elle confirme la direction du rai sur la carte. Elle ne donne pas de lieu nouveau, ni rien pour la super solution.
+
+## §404 — « Ne te laisse pas distraire / Sois le plus malin » (12 déc.)
+
+Déjà noté (ligne 389, §402) : lecture « calcul » (intègre = entier, distraire = soustraire, le plus = addition) jamais exploitée ; « prends en main » ↔ main guidonienne.
+
+**Faits**
+- La charade donne la, mi, sol, do ; « trace un rai » donne ré (§387-392). Ensemble : do ré mi sol la = la gamme pentatonique (les cinq notes du tableau des cinq éléments).
+- Cette gamme est dite anhémitonique : elle n'a aucun demi-ton. Les deux notes absentes sont fa et si.
+- Fa–si est le triton, appelé depuis le Moyen Âge *diabolus in musica* (« mi contra fa est diabolus in musica », dans le système de Guido d'Arezzo, celui de l'hymne de saint Jean et de la main guidonienne).
+- Les deux seuls demi-tons naturels de la gamme sont mi–fa et si–do : ils touchent justement fa et si.
+- « tout » est le 55e mot du Prélude (« Mon tout ») et de Du blanc au vert (« Où tout s'éclaircira ») ; 55 = 1+2+…+10. Déjà vu par l'agent E (§379). Le 55e mot des autres poèmes ne donne rien (sois, perdue, sois).
+
+**Déductions (non prouvées)**
+- « Sois intègre » = tons entiers (la gamme sans demi-ton). « Le Malin » = le diable = le triton fa–si, les deux notes qui manquent. « Prends en main » = main guidonienne. Les quatre vers resteraient dans le thème musique.
+- Conséquence : le « demi-pas » de Droit au but = un demi-ton, donc un pas qui sort de la pentatonique vers fa ou si. Depuis un do (3e interligne, §4004), le seul demi-ton est do → si = ligne 3. Cela confirme la construction existante (arrivée sur la ligne 3), sans rien ajouter sur le terrain.
+- Lecture « calcul » testée : sommes 55 (1 à 10), 15 et 17 (degrés des notes), 238 et 267 (numéros atomiques des métaux des planètes) : aucune ne mène à une distance, un rang ou un lieu vérifiable. Abandonnée.
+
+**Incohérence relevée dans nos notes** : Rochefort est dit « note la » (§ ligne 2815, jeu de mots « de là ») et « note do » (§ ligne 4004, 3e interligne en clé de sol). En clé de sol le 3e interligne est un do. Le demi-ton do → si est exact ; la → si serait un ton entier.
+
+Plausibilité : vers musicaux (triton) ≈ 35 % ; simple exhortation sans code ≈ 55 % ; calcul ≈ 10 %.

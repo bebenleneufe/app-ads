@@ -41,7 +41,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 | 9 | Poursuis… | Rochefort (Mandrin, 1755) ; l'hommage = l'étoile à 17 h 55 du cadran de l'église Saint-Blaise | solide |
 | 10 | Droit au but | un demi-pas depuis Rochefort jusqu'à une route qui s'arrête | ouvert |
 
-- **Portée** : cinq lignes parallèles à la flèche ; les écarts mesurés valent 5,7 cm. Rochefort est au milieu du 3e interligne (note la) ; la ligne 3 est le si.
+- **Portée** : cinq lignes parallèles à la flèche ; les écarts mesurés valent 5,7 cm. Rochefort est au milieu du 3e interligne (un do en clé de sol ; nos notes disent aussi « la », à cause de « de là » : incohérence non levée, §404) ; la ligne 3 est le si. Do → si est un demi-ton, d'où « demi-pas ».
 - **Valeur du pas** : non tranchée entre 5,7 cm (8,55 km) et 6,67 cm (10 km). Demi-pas : 2,85 ou 3,33 cm.
 - **Tableau des cinq éléments** (pentagramme chinois, §49) : c'est l'outil de l'auteur. Il relie note, couleur et direction. Trois titres portent les cinq éléments (§390).
 - **Non résolus** : les quatre châteaux de l'IS 12 ; les « extrêmes mélangés » ; le point C.
