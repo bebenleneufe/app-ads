@@ -4386,3 +4386,20 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   - Les quatre éléments « de même nature » (FAQ Q82) seraient donc quatre couleurs, de blanc à vert. La Haute-Savoie fonctionnait déjà avec une liste de couleurs (« Orange vaudra 25… Blanc vaudra 6, Diaphane vaudra 41 »). Le Prélude dit : « Mon sixième change de couleur ».
   - Restent : « Mon deuxième est le MIEN » et « Mon troisième est un prénom » (Rose ? Olive ? Ambre ? Jade ? Violette ?). Suites connues de blanc à vert : ceintures de judo (blanche, jaune, orange, verte) ; jetons de poker (blanc, rouge, bleu, vert). Aucune ne colle nettement aux vers 2 et 3.
 - Non résolu ; plausibilité de la lecture « couleurs » ≈ 15 %. Elle n'explique pas encore les « quatre châteaux » de l'IS 12.
+
+## §388 — Remarque de l'utilisateur : le thème est la musique et le pentagramme, pas les couleurs (12 déc.)
+
+- Objection retenue : en Haute-Savoie, les couleurs étaient le thème (décomposition de la lumière). Ici, les fils conducteurs sont le solfège et le pentagramme. La lecture « couleurs » du §387 n'a de sens qu'à travers le tableau des cinq éléments (déjà aux §48-50 et §94), qui relie couleur, note et direction : blanc = Métal = ré = ouest ; vert = Bois = mi = est.
+- **Nouveau, en relisant ce tableau : la charade suit le CYCLE D'ENGENDREMENT des cinq éléments, dans l'ordre.**
+  1. « a perdu sa dent » → dent de sagesse (ligne « dent » du tableau) = **Eau** ;
+  2. « est le MIEN » → mi = **Bois** ;
+  3. « est un prénom » → Prune (fruit) ou Mars (planète) = **Feu** ;
+  4. « lui a donné sa voix » → chant (ligne des cris) ou parole (vertu) = **Terre**.
+  - Eau → Bois → Feu → Terre : c'est exactement l'ordre du cycle (l'eau nourrit le bois, le bois le feu, le feu la terre). Le cinquième, qui manque, est le **Métal**.
+  - Suite du texte : « Pour trouver mon tout, sois intègre » = complète l'ensemble ; « **Trace un rai vers l'ombre** » = **ré (Métal) → noir (Eau)** : le métal engendre l'eau, et le cycle se referme sur son point de départ.
+  - Au §50, les quatre correspondances étaient posées avec des points d'interrogation, sans voir l'ordre du cycle ni sa fermeture par « rai vers l'ombre ».
+- Plausibilité de cette résolution de la charade ≈ 50 %.
+- Conséquences possibles :
+  - « mon tout » = le cycle complet, le pentagramme (le « tout » qui « s'éclaircira ») ;
+  - directions : ré → ombre = ouest → nord, soit un rai orienté vers le nord-ouest depuis le soleil (comme « SOL MI » = sud-est, §94). La FAQ Q102 confirme que le rai part du soleil ;
+  - les « quatre châteaux » de l'IS 12 ne sont alors PAS les quatre éléments de la charade : à chercher dans la 5e énigme (Des paroles en l'air, visuel = une tour).
