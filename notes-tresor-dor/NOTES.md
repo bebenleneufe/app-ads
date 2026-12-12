@@ -4498,3 +4498,12 @@ Aucun sens établi. « la mi sol do ré » peut s'entendre « l'ami, sol doré �
   - « salutation au soleil = se tourner vers le sud » était faux : le soleil n'est au sud qu'à midi. Dans la chasse, le soleil est la Grande Casse ;
   - on ne creuse pas à la Tour de Conspectus, site archéologique. L'idée « l'angle droit = un coin de la tour » est abandonnée.
 - Reste de la lecture « terrain » d'En pleine terre : seulement l'observation que « C » est l'initiale de Conspectus et que conspectus signifie « regard » (« De C, regarde… »). Non exploitable en l'état.
+
+## §395 — Test : C = Conspectus dans En pleine terre (12 déc.)
+
+Lecture testée sur la carte : « De C(onspectus), regarde vers la trière ; à un pas et à mi-chemin, trouve les extrêmes mélangés ».
+- Droite Tour de Conspectus → Grésy-sur-Aix : 22,08 km, cap 59°. Elle passe à 17 m de l'« Ancien embarcadère » des gorges du Sierroz (OSM), là où se trouvait le vapeur (la « trière »), à 20,88 km de la Tour. Cet alignement est attendu : l'embarcadère est à 1 km de Grésy.
+- « À un pas et à mi-chemin » : le milieu Tour – embarcadère est à 10,44 km (11,04 km si l'on prend Grésy). Ce n'est ni 10 km ni 8,55 km : 4 % d'écart avec le pas de 10 km, 22 % avec 8,55.
+- Ce qu'il y a autour du milieu (km 9,5 à 11) : le versant ouest du chaînon du Mont du Chat ; Mollard Pelliet (petit sommet, km 9,5, 240 m de côté), Les Peysses (lieu-dit), le col « La Cour » (km 8,9). Rien de notable, rien qui évoque des « extrêmes mélangés ». Le Molard Noir est au km 12,4, à 620 m de la droite.
+- Problème d'ordre : En pleine terre est la 7e énigme ; Conspectus n'est connu qu'à la 10e.
+- Verdict : la coïncidence C / Conspectus / « regarde » ne débouche sur rien de mesurable. ≈ 5 %.
