@@ -4565,3 +4565,23 @@ Portée : flèche = fa (ligne du haut), un degré = un demi-interligne (4,275 km
 - Les énigmes précédentes ne donnent pas de suite lisible (fa fa fa fa ré …) ; lu de gauche à droite sur la portée : si la ré fa mi fa fa, rien.
 - Fil « SUPERSOLUTION » du forum (déjà lu, §123) : rien de plus à en tirer. jeritch y affirme seulement que la super solution donne « direction + distance » depuis le lieu final ; zarquos, qu'il faut « repasser sur les énigmes à l'envers ».
 - Bilan : encore une confirmation de la ligne du si comme lieu d'arrivée ; rien pour les derniers mètres.
+
+## §399 — La tresse de « Jeu » (Sade / le saint des sourds) relue avec les deux flèches (question de l'utilisateur, 12 déc.)
+
+Rappel (§198) : « Jeu » est le seul poème qui se sépare en deux fils, un vers sur deux.
+- Vers impairs, lus en descendant (→) : « Il est temps d'avancer / Il te faut trouver l'oreille percée / Non pas depuis un an / Descends-la du rocher / Elle t'en saura gré » (l'oreille percée, le saint).
+- Vers pairs, lus en remontant (←) : « Rends-lui sa belle et précieuse liberté / Mais depuis 143 journées précisément / Sur place, elle t'attend / Plein d'espoir, regarde vers la lumière » (Sade).
+- C'est le schéma des deux flèches du Prélude (une vers la droite, une vers la gauche, de même longueur), et aussi le procédé « un sur deux, dans un sens puis dans l'autre » de la Haute-Savoie (énigme Le chemin de ronde). La séparation n'est pas parfaite (§198).
+
+**Application aux dix mots de la super solution** (13e mot depuis la fin, ordre du livre) : mots impairs dans l'ordre, puis mots pairs à rebours.
+> quatre – chemin – lianes – rocher – un – maître – n' – toi (ou au) – arbre – trace
+
+- Deux groupes apparaissent sans rien déplacer :
+  - « **chemin (de) lianes** » : l'expression exacte du Prélude (« Mon dixième est un chemin de lianes ») ;
+  - « **rocher – un – maître – n'** » : « rocher, un mètre, N(ord) », avec « un mètre » dans le bon ordre.
+- La fin reste bancale (« toi / au – arbre – trace »).
+- Les trois autres variantes de la tresse (pairs d'abord, sens inversés) ne donnent rien d'aussi net.
+- Déjà essayé au §239 et jugé « pas meilleur que l'ordre du livre », mais sans voir que « chemin lianes » reproduit le Prélude. Avec la justification par la structure de Jeu et par les deux flèches : ≈ 30 % que ce soit l'ordre de lecture voulu.
+- Ce n'est toujours pas une phrase complète.
+
+À côté : Saint-François-de-Sales (commune) est au km 10,8 de la flèche, à 0,7 km de côté (OSM). Rien de nommé au double de cette distance (km 21,6 : École, à 1,2 km). La lecture « extrêmes mélangés = Sade / Sales » (§191) reste non confirmée.
