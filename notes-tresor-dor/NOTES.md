@@ -4036,3 +4036,18 @@ Sources :
 - Marcieux est sur la 3e ligne de la portée (1,94 interligne, à ≈ 0,5 km de la ligne), comme la Tour (2,18) et le point nord (2,02).
 - Évaluation : le texte dit « la route s'arrête », pas la rivière ; Marcieux n'est pas au nord ; c'est un village (terrains privés, §262 : ≈ 5 %). Plausibilité ≈ 5 %, inchangée.
 - Sur la Michelin, la seule route qui « s'arrête » dans ce secteur est la petite route en lacets qui monte au Mont Chaffaron (Δ 854, émetteur TDF), à ≈ 2,1-2,2 cm de Rochefort au nord-nord-est. Ce n'est pas un demi-pas.
+
+## §358 — L'endroit entouré par l'utilisateur à 2,85 cm au nord : le X à l'est de St-Maurice-de-Rotherens (12 déc.)
+
+- Sur la Michelin : un carrefour en X, juste à l'est du nom « St-Maurice- », où se termine le ruisseau bleu qui descend de St-Pierre-d'Alvey. Aucune route ne s'y arrête. Le point est aussi sur ma mesure rouge (§357).
+- Sur le terrain (OSM), les ruisseaux de ce secteur NAISSENT là et coulent vers le nord ou l'est. Le bout du trait bleu sur la carte est donc une SOURCE :
+  - **Ruisseau de la Lavanche**, source 45,6206 / 5,73141, à **2,88 cm** de Rochefort, cap ≈ 10° (presque plein nord), altitude 662 m, terrain doux ;
+  - Ruisseau de la Polinière, source 45,6246 / 5,72894 (3,15 cm) ;
+  - le hameau du Collet (45,62288 / 5,72929) est à 300 m.
+- Terrain :
+  - la source est sur une bande non cadastrée (chemin ou ruisseau, domaine public) entre les parcelles B 93, B 113 et B 1356 de Saint-Pierre-d'Alvey, absentes du fichier des personnes morales, donc privées ou à l'État ;
+  - pas de forêt publique à moins de 200 m ;
+  - pas de poteau dans OSM à moins de 870 m (couverture probablement incomplète près du Collet).
+- Lecture : « la route s'arrête » ≠ un ruisseau qui naît ; on pourrait invoquer « remonte » ou « dans un sens comme dans l'autre », mais c'est forcé.
+- Coïncidence notable : un demi-pas exact (2,88 cm), presque plein nord, sur la 3e ligne de la portée.
+- Plausibilité ≈ 6 %. À regarder : photo aérienne et relief autour de 45,6206 / 5,7314.
