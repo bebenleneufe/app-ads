@@ -4610,3 +4610,27 @@ Rappel (§198) : « Jeu » est le seul poème qui se sépare en deux fils, un ve
 - Vérification du jour : le 11 mai, à Rochefort, le soleil passe dans l'azimut de Compostelle (260°) à 15 h 56 solaires, soit 17 h 29 à la montre. Ce n'est pas 17 h 55. La date et l'heure ne cachent donc pas une direction donnée par le cadran. La plaquette dit d'ailleurs que l'étoile de 17 h 55 est un simple « clin d'œil » à 1755.
 
 **Conclusion** : l'hymne des Allobroges sert au mieux de confirmation de Rochefort. Il ne donne ni direction ni distance. L'hymne utile au raisonnement est plus probablement celui de saint Jean. Ne plus investir sur les Allobroges.
+
+## §402 — L'hymne de saint Jean (Ut queant laxis) : faits, tests, liens avec le livre (12 déc.)
+
+**Faits** (Wikipédia, Larousse, Catholic Encyclopedia)
+- Hymne à saint Jean-Baptiste, attribué à Paul Diacre (VIIIe s.), chanté le 24 juin. Première strophe : UT queant laxis / REsonare fibris / MIra gestorum / FAmuli tuorum / SOLve polluti / LAbii reatum / Sancte Iohannes.
+- Guido d'Arezzo (XIe s.) en tire les noms ut, ré, mi, fa, sol, la. Il enseignait aussi avec la « main guidonienne » (les notes placées sur les phalanges).
+- SI = initiales de Sancte Iohannes, ajouté bien plus tard. UT devient DO pour avoir un son plus ouvert, plus facile à chanter ; on rattache ce DO à Giovanni Battista Doni.
+- Légende (Durand) : Paul Diacre aurait écrit l'hymne un jour où il était enroué, pour retrouver sa voix.
+
+**Tests géographiques**
+- Les communes « Saint-Jean » de Savoie (de-Maurienne, d'Arves, d'Arvey, de-Chevelu, de-Couz, de-la-Porte, Pied-Gauthier, de-Belleville) par rapport à la flèche et aux rais : aucune n'est sur un tracé. Saint-Jean-de-Chevelu est à 1,5-2 km du prolongement du rai au-delà du Mont du Chat (km 84) : trop loin pour compter.
+- Seul Saint-Jean-de-Maurienne est déjà dans le parcours (bout de l'équerre ; cathédrale Saint-Jean-Baptiste, reliques des trois doigts ; tombeau d'Humbert).
+- Le 24 juin (fête, voisine du solstice) : aucun usage trouvé.
+
+**Liens nouveaux avec la charade de Du blanc au vert**
+- « **Prends en main** ton destin » ↔ la main guidonienne.
+- « Mon troisième est **un prénom** » ↔ SI, la seule note tirée d'un prénom (Iohannes, Jean).
+- « Mon quatrième lui a **donné sa voix** » ↔ DO, qui a remplacé UT pour mieux se chanter ; ou la légende de la voix retrouvée.
+- « Mon deuxième est le **MI**EN » ↔ MI.
+- Les quatre éléments « de même nature » (FAQ Q82) seraient alors quatre NOTES : ? – MI – SI – DO, la première (« a perdu sa dent ») restant à trouver (LA, de « la dent » ? RÉ, de « redent » ?).
+- Cette lecture « notes » concurrence la lecture « éléments » du §388 (Eau, Bois, Feu, Terre, soit la – mi – sol – do). Les deux s'accordent sur le 2e (mi) et le 4e (do) ; elles diffèrent sur le 3e (si ou sol). Non tranché.
+- À noter : mi, la, si et do sont aussi les notes des lieux de la fin du parcours (Miolans, Rochefort, la ligne 3, et le « C » d'En pleine terre).
+
+**Bilan** : l'hymne de saint Jean éclaire la charade (thème du solfège), mais ne donne ni lieu nouveau ni consigne pour la cache.
