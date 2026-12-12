@@ -4096,3 +4096,19 @@ Images : `montagne_lidar.jpg` (vue d'ensemble), `montagne_lidar_zoom.jpg`, `mont
 - Lecture possible : « la route s'arrête » = on gare la voiture à l'aire de covoiturage (pictogramme visible sur la carte, FAQ Q83) ; « ce n'est que le commencement de ton aventure pédestre » = on continue à pied.
 - Mais le terrain ne convient pas : le point du demi-pas est dans la zone d'activités de Val Guiers (entrepôts, grand terrain gravillonné en chantier, pylône haute tension à 120 m). Rien d'un lieu de cache. À pied, les seules zones naturelles proches sont les berges boisées du Guiers, à ≈ 350-500 m à l'ouest.
 - Plausibilité ≈ 10 % : la direction est bien justifiée par le texte ; le lieu, non. À vérifier : l'aire de covoiturage existait-elle en février 2021 ? Le pictogramme figure sur l'édition de la carte de l'utilisateur. Image : `compostelle_valguiers_ortho.jpg`.
+
+## §364 — Val Guiers (direction de Compostelle) passée au crible habituel (12 déc.)
+
+| Critère | Résultat |
+|---|---|
+| L'aire de covoiturage existait-elle en 2021 ? | **Oui** : places marquées le long de l'A43 visibles dès 2016, puis en 2018, 2020, 2021, 2022 et 2024 (`covoiturage_historique.jpg`) |
+| Visible sur la Michelin (FAQ Q83) ? | Oui : pictogramme voiture |
+| Le point du demi-pas (45,57459 / 5,65815) | ✗ zone d'activités ; grand terrain gravillonné, entrepôts, chantier |
+| Terrain public au point | les petites bandes autour sont communales ou à la CC Val Guiers (A 1717, 1721, 2095, 2005…), mais ce sont des lots d'activités, des bords de voirie, la voie SNCF |
+| Lieu de culte, ruine, curiosité nommée | aucun |
+| Pente | plaine (sans objet) |
+| Terrain naturel public accessible à pied | **bois communal de Belmont-Tramonet « Aux Vorgers »** (A 70, 71, 72, 73 : taillis et landes, ≈ 2,4 ha), sur la rive du Guiers, à ≈ 700-820 m à l'ouest du point ; petit bois de l'État « Les Grands Peupliers » (A 67, 800 m²) à 540 m ; terrains de la CC Val Guiers « Les Grands Peupliers » (A 2118, 2133) |
+| Risque | bois de berge en zone inondable : une cache enterrée à 50 cm y est peu probable, mais ce n'est pas impossible sur un replat |
+
+Bilan : la direction est justifiée par le texte (la « bonne voie »), l'aire de covoiturage existait, le pictogramme est sur la carte. Mais le point du demi-pas lui-même est éliminé (zone industrielle). La seule cible naturelle publique est le bois communal du Guiers, à 700 m, et rien ne mène précisément du parking à ce bois (direction, distance, repères). Image : `valguiers_bois_communal.jpg` (en vert, les parcelles communales et de l'État).
+Plausibilité ≈ 7 %.
