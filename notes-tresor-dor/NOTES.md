@@ -4051,3 +4051,7 @@ Sources :
 - Lecture : « la route s'arrête » ≠ un ruisseau qui naît ; on pourrait invoquer « remonte » ou « dans un sens comme dans l'autre », mais c'est forcé.
 - Coïncidence notable : un demi-pas exact (2,88 cm), presque plein nord, sur la 3e ligne de la portée.
 - Plausibilité ≈ 6 %. À regarder : photo aérienne et relief autour de 45,6206 / 5,7314.
+
+## §359 — Correction (utilisateur, 12 déc.) : « arbre à lianes » n'est pas forcément un poteau
+
+- La lecture « poteau ou mât avec ses fils » reste une hypothèse. Les filtres « poteau à moins de 100 m » (§352, §355, dossiers A, B et C) ne doivent pas servir à éliminer un lieu. Un arbre réel couvert de lierre ou de clématite reste possible.
