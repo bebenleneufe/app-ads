@@ -4358,3 +4358,21 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   - « retrouve ton arc » = le panneau « danger, arc électrique » d'un poteau ou d'un pylône.
 - Vérification à distance impossible : OSM ne recense pas les panneaux du secteur (seule donnée : la D 42 est limitée à 30 dans la traversée de Saint-Maurice), et la vue de rue n'est pas accessible d'ici.
 - La relecture à rebours reste une lecture non vérifiable d'ici : ≈ 10 %.
+
+## §386 — Autres méthodes que le rang fixe : essais du 12 déc. (suite)
+
+- **« Pas à pas » dans le texte continu** (un mot tous les k mots), refait avec la règle de comptage définitive : k de 2 à 159, tous les décalages, quatre ordres (livre, résolution et leurs inverses), deux sens, avec et sans « Tu » ; 932 000 fenêtres de 6 à 10 mots notées par le modèle de langue. Bruit (meilleure : « et De temps et de sa »).
+- **Curiosité nouvelle : trois énigmes ont un nombre de mots rond.** En pleine terre = 40 mots, Jeu = 50, Prélude = 60 (règle définitive). Pas à pas dit « À la cinquantaine… File tout droit ex-quadra ». En pleine terre (40) et Jeu (50) se suivent dans l'ordre de résolution (7e et 8e). Hasard possible (≈ 5 % pour trois comptes ronds sur dix). Aucune extraction trouvée avec (50e mot, pas de 10 dans le texte cumulé…).
+- **Rébus des dix visuels dans l'ordre du livre** (chevron et note, tour, quatre symboles, pentacle, deux flèches, code ANTLIA, 73412, ☉, droite A-B-X, pantins) : rien de lisible.
+- **Récapitulatif des familles testées sans succès (ne pas refaire)** :
+  - rang fixe de 1 à 76, deux sens, quatre ordres, aller-retour ;
+  - rangs tirés des solutions, de l'IS 15, des pages, du nombre de vers ;
+  - saut régulier dans le texte continu ;
+  - n-ième lettre, acrostiches, premiers et derniers mots des vers ;
+  - mots-clés (Vigenère par rang) ;
+  - paires Chappe sur tous les nombres ;
+  - notes de musique et touches de piano ;
+  - cavalier et tour sur grilles ;
+  - gamme comme rangs ;
+  - extrêmes mélangés sur l'ordre des énigmes.
+- **Piste concrète restante : interroger les organisateurs.** La FAQ officielle répond par oui ou non aux questions précises des joueurs (lien « J'ai une question » sur le site). Les solutions de Haute-Savoie sont publiques depuis que cette chasse a été trouvée : on peut donc demander si la méthode est la même.
