@@ -4546,3 +4546,22 @@ Partition retrouvée dans les envois de l'utilisateur (J. Desaix, « Les Allobro
 - Le centre du palindrome est le **SI**. Sur la portée de la carte, le si est la 3e ligne, celle où mène « De là [LA], compte un demi-pas » (§241). Le si est aussi la note absente de la gamme do → la d'En pleine terre, qui renvoie à « l'hymne retentissant ».
 - Lecture possible des deux flèches du Prélude : quatre notes dans un sens, quatre dans l'autre, autour d'un pivot. Elle relie le visuel du Prélude à l'hymne et confirme la ligne du si comme ligne d'arrivée. Elle ne donne pas de lieu nouveau.
 - Sur la portée (flèche = fa, ligne du haut) : mi, do, si et sol sont à 0,5 – 1,5 – 2 – 3 interlignes de la flèche. Aucun enchaînement de lieux n'en ressort.
+
+## §398 — « Note tes trouvailles sur la carte » : les lieux lus comme des notes (12 déc.)
+
+Portée : flèche = fa (ligne du haut), un degré = un demi-interligne (4,275 km), en descendant vers le sud-ouest. Positions (OSM) :
+
+| Lieu | Écart à la flèche | Degrés | Note |
+|---|---|---|---|
+| Grésy, Grande Casse | 0 | 0 | fa |
+| Miolans | 5,1 km | 1,2 | **mi** |
+| Molard Noir | 8,5 km | 2,0 | **ré** |
+| Tour de Conspectus | 18,6 km | 4,35 | **si** |
+| Rochefort (église) | 21,1 km | 4,9 | **la** |
+| Saint-Jean-de-Maurienne | 29,5 km | 6,9 | fa (une octave sous la flèche) |
+
+- Cohérences déjà connues (§241) : MIolans = mi (IS 14 : un château et une note) ; le Molard Noir sur la ligne du ré (« rai ») ; Rochefort = la, ligne 3 = si (« De là… ») ; Saint-Jean à sept degrés, donc la même note que la flèche (« retrouve ton arc » ?).
+- **Nouveau : les trois dernières énigmes donnent MI – LA – SI**, dans l'ordre (Jeu : Miolans ; Poursuis : Rochefort ; Droit au but : la ligne 3). Lu à haute voix : « **mis là, ici** ». L'IS 13 dit : « Note tes trouvailles sur la carte et tu sauras où porter ta pelle ». Jeu d'oreille dans le style de l'auteur (« porter ta pelle » / « portée t'appelle »), mais trois syllables seulement : ≈ 20 % que ce soit voulu.
+- Les énigmes précédentes ne donnent pas de suite lisible (fa fa fa fa ré …) ; lu de gauche à droite sur la portée : si la ré fa mi fa fa, rien.
+- Fil « SUPERSOLUTION » du forum (déjà lu, §123) : rien de plus à en tirer. jeritch y affirme seulement que la super solution donne « direction + distance » depuis le lieu final ; zarquos, qu'il faut « repasser sur les énigmes à l'envers ».
+- Bilan : encore une confirmation de la ligne du si comme lieu d'arrivée ; rien pour les derniers mètres.
