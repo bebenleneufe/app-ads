@@ -1,3 +1,5 @@
+> **SUPER SOLUTION RÉVISÉE (12 déc., §376)** : la règle de Haute-Savoie, vérifiée, fait compter un mot à trait d'union comme UN mot. On obtient : quatre – trace – chemin – arbre – lianes – au – du – n' – un – maître → « Quatre tracent le chemin : arbre à lianes ; un mètre au nord (de l'arbre) ». PAS DE ROCHER. Point d'application = l'arbre à lianes (non végétal : poteau ou mât avec ses fils).
+
 > **Principe (utilisateur, 12 déc.)** : la chasse fait découvrir la Savoie et son histoire, donc la cache est dans un LIEU SYMPA (nature, patrimoine, point de vue), calme, accessible à pied. Pas au bord d'une autoroute, ni dans une zone d'activités ou un hameau. Ce principe écarte le tunnel de Dullin, Val Guiers et la source de la Lavanche.
 
 > **Précision (utilisateur, 12 déc.)** : la FAQ Q92 vise les églises et les temples. Une simple croix de chemin n'est PAS exclue.

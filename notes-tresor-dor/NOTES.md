@@ -4217,3 +4217,19 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 - Lecture « arbre → rocher → liane → toi » sur 4 m, avec liane = fil : on part d'un « arbre » (un arbre réel, ou un poteau) situé du côté du chemin opposé à la Tour. On passe un rocher, puis sous le fil, et l'on arrive 4 m plus loin, côté Tour (bosquet ou pré communal A 888 / A 881).
 - Le sens ne serait alors pas le nord mais la traversée de la ligne, à peu près vers l'est, en direction de la Tour. « n' » resterait inexpliqué : soit une négation, soit le nord parce que la ligne longe le chemin nord-sud, ce qui contredit le fait de la traverser. Incohérence à garder en tête.
 - À vérifier sur place : un arbre ou un poteau, puis une pierre au sol, puis le passage sous le fil, le tout sur 4 m.
+
+## §376 — RÈGLE DE COMPTAGE CORRIGÉE : le trait d'union NE sépare PAS (agent B, vérifié, 12 déc.)
+
+- Vérification sur trois énigmes témoins de Haute-Savoie (textes dans solutions_haute_savoie.txt) : le 41e mot officiel (« de », « la », « l' ») n'est retrouvé QUE si un mot à trait d'union compte pour UN mot (porte-bonheur, Haute-Savoie, là-bas). Les élisions séparent (l', jusqu'), et un nombre compte pour un mot (6,36). En coupant au trait d'union, les trois tombent faux. Notre règle (§203-206) était donc fausse sur ce point.
+- Avec la règle de l'auteur, 13e mot depuis la fin, ordre du livre :
+  **quatre – trace – chemin – arbre – lianes – au (21.53 = deux codes, L.L) ou Réchauffe-toi (21.53 = un nombre) – du – n' – un – maître**
+  - « rocher » disparaît : dans Jeu, « Rends-lui » compte pour un mot, donc le 13e mot est « du » (« Descends-la du rocher »).
+  - « toi » disparaît : « Réchauffe-toi » compte pour un mot ; avec 21.53 compté pour deux, le 13e mot est « au ».
+- Lecture : « **Quatre tracent le chemin : arbre à lianes. Au … du … N, un mètre** », soit « un mètre au nord de l'arbre à lianes ». Tous les mots trouvent leur place (« au », « du », « n' », « un », « mètre »), sans mot en trop.
+- Conséquences :
+  - LE ROCHER N'EXISTE PAS dans la consigne, ce qui explique qu'on ne l'ait jamais trouvé ;
+  - le point d'application est l'ARBRE À LIANES lui-même, et la cache est à un mètre au nord de son centre, comme la borne de Haute-Savoie ;
+  - l'« arbre » vient d'Inventa (« choisis l'arbre adéquat »), dont la FAQ dit qu'il n'est pas végétal (Q35) : un poteau ou un mât, avec ses « lianes » (fils) ;
+  - « Quatre tracent le chemin » : les quatre symboles du dessin mènent à ce poteau.
+- Au bout du chemin de la Tour : le poteau d'angle à transformateur (45,620059 / 5,688179, OSM), là où arrive la ligne droite du chemin des Brosses, est sur le pré COMMUNAL A 880, et un mètre au nord reste sur A 880. Le poteau en A de fin de ligne (près des pylônes) est l'autre candidat : c'est là que s'arrêtent les fils.
+- Plausibilité : rang 13 depuis la fin ≈ 50 % ; phrase « un mètre au nord de l'arbre à lianes » ≈ 35 %.
