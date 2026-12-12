@@ -4634,3 +4634,29 @@ Rappel (§198) : « Jeu » est le seul poème qui se sépare en deux fils, un ve
 - À noter : mi, la, si et do sont aussi les notes des lieux de la fin du parcours (Miolans, Rochefort, la ligne 3, et le « C » d'En pleine terre).
 
 **Bilan** : l'hymne de saint Jean éclaire la charade (thème du solfège), mais ne donne ni lieu nouveau ni consigne pour la cache.
+
+## §403 — Charade de Du blanc au vert : avis de trois agents experts (12 déc.)
+
+Aucun des trois ne résout tout. Ils convergent sur l'essentiel.
+
+**Ce qui converge (deux ou trois agents sur trois)**
+- **Vers 1, « a perdu sa dent » = SAGESSE, donc l'Eau** (≈ 65 %). Dans le tableau des cinq éléments, la colonne Eau contient « dent de sagesse » (ligne Dent) et « sagesse » (ligne Vertu) : la sagesse est la dent de sagesse qui a perdu sa dent. Trouvé séparément par deux agents.
+- **Vers 2, « le MIEN » = MI** (≈ 85 %). Renfort nouveau : en latin, *mi* est le vocatif de *meus*, « mon, le mien » (IS 9 : « le latin te sera utile »). Mi = Bois.
+- **Vers 4, « lui a donné sa voix » = DO** (≈ 65 %). En latin, *do* = « je donne ». Do = Terre, dont le cri est le chant.
+- **Vers 3, « un prénom »** : Sol (prénom ; en latin, le soleil) ou Prune ; dans les deux cas le Feu. Le si (Sancte Iohannes) est jugé moins bon : c'est une étymologie, pas un prénom.
+- Les lectures « notes » et « éléments » se rejoignent donc : **la – mi – sol – do = Eau – Bois – Feu – Terre**, le cycle d'engendrement dans l'ordre.
+- **Mon tout** (≈ 40-45 %) : le cycle complété par l'élément manquant, le Métal = ré = blanc = ouest. « Sois intègre » = complète ; « Trace un rai » = le ré ; « tout s'éclaircira » = devient blanc ; « vers l'ombre » = vers le noir, l'Eau, le nord. Le tout donnerait une DIRECTION pour le rai (de l'ouest tirant au nord, depuis la Grande Casse), pas un lieu.
+
+**Le dessin (agent 3)**
+- C'est une demi-droite qui part exactement de X, passe par B, puis par A, et dépasse A.
+- A et B se lisent aussi la et si ; l'énigme suivante commence par « De C » (do). X pourrait être le futur point C (≈ 40 %).
+- Rappel : la FAQ Q69 exclut de mesurer les illustrations.
+
+**Autres remarques**
+- Lecture concurrente par le cycle de domination (≈ 25 %) : elle explique le titre (Métal → Bois) mais force les vers 2 et 4.
+- Titre : blanc → vert = ouest → est ; en passant par le noir (nord), c'est la course de l'ombre d'un gnomon dans la journée (« un jour viendra ») ≈ 35 %.
+- Charade syllabique classique : rien (≈ 5 %).
+- Quatre châteaux « à note » (Miolans = mi) : idée non testable, faute de candidats pour la, sol et do.
+- Curiosité : DESTIN = DENT + SI (« ton destin » qui perd sa dent laisse SI). Sans suite.
+
+**Bilan** : la charade est résolue de façon vraisemblable (≈ 50-55 %) comme le cycle des cinq éléments écrit en notes, complété par le ré. Elle confirme la direction du rai sur la carte. Elle ne donne pas de lieu nouveau, ni rien pour la super solution.
