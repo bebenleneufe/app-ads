@@ -4241,3 +4241,12 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   1. le poteau en A de fin de ligne (là où les fils s'arrêtent), près des pylônes de la Tour ;
   2. les mâts télécom haubanés (« lianes » = haubans), sur des parcelles privées clôturées (TOTEM, SFR, TDF) : peu probable ;
   3. aux Fils : le mât de 20 m près de la stèle, et la parcelle de 1 m² de l'État (A 1485, 45,63272 / 5,68839), sans doute le point d'ancrage de l'« antenne harpe » de Galletti, dont les fils formaient littéralement un « chemin de lianes » (Prélude). Mais elle est au bord de la falaise.
+
+## §378 — Constat (utilisateur, 12 déc.) : la liste brute ne forme pas une phrase
+
+- Liste brute : « quatre trace chemin arbre lianes au du n' un maître ». En Haute-Savoie, la même méthode (41e mot, ordre du livre) donnait une phrase PARFAITE (« De là, tu pars cinq mètres à l'est », aux homophones près). La nôtre n'en est pas une.
+- Les agents A, B et C (rangs fixes de 1 à 76, deux sens, deux ordres, aller-retour, rangs tirés des solutions, environ 300 000 combinaisons, modèle de langue) n'ont trouvé AUCUNE phrase grammaticale par la méthode du rang fixe. Conclusion probable : notre super solution n'est pas extraite par un rang fixe, ou le texte extrait est CHIFFRÉ (FAQ Q81 : « il faut ensuite la décrypter »).
+- Pistes ouvertes :
+  1. **FAQ Q112** : « L'homme au chapeau sait-il jouer d'un instrument ? — Oui. De temps à autre, il joue du piano. » Réponse bizarre, qui ressemble à un indice. Le solfège est un fil conducteur (IS 11) ; « De C » utilise la notation anglaise (C = do). Un codage musical (notes, touches de piano, lettres de A à G) reste à explorer pour la super solution.
+  2. La charade de Du blanc au vert (« mon tout » = « tout s'éclaircira », Q113), comme clé de décryptage.
+  3. Les nombres du livre lus dans le vocabulaire Chappe (déjà fait en partie, §200).
