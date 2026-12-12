@@ -4703,3 +4703,31 @@ Question de l'utilisateur : exploiter « sois intègre / ne te laisse pas distra
 - 21 h 53 − 17 h 55 = 238 minutes, même nombre que la somme des numéros atomiques (§404). Deux numérologies de notre fabrication qui se croisent : sans valeur.
 
 **Bilan** : la lecture « calcul » ne produit ni rang, ni distance, ni lieu. Plausibilité qu'elle serve à la super solution : ≈ 5 %.
+
+## §406 — Audit des indications officielles face à nos solutions (12 déc.)
+
+Sources relues en entier : les 17 IS (page officielle rechargée le 12 déc., copie dans `sources/is_officielles_2026-12-12.txt` ; aucune IS nouvelle depuis juin 2025) et les 116 questions de la FAQ. Remplace le §53 (7 déc.).
+
+**Satisfait**
+- Ordre (IS 3-1, IS 15). Inventa : steamer et commune (IS 4, Q39-40), élément / planète / numéro = Eau / Mercure / 80 (IS 5, IS 8, Q42, Q47), personnage (Q52).
+- Liste des constellations « pour plusieurs énigmes » (Q29) : Inventa (4.5.6 = Aquarius, Aquila, Ara) et Le feu sous la glace (Antlia).
+- Le feu sous la glace : signe moins, 78 km, flèche droite jusqu'au soleil = Grande Casse (IS 6, 7, 16 ; Q21, 43, 48, 50, 72, 76, 98).
+- Jeu : rocher réel, personnage, 143 jours, « elle » = l'oreille percée (Q36, 79, 80, 86, 96) ; IS 14 (Miolans = château et note mi).
+- Poursuis : Rochefort. Droit au but : route visible sur la carte (Q83).
+
+**Trous, classés par conséquence**
+
+| | Ce que disent les organisateurs | Où nous en sommes | Conséquence |
+|---|---|---|---|
+| A | IS 10 : « en partant du pas de géant, détermine la mesure du pas » ; pas précis (Q61) ; il compte pour tracer la portée (Q116) | Deux valeurs. 10 km sort d'un calcul (80 − 50 = 30, en trois pas). 8,55 km sort de la portée mesurée et d'aucun calcul. La portée qui « marche » contredit donc le pas que donne le texte | Fixe le demi-pas, donc la destination |
+| B | IS 12 : quatre châteaux « à mi-parcours » ; dans UNE même énigme (Q107) ; en Savoie (Q108) ; vrais châteaux ou ruines (Q100) | Non identifiés. Mi-parcours = énigme 5 ou 6. Q82 (quatre éléments de même nature dans la charade) et IS 14 (un château peut être une note) désignent plutôt la charade, énigme 6 : quatre châteaux qui sont aussi la, mi, sol, do. Essayé au §285 sans succès pour la, sol, do | Devrait fixer des points de la portée |
+| C | En pleine terre : C, trière et extrêmes mélangés alignés (Q115) ; extrêmes en un seul endroit (Q103) ; trière « perdue pour toujours » (Q104) ; quatre victoires de même nature (Q109) | Rien d'arrêté | Inconnue |
+| D | Du blanc au vert : rai depuis le soleil (Q102) ; A, B, X alignés (Q111) ; « mon tout » = « tout » qui « s'éclaircira » (Q113) | A, B, X non fixés ; « mon tout » sans usage | Le rai sert-il à la fin ? |
+| E | Pas à pas : les pantins existent physiquement (Q55) | Non identifiés (télégraphes Chappe ou autre) | Vérifie la fin de l'énigme 4, donc le pas |
+| F | Inventa : ciel étoilé + arbre duodecim + 4.5.6 mènent au steamer (Q37) ; deux océans réels (Q67) | Lien arbre → steamer et océans non expliqués | Faible (steamer confirmé par l'IS 4) |
+| G | Super solution : visuel p. 16 (Q33), une énigme qui aide « entre autres » (Q81), ordre du livre (Q70, Q105), les dix énigmes résolues (Q71), sans la carte (Q77) ; boussole (Q25) et outil de mesure (Q95) sur place | Non trouvée | Le pile-poil |
+
+**Constat**
+- Les trous B, C, D sont les énigmes 5, 6 et 7 de l'ordre de résolution : tout le milieu du parcours est ouvert. Les lieux de la fin (Miolans, Rochefort) ont été trouvés par leur thème (Sade, Mandrin), pas par la chaîne géométrique.
+- Le trou A touche la seule mesure qui décide du lieu final.
+- Q71 dit que la super solution exige les dix énigmes résolues : il est possible qu'elle se nourrisse de ce que B, C, D doivent produire, et pas seulement du texte.

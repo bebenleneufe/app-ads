@@ -1,4 +1,4 @@
-# Le Trésor d'or en Savoie — état au 12 décembre 2026
+# Le Trésor d'or en Savoie — état au 12 décembre 2026 (soir)
 
 Chasse Grimoire et Elixir (2021), toujours en cours d'après le site officiel. Carte Michelin 333, 1 cm = 1,5 km. Seul support : le PDF du livre (pas de livre papier), copié dans `sources/livre_savoie.pdf` (non versionné) ; la transcription `sources/livre_savoie.txt` a été vérifiée mot à mot. Les dix dessins sont dans `sources/visuels/` : ne plus les redemander.
 Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annoncer une « découverte », chercher dans NOTES.md si elle y est déjà.
@@ -65,6 +65,8 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Méthodes testées sans succès (ne pas refaire, §386)** : rang fixe de 1 à 76 dans tous les ordres et sens ; rangs tirés des solutions, de l'IS 15, des pages, des vers ; saut régulier dans le texte continu ; lettres et acrostiches ; mots-clés ; paires Chappe ; notes et touches de piano ; cavalier et tour ; gamme comme rangs ; extrêmes mélangés sur l'ordre des énigmes ; relecture à rebours sur le terrain (non vérifiable) ; rangs calculés par addition ou soustraction, alternance des deux sens (§405).
 
 ## 5. Ce qui reste ouvert
+
+Audit complet des IS et de la FAQ : §406. Les énigmes 5, 6 et 7 (Des paroles en l'air, Du blanc au vert, En pleine terre) sont le milieu non résolu du parcours ; le pas de 10 km (calculé) et la portée à 8,55 km (mesurée) se contredisent.
 
 1. Une méthode qui donne une phrase correcte, ou le déchiffrement de la liste.
 2. Les quatre châteaux (IS 12) et les quatre « victoires » d'En pleine terre.
