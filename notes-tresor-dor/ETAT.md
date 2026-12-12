@@ -1,3 +1,5 @@
+> **Précision (utilisateur, 12 déc.)** : la FAQ Q92 vise les églises et les temples. Une simple croix de chemin n'est PAS exclue.
+
 > **Rappel (utilisateur, 12 déc.)** : « arbre à lianes » = poteau ou mât n'est PAS établi. La FAQ Q35 concerne l'arbre d'Inventa (« arbre du haut des cimes ») ; le mot de la super solution vient bien d'Inventa, mais son sens sur le terrain reste ouvert (arbre réel couvert de lierre, mât, poteau…). Ne pas filtrer les lieux sur la présence d'un poteau.
 
 > **Règle (utilisateur, 11 déc.)** : pas de cache au pied d'une curiosité nommée ou balisée, ni sur un sentier fréquenté (Pierre qui Vire, Pierre Chapautée, signal du Mont Tournier, stèle des Fils : exclus).

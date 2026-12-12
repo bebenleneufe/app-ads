@@ -4148,3 +4148,14 @@ Plausibilité ≈ 7 %.
   - **Chenevières (plaque 4, soleil)** : aire de pique-nique à 45,59396 / 5,72767 (0,92 cm, cap 18°) ; poteaux de randonnée « Les Chenevières » à 0,92-1,15 cm (cap 2°) et 1,74 cm (cap 1°). Le sentier part donc **plein nord** de Rochefort et monte vers « la Montagne », le point nord du demi-pas (2,85 cm, §356).
   - **Croix de Sasseigne (plaque 1)** : 45,6155 / 5,67593, à 3,45 cm, cap 316°, sur le plateau. C'est une croix (lieu de culte au sens de la FAQ Q92) : exclue comme cache.
 - Lecture possible (non vérifiée) : le chemin balisé plein nord depuis Rochefort, par les Chenevières, serait la « route » qu'on suit, et l'on chercherait où elle « s'arrête » vers 2,85 cm. Sur le LiDAR (§361), la piste se prolonge au-delà ; sur la Michelin, rien n'est dessiné.
+
+## §368 — Croix de chemin autorisées (utilisateur) ; croix de Sasseigne revue (12 déc.)
+
+- Règle corrigée : la FAQ Q92 exclut les églises et les temples, pas les croix de chemin.
+- Croix de Sasseigne (plaque Mandrin n° 1), 45,6155 / 5,67593 :
+  - à 3,40 cm du village (3,45 cm de l'église), cap ≈ 316° : à 0,07-0,12 cm du demi-pas de 3,33 cm ;
+  - au croisement de chemins, à 415 m d'altitude, plat ;
+  - parcelles voisines : Champagneux A 2250 et Saint-Genix (Gresin) A 363, absentes du fichier des personnes morales, donc privées ;
+  - une douzaine de voies de service sans issue à 110-350 m (maisons du hameau).
+- Contre : terrain privé autour, hameau habité, aucune « route qui s'arrête » nette (le chemin de la Croix de Sasseigne continue), et c'est une curiosité balisée (plaque Mandrin + poteau FFRandonnée), ce qui va contre la règle §351.
+- Plausibilité ≈ 4 %.
