@@ -4159,3 +4159,12 @@ Plausibilité ≈ 7 %.
   - une douzaine de voies de service sans issue à 110-350 m (maisons du hameau).
 - Contre : terrain privé autour, hameau habité, aucune « route qui s'arrête » nette (le chemin de la Croix de Sasseigne continue), et c'est une curiosité balisée (plaque Mandrin + poteau FFRandonnée), ce qui va contre la règle §351.
 - Plausibilité ≈ 4 %.
+
+## §369 — Tour complet de l'anneau du demi-pas sur la photo Michelin (12 déc.)
+
+Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Rochefort (photo de l'utilisateur, échelle calée sur la règle). Endroits où une route « s'arrête » visiblement, ou pictogramme notable, près des cercles de 2,85 et 3,33 cm :
+1. **A43, tête est du tunnel de Dullin** (sud-est, cercle de 2,85 cm). La bande de l'autoroute se termine par un petit trait perpendiculaire, l'entrée du tunnel. Idée nouvelle : le symbole 1 du dessin (cadre et arche) serait une **tête de tunnel** (portail en arche). On aurait alors : tunnel → butte (la montagne au-dessus) → rocher → creux. Terrain privé, village (§344, §362) ; ≈ 5 %.
+2. **Pictogramme de covoiturage** (ouest, sur le cercle de 3,33 cm, direction de Compostelle) : Val Guiers, passé au crible au §364, ≈ 7 %.
+3. **Tour de Conspectus** (nord-ouest, cercle de 3,33 cm) : fouillée.
+4. Nord (X de St-Maurice, fin du ruisseau), nord-est (Marcieux, Novalaise), sud (Domessin, La Vavre, deux symboles d'usine « soleil »), sud-ouest (Pont-de-Beauvoisin, Les Teppes) : aucune fin de route nette.
+- À vérifier par l'utilisateur dans la légende de sa 333 : le symbole du **tunnel** ressemble-t-il au symbole 1 du dessin ? Le 8 déc., l'utilisateur l'avait rapproché du **pont**.
