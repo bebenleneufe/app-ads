@@ -4074,3 +4074,12 @@ Images : `montagne_lidar.jpg` (vue d'ensemble), `montagne_lidar_zoom.jpg`, `mont
 - **Photo aérienne** : forêt dense ; le long de la piste, une bande d'épicéas morts (rouges). Aucun abri, aucun toit, aucun pré.
 - **Michelin** : aucune route n'est dessinée ici (au demi-pas, la carte montre le X de St-Maurice, §357-358). Or la FAQ Q83 dit que la route qui s'arrête est visible sur la carte.
 - Verdict : rien de décisif. La piste continue ; le seul « rocher » visible est un petit ressaut. Zone ≈ 10 % (contre 20-30 % pour les agents, qui n'avaient pas vu la carte).
+
+## §362 — Michelin avec règle (photo de l'utilisateur) : routes qui s'arrêtent sur les cercles (12 déc.)
+
+- Échelle lue sur la règle : ≈ 152 px/cm sur la photo d'origine. Centre : le rond de Rochefort. Cercles tracés à 2,85 cm (rouge) et 3,33 cm (bleu). Image : `michelin_cercles.jpg`.
+- Ce qui « s'arrête » sur la carte, près des cercles :
+  1. **A43, tête est du tunnel de Dullin** : sur la Michelin, la bande de l'autoroute s'interrompt (tunnel) et reprend EXACTEMENT sur le cercle de 2,85 cm, près de St-Alban-de-Montbel et Dullin, au sud-est de Rochefort. L'utilisateur avait mesuré 2,75 cm (§344) ; sur le terrain (OSM), c'est 2,60 cm.
+  2. **Tour de Conspectus** : le symbole est sur le cercle de 3,33 cm (déjà fouillée).
+  3. Nord-est (Marcieux, Novalaise) et sud-ouest (Avressieux, Belmont, Pont-de-Beauvoisin) : aucun bout de route net sur les cercles.
+- Tunnel de Dullin, terrain : aucune forêt publique à moins de 1,6 km de la tête est ; village habité ; emprise de l'autoroute clôturée. La route n'« arrête » qu'en apparence (elle passe sous la montagne). Cela reste faible (≈ 5 %), même si, sur la carte, la mesure tombe juste.
