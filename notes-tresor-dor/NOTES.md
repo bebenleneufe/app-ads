@@ -4467,3 +4467,25 @@ Aucun sens établi. « la mi sol do ré » peut s'entendre « l'ami, sol doré �
   3. En pleine terre : le centre.
   Aucune distance n'en sort. Sur la carte, la flèche (3e énigme) et le rai (6e) partent tous deux du soleil : le « centre » pourrait être le point C de la 7e énigme, défini par rapport à ces deux tracés. À creuser avec les mesures.
 - Conséquence pour la liste du rang 13 : « quatre » vient de « Les quatre victoires », donc des quatre éléments cardinaux, pas forcément de quatre objets du terrain.
+
+## §393 — En pleine terre repris avec les éléments : les « extrêmes mélangés » = le milieu de la flèche (12 déc.)
+
+**Idée.** La flèche de la 3e énigme relie l'Eau (Grésy : Verseau, Mercure, l'élément d'Inventa selon l'IS 5) au Feu (le soleil, la Grande Casse). Ce sont ses deux EXTRÊMES. L'endroit où ils se « mélangent » est le MILIEU de la flèche, « à mi-chemin ».
+
+**Mesures (OSM)**
+- Flèche : 78,21 km. Milieu : km 39,1 (45,5635 / 6,379), soit 26,07 cm de Grésy.
+- **Le Grand Arc** (2 484 m) : km 38,06 le long de la flèche, à 1,36 km de côté. Le milieu de la flèche est à ≈ 1,7 km de son sommet. L'utilisateur avait mesuré « 26 cm proche du Grand Arc » (§194, MESURES.md) sans que ce soit exploité.
+
+**Lecture du poème**
+- « De C, regarde vers la trière » : C est sur la flèche et l'on regarde vers Grésy (FAQ Q115 : C, la trière et les extrêmes sont alignés).
+- « À un pas et à mi-chemin, trouve les extrêmes mélangés » : le milieu de la flèche est à un pas de C (FAQ Q103 : un seul endroit). Donc C = milieu + un pas, côté soleil : **km 49,1** si le pas vaut 10 km ; km 47,7 s'il vaut 8,55 km.
+- C tombe donc sur « **la cinquantaine** » de Pas à pas (le point du km 50, d'où part l'équerre). Le visuel d'En pleine terre, un chevron à angle droit avec un point, représenterait cette équerre et son sommet.
+- « Poursuis ton raisonnement jusqu'à l'hymne retentissant » : Saint-Jean-de-Maurienne (hymne de saint Jean, Ut queant laxis) est au bout de l'équerre, à 29,5 km du km 50,8 de la flèche.
+- « ex-quadra » (Pas à pas) ≈ le km 40, c'est-à-dire le milieu de la flèche, à l'arrondi près ; le Grand Arc s'y trouve (« retrouve ton arc » ?).
+
+**Ce que ça apporte**
+- Une solution cohérente pour C et pour les extrêmes mélangés, qui ne crée aucun lieu nouveau : elle réutilise le point du km 50.
+- Elle favorise un pas de **10 km** (C au km 49,1 ≈ « la cinquantaine ») plutôt que 8,55 km (km 47,7). Le demi-pas serait alors 3,33 cm, le cercle sur lequel se trouve la Tour de Conspectus.
+- Plausibilité ≈ 35 %. Faiblesses : « cinquantaine » et « quadra » sont lus comme des arrondis ; l'ordre des énigmes (la 7e reviendrait sur un point de la 4e).
+
+**Noté sans le retenir** : si « ton arc » est le Grand Arc au milieu de la flèche, « en trois pas » donnerait un pas de 13 km (39 / 3). Le sommet du Mont Tournier est à 4,36 cm de Rochefort, soit un demi-pas de 13,1 km. Mais ce pas ne colle pas aux lignes de la portée (5,7 cm), et le Mont Tournier a été écarté (§351). Ne pas surinterpréter.
