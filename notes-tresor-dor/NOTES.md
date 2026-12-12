@@ -4272,3 +4272,8 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 **Bilan**
 - Aucune méthode testée (environ 300 000 combinaisons d'extraction, plus mots-clés et codes) ne produit une phrase grammaticale. La liste « 13e mot depuis la fin » n'est pas meilleure que le hasard au score de langue (agents A, C et E).
 - Le seul signal fort et nouveau est la gamme d'En pleine terre : l'auteur cache des NOTES dans le texte. La super solution pourrait être musicale ou géométrique (notes sur la portée, IS 13 « note tes trouvailles sur la carte et tu sauras où porter ta pelle »), et non une phrase en mots.
+
+## §380 — Correction : la gamme d'En pleine terre était DÉJÀ connue (§239-241)
+
+- L'agent D l'a « redécouverte » (§379) : c'est la troisième fois. Elle figure aux §239-241 avec ses suites (SI = « Si, rusé », UT = « Droit au bUT », de LA à SI = le demi-pas). Rien de nouveau, sinon le contrôle statistique : la suite n'apparaît jamais dans 84 693 fenêtres de 41 mots de prose et de poésie françaises.
+- Mesure prise : un encart « DÉJÀ TROUVÉ » en tête d'ETAT.md, et la règle de vérifier NOTES.md avant d'annoncer quoi que ce soit.

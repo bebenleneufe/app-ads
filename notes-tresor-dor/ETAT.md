@@ -1,3 +1,8 @@
+> **DÉJÀ TROUVÉ — NE PLUS « REDÉCOUVRIR » (rappel de l'utilisateur, 12 déc.)**
+> - **Gamme cachée dans En pleine terre** (NOTES §239-241, retrouvée trois fois) : De C (do) – REgarde – MI-chemin – FAis – SOLeil – déjà LÀ, puis « jusqu'à l'hymne retentissant » (Ut queant laxis). Ensuite : SI = « Si, rusé… » (début de Poursuis), UT = « Droit au bUT ». Exploitée : « De là, compte un demi-pas » = de LA (Rochefort, interligne 3-4) à SI (ligne 3). Rangs de mots tirés de la gamme : négatif (§240, §242).
+> - Gamme à travers le livre, 13e mot depuis le début/fin, 143 → 13, extrêmes mélangés sur l'ordre des énigmes (§371), plaques Mandrin (§257-259), cadran à 17 h 55 = hommage (§199, §234, §366), direction de Compostelle (§157, §363) : déjà connus.
+> - Avant d'annoncer une « découverte », chercher dans NOTES.md (grep) si elle y est déjà.
+
 > **SUPER SOLUTION RÉVISÉE (12 déc., §376)** : la règle de Haute-Savoie, vérifiée, fait compter un mot à trait d'union comme UN mot. On obtient : quatre – trace – chemin – arbre – lianes – au – du – n' – un – maître → « Quatre tracent le chemin : arbre à lianes ; un mètre au nord (de l'arbre) ». PAS DE ROCHER. Point d'application = l'arbre à lianes (non végétal : poteau ou mât avec ses fils).
 
 > **Principe (utilisateur, 12 déc.)** : la chasse fait découvrir la Savoie et son histoire, donc la cache est dans un LIEU SYMPA (nature, patrimoine, point de vue), calme, accessible à pied. Pas au bord d'une autoroute, ni dans une zone d'activités ou un hameau. Ce principe écarte le tunnel de Dullin, Val Guiers et la source de la Lavanche.
