@@ -4186,3 +4186,11 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   - Dans l'ordre de résolution, ou en commençant par le 10e, on n'obtient rien d'aussi net.
 - Lecture pour le terrain (hypothèse) : le chemin est droit, on le quitte au troisième (repère ? embranchement ?), on s'arrête ; puis on trace un chemin de **quatre mètres vers le nord**, avec pour repères un arbre, un rocher, des lianes, un toit (ou « au »). La distance à la cache passerait d'UN mètre à QUATRE mètres.
 - Réserves : « n' » = nord et « maître » = mètre restent des homophonies ; l'opération « extrêmes mélangés » sert aussi ailleurs dans En pleine terre ; le résultat n'est pas une phrase complète. Plausibilité ≈ 30 % que ce soit le bon ordre de décryptage.
+
+## §372 — « Chemin droit… quitteras… troisième » : test sur le chemin des Brosses (12 déc.)
+
+- L'utilisateur confirme que le sentier du bosquet de la Tour n'est pas droit et qu'il n'y a pas de « troisième » repère dessus.
+- Le chemin des Brosses, lui, est une route droite d'≈ 900 m, longée par une ligne de poteaux Enedis alignés (§336 de l'époque : portées de 100-140 m). Elle se termine au coin du poteau à transformateur (45,620059 / 5,688179), où l'on tourne vers la Tour.
+- Test : 4 m plein nord de chaque poteau. Un seul tombe sur un terrain public : **le poteau d'angle à transformateur → pré communal A 880** de Saint-Maurice. Tous les autres (A 890, 866, 856, 730, 723, 1614) sont privés.
+- Le « troisième » ne s'identifie pas : en comptant depuis le coin, le 3e poteau est en terrain privé ; en comptant depuis l'est, on n'a pas de point de départ défini. Seul le poteau d'angle satisfait « 4 m nord + terrain public ». Le pré A 880 fait partie de la zone déjà parcourue par l'utilisateur, mais personne n'a cherché à 4 m au nord de ce poteau précis.
+- Plausibilité faible (≈ 5 %) : l'arbre à lianes n'est pas forcément un poteau (§359), et le « troisième » reste inexpliqué.
