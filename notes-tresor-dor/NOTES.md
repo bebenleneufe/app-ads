@@ -4349,3 +4349,12 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 - Le point le plus solide et le plus nouveau : « pantins → la petite ou la grande → sommet de la colline → admire la vue (Conspectus) » décrit le bout du chemin de la Tour (pylônes, tour au sommet, nom latin). ≈ 25 % que ce soit voulu.
 - Méthode « relecture à rebours » dans son ensemble ≈ 15 %.
 - Elle ne donne pas encore le point exact. Il manque à identifier, sur place : « le premier [qui] a laissé sa trace », la « cinquantaine », l'« arc », l'« arbre adéquat ».
+
+## §385 — Retour de l'utilisateur sur la relecture à rebours (12 déc.)
+
+- « Une cinquantaine de pas » peut relier n'importe quoi : aucun pouvoir de preuve. Objection retenue.
+- Deux lectures littérales proposées par l'utilisateur pour Pas à pas :
+  - « À la cinquantaine, modère ton allure » = un panneau de limitation à 50 ;
+  - « retrouve ton arc » = le panneau « danger, arc électrique » d'un poteau ou d'un pylône.
+- Vérification à distance impossible : OSM ne recense pas les panneaux du secteur (seule donnée : la D 42 est limitée à 30 dans la traversée de Saint-Maurice), et la vue de rue n'est pas accessible d'ici.
+- La relecture à rebours reste une lecture non vérifiable d'ici : ≈ 10 %.
