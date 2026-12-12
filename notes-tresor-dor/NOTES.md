@@ -4291,3 +4291,16 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 
 **Forum**
 - Forum Ultima Forsan (zarquos.net) : les fils « SUPERSOLUTION » (tid 1940) et « Une supersolution littéraire » (tid 2379) répondent « Le sujet demandé n'existe pas » aux visiteurs. Ils sont supprimés ou réservés aux membres.
+
+## §382 — Balayage refait avec la bonne règle de comptage (trait d'union = un mot) (12 déc.)
+
+- Les agents A, C et E (§376-379) avaient compté avec l'ancienne règle (le trait d'union sépare). Balayage refait avec la règle vérifiée sur la Haute-Savoie : élisions séparées, mots à trait d'union entiers, 21.53 compté pour deux, message Chappe sans « Tu ».
+- Nombre de mots par énigme (ordre du livre) : En pleine terre 40, Paroles 19, Droit au but 75, Inventa 57, Prélude 60, Feu 38, Jeu 48, Poursuis 50, Blanc/vert 57, Pas à pas 69.
+- Rangs 1 à 38, depuis le début et depuis la fin : AUCUNE phrase. Exemples :
+  - 13 depuis le début : « Trouve quitteras Ce vers pas sa Il se troisième droit » ;
+  - 13 depuis la fin : « quatre trace chemin arbre lianes au du n' un maître ».
+- Conclusion : avec la méthode de Haute-Savoie (rang fixe, ordre du livre), il n'existe pas de phrase grammaticale. Trois possibilités :
+  1. la méthode est différente ;
+  2. notre transcription des corps diffère du livre papier : mots, lignes incluses ou exclues (21.53 ? 4.5.6. ?), coquilles ;
+  3. la phrase est chiffrée et doit être décryptée (FAQ Q81).
+- Vérification utile, que seul l'utilisateur peut faire : compter à la main, sur le livre papier, le nombre de mots de deux ou trois énigmes (règle ci-dessus) et comparer avec ces totaux.
