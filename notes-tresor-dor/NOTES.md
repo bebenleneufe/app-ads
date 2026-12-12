@@ -4202,3 +4202,11 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 - Conséquence pour le terrain : le rocher n'est plus le point de départ. Ce peut être une simple pierre au sol, à moins de 4 m au nord d'un arbre, avec une liane (lierre, clématite) qui traverse la ligne. Les « micro-rochers » vus près de la Tour redeviennent intéressants.
 - Difficulté : dans un bois, il faut savoir de QUEL arbre partir. Le dessin (quatre symboles) ou l'approche (« chemin droit », « quitteras », « troisième ») doivent le désigner.
 - Plausibilité de la lecture ≈ 35 %.
+
+## §374 — Pas de lianes dans le bosquet de la Tour (utilisateur, 12 déc.)
+
+- Constat sur place : aucune liane (lierre, clématite) dans le petit bois du chemin de la Tour.
+- Deux possibilités :
+  1. les « lianes » ne sont pas végétales : ce sont des fils (la ligne électrique qui va du poteau d'angle au poteau en A, près des pylônes, ou les haubans des mâts). Le trait de 4 m passerait alors SOUS un fil ;
+  2. la destination n'est pas le bosquet de la Tour. Les lianes abondent dans les forêts humides et les bords de rivière (clématite, lierre), qui sont souvent des lieux agréables.
+- Le site de la Tour perd encore du terrain (≈ 20 %) si les lianes doivent être des plantes.
