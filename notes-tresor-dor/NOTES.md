@@ -4025,3 +4025,14 @@ Sources :
   - le pas de 8,55 km (5,7 cm) reste nécessaire.
 - Image : `droit_au_but_nord.jpg`.
 - À vérifier sur la Michelin 333 : la route de la Lattaz, ou une autre, s'arrête-t-elle près de 45,615 / 5,719 ?
+
+## §357 — Photo Michelin de l'utilisateur : nord de Rochefort et Marcieux (12 déc.)
+
+- L'utilisateur a entouré **Marcieux** : un cours d'eau bleu (venant d'Oncieux et du Carrel) s'y arrête, contre la D 921, et le nom du village est écrit là. Aucune route ne s'y arrête.
+- Photo recalée sur Rochefort et Marcieux (≈ 195 px/cm, rotation ≈ 6°). Image : `carte_nord_rochefort.jpg`.
+  - **2,85 cm plein nord** : sur la Michelin, le point tombe au carrefour marqué d'un X à la sortie est de St-Maurice-de-Rotherens, sur la route de St-Pierre-d'Alvey. C'est une route qui continue, pas un bout de route. Sur le terrain (OSM), ce même point est en forêt, au lieu-dit « la Montagne » : la Michelin généralise beaucoup ce secteur.
+  - **3,33 cm plein nord** : le point tombe dans St-Pierre-d'Alvey.
+  - Le cercle de 2,85 cm passe juste à côté de Marcieux, qui est à 3,14 cm réels de Rochefort, au nord-est (cap 44°).
+- Marcieux est sur la 3e ligne de la portée (1,94 interligne, à ≈ 0,5 km de la ligne), comme la Tour (2,18) et le point nord (2,02).
+- Évaluation : le texte dit « la route s'arrête », pas la rivière ; Marcieux n'est pas au nord ; c'est un village (terrains privés, §262 : ≈ 5 %). Plausibilité ≈ 5 %, inchangée.
+- Sur la Michelin, la seule route qui « s'arrête » dans ce secteur est la petite route en lacets qui monte au Mont Chaffaron (Δ 854, émetteur TDF), à ≈ 2,1-2,2 cm de Rochefort au nord-nord-est. Ce n'est pas un demi-pas.
