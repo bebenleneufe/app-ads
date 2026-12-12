@@ -4112,3 +4112,13 @@ Images : `montagne_lidar.jpg` (vue d'ensemble), `montagne_lidar_zoom.jpg`, `mont
 
 Bilan : la direction est justifiée par le texte (la « bonne voie »), l'aire de covoiturage existait, le pictogramme est sur la carte. Mais le point du demi-pas lui-même est éliminé (zone industrielle). La seule cible naturelle publique est le bois communal du Guiers, à 700 m, et rien ne mène précisément du parking à ce bois (direction, distance, repères). Image : `valguiers_bois_communal.jpg` (en vert, les parcelles communales et de l'État).
 Plausibilité ≈ 7 %.
+
+## §365 — Le chemin de Compostelle officiel près de Rochefort (12 déc.)
+
+- Le **GR 65 / Via Gebennensis** (Genève → Le Puy ; relation OSM 15024159, Yenne → Sylve-Bénite) ne passe PAS par Rochefort. Il descend de Yenne par Saint-Maurice-de-Rotherens (Pierre Vire, Les Sérus), Gresin (à 800 m de la Tour), puis Saint-Genix-sur-Guiers. Au plus près, il est à **3,8 km au nord-ouest** du village (45,6110 / 5,6946), soit 2,55 cm.
+- Le **GR 9** (Yenne → Grenoble, relation 11173068) passe à 770 m à l'est du village (col de la Crusille, col du Banchet).
+- Croisements du GR 65 avec les cercles du demi-pas :
+  - **2,85 cm** : six croisements, entre Saint-Genix et Gresin (45,603-45,612 / 5,675-5,686, le GR zigzague autour du cercle) et à Saint-Maurice (45,61854 / 5,70261) ;
+  - **3,33 cm** : à 45,60322 / 5,66459 (vers Saint-Genix) et à 45,62458 / 5,69912 (près du Borgey).
+- Tous ces points sont sur la chaussée (domaine public non cadastré) au milieu de parcelles privées. Aucune forêt publique à moins de 150 m. Rien de remarquable.
+- La plaquette des cadrans parle de la « proximité avec le Chemin de Saint-Jacques » : le chemin est donc proche, sans passer par le village. Lecture « compter le demi-pas le long du GR 65 » : rien de concluant ; ≈ 3 %.
