@@ -4250,3 +4250,25 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   1. **FAQ Q112** : « L'homme au chapeau sait-il jouer d'un instrument ? — Oui. De temps à autre, il joue du piano. » Réponse bizarre, qui ressemble à un indice. Le solfège est un fil conducteur (IS 11) ; « De C » utilise la notation anglaise (C = do). Un codage musical (notes, touches de piano, lettres de A à G) reste à explorer pour la super solution.
   2. La charade de Du blanc au vert (« mon tout » = « tout s'éclaircira », Q113), comme clé de décryptage.
   3. Les nombres du livre lus dans le vocabulaire Chappe (déjà fait en partie, §200).
+
+## §379 — Trois pistes de décryptage (agents D, E, F, 12 déc.)
+
+**D : musique (FAQ Q112, « il joue du piano »)**
+- **Gamme cachée dans En pleine terre** : en suivant le texte, les mots qui commencent par une syllabe de note donnent, dans l'ordre exact, **De C (do) – re-garde (ré) – à mi-chemin (mi) – fa-is (fa) – sol-eil (sol) – déjà là (la)**. Le texte finit sur « jusqu'à l'hymne retentissant » (Ut queant laxis, l'hymne qui a donné leur nom aux notes).
+  - Contrôle : la suite do-ré-mi-fa-sol-la n'apparaît dans AUCUNE des 84 693 fenêtres de 41 mots d'un corpus de 593 000 mots de prose et de poésie françaises. Aucune autre énigme ne dépasse une note en gamme.
+  - Procédé voulu ≈ 90 %.
+  - Le si manquant : « Poursuis… » renvoie à l'énigme POURSUIS, qui commence par « **Si**, rusé ». La gamme passerait d'une énigme à l'autre (non testé statistiquement).
+  - Prélude : la 7e énigme (En pleine terre) « donne le tempo », la 9e (Poursuis) « l'heure ».
+- Négatifs : nombres lus comme des touches ou des notes (73412 → si-mi-fa-do-ré…), notes en tête de vers, majuscules, rétrograde.
+- Conclusion de l'agent : la musique sert à la PORTÉE sur la carte, pas à une phrase cachée dans le texte.
+
+**E : la charade de Du blanc au vert comme clé**
+- Négatif. Testés : mots-clés (MONTDUCHAT, MIOLANS, COMTEVERT…), rangs de 1 à 80, nombres du livre.
+- Coïncidence relevée : avec la règle de Haute-Savoie, le mot « tout » de « Mon tout » (Prélude) et celui de « Où tout s'éclaircira » (Du blanc au vert) sont tous deux le **55e mot** de leur corps. Écho possible à 17 h 55 ; le 55e mot ne donne pas de phrase.
+
+**F : vocabulaire du télégraphe Chappe**
+- Négatif net. Le vocabulaire couvre 84 % des paires possibles : presque tout nombre se lit en mots. En respectant les séparateurs donnés, aucun mot de consigne n'apparaît.
+
+**Bilan**
+- Aucune méthode testée (environ 300 000 combinaisons d'extraction, plus mots-clés et codes) ne produit une phrase grammaticale. La liste « 13e mot depuis la fin » n'est pas meilleure que le hasard au score de langue (agents A, C et E).
+- Le seul signal fort et nouveau est la gamme d'En pleine terre : l'auteur cache des NOTES dans le texte. La super solution pourrait être musicale ou géométrique (notes sur la portée, IS 13 « note tes trouvailles sur la carte et tu sauras où porter ta pelle »), et non une phrase en mots.
