@@ -4403,3 +4403,19 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   - « mon tout » = le cycle complet, le pentagramme (le « tout » qui « s'éclaircira ») ;
   - directions : ré → ombre = ouest → nord, soit un rai orienté vers le nord-ouest depuis le soleil (comme « SOL MI » = sud-est, §94). La FAQ Q102 confirme que le rai part du soleil ;
   - les « quatre châteaux » de l'IS 12 ne sont alors PAS les quatre éléments de la charade : à chercher dans la 5e énigme (Des paroles en l'air, visuel = une tour).
+
+## §389 — Les quatre châteaux cherchés dans « Des paroles en l'air » (12 déc.)
+
+- **Correction** : l'utilisateur n'a PAS vérifié à la règle une ligne Saint-Jean-de-Maurienne → Pierre-Châtel. La mention « vérifié par l'utilisateur » du §129 (ligne 1776) est à tenir pour non confirmée.
+- Ce que contient l'énigme : un visuel (une tour d'échecs), 36 nombres Chappe, et le message « Ici le premier a laissé sa trace / Tu le trouveras et ne le quitteras pas / lui et son illustre maison » (Humbert, Maison de Savoie).
+- Tests du jour :
+  1. Les 36 nombres lus comme codes INSEE (730xx) : chaque nombre tombe sur une commune (Bozel, Aix, Chignin, Chanaz, Ayn, Avressieux…). Aucune structure ; du bruit, puisque tout nombre correspond à une commune.
+  2. Châteaux OSM (175) à moins de 700 m de quatre droites (Saint-Jean → Pierre-Châtel ; flèche ; Grande Casse → Rochefort ; Miolans → Rochefort) : toute droite qui traverse le bassin de Chambéry en accroche 4 à 9 (château des Ducs, Bissy, Pingon, Caramagne…). Du bruit ; la flèche elle-même n'en accroche aucun.
+  3. Lecture « maison de Savoie » : quatre résidences (Charbonnières, Montmélian, Le Bourget, Chambéry), déjà au §182, test sur la portée négatif au §183. Rien de neuf.
+- **Piste voisine, hors de cette énigme** : « à mi-parcours » peut se lire « à MI » (Miolans, énigme Jeu). Le visuel de Jeu, 73412, en permutant 4-1-2 (jeu de 421, §109 du forum), donne exactement QUATRE communes existantes : Gilly-sur-Isère (73124), Landry (73142), Rochefort (73214), Sainte-Hélène-sur-Isère (73241). Châteaux :
+  - Rochefort : oui ;
+  - Sainte-Hélène-sur-Isère : oui (château médiéval, OSM) ;
+  - Landry : seulement les ruines du « Châtelet » ;
+  - Gilly-sur-Isère : aucun trouvé (le plus proche, Chevron, est à 2 km sur Mercury).
+  Deux sur quatre seulement : ≈ 10 %.
+- Bilan : les quatre châteaux ne sont pas identifiés dans Des paroles en l'air.
