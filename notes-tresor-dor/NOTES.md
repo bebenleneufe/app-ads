@@ -4233,3 +4233,11 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   - « Quatre tracent le chemin » : les quatre symboles du dessin mènent à ce poteau.
 - Au bout du chemin de la Tour : le poteau d'angle à transformateur (45,620059 / 5,688179, OSM), là où arrive la ligne droite du chemin des Brosses, est sur le pré COMMUNAL A 880, et un mètre au nord reste sur A 880. Le poteau en A de fin de ligne (près des pylônes) est l'autre candidat : c'est là que s'arrêtent les fils.
 - Plausibilité : rang 13 depuis la fin ≈ 50 % ; phrase « un mètre au nord de l'arbre à lianes » ≈ 35 %.
+
+## §377 — Un mètre au nord du poteau : sur la route (utilisateur, 12 déc.)
+
+- Pour le poteau du chemin, un mètre au nord tombe sur la route : on ne peut pas y creuser.
+- Autres « arbres à lianes » non végétaux à examiner avec la consigne « un mètre au nord » :
+  1. le poteau en A de fin de ligne (là où les fils s'arrêtent), près des pylônes de la Tour ;
+  2. les mâts télécom haubanés (« lianes » = haubans), sur des parcelles privées clôturées (TOTEM, SFR, TDF) : peu probable ;
+  3. aux Fils : le mât de 20 m près de la stèle, et la parcelle de 1 m² de l'État (A 1485, 45,63272 / 5,68839), sans doute le point d'ancrage de l'« antenne harpe » de Galletti, dont les fils formaient littéralement un « chemin de lianes » (Prélude). Mais elle est au bord de la falaise.
