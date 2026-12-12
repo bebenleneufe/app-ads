@@ -4083,3 +4083,16 @@ Images : `montagne_lidar.jpg` (vue d'ensemble), `montagne_lidar_zoom.jpg`, `mont
   2. **Tour de Conspectus** : le symbole est sur le cercle de 3,33 cm (déjà fouillée).
   3. Nord-est (Marcieux, Novalaise) et sud-ouest (Avressieux, Belmont, Pont-de-Beauvoisin) : aucun bout de route net sur les cercles.
 - Tunnel de Dullin, terrain : aucune forêt publique à moins de 1,6 km de la tête est ; village habité ; emprise de l'autoroute clôturée. La route n'« arrête » qu'en apparence (elle passe sous la montagne). Cela reste faible (≈ 5 %), même si, sur la carte, la mesure tombe juste.
+
+## §363 — Le point de départ et la direction : la « bonne voie » des cadrans de Rochefort (12 déc.)
+
+- Poursuis se termine par « Des indices tu trouveras / Qui te montreront la bonne voie » ; Droit au but enchaîne avec « De là, compte un demi-pas ».
+- La plaquette des cadrans de Rochefort (§234) dit que sous le cadran occidental, autour d'une coquille Saint-Jacques, une courbe donne « les heures auxquelles le soleil transite par l'azimut de Saint-Jacques-de-Compostelle » ; la note (1) précise : « la verticale du soleil indique alors **la direction** à l'horizon pour St-Jacques-de-Compostelle ». **L'indice trouvé à Rochefort donne littéralement une direction : la « voie » de Compostelle.** C'était le maillon manquant : le texte ne donnait pas de direction au demi-pas.
+- Cap orthodromique de Rochefort vers Saint-Jacques : **260,3°** (loxodromique 255,2°).
+- Points obtenus et bouts de route OSM les plus proches :
+  - village, 2,85 cm → 45,57569 / 5,66726 (piste à 203 m) ;
+  - **village, 3,33 cm → 45,57459 / 5,65815 : bout de voie de service à 81 m (45,57387 / 5,65837), petites parcelles de la communauté de communes Val Guiers (§318), Aire de covoiturage de Val Guiers (70 places) à 200 m, à l'échangeur A43 de Saint-Genix / Belmont-Tramonet**. C'est le pictogramme voiture vu sur la Michelin par l'utilisateur le 8 déc. (§157).
+  - château, 2,85 cm → 45,57831 / 5,6641 (voie de service à 36 m) ; château, 3,33 cm → 45,57721 / 5,65499 (171 m).
+- Lecture possible : « la route s'arrête » = on gare la voiture à l'aire de covoiturage (pictogramme visible sur la carte, FAQ Q83) ; « ce n'est que le commencement de ton aventure pédestre » = on continue à pied.
+- Mais le terrain ne convient pas : le point du demi-pas est dans la zone d'activités de Val Guiers (entrepôts, grand terrain gravillonné en chantier, pylône haute tension à 120 m). Rien d'un lieu de cache. À pied, les seules zones naturelles proches sont les berges boisées du Guiers, à ≈ 350-500 m à l'ouest.
+- Plausibilité ≈ 10 % : la direction est bien justifiée par le texte ; le lieu, non. À vérifier : l'aire de covoiturage existait-elle en février 2021 ? Le pictogramme figure sur l'édition de la carte de l'utilisateur. Image : `compostelle_valguiers_ortho.jpg`.
