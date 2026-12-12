@@ -4174,3 +4174,15 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 - La chasse fait voyager à travers la Savoie et son histoire : la cache est dans un lieu agréable (nature, patrimoine, point de vue), calme, à pied.
 - Sont écartés : le tunnel de Dullin, l'aire de covoiturage de Val Guiers, la source de la Lavanche, Marcieux, les hameaux.
 - Lieux « sympas » à un demi-pas de l'église de Rochefort (2,6 à 3,6 cm) : le plateau de Saint-Maurice-de-Rotherens, c'est-à-dire la Tour de Conspectus (XIIIe s., plaque Mandrin, lierre), le belvédère et la table d'orientation des Crozets, le château de Mauchamp, le belvédère des Fils. C'est l'ensemble patrimonial et paysager du secteur, où mènent déjà la portée (ligne 3), la lecture « tête de strophe » et la recherche systématique (§352).
+
+## §371 — « Extrêmes mélangés » appliqué à l'ordre des mots de la super solution (idée de l'utilisateur, 12 déc.)
+
+- FAQ : la super solution se TROUVE (13e mot depuis la fin de chaque énigme), puis se DÉCRYPTE. En pleine terre : « Trouve les extrêmes mélangés ». Proposition : remettre les dix mots dans l'ordre des extrêmes mélangés, 1, 10, 2, 9, 3, 8, 4, 7, 5, 6 (ordre du livre).
+- Résultat, avec le message Chappe correct (« trace » et non « Tu ») :
+  **quatre – maître – trace – un – chemin – n' – arbre – rocher – lianes – toi**
+  → « **Quatre mètres. Trace un chemin N(ord)** : arbre, rocher, lianes, toi(t) » (avec 21.53 compté pour 2 mots : « …lianes, au »).
+  - Deux groupes grammaticaux apparaissent SANS retouche : « quatre mètre(s) » et « trace un chemin ». Dans l'ordre du livre, il fallait réarranger soi-même (« Quatre tracent le chemin… Nord, un mètre »).
+  - La même opération sur les 13es mots depuis le DÉBUT donne : chemin – droit – quitteras – troisième – arrête – se – vers – Il – pas – sa → « Chemin droit ; (tu le) quitteras (au) troisième, arrête(-toi)… ». Le début est lisible, la fin non.
+  - Dans l'ordre de résolution, ou en commençant par le 10e, on n'obtient rien d'aussi net.
+- Lecture pour le terrain (hypothèse) : le chemin est droit, on le quitte au troisième (repère ? embranchement ?), on s'arrête ; puis on trace un chemin de **quatre mètres vers le nord**, avec pour repères un arbre, un rocher, des lianes, un toit (ou « au »). La distance à la cache passerait d'UN mètre à QUATRE mètres.
+- Réserves : « n' » = nord et « maître » = mètre restent des homophonies ; l'opération « extrêmes mélangés » sert aussi ailleurs dans En pleine terre ; le résultat n'est pas une phrase complète. Plausibilité ≈ 30 % que ce soit le bon ordre de décryptage.
