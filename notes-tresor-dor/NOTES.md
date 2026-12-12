@@ -4316,3 +4316,36 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 - Liste confirmée (13e mot depuis la fin, ordre du livre) : **quatre – trace – chemin – arbre – lianes – toi / au – rocher – n' – un – maître** (« toi » si 21.53 = un mot, « au » si deux).
 - Il n'y a pas de livre papier : le seul support est le PDF, sur lequel la transcription a été vérifiée mot à mot le 9 déc. L'hypothèse « erreur de transcription » (§382) est donc écartée.
 - Le balayage des rangs du §382 utilisait la règle fausse ; refait avec la règle complète, il ne change que les énigmes à verbe-pronom (Feu, Jeu) et ne fait apparaître aucune phrase non plus.
+
+## §384 — Autre méthode que le rang fixe : la RELECTURE À REBOURS sur le terrain (hypothèse, 12 déc.)
+
+**Idée.** « Dans un sens comme dans l'autre » se lit aussi « dans un SENS (signification) comme dans l'autre ». Chaque énigme a deux lectures : sur la carte (→, ordre de résolution 1 à 10), puis sur le terrain (←, de 10 à 1), où les « pas » sont de vrais pas. La super solution ne serait pas une phrase extraite, mais les dix énigmes relues à l'envers, à pied.
+
+**Appuis dans le texte**
+1. L'erratum officiel emploie l'expression : « **En deuxième lecture**, voici un indice… ».
+2. Fin de la 1re strophe de Droit au but (10) : « Ce n'est que le commencement de ton **aventure** pédestre ». Titre de l'énigme 9 : « **Poursuis cette étonnante aventure** ». Le titre de la 9 enchaîne sur la 10 : on repart en arrière.
+3. Énigme 9 : « **remonte le temps** et ne perds pas un instant ».
+4. Inventa (2) : « Pour **revenir sur tes pas** … Et **au commencement, tu seras** ».
+5. Prélude (1) : « Mon tout **commence et finit** en Savoie » ; illustration p. 16 : une flèche →, puis une flèche ← de même longueur (FAQ Q33 : « surtout utile pour appréhender la super solution »).
+6. FAQ Q71 : impossible sans avoir résolu les dix énigmes ; Q77 : pas besoin de la carte ; Q105 : l'ordre compte.
+7. La Haute-Savoie finit aussi par « Pense au chemin parcouru » (revenir sur l'ensemble de la quête).
+
+**Relecture à rebours, sens littéral** (à partir de l'endroit où la route s'arrête)
+- **9 Poursuis** : « Cherche dans le pays. Point de trésor d'or ici. Mais n'abandonne pas, des indices tu trouveras qui te montreront la bonne voie. » → pas au bout de la route même ; suivre des indices.
+- **8 Jeu** : « Il est temps d'avancer. Regarde vers la lumière [le sud]. Il te faut trouver l'oreille percée. **Sur place, elle t'attend**… **Descends-la du rocher. Rends-lui sa liberté.** » → « elle » = l'amulette, qui attend sur place près d'un ROCHER ; la déterrer.
+- **7 En pleine terre** (titre = enterré) : « **À un pas** et à mi-chemin… fais ta salutation au soleil [face au sud ? se baisser ?]. Ne te décourage pas, les quatre victoires sont déjà là. »
+- **6 Du blanc au vert** : « **Trace un rai vers l'ombre** » → l'ombre de midi pointe au NORD : tracer un trait vers le nord (rejoint le « N »).
+- **5 Des paroles en l'air** : « Ici le premier a laissé sa trace. Tu le trouveras et ne le quitteras pas. »
+- **4 Pas à pas** : « À la **cinquantaine** [de pas], modère ton allure… File tout droit… en **trois pas**… Non loin de toi **les pantins** t'attendent. **Pars de la petite ou de la grande** et va **au sommet de la colline. Admire la vue**, profite du paysage. Mais garde le contrôle, sois le **maître** [mètre] absolu et n'oublie pas **ce que tu es venu faire là**. »
+  - Au bout du chemin de la Tour : les « pantins » = les pylônes à antennes, un PETIT (SFR, 9 m) et des GRANDS (TDF et TOTEM, 26 m) ; « la petite ou la grande » est au féminin (antenne, tour) ;
+  - « sommet de la colline » = la Tour, au point haut (lieu-dit la Tour, 731 m) ;
+  - « **Admire la vue** » = **Conspectus**, qui signifie « vue, regard » en latin (IS 9 : « le latin te sera utile » ; §289-290 : Conspectus = Beauregard). Ce rapprochement n'avait pas été fait.
+- **3 Le feu sous la glace** : « De là, lance une flèche… suis sa trajectoire… Réchauffe-toi au soleil, **mais sois prudent** » (la falaise).
+- **2 Inventa** : « Les yeux vers le ciel… **4.5.6. choisis l'arbre adéquat. Il te mènera sans détour**… » → choisir le bon arbre (le 4e, 5e ou 6e ?), qui mène droit au but (l'« arbre » de la liste du rang 13 vient de ce vers).
+- **1 Prélude** : « Mon dixième est un chemin de lianes et une carte aux trésors. »
+
+**Évaluation honnête**
+- C'est une lecture, pas une démonstration. Les vers sont assez vagues pour se plier à beaucoup de terrains.
+- Le point le plus solide et le plus nouveau : « pantins → la petite ou la grande → sommet de la colline → admire la vue (Conspectus) » décrit le bout du chemin de la Tour (pylônes, tour au sommet, nom latin). ≈ 25 % que ce soit voulu.
+- Méthode « relecture à rebours » dans son ensemble ≈ 15 %.
+- Elle ne donne pas encore le point exact. Il manque à identifier, sur place : « le premier [qui] a laissé sa trace », la « cinquantaine », l'« arc », l'« arbre adéquat ».
