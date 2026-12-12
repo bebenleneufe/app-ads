@@ -4210,3 +4210,10 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   1. les « lianes » ne sont pas végétales : ce sont des fils (la ligne électrique qui va du poteau d'angle au poteau en A, près des pylônes, ou les haubans des mâts). Le trait de 4 m passerait alors SOUS un fil ;
   2. la destination n'est pas le bosquet de la Tour. Les lianes abondent dans les forêts humides et les bords de rivière (clématite, lierre), qui sont souvent des lieux agréables.
 - Le site de la Tour perd encore du terrain (≈ 20 %) si les lianes doivent être des plantes.
+
+## §375 — Les fils au bout du chemin de la Tour (utilisateur, 12 déc.)
+
+- La ligne électrique suit le chemin, du poteau d'angle au poteau en A. Pour aller vers la Tour, on passe SOUS les fils.
+- Lecture « arbre → rocher → liane → toi » sur 4 m, avec liane = fil : on part d'un « arbre » (un arbre réel, ou un poteau) situé du côté du chemin opposé à la Tour. On passe un rocher, puis sous le fil, et l'on arrive 4 m plus loin, côté Tour (bosquet ou pré communal A 888 / A 881).
+- Le sens ne serait alors pas le nord mais la traversée de la ligne, à peu près vers l'est, en direction de la Tour. « n' » resterait inexpliqué : soit une négation, soit le nord parce que la ligne longe le chemin nord-sud, ce qui contredit le fait de la traverser. Incohérence à garder en tête.
+- À vérifier sur place : un arbre ou un poteau, puis une pierre au sol, puis le passage sous le fil, le tout sur 4 m.
