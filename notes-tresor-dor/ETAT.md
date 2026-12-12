@@ -41,8 +41,10 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 | 9 | Poursuis… | Rochefort (Mandrin, 1755) ; l'hommage = l'étoile à 17 h 55 du cadran de l'église Saint-Blaise | solide |
 | 10 | Droit au but | un demi-pas depuis Rochefort jusqu'à une route qui s'arrête | ouvert |
 
-- **Portée** : cinq lignes parallèles à la flèche ; les écarts mesurés valent 5,7 cm. Rochefort est au milieu du 3e interligne ; la ligne 3 est le si dans les deux orientations. Flèche = ligne du bas : Rochefort = do, et do → si est un demi-ton (« demi-pas »). Flèche = ligne du haut : Rochefort = la (« De là »), et la → si est un ton. Orientation non tranchée (§404).
-- **Valeur du pas** : non tranchée entre 5,7 cm (8,55 km) et 6,67 cm (10 km). Demi-pas : 2,85 ou 3,33 cm.
+- **Valeur du pas (§407)** : 10 km ≈ 60 % (80 = 50 + 30, les 30 en trois pas ; seul calcul qui part du pas de géant, IS 10). 8,55 km ≈ 20 % (portée ajustée sur nos lieux, sans dérivation). 8 km ≈ 15 %. « Trois pas jusqu'à l'Arc » ne tranche pas : l'Arc est à 26,9 km de la flèche au km 50 et à 30 km du km 56 au km 60.
+- **Portée** : cinq lignes parallèles à la flèche. Seul contrôle officiel (IS 14) : Miolans, à 3,38 cm de la flèche, est au milieu du premier interligne si l'écart vaut 6,67 cm (10 km), et cet interligne est MI si la flèche est la ligne du haut (fa). Avec 5,7 cm ce contrôle échoue. Avec 6,67 cm, Rochefort (14,07 cm) n'est sur aucune note (ligne du si à 13,33).
+- **Ancienne portée à 5,7 cm** (huit de nos lieux sur ses lignes, Rochefort dans le 3e interligne, ligne 3 au Borgey, « demi-pas = demi-ton ») : test circulaire, à tenir pour douteuse.
+- **PETIT = Pt = platine = 78** : confirme probablement le PETIT pas de géant (§407).
 - **Tableau des cinq éléments** (pentagramme chinois, §49) : c'est l'outil de l'auteur. Il relie note, couleur et direction. Trois titres portent les cinq éléments (§390).
 - **Non résolus** : les quatre châteaux de l'IS 12 ; les « extrêmes mélangés » ; le point C.
 

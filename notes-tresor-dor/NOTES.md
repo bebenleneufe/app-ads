@@ -4731,3 +4731,27 @@ Sources relues en entier : les 17 IS (page officielle rechargée le 12 déc., co
 - Les trous B, C, D sont les énigmes 5, 6 et 7 de l'ordre de résolution : tout le milieu du parcours est ouvert. Les lieux de la fin (Miolans, Rochefort) ont été trouvés par leur thème (Sade, Mandrin), pas par la chaîne géométrique.
 - Le trou A touche la seule mesure qui décide du lieu final.
 - Q71 dit que la super solution exige les dix énigmes résolues : il est possible qu'elle se nourrisse de ce que B, C, D doivent produire, et pas seulement du texte.
+
+## §407 — Le pas, repris à zéro (12 déc.)
+
+**Faits vérifiés**
+- Haute-Savoie : le pas n'y était pas tiré d'une formule cachée ; c'était une distance entre deux lieux trouvés (Môle → château de Faucigny = 7,5 km), annoncée par « le premier pas ».
+- IS 10 : « en partant du pas de géant, détermine la mesure du pas ». Le pas de géant est 80 (pas 78, qui est le PETIT).
+- Perpendiculaire à la flèche au km 50, côté sud (OSM, rivière Arc) : l'Arc est coupé à **26,86 km**. Le long de la flèche, l'Arc est à 23,5 km (km 44), 25 km (km 46), 26,9 km (km 50), 29-29,7 km (km 54), puis **30,2 ± 0,3 km de km 56 à km 60**. Saint-Jean-de-Maurienne est à 30,0 km (§ ligne 982).
+- Donc « trois pas jusqu'à l'arc » ne mesure pas le pas : selon l'endroit de « la cinquantaine » on obtient de 8,3 à 10,1 km. Le pas « précis » (Q61) doit venir du calcul.
+- Miolans est à 3,38 cm de la flèche (§326).
+- Platine : symbole Pt, numéro atomique 78. Mercure : Hg, 80.
+
+**Déductions**
+- Seule lecture qui part vraiment de 80 et donne un nombre exact : 80 = 50 + 30 (« à la cinquantaine… déplace le séparateur » = on coupe les 80 à 50), les 30 restants se font « en trois pas » → **pas = 10 km** (6,67 cm). Sur la carte, 30 km à l'équerre tombe sur Saint-Jean-de-Maurienne et l'Arc y est bien (30 km du km 56 au km 60).
+  - 8 km (80 → 8,0) : n'explique pas « la cinquantaine » ; 24 km à l'équerre tombe sur le versant du Châtel, pas sur l'Arc.
+  - 8,55 km : aucune dérivation depuis 80 ; vient seulement de la portée ajustée sur nos propres lieux (test circulaire, §326).
+- **Contrôle par l'IS 14** (« l'oreille percée est à la fois un château et une note ») : avec un écart de 6,67 cm, Miolans (3,38) est au milieu du premier interligne (3,33) ; si la flèche est la ligne du haut (fa en clé de sol), cet interligne est **MI** — et le château s'appelle MI-olans. Avec 5,7 cm, Miolans est à 0,59 interligne : ni ligne ni milieu. C'est le seul contrôle officiel de la portée, et il donne 6,67 cm et la flèche en ligne du haut.
+- Portée qui en découle (écart à la flèche, en cm) : fa 0 ; mi 3,33 ; ré 6,67 ; do 10 ; si 13,33 ; la 16,67 ; sol 20 ; fa 23,33 ; mi 26,67. Rochefort (14,07) est à 0,74 cm (1,1 km) au-delà de la ligne du si : ni « la » ni « do ». La lecture « Rochefort = une note, demi-pas = un cran de portée » ne tient plus avec ce pas.
+
+**Observation nouvelle (grep : absente des notes)**
+- « PETIT », écrit en majuscules, commence par P et finit par T : **Pt = platine = 78**, la valeur déjà trouvée pour le PETIT pas de géant (80 − 2, Antlia). Mercure donnait 80 par le même tableau (« l'élément… et le numéro », IS 5). Confirmation probable du 78 (≈ 50 % voulu).
+- Même jeu sur les autres majuscules, sans appui : MIEN → Mn = 25 ; « Ailes » relu « A + L.L » par l'erratum → Al = 13 (le rang de notre liste). À ne pas utiliser comme preuve.
+
+**Estimation** : pas = 10 km ≈ 60 % ; 8,55 km ≈ 20 % ; 8 km ≈ 15 %.
+Conséquences si 10 km : demi-pas = 5 km = 3,33 cm (cercle qui passe à la Tour de Conspectus, §362) ; la portée à 5,7 cm et tout ce qui en dépend (ligne 3 au Borgey, « demi-ton ») perdent leur base.
