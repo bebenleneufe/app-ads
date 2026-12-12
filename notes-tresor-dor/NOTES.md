@@ -4061,3 +4061,16 @@ Sources :
 - La source est au départ d'une haie d'arbres le long du ruisseau, au milieu de prés de fauche, à ≈ 60-80 m de trois maisons du hameau (Oncieux / Le Collet) et de leur route.
 - Tout autour, ce sont des parcelles privées (§358). Aucun rocher visible ; la haie est trop dense pour voir le sol.
 - Verdict : c'est un hameau habité, sur des terrains agricoles privés, ce qui contredit l'article 8. ≈ 3 %. Image : `source_lavanche_ortho.jpg`.
+
+## §361 — « La Montagne » (demi-pas nord) : photo aérienne et LiDAR (12 déc.)
+
+Images : `montagne_lidar.jpg` (vue d'ensemble), `montagne_lidar_zoom.jpg`, `montagne_ortho_zoom.jpg`. Points en rouge : A (45,62085 / 5,72131), A depuis le château (45,62347 / 5,71815), fin de piste OSM (45,62243 / 5,71926).
+
+- **Relief (LiDAR)**
+  - Une piste forestière arrive de l'ouest-nord-ouest et passe au point « fin de piste ». Ce n'est PAS une vraie fin : sur le LiDAR, elle continue vers l'est, puis remonte au nord en sentier.
+  - À ≈ 40 m au sud de la piste : un petit ressaut rocheux (une marche d'une dizaine de mètres de long).
+  - Au nord-est : une grande table calcaire bordée de falaises (zone dangereuse).
+  - Au sud : une longue croupe en double crête, orientée vers le sud-est. Le point A est sur un replat boisé, au pied de cette croupe.
+- **Photo aérienne** : forêt dense ; le long de la piste, une bande d'épicéas morts (rouges). Aucun abri, aucun toit, aucun pré.
+- **Michelin** : aucune route n'est dessinée ici (au demi-pas, la carte montre le X de St-Maurice, §357-358). Or la FAQ Q83 dit que la route qui s'arrête est visible sur la carte.
+- Verdict : rien de décisif. La piste continue ; le seul « rocher » visible est un petit ressaut. Zone ≈ 10 % (contre 20-30 % pour les agents, qui n'avaient pas vu la carte).
