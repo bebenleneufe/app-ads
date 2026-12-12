@@ -4507,3 +4507,22 @@ Lecture testée sur la carte : « De C(onspectus), regarde vers la trière ; à 
 - Ce qu'il y a autour du milieu (km 9,5 à 11) : le versant ouest du chaînon du Mont du Chat ; Mollard Pelliet (petit sommet, km 9,5, 240 m de côté), Les Peysses (lieu-dit), le col « La Cour » (km 8,9). Rien de notable, rien qui évoque des « extrêmes mélangés ». Le Molard Noir est au km 12,4, à 620 m de la droite.
 - Problème d'ordre : En pleine terre est la 7e énigme ; Conspectus n'est connu qu'à la 10e.
 - Verdict : la coïncidence C / Conspectus / « regarde » ne débouche sur rien de mesurable. ≈ 5 %.
+
+## §396 — Les deux flèches du Prélude : ce qui se lit « dans un sens comme dans l'autre » (questions de l'utilisateur, 12 déc.)
+
+Visuel (p. 16, `sources/visuels/visuel_p16_prelude.png`) : deux flèches évidées, de même longueur ; celle du haut pointe à droite, celle du bas à gauche.
+
+**1. Musique : le début du Chant des Allobroges est un palindrome.**
+- Deux lectures indépendantes de partitions (§89, version en fa : do la do | fa mi | fa do la do | fa ; §92, version Desaix en do : sol mi sol do, si do sol mi sol | do) donnent la même suite de degrés : 5-3-5-1-7-1-5-3-5.
+- En do : **sol – mi – sol – do – si – do – sol – mi – sol**. Neuf notes, identiques dans les deux sens, centrées sur le si. Elles portent les mots « Je te salue, ô terre hospi(talière) ».
+- Échos déjà notés : « Je te salue, ô terre » ↔ « En pleine terre », « fais ta salutation » (§90) ; les deux premières notes SOL MI ↔ 73412 et Miolans (§92, §94). Le palindrome lui-même n'avait pas été vu.
+- Lectures de partitions faites sur image : à recouper si possible.
+
+**2. Titres.** « PAS À PAS » est le seul titre de plusieurs mots qui se lit pareil dans les deux sens (mot à mot). Lettres à l'envers : rien (ERRET ENIELP NE, TUB UA TIORD, TREV UA CNALB UD…).
+
+**3. Vers lus mot à mot à l'envers.** Presque tous donnent du charabia. Seul « Sois rusé, sois discret » reste correct (« Discret sois, rusé sois »). « D'un PETIT pas de géant » donne « géant de pas petit ».
+
+**4. Poèmes lus du dernier vers au premier.** Plusieurs restent lisibles (Jeu, Poursuis, En pleine terre). Le cas intéressant est Droit au but, qui contient la consigne « dans un sens comme dans l'autre » : lu à rebours, il se termine par « Lève la tête, la route s'arrête. / **De là, compte un demi-pas.** » Le « là » devient le bout de la route : on compterait le demi-pas APRÈS l'arrêt de la route, au début de « l'aventure pédestre ».
+- Sur la carte, un demi-pas depuis le bout du chemin de la Tour ramène à Rochefort (4,84 km) : simple symétrie, rien de neuf.
+- Si le pas devient un vrai pas, un demi-pas ne veut rien dire sur le terrain.
+- À garder comme possibilité : la marche à pied ferait elle-même un demi-pas (4 à 5 km), dans une direction à trouver. ≈ 10 %.
