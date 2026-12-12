@@ -4168,3 +4168,9 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 3. **Tour de Conspectus** (nord-ouest, cercle de 3,33 cm) : fouillée.
 4. Nord (X de St-Maurice, fin du ruisseau), nord-est (Marcieux, Novalaise), sud (Domessin, La Vavre, deux symboles d'usine « soleil »), sud-ouest (Pont-de-Beauvoisin, Les Teppes) : aucune fin de route nette.
 - À vérifier par l'utilisateur dans la légende de sa 333 : le symbole du **tunnel** ressemble-t-il au symbole 1 du dessin ? Le 8 déc., l'utilisateur l'avait rapproché du **pont**.
+
+## §370 — Principe du « lieu sympa » (utilisateur, 12 déc.)
+
+- La chasse fait voyager à travers la Savoie et son histoire : la cache est dans un lieu agréable (nature, patrimoine, point de vue), calme, à pied.
+- Sont écartés : le tunnel de Dullin, l'aire de covoiturage de Val Guiers, la source de la Lavanche, Marcieux, les hameaux.
+- Lieux « sympas » à un demi-pas de l'église de Rochefort (2,6 à 3,6 cm) : le plateau de Saint-Maurice-de-Rotherens, c'est-à-dire la Tour de Conspectus (XIIIe s., plaque Mandrin, lierre), le belvédère et la table d'orientation des Crozets, le château de Mauchamp, le belvédère des Fils. C'est l'ensemble patrimonial et paysager du secteur, où mènent déjà la portée (ligne 3), la lecture « tête de strophe » et la recherche systématique (§352).
