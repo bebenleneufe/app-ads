@@ -3989,3 +3989,39 @@ Sources :
 - Limite : les routes OSM ne couvrent que jusqu'à 45,524° N ; la partie sud du cercle n'est pas testée.
 - Objection de fond : « De là » suit l'énigme 9, dont la réponse est le lieu de l'ARRESTATION (Rochefort, le cadran à 17 h 55). Mandrin n'a pas été caché dans la grotte ; le trésor y est seulement une légende. La grotte n'apparaît dans aucune énigme.
 - Plausibilité ≈ 4 %. Le bout de piste de Sainte-Marie-d'Alvey reste noté comme candidat secondaire (mât à 280 m : loin pour un « arbre à lianes » qui doit être tout proche).
+
+## §356 — Droit au but repris de zéro par 3 agents sans nos conclusions (12 déc.)
+
+**A — analogie avec la Haute-Savoie**
+- En Haute-Savoie, « compte 6,36 pas » se mesurait depuis un lieu nommé, le long d'une ligne déjà tracée. « Change d'échelle » faisait ensuite passer à un chemin à pied. Les dessins donnaient les repères dans l'ordre de la marche. La borne était le « là » de la super solution.
+- Ici, aucune ligne ne passe par Rochefort. « Lève la tête » = vers le haut de la carte = le **NORD** ; c'est aussi le passage de la carte au terrain.
+- Candidat (≈ 25 %) : 4,275 km plein nord du village, **45,62085 / 5,72131** (lieu-dit « la Montagne »), ou 45,62347 / 5,71815 depuis le château.
+  - Forêt communale de Saint-Pierre-d'Alvey (parcelle 0A 2, 92 ha), 777 m d'altitude, pente de 8 à 11 %.
+  - La route de la Lattaz devient piste en 45,61477 / 5,71909 : c'est « la route s'arrête ».
+  - Aucune ligne électrique à moins de 1,1 km.
+
+**B — lecture musicale**
+- Rochefort est au milieu du 3e interligne, une note DO. Un demi-pas = un demi-ton : DO → SI, sur la 3e ligne (celle du milieu).
+- « Lève la tête » = le nord. Partir du château et aller 4,27 km plein nord tombe EXACTEMENT sur la 3e ligne (2,006 interlignes). Les deux lectures donnent donc le même point.
+- La Tour et les Fils sont sur la même ligne, mais 2-3 km trop à l'ouest.
+- C1 (≈ 30 %) : 45,6234 / 5,7182, forêt communale de Saint-Pierre-d'Alvey. Une piste s'arrête en 45,62243 / 5,71926, à 140 m. Falaises à 150-200 m au nord.
+- C2 (≈ 15 %) : émetteur TDF du Chaffaron, 45,6123 / 5,7245 (mât haubané). Terrain privé, et à 3,1 km de Rochefort au lieu de 4,27.
+
+**C — balayage des données**
+- 44 points visés et des anneaux complets : rien ne ressort du hasard.
+- Ses trois candidats :
+  - Saint-Pierre-d'Alvey 45,62138 / 5,74471, ≈ 5 % ;
+  - la Tour, ≈ 3 % (déjà fouillée ; les critères la favorisent mécaniquement) ;
+  - Domessin, ≈ 2 %.
+- Il conclut qu'il n'y a aucune fin de route près du point « nord ». C'est contredit par la fin de piste 45,622433 / 5,719258, présente dans nos propres données (§352).
+
+**Synthèse**
+- A et B, indépendants, convergent sur la même zone : **le versant boisé communal de « la Montagne », au nord de Rochefort, entre 45,6208 / 5,7213 et 45,6235 / 5,7182 (≈ 300 m d'écart)**. C'est aussi la zone du §330 (demi-pas de 2,85 cm, forêts communales A 21 / A 39).
+- Cette lecture unifie tout : demi-pas = demi-ton = demi-interligne, « Lève la tête » = nord = monter jusqu'à la ligne 3. Elle remplace l'idée « tête de strophe → chemin de la Tour ».
+- Points faibles :
+  - aucun poteau à fils dans la zone (« arbre à lianes ») ;
+  - falaises au nord ;
+  - forêt dense ;
+  - le pas de 8,55 km (5,7 cm) reste nécessaire.
+- Image : `droit_au_but_nord.jpg`.
+- À vérifier sur la Michelin 333 : la route de la Lattaz, ou une autre, s'arrête-t-elle près de 45,615 / 5,719 ?
