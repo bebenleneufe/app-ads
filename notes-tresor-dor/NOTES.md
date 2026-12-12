@@ -4589,3 +4589,24 @@ Rappel (§198) : « Jeu » est le seul poème qui se sépare en deux fils, un ve
 ## §400 — Critère pour la super solution (utilisateur, 12 déc.)
 
 - La lecture en tresse (§399) est rejetée : phrase imparfaite. Critère retenu : une super solution n'est acceptable que si elle forme une phrase correcte, lisible sans retouche, comme « De là, tu pars cinq mètres à l'est ». Les réarrangements des dix mots du rang 13 ne sont plus à proposer.
+
+## §401 — Bilan sur l'hymne des Allobroges : comment on y est arrivé, à quoi il sert (12 déc.)
+
+**Comment on y est arrivé**
+1. En pleine terre finit par « Poursuis ton raisonnement / Jusqu'à l'hymne retentissant ».
+2. Le 7 déc., j'ai proposé l'hymne de la Savoie comme candidat « thématique » (§88) ; l'utilisateur a fourni deux partitions (§89, §92).
+3. Appuis trouvés ensuite : des échos de vocabulaire entre les paroles et le livre (§90 : « Je te salue, ô terre », « vertes campagnes », « l'air pur », « à grand pas »…) ; et, venus du forum, l'acrostiche DATE dans la première strophe d'En pleine terre, plus la date de création de l'hymne, le 11 mai 1856, même jour que la capture de Mandrin (nuit du 10 au 11 mai 1755).
+
+**L'autre candidat, plus direct : l'hymne de saint Jean (Ut queant laxis)**
+- Le poème cache exactement ses six notes, de do (ut) à la.
+- « raisonnement » / « retentissant » ↔ « resonare » (2e vers de l'hymne).
+- Le solfège est un fil conducteur officiel (IS 11).
+- « Poursuis… jusqu'à l'hymne » = continuer la gamme jusqu'au SI (Sancte Iohannes) ; l'énigme « Poursuis » commence par « Si ». Cette lecture est déjà exploitée (ligne du si).
+
+**Ce que les Allobroges apportent concrètement**
+- Une validation, pas une instruction : DATE (En pleine terre) → 11 mai → Mandrin → Rochefort, et le Prélude (« mon septième donne le tempo et mon neuvième l'heure » : la date, puis 17 h 55).
+- Comme clé (paroles ou notes appliquées au livre, lieux posés sur la mélodie) : négatif (§91).
+- Le palindrome du début (§397) : réel, mais sans usage trouvé.
+- Vérification du jour : le 11 mai, à Rochefort, le soleil passe dans l'azimut de Compostelle (260°) à 15 h 56 solaires, soit 17 h 29 à la montre. Ce n'est pas 17 h 55. La date et l'heure ne cachent donc pas une direction donnée par le cadran. La plaquette dit d'ailleurs que l'étoile de 17 h 55 est un simple « clin d'œil » à 1755.
+
+**Conclusion** : l'hymne des Allobroges sert au mieux de confirmation de Rochefort. Il ne donne ni direction ni distance. L'hymne utile au raisonnement est plus probablement celui de saint Jean. Ne plus investir sur les Allobroges.
