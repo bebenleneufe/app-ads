@@ -4453,3 +4453,17 @@ Tableau complet récupéré sur Wikipédia (« Wuxing (cosmologie) », source br
 Aucun sens établi. « la mi sol do ré » peut s'entendre « l'ami, sol doré » (le trésor d'or ?), mais c'est une lecture d'oreille, sans valeur de preuve.
 
 À creuser : ce que l'auteur fait de ces deux cycles pour la fin (ordre de visite ? directions est / sud / centre / ouest / nord ? notes sur la portée ?).
+
+## §392 — Ordre des trois poèmes à éléments, avec En pleine terre en dernier (idée de l'utilisateur, 12 déc.)
+
+- Ordre obtenu : **Le feu sous la glace → Du blanc au vert → En pleine terre**. C'est aussi leur ordre de résolution (3e, 6e, 7e) : la supposition de l'utilisateur (la Terre à la fin) est cohérente avec l'ordre officiel.
+- **Explication nouvelle de deux vers d'En pleine terre :**
+  - « **Les quatre victoires sont déjà là** » : quand on arrive à la Terre, les quatre autres éléments sont déjà passés — le Feu et l'Eau (3e énigme), le Métal et le Bois (6e). Dans le cycle de domination, un élément « vainc » l'autre : l'article de Wikipédia parle de « mécanisme de conquête » (shèng, 勝 = vaincre) ; l'eau vainc le feu, le métal vainc le bois. La FAQ Q109 dit que les quatre victoires sont « quatre éléments de même nature » : ce sont littéralement des éléments.
+  - « **jusqu'à l'hymne retentissant** » : dans le tableau, le « cri » de la Terre est le **chant**. L'hymne, c'est la Terre elle-même. Et « De C » : C = do = la note de la Terre.
+  - En pleine terre est donc bien l'énigme de la Terre, le cinquième et dernier élément, au centre. Plausibilité ≈ 60 %.
+- **Indications que cet ordre donne** (directions du tableau) :
+  1. Le feu sous la glace : axe nord (Eau, au-dessus) – sud (Feu, dessous) ;
+  2. Du blanc au vert : d'ouest (Métal) en est (Bois) ;
+  3. En pleine terre : le centre.
+  Aucune distance n'en sort. Sur la carte, la flèche (3e énigme) et le rai (6e) partent tous deux du soleil : le « centre » pourrait être le point C de la 7e énigme, défini par rapport à ces deux tracés. À creuser avec les mesures.
+- Conséquence pour la liste du rang 13 : « quatre » vient de « Les quatre victoires », donc des quatre éléments cardinaux, pas forcément de quatre objets du terrain.
