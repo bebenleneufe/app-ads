@@ -4526,3 +4526,23 @@ Visuel (p. 16, `sources/visuels/visuel_p16_prelude.png`) : deux flèches évidé
 - Sur la carte, un demi-pas depuis le bout du chemin de la Tour ramène à Rochefort (4,84 km) : simple symétrie, rien de neuf.
 - Si le pas devient un vrai pas, un demi-pas ne veut rien dire sur le terrain.
 - À garder comme possibilité : la marche à pied ferait elle-même un demi-pas (4 à 5 km), dans une direction à trouver. ≈ 10 %.
+
+## §397 — Le palindrome des Allobroges vérifié sur la partition (12 déc.)
+
+Partition retrouvée dans les envois de l'utilisateur (J. Desaix, « Les Allobroges, chant national savoisien », en do majeur). Mélodie du couplet relue note à note ; extrait : `sources/allobroges_debut_partition.png`.
+
+| Vers | Notes |
+|---|---|
+| Je te salue, ô terre hospitalière | **sol mi sol do si do sol mi sol** do do |
+| Où le malheur trouva protection | sol mi sol do si do si do do♯ ré |
+| D'un peuple libre arborant la bannière | do si la sol fa ré fa la sol mi do |
+| Je viens fêter la constitution | sol mi sol do si do si do do♯ ré |
+| Proscrite, hélas, un moment de la France | sol si ré fa mi ré do si la la sol |
+| J'ai pu passer chez vous des jours bien doux | sol si ré fa mi ré do si ré sol |
+| Mais au foyer a relui l'espérance | sol mi sol do mi ré do la si do sol |
+| Et maintenant je suis fière de vous | do si la sol do ré mi fa la si do |
+
+- **Confirmé : les neuf premières notes forment un palindrome exact**, sol mi sol do | SI | do sol mi sol, sur « Je te sa-lue ô ter-re hos-pi ». Recherche par programme : c'est le seul palindrome d'au moins 7 notes à l'intérieur d'un vers. À cheval sur les vers 1 et 2, on trouve aussi « do si do sol mi sol do do sol mi sol do si do » (14 notes), parce que le vers 2 recommence comme le vers 1.
+- Le centre du palindrome est le **SI**. Sur la portée de la carte, le si est la 3e ligne, celle où mène « De là [LA], compte un demi-pas » (§241). Le si est aussi la note absente de la gamme do → la d'En pleine terre, qui renvoie à « l'hymne retentissant ».
+- Lecture possible des deux flèches du Prélude : quatre notes dans un sens, quatre dans l'autre, autour d'un pivot. Elle relie le visuel du Prélude à l'hymne et confirme la ligne du si comme ligne d'arrivée. Elle ne donne pas de lieu nouveau.
+- Sur la portée (flèche = fa, ligne du haut) : mi, do, si et sol sont à 0,5 – 1,5 – 2 – 3 interlignes de la flèche. Aucun enchaînement de lieux n'en ressort.
