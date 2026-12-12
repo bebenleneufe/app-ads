@@ -4129,3 +4129,22 @@ Plausibilité ≈ 7 %.
 - Le « là » de Droit au but est donc l'église elle-même. Elle est à 76 m à l'est du point utilisé jusqu'ici (45,5822 / 5,72131), soit 0,05 cm sur la carte : les résultats précédents ne changent pas.
 - Distances depuis l'église : Tour de Conspectus 4,84 km = **3,23 cm** ; 2,85 cm plein nord → 45,62069 / 5,72225.
 - Remarque : le cadran est en hauteur sur le mur de l'église, donc pour le lire on « lève la tête ». Ce rapprochement est noté seulement : l'ordre des vers (« compte un demi-pas » puis « lève la tête ») ne s'y prête pas bien.
+
+## §367 — Les plaques « Sur les terres de Mandrin » (§257-259) revues avec le départ à l'église (12 déc.)
+
+- Pictogrammes connus des 12 plaques :
+  - 1 croix (croix de Sasseigne) ;
+  - 2 ondes / antenne (Galletti) ;
+  - 3 clé (Conspectus) ;
+  - 4 soleil (belvédère des Chenevières) ;
+  - 5 village de Rochefort (pictogramme inconnu) ;
+  - 6 église ? (Avressieux) ;
+  - 9 personnage (col du Banchet) ;
+  - 11 pistolet (Les Échelles) ;
+  - 12 grotte (Saint-Christophe) ;
+  - 7, 8 et 10 : inconnus.
+  Aucun ne correspond nettement aux quatre symboles du dessin (cadre et arche, butte, bloc, creux). Seul le pictogramme « grotte » pourrait ressembler au cadre et arche, à vérifier. Les symboles de Droit au but ne sont donc probablement pas les plaques du jeu.
+- Mesures depuis l'église Saint-Blaise :
+  - **Chenevières (plaque 4, soleil)** : aire de pique-nique à 45,59396 / 5,72767 (0,92 cm, cap 18°) ; poteaux de randonnée « Les Chenevières » à 0,92-1,15 cm (cap 2°) et 1,74 cm (cap 1°). Le sentier part donc **plein nord** de Rochefort et monte vers « la Montagne », le point nord du demi-pas (2,85 cm, §356).
+  - **Croix de Sasseigne (plaque 1)** : 45,6155 / 5,67593, à 3,45 cm, cap 316°, sur le plateau. C'est une croix (lieu de culte au sens de la FAQ Q92) : exclue comme cache.
+- Lecture possible (non vérifiée) : le chemin balisé plein nord depuis Rochefort, par les Chenevières, serait la « route » qu'on suit, et l'on chercherait où elle « s'arrête » vers 2,85 cm. Sur le LiDAR (§361), la piste se prolonge au-delà ; sur la Michelin, rien n'est dessiné.
