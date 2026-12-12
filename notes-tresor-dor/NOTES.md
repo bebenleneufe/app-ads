@@ -4194,3 +4194,11 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
 - Test : 4 m plein nord de chaque poteau. Un seul tombe sur un terrain public : **le poteau d'angle à transformateur → pré communal A 880** de Saint-Maurice. Tous les autres (A 890, 866, 856, 730, 723, 1614) sont privés.
 - Le « troisième » ne s'identifie pas : en comptant depuis le coin, le 3e poteau est en terrain privé ; en comptant depuis l'est, on n'a pas de point de départ défini. Seul le poteau d'angle satisfait « 4 m nord + terrain public ». Le pré A 880 fait partie de la zone déjà parcourue par l'utilisateur, mais personne n'a cherché à 4 m au nord de ce poteau précis.
 - Plausibilité faible (≈ 5 %) : l'arbre à lianes n'est pas forcément un poteau (§359), et le « troisième » reste inexpliqué.
+
+## §373 — Lecture de l'utilisateur : « Quatre mètres. Trace un chemin N : arbre, rocher, liane, toi » (12 déc.)
+
+- On part d'un ARBRE et l'on trace un trait de 4 m (vers le nord, si « n' » = nord). Ce trait passe sur un ROCHER, puis sur une LIANE, et finit à TOI, c'est-à-dire à l'endroit où creuser. Les mots sont dans l'ordre du trajet. On peut aussi y voir les « quatre » qui tracent le chemin : arbre → rocher → liane → toi.
+- Cohérent avec la Haute-Savoie, où un repère de départ et une distance dans une direction menaient à la cache (« De là, tu pars cinq mètres à l'est »).
+- Conséquence pour le terrain : le rocher n'est plus le point de départ. Ce peut être une simple pierre au sol, à moins de 4 m au nord d'un arbre, avec une liane (lierre, clématite) qui traverse la ligne. Les « micro-rochers » vus près de la Tour redeviennent intéressants.
+- Difficulté : dans un bois, il faut savoir de QUEL arbre partir. Le dessin (quatre symboles) ou l'approche (« chemin droit », « quitteras », « troisième ») doivent le désigner.
+- Plausibilité de la lecture ≈ 35 %.
