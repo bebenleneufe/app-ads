@@ -4419,3 +4419,16 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   - Gilly-sur-Isère : aucun trouvé (le plus proche, Chevron, est à 2 km sur Mercury).
   Deux sur quatre seulement : ≈ 10 %.
 - Bilan : les quatre châteaux ne sont pas identifiés dans Des paroles en l'air.
+
+## §390 — Trois titres portent les cinq éléments et dessinent une CROIX de boussole (12 déc.)
+
+Dans le tableau des cinq éléments (§49), chaque élément a une direction : Bois = est, Feu = sud, Terre = centre, Métal = ouest, Eau = nord.
+- « **Le FEU sous la GLACE** » : Feu (sud) et Eau (nord) → l'axe **sud-nord** (et sol sous la, deux notes voisines).
+- « **Du BLANC au VERT** » : Métal (ouest) et Bois (est) → l'axe **ouest-est** (et ré → mi, deux notes voisines).
+- « **En pleine TERRE** » : Terre → le **centre** (do).
+- Les cinq éléments sont donc tous présents, dans trois titres exactement, et groupés par paires opposées plus le centre : c'est la disposition traditionnelle en croix (quatre éléments aux points cardinaux, la Terre au milieu). Les éléments isolés étaient déjà notés (§94, §106) ; la croix complète ne l'était pas.
+
+Hypothèse pour la super solution : la cache est « en pleine terre » au CENTRE d'une croix, là où se coupent une ligne nord-sud et une ligne ouest-est tracées entre quatre repères (« Quatre tracent le chemin » ; quatre symboles dans le dessin de Droit au but).
+- Elle colle à la FAQ : boussole « nécessaire » (Q25), outil de mesure seulement « préférable » (Q95) — avec deux visées croisées, la mesure n'est pas indispensable —, « des repères à proximité de la cache » au pluriel (Q22).
+- Plausibilité ≈ 20 %. Elle ne dit pas quels sont les quatre repères.
+- Rappel : au bout du chemin de la Tour, un alignement nord-sud existe déjà (table d'orientation des Crozets, pylône, petit bâtiment, emplacement de la borne, §310). Il manquerait la ligne ouest-est.
