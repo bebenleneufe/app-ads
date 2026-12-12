@@ -41,7 +41,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 | 9 | Poursuis… | Rochefort (Mandrin, 1755) ; l'hommage = l'étoile à 17 h 55 du cadran de l'église Saint-Blaise | solide |
 | 10 | Droit au but | un demi-pas depuis Rochefort jusqu'à une route qui s'arrête | ouvert |
 
-- **Portée** : cinq lignes parallèles à la flèche ; les écarts mesurés valent 5,7 cm. Rochefort est au milieu du 3e interligne (un do en clé de sol ; nos notes disent aussi « la », à cause de « de là » : incohérence non levée, §404) ; la ligne 3 est le si. Do → si est un demi-ton, d'où « demi-pas ».
+- **Portée** : cinq lignes parallèles à la flèche ; les écarts mesurés valent 5,7 cm. Rochefort est au milieu du 3e interligne ; la ligne 3 est le si dans les deux orientations. Flèche = ligne du bas : Rochefort = do, et do → si est un demi-ton (« demi-pas »). Flèche = ligne du haut : Rochefort = la (« De là »), et la → si est un ton. Orientation non tranchée (§404).
 - **Valeur du pas** : non tranchée entre 5,7 cm (8,55 km) et 6,67 cm (10 km). Demi-pas : 2,85 ou 3,33 cm.
 - **Tableau des cinq éléments** (pentagramme chinois, §49) : c'est l'outil de l'auteur. Il relie note, couleur et direction. Trois titres portent les cinq éléments (§390).
 - **Non résolus** : les quatre châteaux de l'IS 12 ; les « extrêmes mélangés » ; le point C.
@@ -62,7 +62,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Ce n'est pas une phrase**, alors que celle de Haute-Savoie en était une (« De là, tu pars cinq mètres à l'est »). Toute lecture (« Quatre tracent le chemin… Nord, un mètre », etc.) demande des retouches.
 - **Appuis** : Droit au but a 13 vers et se trouve page 13 ; « dans un sens comme dans l'autre » et les deux flèches de la page 16 justifient de compter depuis la fin ; « maître » est le seul homophone de « mètre » du livre ; le rang 13 depuis la fin est le seul qui donne cinq mots concrets.
 - **Contre** : au score de langue, la liste ne fait pas mieux que le hasard ; trouvée par balayage ; rien sur le terrain ne l'a confirmée.
-- **Méthodes testées sans succès (ne pas refaire, §386)** : rang fixe de 1 à 76 dans tous les ordres et sens ; rangs tirés des solutions, de l'IS 15, des pages, des vers ; saut régulier dans le texte continu ; lettres et acrostiches ; mots-clés ; paires Chappe ; notes et touches de piano ; cavalier et tour ; gamme comme rangs ; extrêmes mélangés sur l'ordre des énigmes ; relecture à rebours sur le terrain (non vérifiable).
+- **Méthodes testées sans succès (ne pas refaire, §386)** : rang fixe de 1 à 76 dans tous les ordres et sens ; rangs tirés des solutions, de l'IS 15, des pages, des vers ; saut régulier dans le texte continu ; lettres et acrostiches ; mots-clés ; paires Chappe ; notes et touches de piano ; cavalier et tour ; gamme comme rangs ; extrêmes mélangés sur l'ordre des énigmes ; relecture à rebours sur le terrain (non vérifiable) ; rangs calculés par addition ou soustraction, alternance des deux sens (§405).
 
 ## 5. Ce qui reste ouvert
 

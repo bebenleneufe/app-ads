@@ -4677,6 +4677,29 @@ Déjà noté (ligne 389, §402) : lecture « calcul » (intègre = entier, distr
 - Conséquence : le « demi-pas » de Droit au but = un demi-ton, donc un pas qui sort de la pentatonique vers fa ou si. Depuis un do (3e interligne, §4004), le seul demi-ton est do → si = ligne 3. Cela confirme la construction existante (arrivée sur la ligne 3), sans rien ajouter sur le terrain.
 - Lecture « calcul » testée : sommes 55 (1 à 10), 15 et 17 (degrés des notes), 238 et 267 (numéros atomiques des métaux des planètes) : aucune ne mène à une distance, un rang ou un lieu vérifiable. Abandonnée.
 
-**Incohérence relevée dans nos notes** : Rochefort est dit « note la » (§ ligne 2815, jeu de mots « de là ») et « note do » (§ ligne 4004, 3e interligne en clé de sol). En clé de sol le 3e interligne est un do. Le demi-ton do → si est exact ; la → si serait un ton entier.
+**Note de Rochefort : ce n'est pas une erreur, c'est un choix d'orientation non tranché** (corrigé le 12 déc.)
+- Mesure : Rochefort est au milieu de l'interligne 3-4 (14,07 cm de la flèche pour 14,25).
+- Si la flèche est la ligne du BAS (mi) : Rochefort = do, ligne 3 = si → do → si est un demi-ton (§ ligne 3164, 4004).
+- Si la flèche est la ligne du HAUT (fa) : Rochefort = la, ligne 3 = si → la → si est un ton entier, mais on a le jeu de mots « De là » (§241, ligne 4284).
+- Dans les deux cas la ligne 3 est le si (ligne du milieu). La lecture « demi-pas = demi-ton » n'est exacte que dans la première orientation.
 
 Plausibilité : vers musicaux (triton) ≈ 35 % ; simple exhortation sans code ≈ 55 % ; calcul ≈ 10 %.
+
+## §405 — Addition et soustraction dans les vers (12 déc.)
+
+Question de l'utilisateur : exploiter « sois intègre / ne te laisse pas distraire (soustraire) / sois le plus (addition) ».
+
+**Fait utile (Haute-Savoie)** : le nombre 41 n'était pas calculé. Il était écrit en clair dans le livre (« Diaphane vaudra 41 »), à la fin d'une énigme d'auto-validation où chaque lieu trouvé valait un score de fléchettes. Ici aucun « vaudra » n'existe ; le seul nombre donné « précisément » est 143 (déjà épuisé).
+
+**Tests faits (tous négatifs)**
+- Rang calculé par poème : rang = c + k × (position dans le livre, position dans l'ordre de résolution, ou nombre de vers), c de −60 à 139, k de −8 à 8, depuis le début et depuis la fin, lu dans les deux ordres : 5 148 suites, aucune phrase (meilleures : « couleur plein soleil en lui Non Et De »…).
+- Alternance des sens (un poème compté depuis le début, le suivant depuis la fin), rangs 1 à 59 : rien.
+- Rang fixe égal à un total (11, 15, 17, 26, 35, 55…) : déjà couvert par le balayage 1-76 (§386). Aucune somme ne peut donc donner une phrase par rang fixe, quelle que soit la façon de la calculer.
+- Script : scratchpad `ss_H/arith.py`.
+
+**Observations (coïncidences possibles, non exploitables telles quelles)**
+- Les pas chiffrés du livre : « un pas » (En pleine terre) + « un demi-pas » (Droit au but) + « trois pas » (Pas à pas) = 4,5 pas ; Inventa écrit « 4.5.6. ». Aucune suite trouvée.
+- « Additionner » des notes = les jouer ensemble : la + mi + sol + do est un accord (la mineur 7 = do majeur 6). « Mon tout » pourrait être un accord, « prends en main » = le plaquer d'une main. Ne désigne aucun lieu.
+- 21 h 53 − 17 h 55 = 238 minutes, même nombre que la somme des numéros atomiques (§404). Deux numérologies de notre fabrication qui se croisent : sans valeur.
+
+**Bilan** : la lecture « calcul » ne produit ni rang, ni distance, ni lieu. Plausibilité qu'elle serve à la super solution : ≈ 5 %.
