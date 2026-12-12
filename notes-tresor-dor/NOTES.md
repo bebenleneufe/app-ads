@@ -4585,3 +4585,7 @@ Rappel (§198) : « Jeu » est le seul poème qui se sépare en deux fils, un ve
 - Ce n'est toujours pas une phrase complète.
 
 À côté : Saint-François-de-Sales (commune) est au km 10,8 de la flèche, à 0,7 km de côté (OSM). Rien de nommé au double de cette distance (km 21,6 : École, à 1,2 km). La lecture « extrêmes mélangés = Sade / Sales » (§191) reste non confirmée.
+
+## §400 — Critère pour la super solution (utilisateur, 12 déc.)
+
+- La lecture en tresse (§399) est rejetée : phrase imparfaite. Critère retenu : une super solution n'est acceptable que si elle forme une phrase correcte, lisible sans retouche, comme « De là, tu pars cinq mètres à l'est ». Les réarrangements des dix mots du rang 13 ne sont plus à proposer.

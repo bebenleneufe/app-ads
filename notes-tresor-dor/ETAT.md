@@ -58,6 +58,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Liste obtenue** (13e mot depuis la fin de chaque énigme, ordre du livre, règle fixée) :
   **quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître**
   (« toi » si « 21.53 » compte pour un mot ; « au » s'il compte pour deux).
+- **Critère fixé par l'utilisateur (12 déc.)** : n'accepter qu'une phrase correcte, lisible sans retouche, comme en Haute-Savoie. Ne plus proposer de réarrangements des dix mots (ordre du livre, extrêmes mélangés §371, tresse §399…) : aucun ne donne une vraie phrase.
 - **Ce n'est pas une phrase**, alors que celle de Haute-Savoie en était une (« De là, tu pars cinq mètres à l'est »). Toute lecture (« Quatre tracent le chemin… Nord, un mètre », etc.) demande des retouches.
 - **Appuis** : Droit au but a 13 vers et se trouve page 13 ; « dans un sens comme dans l'autre » et les deux flèches de la page 16 justifient de compter depuis la fin ; « maître » est le seul homophone de « mètre » du livre ; le rang 13 depuis la fin est le seul qui donne cinq mots concrets.
 - **Contre** : au score de langue, la liste ne fait pas mieux que le hasard ; trouvée par balayage ; rien sur le terrain ne l'a confirmée.
