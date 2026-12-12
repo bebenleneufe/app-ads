@@ -3,7 +3,8 @@
 > - Gamme à travers le livre, 13e mot depuis le début/fin, 143 → 13, extrêmes mélangés sur l'ordre des énigmes (§371), plaques Mandrin (§257-259), cadran à 17 h 55 = hommage (§199, §234, §366), direction de Compostelle (§157, §363) : déjà connus.
 > - Avant d'annoncer une « découverte », chercher dans NOTES.md (grep) si elle y est déjà.
 
-> **SUPER SOLUTION RÉVISÉE (12 déc., §376)** : la règle de Haute-Savoie, vérifiée, fait compter un mot à trait d'union comme UN mot. On obtient : quatre – trace – chemin – arbre – lianes – au – du – n' – un – maître → « Quatre tracent le chemin : arbre à lianes ; un mètre au nord (de l'arbre) ». PAS DE ROCHER. Point d'application = l'arbre à lianes (non végétal : poteau ou mât avec ses fils).
+> **RÈGLE DE COMPTAGE DÉFINITIVE (établie le 9 déc. §260, confirmée le 12 déc. §383 — NE PLUS LA REMETTRE EN CAUSE)** : élisions séparées (l', d', jusqu') ; nom composé à trait d'union = UN mot (porte-bonheur, là-bas, mi-chemin, demi-pas) ; verbe-pronom = DEUX mots (« Aide-toi » compte 2 dans le poème 8 × 8 de Haute-Savoie ; donc Réchauffe-toi, Descends-la, Rends-lui = 2) ; un nombre = un mot. 13e mot depuis la fin, ordre du livre : **quatre – trace – chemin – arbre – lianes – toi (ou « au » si 21.53 = 2 mots) – rocher – n' – un – maître**. Le ROCHER est bien dans la liste. La « révision sans rocher » du §376 était une ERREUR.
+> Le texte des énigmes a été vérifié mot à mot sur le PDF (seul support : il n'y a pas de livre papier).
 
 > **Principe (utilisateur, 12 déc.)** : la chasse fait découvrir la Savoie et son histoire, donc la cache est dans un LIEU SYMPA (nature, patrimoine, point de vue), calme, accessible à pied. Pas au bord d'une autoroute, ni dans une zone d'activités ou un hameau. Ce principe écarte le tunnel de Dullin, Val Guiers et la source de la Lavanche.
 

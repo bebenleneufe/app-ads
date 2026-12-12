@@ -4304,3 +4304,15 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   2. notre transcription des corps diffère du livre papier : mots, lignes incluses ou exclues (21.53 ? 4.5.6. ?), coquilles ;
   3. la phrase est chiffrée et doit être décryptée (FAQ Q81).
 - Vérification utile, que seul l'utilisateur peut faire : compter à la main, sur le livre papier, le nombre de mots de deux ou trois énigmes (règle ci-dessus) et comparer avec ces totaux.
+
+## §383 — ERREUR du §376 corrigée : le rocher reste dans la liste (12 déc.)
+
+- L'audit du 9 déc. (§260, point 2) avait déjà établi la règle sur la Haute-Savoie : dans le poème à vers de 8 mots (« Premier tour de piste »), le vers « Aide-toi ici précisément de la pointe éloignée » ne fait 8 mots que si « Aide-toi » compte pour DEUX. Revérifié aujourd'hui sur le texte.
+- Règle complète de l'auteur :
+  - nom composé = un mot (porte-bonheur, là-bas, Haute-Savoie ; chez nous mi-chemin, demi-pas, ex-quadra) ;
+  - verbe-pronom = deux mots (Aide-toi ; chez nous Réchauffe-toi, Descends-la, Rends-lui) ;
+  - élisions séparées ; un nombre = un mot.
+- L'agent B (§376) n'avait testé que des noms composés et en avait conclu à tort que tout trait d'union compte pour un mot. Ma « révision sans rocher » était donc fausse.
+- Liste confirmée (13e mot depuis la fin, ordre du livre) : **quatre – trace – chemin – arbre – lianes – toi / au – rocher – n' – un – maître** (« toi » si 21.53 = un mot, « au » si deux).
+- Il n'y a pas de livre papier : le seul support est le PDF, sur lequel la transcription a été vérifiée mot à mot le 9 déc. L'hypothèse « erreur de transcription » (§382) est donc écartée.
+- Le balayage des rangs du §382 utilisait la règle fausse ; refait avec la règle complète, il ne change que les énigmes à verbe-pronom (Feu, Jeu) et ne fait apparaître aucune phrase non plus.
