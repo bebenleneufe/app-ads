@@ -4376,3 +4376,13 @@ Huit vues agrandies, prises tous les 45° sur le cercle de 3,1 cm autour de Roch
   - gamme comme rangs ;
   - extrêmes mélangés sur l'ordre des énigmes.
 - **Piste concrète restante : interroger les organisateurs.** La FAQ officielle répond par oui ou non aux questions précises des joueurs (lien « J'ai une question » sur le site). Les solutions de Haute-Savoie sont publiques depuis que cette chasse a été trouvée : on peut donc demander si la méthode est la même.
+
+## §387 — Charade de Du blanc au vert : et si les quatre éléments étaient des COULEURS ? (12 déc.)
+
+- Les organisateurs ne répondent pas aux questions de méthode (« Nous ne donnons aucune indication sur les méthodes de décryptage… »). L'utilisateur leur a envoyé quatre questions de nature et de terrain (phrase en français ? nombre de mètres ? un rocher parmi les repères ? route à un demi-pas de Rochefort ?). Réponse attendue.
+- Lecture nouvelle du titre : « Du blanc au vert » = du PREMIER élément au QUATRIÈME.
+  - « Mon premier a perdu sa dent » → **Blanche** (la Dent Blanche, sans sa « dent ») = blanc.
+  - « Mon quatrième lui a donné sa voix » → **vert** (« donner son feu vert » = donner son accord, sa voix).
+  - Les quatre éléments « de même nature » (FAQ Q82) seraient donc quatre couleurs, de blanc à vert. La Haute-Savoie fonctionnait déjà avec une liste de couleurs (« Orange vaudra 25… Blanc vaudra 6, Diaphane vaudra 41 »). Le Prélude dit : « Mon sixième change de couleur ».
+  - Restent : « Mon deuxième est le MIEN » et « Mon troisième est un prénom » (Rose ? Olive ? Ambre ? Jade ? Violette ?). Suites connues de blanc à vert : ceintures de judo (blanche, jaune, orange, verte) ; jetons de poker (blanc, rouge, bleu, vert). Aucune ne colle nettement aux vers 2 et 3.
+- Non résolu ; plausibilité de la lecture « couleurs » ≈ 15 %. Elle n'explique pas encore les « quatre châteaux » de l'IS 12.
