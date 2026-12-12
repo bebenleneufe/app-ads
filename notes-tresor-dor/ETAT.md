@@ -34,7 +34,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 | 2 | Inventa | Grésy-sur-Aix (vapeur Christophe Colomb) ; Verseau, Mercure, 80 km | solide |
 | 3 | Le feu sous la glace | ANTLIA → 78 km ; flèche Grésy → Grande Casse (le soleil) | solide |
 | 4 | Pas à pas | km 50, équerre, trois pas → l'Arc / Saint-Jean-de-Maurienne ; valeur du pas discutée | moyen |
-| 5 | Des paroles en l'air | « Ici le premier a laissé sa trace… illustre maison » : Humbert, Maison de Savoie | solide |
+| 5 | Des paroles en l'air | « Ici » = Saint-Jean-de-Maurienne (30 km à l'équerre du km 50 = trois pas de 10 km) ; « le premier » = Humbert ; consigne : ne plus quitter la Maison de Savoie. Pas de châteaux ici : ils sont à chercher dans la charade de l'énigme 6 (§408) | solide |
 | 6 | Du blanc au vert | rai depuis le soleil ; charade = cycle des cinq éléments (§388, ≈ 50 %) | ouvert |
 | 7 | En pleine terre | C, trière, extrêmes mélangés alignés ; gamme do → la cachée dans le texte | ouvert |
 | 8 | Jeu | château de Miolans (Sade, 143 jours ; « elle » = l'oreille percée) | solide |

@@ -4755,3 +4755,19 @@ Sources relues en entier : les 17 IS (page officielle rechargée le 12 déc., co
 
 **Estimation** : pas = 10 km ≈ 60 % ; 8,55 km ≈ 20 % ; 8 km ≈ 15 %.
 Conséquences si 10 km : demi-pas = 5 km = 3,33 cm (cercle qui passe à la Tour de Conspectus, §362) ; la portée à 5,7 cm et tout ce qui en dépend (ligne 3 au Borgey, « demi-ton ») perdent leur base.
+
+## §408 — Énigme 5, Des paroles en l'air, reprise (12 déc.)
+
+**Faits**
+- Message (vocabulaire Chappe de 1854, vérifié sur le livre, §17) : « Ici le premier a laissé sa trace / [Tu] le trouveras et ne le quitteras pas / lui et son illustre maison ». Aucun code caché en plus : les paires lues à l'envers ne donnent rien ; la case 26-26 contient à la fois « a » et « trente-huit ».
+- « Ici » = l'arrivée de l'énigme 4. La cathédrale de Saint-Jean-de-Maurienne est à 29,5 km de la flèche (19,67 cm), à hauteur du km 50,9. Humbert aux Blanches Mains, premier comte de la Maison de Savoie, y a son tombeau.
+- Avec un pas de 8,55 km, trois pas (25,65 km) tombent sur le versant du Châtel, pas à Saint-Jean.
+- Portée à 6,67 cm (flèche = fa) : sur 175 châteaux OSM, 21 tombent à ± 2,5 mm d'une note, soit le taux du hasard (15 %). Les quatre résidences de la Maison de Savoie n'y tombent pas : Charbonnières 3,00 cm ; Le Bourget 5,90 ; Chambéry 10,66 ; Montmélian 11,42. Seul Miolans (3,38) est sur une note.
+- « sa voix » et « Savoie » se prononcent pareil (grep : jamais relevé dans nos notes).
+
+**Déductions**
+- Les énigmes 4 et 5 se valident l'une l'autre avec le pas de 10 km : km 50, équerre, 30 km → Saint-Jean → Humbert, « le premier ». Solide (≈ 80 %).
+- L'énigme 5 ne contient pas quatre châteaux. Elle donne une consigne pour la suite : ne plus quitter Humbert ni sa maison. L'IS 12 dit « parvenu à mi-parcours » : les quatre châteaux sont donc à chercher juste après, dans l'énigme 6, dont la charade a quatre éléments « de même nature » (Q82). Châteaux dans la charade ≈ 65 % ; dans l'énigme 5 ≈ 20 %.
+- Le titre de l'énigme 6 prolonge la consigne : du Blanc (Humbert aux Blanches Mains) au Vert (Amédée VI, le Comte Vert).
+- « Mon quatrième lui a donné sa voix » peut se lire « lui a donné Savoie », « lui » étant Humbert, que l'on ne doit pas quitter (≈ 40 %). À exploiter dans l'énigme 6.
+- La position sur la portée ne permet pas de reconnaître un château (hasard). Les châteaux doivent être trouvés par les indices de la charade, puis notés sur la carte (IS 13).
