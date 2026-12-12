@@ -1,0 +1,581 @@
+{{homonyme|district de Wuxing}}
+
+{{Infobox Sinogramme
+|titre=wuxing
+|image = CircleOfElements3Cycles.svg
+|légende = Les cinq phases du wuxing et leurs trois cycles d'interaction.
+|c=五行|p=wǔxíng
+|w=wu³hsing²
+|y=ng⁵haang⁴
+|kanji=五行
+|romaji=gogyō
+}}
+Les '''''wuxing''''' ({{chinois|s=五行|p=''wǔxíng''}}) ou '''Cinq Phases'''<ref group=n>L'expression ''Cinq Phases'' est actuellement la plus employée dans la communauté des spécialistes, notamment par Anne Cheng, Bo Mou, Nigel Wiseman ou Paul Unschuld. On trouve aussi les traductions ''Cinq Éléments'', - ''Agents'', - ''Mouvements''.</ref> — ''feu, eau, bois, métal et terre'' — constituent un [[Concept (philosophie)|concept]] important de la cosmologie chinoise traditionnelle.
+
+Ces notions apparues à la [[période des Royaumes combattants]] ({{-s mini|V|e}}-{{-s|III|e}}), ont servi à construire un vaste système de classification et de correspondances qui, une fois unifié avec le système ''[[Yinyang]]'' et la notion de ''[[Qi (spiritualité)|Qi]]'', a eu un impact considérable sur toute l'[[Histoire des sciences et techniques en Chine|histoire de la pensée chinoise]]<ref>Deng Yu, Zhu Shuanli, Xu Peng et al 邓宇，朱栓立，徐彭，New Translator with Characteristic of Wu xing Yin Yang 五行阴阳的特征与新英译，Chinese Journal of Integrative Medicine 中国中西医结合杂志，2000, 20　(12).</ref>{{,}}<ref>Deng Yu 邓宇等，TCM Fractal Sets 中医分形集，Journal of Mathematical Medicine <<数理医药学杂志>> ，1999，12（3），264-265.</ref>{{,}}<ref>Deng Yu 邓宇,等; Fresh Translator of Zang Xiang Fractal five System 藏象分形五系统的新英译，Chinese Journal of Integrative Medicine 中国中西医结合杂志; 1999.</ref>{{,}}<ref>Deng Yu 邓宇等，Nature with Math Physics Yin Yang 数理阴阳与实质, Journal of Mathematical Medicine 数理医药学杂志, 1999 年。.</ref>{{,}}<ref>Deng Yu et al 邓宇等， 阴阳的科学本质及数理化建构，Chinese Journal of basic medicine in traditional chinese medicine <<中国中医基础医学杂志>> 1998,2:59-61.</ref>.
+ 
+Le terme ''xíng'' (行, ''marche''), souvent traduit par « élément », évoque plutôt un mode d’action qu’une matière ; il est d’ailleurs remplacé par le terme ''dé'' (德, vertu ou effet) chez [[Zou Yan]]. Néanmoins dans le ''[[Zuo Zhuan]]'', le terme ''cai'' (材, matériau) apparaît. Les éléments semblent donc pouvoir recevoir des interprétations différentes.
+
+Les cinq éléments sont mentionnés dans la langue dans l'ordre:
+# {{chinois|court=oui|s=火|p=huǒ|l=feu}}
+# {{chinois|court=oui|s=水|p=shuǐ|l=eau}}
+# {{chinois|court=oui|s=木|p=mù|l=bois}}
+# {{chinois|court=oui|s=金|p=jīn|l=métal}}
+# {{chinois|court=oui|s=土|p=tǔ|l=terre}}
+
+== Histoire ==
+Le ''[[Classique des documents]]'' ({{chinois|court=o|p=shūjīng|t=書經|s=书经}}), daté aux environs de la fin du {{-s-|IV}}, donne la première mention développée des ''wuxing''.
+
+{|class="wikitable" style="font-size: 80%;"
+|-
+|style="text-align: left;" |{{lang|zh|
+:{{nobr|一、五行}}
+:{{nobr|一曰水, 二曰火，三曰木，四曰金，五曰土}}
+:水曰潤下，火曰炎上，木曰曲直，金曰從革，土爰稼穡。
+:潤下作鹹，炎上作苦，曲直作酸，從革作辛，稼穡作甘}}。
+|
+:« Les cinq agents sont : eau, feu, bois, métal, terre.
+:Il est dans la nature de l'eau d'humidifier et de couler vers le bas; dans celle du feu de brûler et de s'élever dans les airs; dans celle du bois d'être courbé et redressé; dans celle du métal d'être ductile et d'accepter la forme qu'on lui donne; dans celle de la terre de se prêter à la culture et à la moisson.
+:L'eau qui humidifie et coule vers le bas devient salée ; le feu qui brûle et s'élève devient amer ; le bois courbé et redressé, devient acide ; le métal qui change de forme dans sa ductilité, devient âcre ; la terre, en étant cultivée, prend une saveur douce » (chap. ''Hongfan'', trad. Anne Cheng<ref name=cheng>{{Ouvrage
+ | langue = fr
+ | auteur1  = Anne Cheng
+ | titre = Histoire de la pensée chinoise
+ | éditeur  = [[Éditions du Seuil|Seuil]]
+ | année   = 1997
+ | pages totales = 657
+}}.</ref>)
+|}
+
+Comme ce texte l'indique, les ''wuxing'' sont dans un premier temps conçus comme des substances naturelles dont on retient une propriété ''dynamique'' qui peut servir à catégoriser métaphoriquement les objets et les phénomènes du monde naturel. L'écoulement est dans la nature de l'eau. Le feu est lié au processus de combustion, le bois à celui de construction, le métal à la métallurgie, la terre à l'agriculture. La notion de ''wuxing'' a parfois été traduite par Cinq Éléments, à l'image des [[quatre éléments]] constitutifs de l'univers (feu, eau, terre, air) qu'[[Empédocle]] avait distingué au {{-s|V|e}}, dans la Grèce Antique. Elle est conçue en réalité en Chine comme cinq processus servant à catégoriser les procès naturels<ref name=chen>{{Ouvrage
+ | langue   = en
+ | auteur1   = Joseph C. Y. Chen
+ | titre  = Early Chinese Work in Natural Science : A Re-examination of the Physics of Motion, Acoustics, Astronomy and Scientific Thoughts
+ | éditeur  = Hong Kong University Press
+ | année  = 1995
+ | pages totales = 300
+}}.</ref>. Le terme de {{chinois|p=''xíng''|s=行|court=oui}} qui est employé en chinois pour dénommer ces entités, signifie « marcher, aller, agir » et confirme donc leur nature dynamique.
+
+La dernière phrase citée du ''Shujing'' associe les ''wuxing'' avec cinq goûts : l'eau avec le salé, le feu avec l'amer, le bois avec l'acide, le métal avec l'âcre et la terre avec le doux. On voit mal comment ces associations pourraient être motivées. Pour le professeur Chen Chengyi<ref name=chen/> {{citation|ce sont apparemment des interprétations subjectives}} mais ajoute-il, {{citation|c'est toutefois à ces associations qu'on peut faire remonter la pseudo-science connue sous le nom de {{chinois|court=oui|s=五行学|t=五行學|p=wǔxíng xué|l=Étude des wuxing}} qui connut un grand épanouissement sous la [[dynastie Han|dynastie des Han]]}}. Sur ce modèle, une multitude de phénomènes sera organisée en classes de cinq entités, établissant des chaînes de correspondances entre le macrocosme et le microcosme, entre la nature et l'homme. Nous avons ici la racine de la vision holistique de la science chinoise.
+
+Dans le ''[[Discours des royaumes|Guoyu]]'', les ''wuxing'' sont mentionnés comme les constituants dont l’union forme  les dix-mille choses et êtres de la création. Dans le ''[[Zuo Zhuan]]'', ce sont les cinq activités. Le ''[[Xun Zi|Xunzi]]'' en fait les cinq principes du [[confucianisme|confucéen]]. Dans les [[Lüshi Chunqiu|Annales de Lü]], les Cinq phases servent déjà de catégories générales.
+
+Le ''[[Encyclopédie Guanzi|Guanzi]]'', un ouvrage de l'[[Académie Jixia]] ({{chinois|court=oui|s=稷下学派|p=jìxià xuépài}}), propose de nouvelles séries d'associations par groupe de cinq. La section 41, intitulée {{chinois|court=oui|s=五行|p=wǔxíng}}, indique<ref>{{Ouvrage
+ | langue  = en
+ | auteur1  = W. Allyn Rickett (traduction)
+ | titre   = Guanzi : Political, Economic, and Philosophical Essays from Early China, a Study and Translation
+ | éditeur  = [[Princeton University Press]]
+ | année  = 1998
+ | pages totales = 608
+}}.</ref> :
+:<small>Dans les temps anciens, Huangdi l'Empereur Jaune, afin d'accorder les cinq cloches, établit les cinq notes de musique en soufflant fort ou doucement. Il nomma ainsi les cinq cloches : la première fut appelée 'cloche verte' au 'grand son', la seconde 'cloche rouge' au 'son solennel', la troisième 'cloche jaune', 'dispersant la lumière', la quatrième 'cloche blanche' 'aveuglante dans sa brillance', la cinquième 'cloche noire' 'rassurante dans sa constance'.
+:Les cinq notes étant accordées, il établit ensuite les cinq phases ({{chinois|court=o|s=作立五行|p=zuò lì wǔ xíng}}) afin de réguler les saisons du ciel et les cinq bureaux afin de réguler les positions de l'homme. L’homme et le ciel étant en harmonie ({{chinois|court=o|s=人与天调|p=''rén yǔ tiān diào''}}) le meilleur du ciel et de la terre fut produit.</small>
+
+[[image:Wuxing fr 2.svg|thumb|Les Cinq Phases, les saisons et les directions (en Chine, le nord est disposé en bas de la page)]]
+Dans le chaos de la multiplicité des choses, la construction de classes permet de mettre un peu d'ordre. Avoir toujours cinq classes permet de fonder de grandes lignes de correspondances entre les phénomènes naturels et humains. C'est ainsi que dans son désir d'harmoniser les activités agricoles et les saisons, le ''Guanzi''  se voit obligé de créer une cinquième saison au milieu de l'été associée à la terre.
+
+Alors que les notions dynamiques occupent une place de premier plan chez les penseurs chinois (mouvements du couple ''Yin-Yang'', principe efficient du ''Qi'' animant toute chose, mutation, génération et [[étiolement]]{{etc}}), le système de classification et de correspondance des ''wuxing'' dans ses premières versions, ne donnait qu'une vision purement statique et figée du monde. Le mérite principal dont est crédité [[Zou Yan]] ([[-305]]~[[-240]]）{{chinois|court=o|s=邹衍|p=}} une figure éminente de l'Académie Jixia, est d'avoir dynamisé le système en introduisant la notion de conquête ({{chinois|court=oui|p=shèng|s=胜}}) d'une phase sur l'autre permet la transformation des phases entre elles<ref group=n>Cette notion est déjà mentionnée dans le Zuozhuan, le Mozi et le Sunzi.</ref>.
+
+Le système des correspondances établit les corrélations qui lient l'ordre cosmique des choses et l'ordre social des hommes. La fonction souveraine peut ainsi s'identifier au principe même de l'univers. L'immense grille d'interconnexions entre les êtres et les choses n'est pas le fait d'une libre volonté divine mais fonctionne comme un mécanisme naturel. Toutefois, ''ces liaisons ne sont pas de nature causale mais obéissent à des règles de similarité<ref group=n>Dans la Grèce Antique, les astrologues et les herboristes qui pratiquaient la botanique magique défendaient l'idée d'une interdépendance forte des éléments du cosmos. Ducourthial, dans ''Flore magique et astrologique de l'antiquité'' (Belin, 2003) utilise les lois de la magie dégagée par l'anthropologue Marcel Mauss (loi de contiguïté, de similarité et de contrariété) pour expliquer les pratiques magiques. Pour M. Mauss, la loi de similarité repose sur le concept de sympathie mimétique "le semblable évoque le semblable...; le semblable agit sur le semblable".</ref>.''
+:<small>« Les espèces identiques s'attirent, les Souffles identiques se combinent, les sons comparables se répondent...si on met le feu à des fagots bien alignés, le feu prendra là où le bois est le plus sec. En montagne, les nuages ressemblent à des plantes et des arbustes; près de l'eau, ils ressemblent à des écailles de poissons » (''[[Lüshi Chunqiu]]'', 呂氏春秋，trad. Marc Kalinowski)</small>
+
+La succession des dynasties répond à la succession des Cinq Phases  ''similaires'', partageant la même vertu, la même activité, la même couleur, etc.
+:<small>Chaque fois qu'un empereur ou un roi est sur le point d'accéder au trône, le Ciel ne manque jamais de faire apparaître d'abord un signe de bon augure au peuple ici-bas.</small>
+:<small>Lors de l'accession de l'Empereur Jaune, le Ciel fit apparaître des fourmis et vers de terre géants. L'Empereur Jaune dit : {{citation|C'est l'énergie ({{chinois|court=oui|p=''qi''}}) de la Terre qui l'emporte}} ({{chinois|court=o|t=土氣勝|s=土气胜|p=tǔ qì shèng}}). En conséquence, il privilégia la couleur jaune et concentra ses activités sur la terre. (''Lüshi chunqiu'', Printemps et Automne de sieur Lü, trad. Anne Cheng)</small>
+Le texte<ref>Le ''Lüshi chunqiu'', « Printemps et Automne du sieur Lü »,est une compilation rédigée dans l'entourage du fondateur de la dynastie des Qin 秦 (-220, -207)</ref> se poursuit sur le même modèle, en énumérant les dynasties successives ; [[dynastie Xia]] associée au bois, [[dynastie Shang]] associée au métal et [[dynastie Zhou]] associée au feu. Finalement ne reste plus que l'eau qui sera forcément associée à la future dynastie.
+
+{|class="wikitable centre"
+|+ Correspondance entre l'ordre de conquête des vertus (flèches blanches) et de succession des dynasties suivant le ''Lü shi chunqiu''
+|-
+!scope="col" colspan="2"| Élément
+!scope="col" colspan="2"| Dynastie
+|rowspan="6" | [[image:Wuxing.svg|150px]]
+|-
+|style="background:#FE0;color:#000;text-align:center"| 土 || Terre || 黄帝 || Huangdi
+|-
+|style="background:#0DC;color:#000;text-align:center"| 木 || Bois || 夏 || [[Dynastie Xia|Xia]]
+|-
+|style="background:#EFF;color:#000;text-align:center"| 金 || Métal || 商 || [[Dynastie Shang|Shang]]
+|-
+|style="background:#F02;color:#000;text-align:center"| 火 || Feu || 周 || [[Dynastie Zhou|Zhou]]
+|-
+|style="background:#001;color:#FFF;text-align:center"| 水 || Eau || 秦 || [[Dynastie Qin|Qin]]
+|}
+
+Lorsque la vertu d'une dynastie s'épuise, elle est supplantée par une autre, tout comme {{citation|la terre est labourée par le bois de la charrue, le bois coupé par le métal de la hache, le métal fondu par le feu, le feu éteint par l'eau et l'eau endiguée par la terre}} (A. Cheng<ref name=cheng/>). L'ordre de succession temporelle permet de définir un ordre de conquête inverse des Phases (相剋, xiangkè): <center>bois → terre → eau → feu → métal.</center>
+
+Un siècle plus tard, le mécanisme de conquête {{chinois|court=o|s=胜|t=勝|p=shèng}} des ''wuxing'' va permettre à [[Sima Qian]], l'historien du {{-s-|I}} "d'expliquer" et donc de justifier le mode de gouvernement dictatorial et répressif de [[dynastie Qin|Qin]] (qui a succédé aux Zhou).
+{|class="wikitable" style="font-size: 80%;"
+|-
+|style="text-align: left;" |{{lang|zh|
+:始皇推終始五德之傳，以為周得火德，秦代周德，從所不勝。方今水德之始，改年始，朝賀皆自十月朔。衣服旄旌節旗皆上黑。數以六為紀，符、法冠皆六寸，而輿六尺，六尺為步，乘六馬。更名河曰德水，以為水德之始。剛毅戾深，事皆決於法，刻削毋仁恩和義，然後合五德之數。於是急法，久者不赦}}
+|
+: Le Premier Empereur avança la théorie du cycle des Cinq Puissances ({{chinois|court=o|s=五德|p=wǔ dé}}), selon laquelle Zhou avait détenu la puissance du feu ({{chinois|court=o|s=周得火德|p=zhōu dé huǒ dé}}). Du fait que Qin avait supplanté Zhou et que chaque puissance succède à celle qu'elle peut conquérir, voici que commençait à prendre effet la puissance de l'Eau. Il changea le calendrier..., choisit le noir comme couleur des vêtements, bannières et drapeaux, et désigna le six comme chiffre de base : Les sceaux et les bonnets officiels mesuraient tous six pouces...Avec force, dureté et extrême sévérité, toute chose était tranchée par les lois. C'est par le châtiment et la répression, par le refus de toute humanité et bienveillance, de tout esprit de conciliation et de justice, que devait être atteint la conformité avec la position numérique assignée dans la succession des Cinq Puissances. La conséquence en fut une application des lois stricte et sans rémission. ''Shiji'', Mémoires Historiques, 6)
+|}
+
+L'inhumanité foncière du premier empereur Qin tient donc seulement à « ''la conformité avec la position numérique assignée dans la succession des Cinq Puissances'' ». Il tire son inhumanité de sa vertu ({{chinois|court=o|s=德|p=dé}}), pourrait-on dire !
+
+Les Han occidentaux qui vinrent après lui possédaient la vertu de la terre, tout comme autrefois la dynastie de l’empereur [[Shun (empereur)|Shun]], qui fut remplacée par les [[dynastie Xia|Xia]] (bois), suivis eux-mêmes des [[dynastie Shang|Shang]] (métal) puis les Zhou (feu). Après les Han occidentaux (terre) vint la dynastie Xin de l’usurpateur [[Dynastie Xin|Wang Mang]] qui possédait la vertu du bois. À sa chute eut lieu une lutte de succession : Guangwu, premier empereur des Han orientaux, fut désigné par une inscription prophétique rouge, comme il se doit pour un souverain de feu dominant le bois.
+
+Sous les Han, le système achève de se former. La notion de l’engendrement mutuel ({{chinois|court=oui|p=xiangshēng|s=相生}}), déjà évoquée dans le ''[[Encyclopédie Guanzi|Guanzi]]'', est systématisée à la fin du {{-s-|I|er}} par [[Liu Xiang (lettré)|Liu Xiang]]<ref name="ref-1" /> et Long Yin<ref name="ref-2" /> Les Cinq Phases se combinent avec le Yin et le Yang. Dans ce cycle d'engendrement ({{chinois|court=oui|p=shēng|s=生}}), chaque phase entretient un rapport privilégiée avec sa "mère" qui l'engendre. Le cycle est le suivant :
+<center>bois → feu → terre → métal → eau</center>
+
+Un système d'interprétation systématique expliquant universellement tous les phénomènes apparait dans différents textes comme le commentaire ''Dazhuan'' du ''Shangshu'', le ''[[médecine traditionnelle chinoise#La médecine antique|Huangdi Neijing]]'' ou le ''Baihutong''<ref name="ref-3" />.
+
+Une représentation du fonctionnement de l'univers accordant moins de place aux cinq phases et donnant un rôle privilégié à un Ciel doué d'intentions et de sens moral est proposée par des confucéens comme [[Dong Zhongshu]]<ref name="ref-4" />.
+
+== Cycles ==
+[[Fichier:Wuxing fr.svg|thumb|200px|Représentation des cinq phases et de leurs relations.]] 
+Selon le système intégré achevé sous les Han, tous les éléments de l’univers se répartissent entre ces cinq catégories qui composent entre eux un cycle de génération ou engendrement ({{chinois|court=oui|p=''shēng''|s=生}}) et un cycle de domination ou destruction ({{chinois|court=oui|p=''shèng''|s=勝}} ou {{chinois|court=oui|p=''kè''|s=克}}).
+
+* Cycle de génération (ou engendrement) : bois → feu → terre → métal → eau → bois
+* Cycle de domination (ou destruction) : bois → terre → eau → feu → métal → bois
+
+Tous les changements observables, suivant la loi de cause et effet, de quelque domaine que ce soit, s’expliquent par ces relations.
+
+L’ordre traditionnel d’énumération dans la langue, « métal-bois-eau-feu-terre », qui ne correspond à aucun des deux cycles ci-dessus, s'explique probablement par des considérations euphoniques ou par la correspondance avec les points cardinaux<ref group=n>En effet en chinois on ne dit pas ''ouest-est-nord-sud'' mais ''sud-nord-est-ouest'' ({{chinois|court=oui|p=nán-běi-dōng-xī|s=南北東西}})</ref> plus la terre-centre à la fin.
+
+La relation d'engendrement (ou de destruction) entre les éléments A et B est motivée par la possibilité d'effectuer une action sur A permettant de favoriser (ou d'empêcher) l'émergence de B ou d'une propriété saillante de B.
+
+=== Cycle de génération ou d'engendrement ===
+* Le BOIS peut être allumé et produit du FEU ; 
+* Le FEU peut brûler les végétaux qui deviennent de la cendre, une sorte de TERRE ; 
+* La TERRE contient des minéraux, source du MÉTAL ; 
+* Le MÉTAL peut être fondu par une forte température et devient liquide →  l'EAU ; 
+* L'EAU arrose et fait pousser les arbres  →   le BOIS.
+
+=== Cycle de domination ===
+ou de destruction (Suwen chap.24<ref name=suwen>{{Ouvrage
+| titre = Huang Di nei jing su wen, An annotated Translation of Huang Di's Inner Classic - Basic Questions, Vol. I (chapters 1 through 52)
+| éditeur = University of California Press
+| auteur = Paul U. Unschuld, Hermann Tessenow in collaboration with Zheng Jinsheng
+| année = 2011
+| pages = 798
+}}.</ref>):
+
+* Le BOIS peut puiser la TERRE ; 
+* La TERRE peut absorber l'EAU ; 
+* L'EAU peut éteindre le FEU ; 
+* Le FEU peut faire fondre le MÉTAL ; 
+* Le MÉTAL peut trancher le BOIS. 
+
+Si le dominant est faible et le dominé est fort, alors il y a "relation d'outrage" : l'élément qui doit tenir le rôle de dominant se fait dominer par l'élément qui doit tenir le rôle de dominé. En Médecine Chinoise Traditionnelle, cette relation d'outrage est l'indice de déséquilibres affectant la santé de l'individu. Par exemple, dans le cycle de domination, l'EAU est censée contrôler l'élément FEU (afin de réguler ce dernier) mais s'il y a relation d'outrage, alors c'est le FEU qui "se retourne" contre l'EAU, et domine celle-ci, ce qui va à l'encontre du bon fonctionnement du cycle. On aura alors un FEU (=Cœur) qui va assécher l'EAU (=Rein) et dérégler le cycle.
+
+== Évolution ==
+
+Dans le ''[[Shangshu]]'', ouvrage chinois le plus ancien avec le ''[[Shijing]]'' puisqu’il date théoriquement des Zhou, la dénomination « cinq éléments » apparait dans le ''Livre des [[dynastie Xia|Xia]]'' ({{chinois|s=夏書}}) et le ''Hongfan'' ({{chinois|s=洪範}}). Dans ce dernier chapitre, on explique le succès de [[Yu le Grand|Yu]] dans la lutte contre les inondations par le fait qu’il prend en considération ces Cinq éléments, au contraire de son père Gun qui a lui échoué. Néanmoins, comme le ''Shangshu'' fut reconstitué intégralement sous les Han, puis de moitié sous les [[dynastie Jin (265-420)|Jin]], il pourrait s’agir d’interpolations.
+
+:<small>Premièrement, la catégorie des cinq éléments agissants est ainsi composés : 1°l'eau, 2° le feu, 3° le bois, 4° le métal et 5° la terre. L'eau est humide et descend. Le feu brûle et monte. Le bois se courbe et se redresse. Les métaux se fondent et sont susceptibles de transformation. La terre est propre aux semences et à produire des moissons. Ce qui descend est humide et a le goût salin. Ce qui brûle et s'élève a le goût amer. Ce qui se courbe et se redresse a le goût acide. Ce qui se fond et se transforme a le goût piquant et âpre. Ce qui se sème et se recueille est doux.'' -Hongfan, Ki-tse discourant à Di-Yu de la première des Neuf Lois Fondamentales de la Bonne Gouvernance</small>
+
+Dans le ''[[Discours des royaumes|Guoyu]]'', ils sont mentionnés pour la première fois au complet comme les constituants dont l’union forme  les dix-mille choses et êtres de la création. Dans le ''[[Zuo zhuan]]'', ce sont les cinq activités. Le ''[[Xun Zi|Xunzi]]'' en fait les cinq principes du [[confucianisme|confucéen]]. Dans les [[Lüshi Chunqiu|Annales de Lü]], les Cinq éléments servent déjà de catégories générales.
+
+À la fin des Royaumes combattants, [[Zou Yan]] développe sous le nom de ''Fin et début des cinq vertus'' une théorie expliquant les successions dynastiques par la domination des éléments les uns sur les autres. Cette notion est déjà mentionnée dans le ''Zuozhuan'', le ''[[Mozi]]'' et le ''[[Sun Tzu|Sunzi]]''. Ainsi, dans le ''[[Sima Qian|Shiji]]'', on dit que [[Qin Shi Huang|Qin Shihuang]] prit la succession du dernier des Zhou (dynastie de feu) parce qu’il possédait la vertu de l’eau, élément associé au Nord et à la couleur noire, d’où la rigidité et la froide cruauté de son style de gouvernement. Les Han occidentaux qui vinrent après lui possédaient la vertu de la terre, tout comme autrefois la dynastie de l’empereur [[Shun (empereur)|Shun]], qui fut remplacée par les [[dynastie Xia|Xia]] (bois), suivis eux-mêmes des [[dynastie Shang|Shang]] (métal) puis les Zhou (feu). Après les Han occidentaux (terre) vint la dynastie Xin de l’usurpateur [[Dynastie Xin|Wang Mang]] qui possédait la vertu du bois. À sa chute eut lieu une lutte de succession : Guangwu, premier empereur des Han orientaux, fut désigné par une inscription prophétique rouge, comme il se doit pour un souverain de feu dominant le bois.
+
+Sous les Han, le système achève de se former. La notion de l’engendrement mutuel, déjà évoquée dans le ''[[Encyclopédie Guanzi|Guanzi]]'', est systématisée à la fin du {{-s-|I|er}} par Liu Xiang<ref name="ref-1" /> et Long Yin<ref name="ref-2" /> Les Cinq éléments se combinent avec le Yin et le Yang. Un système d'interprétation systématique expliquant universellement tous les phénomènes apparait dans différents textes comme le commentaire ''Dazhuan'' du ''Shangshu'', le ''[[médecine traditionnelle chinoise#La médecine antique|Huangdi Neijing]]'' ou le ''Baihutong''<ref name="ref-3" />.
+
+Une représentation du fonctionnement de l'univers accordant moins de place aux cinq éléments et donnant un rôle privilégié à un Ciel doué d'intentions et de sens moral est proposée par des confucéens comme [[Dong Zhongshu]]<ref name="ref-4" />.
+
+== Système de correspondances pentanaires ==
+Le ''[[Huangdi Nei Jing]]'' le {{cita|Classique interne de l'empereur Jaune}} développe l’idée que différentes parties du corps sont en correspondance avec divers éléments de l’univers. Le chapitre 11 du ''Huangdi neijing lingshu'' pose que<ref>{{Ouvrage |auteur1=(trad.) Paul U. Unschuld |titre=Huang Di Nei Jing Ling Shu |sous-titre=The Ancient Classic on Needle Therapy |éditeur=[[University of California Press]] |année=2016 |pages totales=798 |isbn=}}.</ref> :
+
+{{cita|l’homme est en union avec la voie céleste ; à l’intérieur du corps, il y a cinq viscères en correspondance avec les cinq sons, les cinq couleurs, les cinq époques, les cinq saveurs, les cinq positions}} (''Lingshu'' chap. 11 <ref>{{lien web
+| nom =Chinese Text Project
+| titre =  黄帝内经 → 灵枢经 →11.  经别
+| consulté le = 19/01/2018
+| url = http://ctext.org/huangdi-neijing/jing-bie/zhs
+}}.</ref>).
+
+Les chapitres 4 et 5 (intitulés 金匮真言论 et 陰陽應象大論) du ''Huangdi neijing suwen'' déroulent l’organisation du corps et de l’univers selon les Cinq agents :
+
+{{cita|Le quadrant oriental engendre le vent, le vent engendre le bois, le bois engendre l’acide, l’acide engendre le foie, le foie engendre le musculaire, le musculaire engendre le cœur…}} (''Suwen'', chapitre 5 <ref>{{Ouvrage |auteur1=Élisabeth Rochat de la Vallée, Claude Larre |titre=La vie, la médecine et la sagesse, Su Wen les onze premiers traités |éditeur=Les éditions du Cerf, Institut Ricci |année=2005 |pages totales=400 |isbn=}}.</ref>{{,}}<ref name=suwen/>).
+
+L’énumération se poursuit ainsi en plusieurs dizaines de rubriques qu’il est de coutume de nos jours de présenter sous forme d’un tableau (présentement, de six colonnes et de plus de 35 lignes).
+
+Le chapitre 10 (intitulé 五藏生成) du Suwen poursuit l’exposition du système de correspondance systématique entre les Cinq viscères pleins ''wuzang'' 五脏 et les saveurs (''wuwei'' 五味), les sites des saveurs (''wuti'' 五体) et de multiples suites de cinq catégories. Plus généralement, la médecine chinoise préscientifique a été très friande de partitions du monde en triplets (comme Ciel, Homme, Terre, ou du Triple réchauffeur [[Triple brûleur|sānjiāo]]), quadruplets (les quatre saisons, les quatre points cardinaux), quintuplets (les Cinq phases) entre diverses catégories naturelles du monde (comme les organes du corps, les planètes, les couleurs) afin de les mettre en correspondance. Ces structures servent ensuite à « expliquer » le fonctionnement du monde réel.
+
+Les nombreux classiques de médecine chinoise ont au cours des siècles accumulé la liste des « quintuplets » ou « pentanômes » (suite de cinq catégories), allongeant toujours plus le tableau des correspondances systématiques.
+Suivant les époques et les auteurs, on peut voir cependant de petites variations de sinogrammes représentant les catégories.
+
+{|class="wikitable"
+|+'''Tableau des correspondances pentanaires ''wuxing''''' ('''non exhaustif''')<ref>[[:zh:五行#五行与其他中国传统文化的关系|Wikipédia chinoise]]</ref>| 
+| align="center" bgcolor= #F5F5DC | '''Classe {{chinois|court=oui|s=五行|p=Wǔxíng}}'''
+| '''[[Bois]] <br>{{chinois|court=oui|s=木|p= Mù}}'''
+| '''[[Feu]] <br>{{chinois|court=oui|s=火|p= Huǒ}}'''
+| '''[[Terre]] <br>{{chinois|court=oui|s=土|p= Tǔ}}'''
+| '''[[Métal]] <br>{{chinois|court=oui|s=金|p=Jīn }}'''
+| '''[[Eau]] <br>{{chinois|court=oui|s=水|p= Shuǐ}}'''
+|-
+! [[Couleur]] <br>{{chinois|court=oui|s=五色 |p=Wǔ sè}}
+| {{chinois|court=oui|l=[[bleu]] à [[vert]]<ref group=n>le terme chinois [[:zh:青|青]], que l’on retrouve dans l'écriture chinoise du [[dragon azur]] associé, désigne toute la gamme de couleur du bleu au vert.</ref>|s=青|p=qing}}<br>{{Légende/Début}}{{Légende|#00933D}}{{Légende/Fin}}
+| {{chinois|court=oui|l=[[rouge]]|s=朱|p=zhu}}<br>{{Légende/Début}}{{Légende|Red|}}{{Légende/Fin}}
+| {{chinois|court=oui|l=[[jaune]]|s=黃|p=huang}}<br> {{Légende/Début}}{{Légende|Gold}}{{Légende/Fin}}
+| {{chinois|court=oui|l=[[blanc]]|s=白|p=bai}}<br>{{Légende/Début}}{{Légende|White}}{{Légende/Fin}}
+|{{chinois|court=oui|l=[[noir]]|s=玄|p=xuan}} <br>{{Légende/Début}}{{Légende|Black}}{{Légende/Fin}}
+|-
+! [[Quatre animaux|Animal symbolique]]<br>{{chinois|court=oui|s=五兽|p=Wǔ shòu}}
+| {{chinois|court=oui|l=[[dragon azur]]|s=青龙 ou 青龍|p=qīnglóng}}
+| {{chinois|court=oui|l=[[oiseau vermillon]]|s=朱雀|p=zhūquè}}
+| {{chinois|court=oui|l=[[qilin|licorne jaune]]|s=麒麟 ou 黄龙|p=qílín, huánglóng }}
+| {{chinois|court=oui|l=[[Tigre blanc de l'ouest|tigre blanc]]|s=白虎|p= báihǔ }}
+| {{chinois|court=oui|l=[[tortue noire]]|s=玄武|p= xuánwǔ }}
+|-
+! [[Calendrier chinois|Mois lunaire]]
+| {{1er}}, {{2e}}, {{3e}}
+| {{4e}}, {{5e}}, {{6e}}
+| (sans)
+| {{7e}}, {{8e}}, {{9e}}
+| {{10e}}, {{11e}}, {{12e}}
+|-
+! [[Point cardinal]] <br>{{chinois|court=oui|s=五方|p=Wǔ fāng}}
+| {{chinois|court=oui|s=东|p=dong}},<br> [[est]]
+| {{chinois|court=oui|s=南 |p=nan}},<br> [[sud]]
+| {{chinois|court=oui|s=中|p=zhong}},<br> centre
+| {{chinois|court=oui|s=西 |p=xi}},<br> [[ouest]]
+| {{chinois|court=oui|s=北|p=bei}},<br> [[nord]]
+|-
+! [[Saison]]<br> {{chinois|court=oui|s= 五季|p=Wu ji}}
+| {{chinois|court=oui|s=春|p=chun}},<br> [[printemps]]
+| {{chinois|court=oui|s=夏|p=xia}},<br>[[été]]
+| {{chinois|court=oui|s=长夏|p=changxia}},<br> inter-saisons 
+|{{chinois|court=oui|s=秋|p=qiu}},<br>[[automne]]
+| {{chinois|court=oui|s=冬|p=dong}},<br>[[hiver]]
+|-
+! Fête du [[calendrier chinois]] lunaire<br> {{chinois|court=oui|s=五节|p=Wǔ jié}}
+|  {{chinois|court=oui|s= 新年|p=xīnnián }}<br> [[Nouvel An chinois]]<br />({{1er|jour}} du {{1er|mois}})
+|{{chinois|court=oui|s=上巳 |p=shàngsì  }}<br> ''[[Xian de Shangsi|Shangsi]]'' {{lang|zh-Hant|[[wikt:上巳|上巳]]}}<br />({{3e|jour}} du {{3e|mois}})
+|{{chinois|court=oui|s=端午 |p= duānwǔ }}<br>  [[Fête des bateaux dragons]]<br />({{5e|jour}} du {{5e|mois}})
+|{{chinois|court=oui|s=七夕 |p=qīxì  }}<br> ''[[Qīxī|Qi Qiao Jie]]''<br />({{7e|jour}} du {{7e|mois}})
+|{{chinois|court=oui|s=重阳 |p= chóngyáng}}<br>  [[Fête du double neuf]]<br />({{9e|jour}} du {{9e|mois}})
+|-
+! [[Tige céleste|Tiges célestes]] <br>{{chinois|court=oui|s=天干|p=Tian gan}}
+| 1 {{chinois|court=oui|s=[[wikt:甲|甲]]|p=''[[Jia (tige céleste)|jiǎ]]''}}<br />2 {{chinois|court=oui|s=[[wikt:乙|乙]]|p=''[[Yi (tige céleste)|yǐ]]''}}
+| 3 {{chinois|court=oui|s=[[wikt:丙|丙]]|p=''[[Bing (tige céleste)|bǐng]]''}}<br />4 {{chinois|court=oui|s=[[wikt:丁|丁]]|p=''[[Ding (tige céleste)|dīng]]''}}
+| 5 {{chinois|court=oui|s=[[wikt:戊|戊]]|p=''[[Wu (tige céleste)|wù]]''}}<br />6 {{chinois|court=oui|s=[[wikt:己|己]]|p=''[[Ji (tige céleste)|jǐ]]''}}
+| 7 {{chinois|court=oui|s=[[wikt:庚|庚]]|p=''[[Geng (tige céleste)|gēng]]''}}<br />8 {{chinois|court=oui|s=[[wikt:辛|辛]]|p=''[[Xin (tige céleste)|xīn]]''}}
+| 9 {{chinois|court=oui|s=[[wikt:壬|壬]]|p=''[[Ren (tige céleste)|rén]]''}}<br />10 {{chinois|court=oui|s=[[wikt:癸|癸]]|p=''[[Gui (tige céleste)|guǐ]]''}}
+|-
+! [[Branche terrestre|Branches terrestres]]<br>{{chinois|court=oui|s=地支|p=Di zhi}}
+| 3 {{chinois|court=oui|s=[[wikt:寅|寅]]|p=''[[yin (branche terrestre)|yín]]''}}<br />4 {{chinois|court=oui|s=[[wikt:卯|卯]]|p=''[[mao (branche terrestre)|mǎo]]''}}
+| 6 {{chinois|court=oui|s=[[wikt:巳|巳]]|p=''[[si (branche terrestre)|sì]]''}}<br />7 {{chinois|court=oui|s=[[wikt:午|午]]|p=''[[wu (branche terrestre)|wǔ]]''}}
+| 11 {{chinois|court=oui|s=[[wikt:戌|戌]]|p=''[[xu (branche terrestre)|xū]]''}} — 2 {{chinois|court=oui|s=[[wikt:丑|丑]]|p=''[[chou (branche terrestre)|chǒu]]''}}<br />8 {{chinois|court=oui|s=[[wikt:未|未]]|p=''[[wei (branche terrestre)|wèi]]''}} — 5 {{chinois|court=oui|s=[[wikt:辰|辰]]|p=''[[chen (branche terrestre)|chén]]''}}
+| 9 {{chinois|court=oui|s=[[wikt:申|申]]|p=''[[shen (branche terrestre)|shēn]]''}}<br />10 {{chinois|court=oui|s=[[wikt:酉|酉]]|p=''[[you (branche terrestre)|yǒu]]''}}
+| 12 {{chinois|court=oui|s=[[wikt:亥|亥]]|p=''[[hai (branche terrestre)|hài]]''}}<br />1 {{chinois|court=oui|s=[[wikt:子|子]]|p=''[[zi (branche terrestre)|zǐ]]''}}
+|-
+! [[Planète]]<br> {{chinois|court=oui|s=五星 |p=Wu xing}}
+| {{chinois|court=oui|l=[[Jupiter (planète)|Jupiter]]|p=''[[Muxing]]''}}
+| {{chinois|court=oui|l=[[Mars (planète)|Mars]]|p=''[[Huoxing]]''}}
+| {{chinois|court=oui|l=[[Saturne (planète)|Saturne]]|p=''[[Tuxing]]''}}
+| {{chinois|court=oui|l=[[Vénus (planète)|Vénus]]|p=''[[Jinxing]]''}}
+| {{chinois|court=oui|l=[[Mercure (planète)|Mercure]]|p=''[[Shuixing]]''}}
+|-
+! Cinq Notes <br>{{chinois|court=oui|s=五音|p=Wu yin}}<br />([[système pentatonique|syst. pentatonique]])
+| {{chinois|court=oui|l=[[mi (note de musique)|mi]]|s=[[wikt:角|角]]|p=''júe''}}
+| {{chinois|court=oui|l=[[sol (note de musique)|sol]]|s=[[wikt:徵|徵]]|p=''zhǐ''}}
+| {{chinois|court=oui|l=[[do (note de musique)|do]]|s=[[wikt:宫|宫]]|p=''gōng''}}
+| {{chinois|court=oui|l=[[ré (note de musique)|ré]]|s=[[wikt:商|商]]|p=''shāng''}}
+| {{chinois|court=oui|l=[[la (note de musique)|la]]|s=[[wikt:羽|羽]]|p=''yù''}}
+|-
+| colspan="6" align="center" bgcolor= #F5F5DC |'''Médecine chinoise {{chinois|court=oui|s=中医|p=zhongyi}}'''
+|-
+! Cinq maux<BR>{{chinois|court=oui|s=五恶|p=Wǔ è}}
+| {{chinois|court=oui|l=[[vent]]|s=[[wikt:風|風]]|p=''fēng''}}
+| {{chinois|court=oui|l=[[Transfert thermique|chaleur]]|s=[[wikt:熱|熱]]|p=''rè''}}
+| {{chinois|court=oui|l=[[Eau|humidité]]|s=[[wikt:溼|溼]]|p=''shī''}}
+| {{chinois|court=oui|l=[[froid]]|s=[[wikt:寒|寒]]|p=''hán''}}
+| {{chinois|court=oui|l=sécheresse|s=[[wikt:燥|燥]]|p=''zào''}}
+|-
+! [[Viscère]] “plein”,<br> Cinq dépôts<br>{{chinois|court=oui|s=五脏||t=藏|p=Wǔ zàng}} 
+| {{chinois|court=oui|s=肝 |p=gān}},<br> [[foie]]
+| {{chinois|court=oui|s=心|p=xīn}},<br> [[cœur]] 
+| {{chinois|court=oui|s=脾|p=pí}},<br> [[rate]]  
+| {{chinois|court=oui|s=肺 |p=fèi}},<br> [[poumon]] 
+|  {{chinois|court=oui|s=肾|p=shèn}},<br> [[rein]] 
+|-
+! [[Viscère]] “creux”,<br> Cinq palais <br>{{chinois|court=oui|s=五腑|p=Wǔ fǔ}} 
+| {{chinois|court=oui|s=胆 |p=dǎn}} <br>[[vésicule biliaire]]
+| {{chinois|court=oui|s=小肠|p=xiǎocháng}} ,<br>[[intestin grêle]]
+| {{chinois|court=oui|s=胃| p=wèi}},<br>[[estomac]]
+| {{chinois|court=oui|s=大肠|p=dàcháng}},<br> [[gros intestin]]
+| {{chinois|court=oui|s=膀胱|p=pángguāng}},<br> [[vessie]]
+|-
+! Cinq [[Goût#Classification des saveurs primaires|saveurs]]<br>{{chinois|court=oui|s=五味|p=Wǔ wèi}},
+| {{chinois|court=oui|s=酸 |p=suan}},<br>[[acide]]
+| {{chinois|court=oui|s=苦 |p=ku}},<br>[[amertume|amer]]
+| {{chinois|court=oui|s=甘|p=gan}},<br> doux, [[sucré]]
+| {{chinois|court=oui|s=辛|p=xin}},<br> piquant
+| {{chinois|court=oui|s=咸 |p=xian}},<br>[[salé]]
+|-
+! Cinq [[odeur]]s <br>{{chinois|court=oui|s=五臭|p=Wǔ xiù}}
+| {{chinois|court=oui|s= 膻 |p=shān }}  <br> odeur de mouton
+| {{chinois|court=oui|s= 焦|p=jiāo }} <br>  odeur de brûlé
+| {{chinois|court=oui|s=香|p=xiāng }} <br>  parfumé
+| {{chinois|court=oui|s=腥|p=xīng }} <br> fraîchin
+| {{chinois|court=oui|s=腐 |p=fǔ }} <br> putride
+|-
+! Cinq cris<br>{{chinois|court=oui|s=五声 |p=Wǔ shēng}}
+| {{chinois|court=oui|s= 呼 |p=hū }}  <br> appel
+| {{chinois|court=oui|s= 笑|p=xiào }} <br> rire
+| {{chinois|court=oui|s=歌 |p=gē }} <br> chant
+| {{chinois|court=oui|s=哭 |p=kū }} <br> pleur
+| {{chinois|court=oui|s=呻|p=shēn }} <br> grognement
+|-
+! Cinq secrétions<br> {{chinois|court=oui|s=五液|p= Wǔ yè}} 
+| {{chinois|court=oui|s=泪|p=lèi }} <br>[[larme]]s
+| {{chinois|court=oui|s=汗|p=hàn }}  <br>[[sueur]]
+| {{chinois|court=oui|s=涎|p=xián }}  <br>[[salive]]
+| {{chinois|court=oui|s=涕|p=tì }}  <br>secrétions nasales, [[mucus]]
+| {{chinois|court=oui|s=唾|p=tuò }}  <br> crachat
+
+|-
+![[Organe]] des sens<br>{{chinois|court=oui|s=五官|p=Wǔ guān}}
+| {{chinois|court=oui|s=目 |p=mu}},<br> [[œil]]
+| {{chinois|court=oui|s= 舌| p=she}},<br>[[lèvres ]]
+| {{chinois|court=oui|s= 口 |p=kou}},<br> [[langue ]]
+| {{chinois|court=oui|s= 鼻|p=bi}},<br> [[nez]]
+| {{chinois|court=oui|s=耳 |p=er}},<br>  [[oreille]]
+|-
+! Cinq sites<br>des saveurs<br>{{chinois|court=oui|s=五体|p=Wǔ tǐ}}
+|{{chinois|court=oui|s=筋|p=jīn}},<br>[[ligament]]s, [[nerf]]s
+|{{chinois|court=oui|s=脉|p=mài}},<br>[[vaisseau sanguin|vaisseaux]]
+| {{chinois|court=oui|s=肉 |p=ròu}},<br>[[Viande|chair]], [[muscle]]
+| {{chinois|court=oui|s= 皮毛|p=pímáo}},<br> [[poils]]
+| {{chinois|court=oui|s=骨 |p=gǔ}},<br>[[os]] et [[moelle osseuse|moelle]]
+|-
+! [[Doigt]] <br>  {{chinois|court=oui|s=五指|p=Wǔ zhǐ }}
+| {{chinois|court=oui|s=食指|p=shízhǐ }} <br>[[index (anatomie)|index]]  
+| {{chinois|court=oui|s=中指|p=zhōngzhǐ }} <br>[[majeur (anatomie)|majeur]] 
+| {{chinois|court=oui|s=大拇指|p=dà mǔzhǐ }} <br>[[pouce (anatomie)|pouce]] 
+| {{chinois|court=oui|s=无名指 |p=wúmíngzhǐ }} <br>[[annulaire (anatomie)|annulaire]] 
+| {{chinois|court=oui|s=小指|p=xiǎozhǐ}} <br>[[auriculaire (anatomie)|auriculaire]] 
+|-
+! [[Dent]]
+| [[incisive]]
+| [[canine]]
+| [[molaire (dent)|molaire]]
+| [[prémolaire]]
+| [[dent de sagesse]]
+|-
+! [[Sens (physiologie)|Sens]]
+| [[vue]]
+| [[toucher]]
+| [[goût]]
+| [[olfaction]]
+| [[Ouïe (sens)|audition]]
+|-
+!Manifestation extérieure <br> {{chinois |court=oui|s=五华 |p= Wǔ huá }}
+| {{chinois |court=oui|s=爪|p=zhǎo}}   <br>ongles
+| {{chinois |court=oui|s=面|p=miàn}}   <br>lèvres
+| {{chinois |court=oui|s=唇|p=chún}}  <br> langue
+| {{chinois |court=oui|s=毛|p=máo }}  <br>poils
+| {{chinois |court=oui|s=发|p=fā}}  <br>cheveux
+|-
+!Consistance
+|mou
+|dur
+|fibreux
+|charnu
+|croquant<ref>{{Lien web|titre=Les 5 éléments|url=http://www.acupuncture-medecinechinoise.com/le-quotidien/les-5-elements/|site=Medecine Traditionnelle Chinoise|consulté le=2018-09-26}}.</ref>
+|-
+! [[Sentiment]] <br>{{chinois|court=oui|s=五志|p=Wǔ zhì}}
+| {{chinois|court=oui|s= 怒|p=nù}}  <br> [[amour]]
+| {{chinois|court=oui|s= 喜|p=xǐ}} <br>  [[joie]]
+| {{chinois|court=oui|s=思|p=sī }} <br>  réflexion, [[introspection]]
+| {{chinois|court=oui|s=悲|p=bēi}} <br> [[confusion]]
+| {{chinois|court=oui|s=恐|p=kǒng}} <br> [[peur]] 
+|-
+! [[Pouls]] <br> {{chinois|court=oui|s=五脉|p=Wǔ mài}}
+| {{chinois|court=oui|s=弦|p=xián}} <br>  tendu
+| {{chinois|court=oui|s= 洪 |p=hóng}} <br>  ample
+| {{chinois|court=oui|s= 缓|p=huǎn }} <br>modéré, paisible
+| {{chinois|court=oui|s=浮|p=fú}} <br>  superficiel
+| {{chinois|court=oui|s=沉|p=chén}} <br>  profond
+
+|-
+! [[Vertu]] [[confucianisme|confucéenne]] <br>{{chinois|court=oui|s=五常|p=Wǔ cháng }}
+| {{chinois|court=oui|l=[[Ren (confucianisme)|Humanité]]|s=仁|p=''rén''}}
+| {{chinois|court=oui|l=bienséance|s=禮|p=''lǐ''}}
+| {{chinois|court=oui|l=[[parole]]|s=信|p=''xìn''}}
+| {{chinois|court=oui|l=[[devoir]]|s=義|p=''yì''}}
+| {{chinois|court=oui|l=[[sagesse]]|s=智|p=''zhì''}}
+|-
+! [[Classiques chinois|Classiques confucéens]] <br>{{chinois|court=oui|s=五经|p=Wǔ jīng }}
+| {{chinois|court=oui|l=[[Classique de la musique]]|s=樂經|p=''Yuèjīng''}}
+| {{chinois|court=oui|l=[[Classique des rites]]|s=禮經|p=''Lǐjīng''}}
+| {{chinois|court=oui|l=[[Classique des vers]]|s=詩經|p=''Shījīng''}}
+| {{chinois|court=oui|l=[[Classique des documents]]|s=書經|p=''Shūjīng''}}
+| {{chinois|court=oui|l=[[Classique des mutations|Yi-king]]|s=易經|p=''Yìjīng''}}
+|-
+! [[Comportement]]
+| {{page h'|Contenance|contenance}}
+| [[regard]]
+| [[pensée]]
+| [[parole]]
+| écoute
+|-
+! Technique martiale
+| saisie
+| poing
+| [[paume]]
+| tranchant
+| pique
+|-
+! Aptitude
+| précision 
+| force 
+| défense 
+| [[vitesse]] 
+| [[esquive]] 
+|-
+! Animal domestique <br>{{chinois|court=oui|s=五畜|p= Wǔ chù}}
+| {{chinois|court=oui|s=犬|p= quǎn }}  <br>[[volaille]]
+| {{chinois|court=oui|s=羊 |p=yáng  }} <br>[[mouton]], [[chèvre]]
+| {{chinois|court=oui|s=牛|p=niú }} <br> [[Bœuf (animal)|bœuf]]
+| {{chinois|court=oui|s=鸡|p= jī }} <br>  [[chien]]
+| {{chinois|court=oui|s=彘|p=zhì}} <br>[[porc]]
+|-
+! [[Fruit (alimentation humaine)|Fruit]] <br>{{chinois|court=oui|s=五 果 |p=Wǔ guǒ }}
+| {{chinois|court=oui|s=李|p= lǐ}}<br>  [[poire]]
+|{{chinois|court=oui|s=杏  |p=xìng }}  <br>[[prune]]
+| {{chinois|court=oui|s=枣 |p=zǎo }}<br>  [[raisin]]
+|{{chinois|court=oui|s= 桃 |p=táo }} <br> [[Pêche (fruit)|pêche]]
+|{{chinois|court=oui|s=栗 |p=lì}} <br> [[châtaigne]]
+|-
+! [[Graine]] <br> {{chinois|court=oui|s=五谷|p=Wǔ gǔ }}
+| {{chinois|court=oui|s=麻|p=má}} <br>  [[sésame]]
+| {{chinois|court=oui|s= 麦 |p=mài}} <br> [[blé]]
+| {{chinois|court=oui|s=稷 |p=jì }} <br>  [[riz]]
+| {{chinois|court=oui|s=黍|p=shǔ}} <br>  [[avoine]]
+| {{chinois|court=oui|s=菽|p=shū}} <br> [[haricot]] ([[soja]])
+|}
+
+{| border="1" cellpadding="3" cellspacing="1" align="left" bgcolor=#F5F5DC 
+|--
+|Le système de correspondances pentanaires ''wuxing'' 五行 est un système prédéfini de catégories mis en correspondance entre le monde des phénomènes naturels extérieurs (saisons, planètes, couleurs, notes de musique, fruits, graines etc.) et le corps et l’esprit humain (viscères ''zang'' (dépôt), entrailles ''fu'' (palais), doigts, organes des sens, humeurs, etc.). La '''quête d’homologies''' entre le macrocosme et le microcosme passe par une division de toutes les entités du monde en suites de cinq catégories mises en correspondance une à une.
+|}
+
+La correspondance est parfois motivée par une certaine analogie d’aspect ou de qualité. On comprend que le Feu, soit associé au Rouge, au Sud, à l’Été, et à la Chaleur mais son association avec le Cœur, l’Intestin grêle, l’Amer et tous les autres items de la deuxième colonne du tableau n’a rien d’évident.
+L’organisation du monde en 5 catégories est une contrainte forte imposée à la nature, comme il apparait  par exemple avec la série des saisons pour laquelle une saison intermédiaire est incluse entre l’été et l’automne afin d’obtenir une suite de 5 catégories saisonnières (pour les quatre saisons).
+
+== Applications médicales ==
+À la suite du Classique interne de l’empereur jaune, Huangdi Nei Jing, un nombre considérable d’ouvrages médicaux furent composés jusqu’à la fin de l’Empire en 1911. Voyons sur quelques exemples, comment le système des correspondances était utilisé pour donner des « explications » théoriques aux phénomènes pathologiques et des justifications aux traitements proposés.
+
+- Sous la [[dynastie Sui]] (581-618), '''[[Chao Yuanfang]]''' 巢元方 a donné un traité de [[nosologie]]  (''Zhubing yuanhou lun'' 諸病源候論), qui utilise ce système « idéologique » des correspondances pour expliquer par exemple le mécanisme de la pathologie des obstructions ''bi'' 痹 (Paul Unschuld<ref name=unschuld>{{Ouvrage
+ | titre = Chinese Life Science Introductory Readings in Classical Chinese Medicine
+ | éditeur = Paradigm Publications 
+ | auteur = Paul U. Unschuld (compiled and translated by)
+  | année =2005
+  | pages   = 476
+}}.</ref> 4a, p.106). Le système des correspondances indique quels viscères pleins et creux sont frappés à quelle saison.
+
+{|class="wikitable" style="font-size: 80%;"
+|+Exemple
+|-
+|style="text-align: left;" |{{lang|zh|其以春遇痹者为筋痹.则筋屈.筋痹不已.又遇邪者.则移入肝}}
+|
+: {{cita|Si quelqu’un rencontre une obstruction durant le {{Coloré|#00933D|Printemps}}, il y aura une obstruction des {{Coloré|#00933D|ligaments}} (tendons). Dans ce cas, les ligaments sont courbés. S'il rencontre du [qi] pathogène supplémentaire, avant que l’obstruction des ligaments ne soit terminée, [la maladie] se déplacera dans le {{Coloré|#00933D|foie}}<ref>{{Ouvrage
+ | titre = 《巢氏诸病源候总论》 
+ | éditeur = ctext.org [& 63]
+ | auteur = 巢元方 [Chao Yuanfang]
+  | année = 隋 [dynastie Sui]
+  | url = https://ctext.org/wiki.pl?if=gb&chapter=316193&remap=gb
+}}.</ref>.}}
+|}
+Le texte passe en revue, successivement S={{Coloré|#00933D|printemps}}, été, inter-saison, automne, et hiver avec respectivement C={{Coloré|#00933D|foie}}, cœur, rate, poumon, rein et P={{Coloré|#00933D|ligament}}, vaisseaux, chair, peau, os.
+
+Si, à la suite de l’action des qi pathogènes du vent, du froid et de l’humide, quelqu’un est affecté par une obstruction (bi 痹) durant la saison S{{ind|i}} (avec les colonnes i=1 à 5), il subira un blocage dans le viscère creux C{{ind|i}}. S’il rencontre en plus du qi pathogène (遇邪) , alors la maladie se déplacera dans le viscère plein P{{ind|i}}. Le médecin utilise ici les correspondances entre les lignes : Cinq maux 五恶 ↔ Cinq sites 五体 ↔ Cinq dépôts 五脏(藏).
+
+C’est comme si l’affectation d’une entité placée dans le tableau, retentissait sur les autres entités en correspondance (placées dans la même colonne). Le système de correspondances fournit donc un système de corrélations systématiques entre sites et organes du corps et facteurs pathogènes externes. Mais corrélation n’est pas causalité, d’autant plus que ces corrélations sont prédéfinies et n’ont rien d’observationnelles.
+Ces correspondances relèvent donc plus de la poésie que d’une démarche scientifique visant à comprendre le monde. Mais elles permettent de satisfaire le besoin d'explications de tout un chacun.
+
+- Prenons un autre exemple de l’utilisation des tables de correspondance systématique, pris dans le 皇帝内经太素 '''[[Huangdi neijing Taisu]]''' 15 ({{s-|VII}}). Lorsque le médecin examine un patient pour poser un [[Diagnostic (médecine)|diagnostic]], il doit regarder son [[Couleur de la peau humaine|teint]] (''se'' 色), prendre son [[pouls]] (''mai'' 脉), et l'interroger pour connaître la localisation du mal. Ces trois items sont liés comme les racines et les feuilles d’une plante, {{cita|si les racines meurent, les feuilles flétrissent}}. Pour être en bonne santé, le médecin doit observer que {{cita|si le teint est bleu vert, le mouvement des vaisseaux doit être tendu comme une corde. Si le teint est rouge, le mouvement doit être comme un crochet…}}. Le texte se poursuit avec les cinq couleurs et les cinq pouls (voir Unschuld<ref name=unschuld/>, p. 153). Nous le donnons ci-dessous sous forme de tableau car le texte donne des termes éventuellement différents du tableau général ci-dessus :
+
+{|class="wikitable" align="center"
+|--align="center" bgcolor= #F5F5DC
+|'''Phase''' ||Bois ||Feu || Terre || Métal || Eau
+|rowspan="3"|[[Fichier:Wuxing fr.svg|90px]]
+|--align="center"
+|'''se 色<br>Complexion''' || qing 青<br>vert-bleu || chi 赤<br>rouge || huang 黄<br>jaune || bai 白 <br> blanc || hei 黑<br>noir
+|--align="center"
+|'''mai 脉<br>Pouls''' || xian 弦<br> corde ||gou 钩 <br>crochet || dai 代<br> intermittent || mao 毛<br>cheveu || shi 石<br>pierre
+|}
+
+Si les correspondances sont rompues alors apparaît le pathologique. Deux situations sont distinguées suivant que le pouls soit associé à une phase de destruction ou d’engendrement (suivant le schéma de la section « Cycles ») par rapport au pouls normal: si le bleu-vert est associé à un pouls tendu comme une corde (colonne du Bois), la situation est normale, s’il est associé à la Pierre (cinquième colonne de l'Eau qui engendre le Bois) alors la maladie peut être guérie, et s’il est associé au Cheveu (quatrième colonne du Métal dominant/détruisant le Bois), alors aucun espoir n'est permis, la mort arrivera. Et ''mutatis mutandis'' pour les cinq phases.
+
+- Le système des correspondances commence à être introduit dans les notices des bencao (pharmacopées) à partir du [[Bencao yan yi]] 本草衍义 de [[Kou Zongshi]] au {{XIIe siècle}}. Il connaitra un grand succès durant la période Jin-Yuan 金元 avec [[Zhang Yuansu]] et ses élèves [[Li Gao]] et [[Wang Haogu]].
+
+- Le système des correspondances est aussi utilisé par '''[[Li Shizhen]]''', le fameux médecin du {{s|XVI}} célèbre pour avoir donné dans sa pharmacopée le [[Bencao gangmu]] (1596) des raisonnements et explications théoriques<ref name=hung>{{Chapitre
+ | auteur1  = Kuang-chi Hung
+ | titre chapitre  = Within the lungs, the stomach and the mind : convergences and divergences in the medical and natural histories of Ginkgo biloba
+ | auteurs ouvrage = Howard Chiang (Edited by)
+ | titre ouvrage = Historical Epistomology and the making of Moderne Chinese Medicine
+ | éditeur = Manchester University Press
+ | année  = 2015
+}}.</ref>. Dans sa pharmacopée, il indique que les ovules du [[Gingko biloba]] sont bonnes pour les problèmes pulmonaires, qu’elles sont particulièrement efficaces pour ouvrir les canaux (méridiens) des poumons (''ru feijing'' 入肺经), à restaurer le [[qi]] pulmonaire (''yi feiqi'' 益肺气), en finir avec la toux et les difficultés de respiration (''ding chuansou'' 定喘嗽). Il utilise les noix de ginko (l’intérieur de l’ovule, nommé 白果 étymologiquement « fruit-blanc ») qui en raison de leur couleur blanche sont en relation de sympathie avec les poumons (Hung Kuang-chi<ref name=hung/>).
+Le tableau étendu des correspondances des Cinq Phases établit la correspondance verticale (dans le tableau): Métal↔ blanc↔ froid ↔ poumons, etc.
+Les noix de ginkgo étant blanches, sont ainsi en résonance avec les poumons. Elles sont donc vouées à agir sur les poumons<ref>{{Ouvrage
+| titre = 本草綱目 ; 国之一
+| éditeur =wikisource
+| auteur = Li Shizhen
+| année = [1596]
+| url  = https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E6%9E%9C%E4%B9%8B%E4%BA%8C
+}}.</ref>.
+
+L’idée d’une correspondance entre le [[microcosme]] et le [[macrocosme]] a constitué  dans les civilisations de la Méditerranée orientale et de l'Inde, l'une des grandes représentations de l'être humain face au cosmos<ref>{{Ouvrage
+ | auteur1  = P. Gignoux (ed.), avec la collaboration de P.-S. Filliozat, M. Tardieu, J.-D. Dubois et M.-J. Pierre
+ | titre   = Ressembler au monde Étude sur le microcosme et le macrocosme dans l'Antiquité orientale.
+ | éditeur  = Brepols publishers
+ | année   = 2000
+ | pages totales = 250
+}}.</ref>. Elle a perduré dans les écoles de pensées de l'Antiquité gréco-égyptienne et via [[Plotin]], elle a abouti à [[Rome]], puis à [[Florence]] avec [[Marsile Ficin]], à l'époque de la Renaissance. Le médecin [[Paracelse#Philosophie chrétienne de la nature|Paracelse]] l’a utilisée avec la notion de sympathie universelle selon laquelle {{cita|le semblable guérit le semblable}}. Pour lui, les planètes sont les organes du corps humain : la lune est le cerveau, le soleil le cœur, etc. Alors que pour le ''Huangdi neijing, Lingshu 71,'' {{cita|Le Ciel a la Lune et le Soleil. L'Homme a deux yeux}}.
+
+== Transitions dynastiques ==
+Selon le philosophe politique de l'époque des Royaumes combattants, Zou Yan, chacun des cinq éléments possède une ''vertu'' personnifiée, qui indique le destin prédestiné d'une dynastie ; en conséquence, la succession cyclique des éléments indique également des transitions dynastiques. Zou Yan prétend que le Mandat du Ciel sanctionne la légitimité d'une dynastie en envoyant des signes auspicieux auto-manifestants dans la couleur rituelle (jaune, bleu, blanc, rouge et noir) qui correspond à l'élément de la nouvelle dynastie (Terre, Bois, Métal, feu et eau). Depuis la dynastie Qin, la plupart des dynasties chinoises ont invoqué la théorie des Cinq Éléments pour légitimer leur règne<ref>{{Article|langue=en|prénom1=Chen,|nom1=Yuan|titre=Legitimation Discourse and the Theory of the Five Elements in Imperial China|périodique=Journal of Song-Yuan Studies|volume=44|numéro=1|issn=2154-6665|lire en ligne=https://www.academia.edu/23276848/_Legitimation_Discourse_and_the_Theory_of_the_Five_Elements_in_Imperial_China._Journal_of_Song-Yuan_Studies_44_2014_325-364|consulté le=2018-04-16|année=2014}}.</ref>.
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=n}}
+
+=== Références ===
+{{références |références=
+<ref name="ref-1">劉向</ref>
+<ref name="ref-2">龍飲</ref>
+<ref name="ref-3">白虎通</ref>
+<ref name="ref-4">Dai Junren, Keimatsu Mitsuo</ref>
+}}
+
+== Voir aussi ==
+=== Bibliographie ===
+{{...}}
+
+=== Articles connexes généraux ===
+{{Colonnes|nombre=2|
+* [[Zou Yan]]
+* [[Yin et yang|Yin-Yang]]
+* [[Quatre animaux]]
+* [[Tige céleste]] (tronc céleste : dix éléments)
+* [[Branche terrestre]] (rameaux terrestres : douze animaux)
+* [[Cycle sexagésimal chinois|Calendrier sexagésimal]]
+}}
+
+=== Articles connexes complémentaires ===
+De nombreuses cultures de l'antiquité ont théorisé l'existence d'éléments fondamentaux : 
+
+* Les [[quatre éléments]] de la tradition gréco-latine.
+* La [[théorie des humeurs]] défini quatre éléments fondamentaux, air, feu, eau et terre possédant quatre qualités : chaud ou froid, sec ou humide (Hippocrate)
+* Le [[Godai]] ([[Japon]]) : {{japonais|Chi|地|[[terre]]}}, {{japonais|Ka|火|[[feu]]}}, {{japonais|Fū|風|[[vent]]|peut se lire Kaze}}, {{japonais|Sui|水|[[eau]]}} et {{japonais|Kū|空|vide|peut également se lire ''sora'' ([[ciel]] ou [[paradis]]), il est parfois associé à la [[foudre]]}} ;
+* Le [[Bhuta]] de l'école philosophique hindouiste [[Sâmkhya]] défini les éléments : espace, air, feu, eau et la terre.
+* Le [[Mahābhūta]] de la tradition ([[Bouddhiste]]) défini : Āpo-dhātu (eau), Tejo-dhātu (feu), Vāyo-dhātu (air), Paṭhavī-dhātu (terre), Ākāsa-dhātu (espace) et Viññāṇa-dhātu (esprit)
+* Le [[Tattva]] ([[Hindouisme]]) : Āp (eau), Agni (feu), Vāta (air), Prithvi (terre) et Ākāśa (espace).
+* Les cinq [[Dosha]]s en médecine indienne traditionnelle ([[Ayurveda]]) : la terre, l'eau, le feu, l'air et l'éther.
+
+=== Liens externes ===
+* [http://www.iep.utm.edu/wuxing/ Article "Wuxing (Wu-hsing)" de l'Internet Encyclopdia of Philosophy (IEP)]
+* [https://www.academia.edu/23276848/_Legitimation_Discourse_and_the_Theory_of_the_Five_Elements_in_Imperial_China._Journal_of_Song-Yuan_Studies_44_2014_325-364 Chen, Yuan. "Legitimation Discourse and the Theory of the Five Elements in Imperial China."]
+* [https://www.arte.tv/fr/videos/RC-021975/les-couleurs-de-la-chine/ Les couleurs de la Chine] : Arte présente la cosmologie wuxing : 1 documentaire par couleur, soit 5 documentaires.
+{{Liens}}
+
+{{Palette|Philosophie chinoise|Astronomie et astrologie chinoises}}
+{{portail|philosophie|Chine}}
+
+[[Catégorie:Philosophie chinoise]]
+[[Catégorie:Culture chinoise]]
+[[Catégorie:Symbolique]]

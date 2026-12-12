@@ -4432,3 +4432,24 @@ Hypothèse pour la super solution : la cache est « en pleine terre » au CENTRE
 - Elle colle à la FAQ : boussole « nécessaire » (Q25), outil de mesure seulement « préférable » (Q95) — avec deux visées croisées, la mesure n'est pas indispensable —, « des repères à proximité de la cache » au pluriel (Q22).
 - Plausibilité ≈ 20 %. Elle ne dit pas quels sont les quatre repères.
 - Rappel : au bout du chemin de la Tour, un alignement nord-sud existe déjà (table d'orientation des Crozets, pylône, petit bâtiment, emplacement de la borne, §310). Il manquerait la ligne ouest-est.
+
+## §391 — Les cinq éléments dans les titres : l'ÉTOILE (domination) ; dans la charade : le CERCLE (engendrement) (12 déc.)
+
+Tableau complet récupéré sur Wikipédia (« Wuxing (cosmologie) », source brute : `sources/wuxing_wikipedia_fr_raw.txt`). Lignes : couleur, animal, mois, point cardinal, saison, tiges, branches, planète, note, maux, viscères, saveurs, odeurs, **cris** (appel, rire, chant, pleur, grognement), sécrétions, organe des sens, doigt, **dent** (incisive, canine, molaire, prémolaire, dent de sagesse), sens, sentiment, pouls, vertu, comportement…
+
+**Les titres expriment le cycle de DOMINATION** (celui qui se dessine en étoile à cinq branches) :
+- « Le feu SOUS la glace » : l'Eau domine le Feu (l'eau éteint le feu) ; le dominé est « sous ».
+- « DU blanc AU vert » : le Métal domine le Bois (le métal coupe le bois).
+- « En pleine terre » : la Terre.
+- Chaîne de domination complète : Métal → Bois → Terre → Eau → Feu (→ Métal). Les trois titres la couvrent en entier : [Métal → Bois] + [Terre] + [Eau → Feu]. Dans l'ordre de résolution, « Du blanc au vert » (6e) et « En pleine terre » (7e) se suivent, comme Bois → Terre dans la chaîne.
+
+**La charade exprime le cycle d'ENGENDREMENT** (celui qui se dessine en cercle), §388 : Eau → Bois → Feu → Terre, refermé par « rai (ré, Métal) vers l'ombre (Eau) ».
+
+**Étoile + cercle = le pentacle**, c'est-à-dire le visuel d'Inventa (une étoile à cinq branches dans un cercle) et l'amulette. Les deux cycles du pentagramme sont donc tous les deux écrits dans le livre : l'étoile dans les titres, le cercle dans la charade. ≈ 55 % que ce soit voulu.
+
+**Suites de notes correspondantes** (Bois = mi, Feu = sol, Terre = do, Métal = ré, Eau = la) :
+- cercle (charade) : la – mi – sol – do – ré ;
+- étoile (titres) : ré – mi – do – la – sol.
+Aucun sens établi. « la mi sol do ré » peut s'entendre « l'ami, sol doré » (le trésor d'or ?), mais c'est une lecture d'oreille, sans valeur de preuve.
+
+À creuser : ce que l'auteur fait de ces deux cycles pour la fin (ordre de visite ? directions est / sud / centre / ouest / nord ? notes sur la portée ?).
