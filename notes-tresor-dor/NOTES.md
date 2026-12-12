@@ -4489,3 +4489,12 @@ Aucun sens établi. « la mi sol do ré » peut s'entendre « l'ami, sol doré �
 - Plausibilité ≈ 35 %. Faiblesses : « cinquantaine » et « quadra » sont lus comme des arrondis ; l'ordre des énigmes (la 7e reviendrait sur un point de la 4e).
 
 **Noté sans le retenir** : si « ton arc » est le Grand Arc au milieu de la flèche, « en trois pas » donnerait un pas de 13 km (39 / 3). Le sommet du Mont Tournier est à 4,36 cm de Rochefort, soit un demi-pas de 13,1 km. Mais ce pas ne colle pas aux lignes de la portée (5,7 cm), et le Mont Tournier a été écarté (§351). Ne pas surinterpréter.
+
+## §394 — PDF du livre et dessins enregistrés ; visuel d'En pleine terre (12 déc.)
+
+- Le PDF fourni par l'utilisateur est copié dans `sources/livre_savoie.pdf` (exclu de git : livre du commerce). Les dix dessins des pages de gauche sont extraits dans `sources/visuels/` (un fichier par énigme). Ne plus les redemander.
+- Visuel d'En pleine terre (p. 8) : un grand chevron à angle droit, pointe en haut, symétrique (deux bras à 45°). À l'intérieur, sur l'axe, une petite note ronde traversée d'un court trait horizontal (un do sur sa ligne supplémentaire : « De C »). La note est à ≈ 47 % de la hauteur du chevron, donc presque à mi-hauteur. Rappel : la FAQ Q69 exclut toute mesure sur les illustrations.
+- Corrections de l'utilisateur :
+  - « salutation au soleil = se tourner vers le sud » était faux : le soleil n'est au sud qu'à midi. Dans la chasse, le soleil est la Grande Casse ;
+  - on ne creuse pas à la Tour de Conspectus, site archéologique. L'idée « l'angle droit = un coin de la tour » est abandonnée.
+- Reste de la lecture « terrain » d'En pleine terre : seulement l'observation que « C » est l'initiale de Conspectus et que conspectus signifie « regard » (« De C, regarde… »). Non exploitable en l'état.

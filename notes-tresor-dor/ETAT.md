@@ -1,6 +1,6 @@
 # Le Trésor d'or en Savoie — état au 12 décembre 2026
 
-Chasse Grimoire et Elixir (2021), toujours en cours d'après le site officiel. Carte Michelin 333, 1 cm = 1,5 km. Seul support : le PDF du livre (pas de livre papier) ; la transcription `sources/livre_savoie.txt` a été vérifiée mot à mot.
+Chasse Grimoire et Elixir (2021), toujours en cours d'après le site officiel. Carte Michelin 333, 1 cm = 1,5 km. Seul support : le PDF du livre (pas de livre papier), copié dans `sources/livre_savoie.pdf` (non versionné) ; la transcription `sources/livre_savoie.txt` a été vérifiée mot à mot. Les dix dessins sont dans `sources/visuels/` : ne plus les redemander.
 Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annoncer une « découverte », chercher dans NOTES.md si elle y est déjà.
 
 ## 1. Règles fixées (ne plus les remettre en cause)
@@ -13,7 +13,8 @@ Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annon
 - Le message de « Des paroles en l'air » se compte décodé, sans « Tu ».
 
 **Terrain (FAQ et utilisateur)**
-- Terrain public, plat. Pas de bord de falaise ni de pente raide, pas de ruine.
+- Terrain public, plat. Pas de bord de falaise ni de pente raide, pas de ruine : la Tour de Conspectus est un site archéologique, on n'y creuse pas, ni dedans ni contre ses murs.
+- « Face au soleil » ne veut pas dire « au sud » (ce n'est vrai qu'à midi). Dans la chasse, le soleil est un lieu : la Grande Casse.
 - Lieu agréable (nature, patrimoine, point de vue), calme, à pied. Pas d'autoroute, de zone d'activités ni de hameau.
 - Pas au pied d'une curiosité nommée ou balisée, ni sur un sentier fréquenté (Pierre qui Vire, Pierre Chapautée, signal du Mont Tournier, stèle des Fils, la Tour elle-même).
 - La FAQ exclut les églises et les temples ; une croix de chemin n'est pas exclue.
