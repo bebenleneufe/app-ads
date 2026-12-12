@@ -4122,3 +4122,10 @@ Plausibilité ≈ 7 %.
   - **3,33 cm** : à 45,60322 / 5,66459 (vers Saint-Genix) et à 45,62458 / 5,69912 (près du Borgey).
 - Tous ces points sont sur la chaussée (domaine public non cadastré) au milieu de parcelles privées. Aucune forêt publique à moins de 150 m. Rien de remarquable.
 - La plaquette des cadrans parle de la « proximité avec le Chemin de Saint-Jacques » : le chemin est donc proche, sans passer par le village. Lecture « compter le demi-pas le long du GR 65 » : rien de concluant ; ≈ 3 %.
+
+## §366 — « Rends-lui hommage » = l'étoile à 17 h 55 du cadran sud de l'église (utilisateur, 12 déc.)
+
+- L'hommage à Mandrin est connu : le pentagramme placé à 17 h 55 sur le cadran méridional de l'**église Saint-Blaise** de Rochefort (OSM 45,58203 / 5,72225), « clin d'œil à l'enlèvement » de Mandrin (plaquette, §234).
+- Le « là » de Droit au but est donc l'église elle-même. Elle est à 76 m à l'est du point utilisé jusqu'ici (45,5822 / 5,72131), soit 0,05 cm sur la carte : les résultats précédents ne changent pas.
+- Distances depuis l'église : Tour de Conspectus 4,84 km = **3,23 cm** ; 2,85 cm plein nord → 45,62069 / 5,72225.
+- Remarque : le cadran est en hauteur sur le mur de l'église, donc pour le lire on « lève la tête ». Ce rapprochement est noté seulement : l'ordre des vers (« compte un demi-pas » puis « lève la tête ») ne s'y prête pas bien.
