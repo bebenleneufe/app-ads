@@ -5329,3 +5329,38 @@ Image : `bornet_edicule_streetview.jpg` (capture d'écran de l'utilisateur).
   3. « la route s'arrête » aux Sérus, puis à pied : la Pierre qui Vire (symbole 3) ;
   4. la dalle à rigole voisine, ou la carrière (symbole 4).
 - Reste que la Pierre qui Vire est sur une micro-parcelle privée et très fréquentée : le point où creuser doit se déduire de la super solution, à partir d'un de ces repères.
+
+## §447 — Remarques de l'utilisateur et étude de toponymie de Saint-Maurice-de-Rotherens (13 déc.)
+
+**Utilisateur**
+- Il existe bien des fours à bois à bouche « en arche » comme le symbole 1 (photo envoyée) : le four du Bornet reste possible.
+- Ne pas se focaliser sur la Pierre qui Vire : il n'y croit pas beaucoup.
+- Depuis le four du Bornet on ne voit ni le Mont Tournier ni une forme proche du symbole 2 (la vue ressemblante est celle du chemin des Sérus, plus haut).
+- Il fournit une étude : Charles Vianey, « Toponymie de St-Maurice de Rotherens », 15 juin 2010, 30 pages. Copiée dans `sources/toponymie_saint_maurice_vianey_2010.pdf` (et `.txt`).
+
+**Ce que dit l'étude (citations ou résumés fidèles)**
+- **Le Borgey** : « En 1730 il s'appelait **Tête Dure** » (parcelles 1130-1149 de l'ancien cadastre). À rapprocher de « Lève la tête ». C'est au nord du Borgey que la route s'arrête sur la Michelin.
+- **Terrailler (le)** : « peut-être dérivé d'un verbe signifiant remuer la terre […]. Le Terrailler est une ancienne voie romaine. » (confirme le §421).
+- **Bornet (le)** : fontaine à tuyau (*bornyô*), ou nom de famille. « Grand St-Maurice » = les hameaux du Borgey et du Bornet.
+- **Puits sans Fond (le)** : « gouffre étroit et profond au-dessus du village du Bornet », dans les bois, exploré par des spéléologues.
+- **Pierre Historique ou Pierre du Mulet (la)** : « ensemble naturel de grosses pierres pouvant faire penser à un dolmen » ; située au lieu-dit **Mollard Rocher** (mollard = butte).
+- **Pierre Vire (la)** : pierre de 2 m « en forme de toupie, au bord d'une falaise » ; le sol voisin est « une dalle calcaire […] creusée de rigoles rectilignes profondes, stade initial d'un champ de lapiés ». Les rigoles sont donc naturelles : **mon rapprochement « rigole = carrière » (§436) est à retirer.**
+- **Pierre Chapotée (la)** : « grosse pierre semblant avoir été grossièrement taillée ».
+- **Tine (la)** : cuve, « légère dépression » du terrain. **Crozet** : petit creux. **Selliers (les)** : creux d'effondrement ovale de 50 m sur 20, profond de 3 à 8 m, au sud du col du Tournier. **Table (la)** : rocher en forme de table. **Golet a Lours** : abri sous roche. **Quatre Chemins (les)** : croisement de deux chemins forestiers.
+- **Dradet (la)** et « Cabane de la Dradet » à Cupied ; « la Télégraphie sans Fil, le Fil » à la Charpine (c'est le site des Fils).
+- Les Sérus (A 63 à A 106, patois *lè Séru*) : pas d'explication donnée.
+
+**Lieux-dits situés (cadastre, centres de parcelles)**
+| Lieu-dit | Parcelles | Position | Distance au belvédère des Fils | Distance à l'église |
+|---|---|---|---|---|
+| la Charpine (le Fil) | A 165-186 | 45,6295-45,6319 / 5,687-5,690 | 150-350 m | 5,9-6,1 km |
+| la Gouvatière | A 187-191 | 45,634-45,636 / 5,690-5,691 | 200-390 m | 6,3-6,4 km |
+| **Mollard Rocher** | A 192-211 | 45,633-45,636 / 5,692-5,693 | 370-560 m | 6,1-6,4 km |
+| la Tine | A 157-164, 448-457 | 45,632-45,634 / 5,696-5,699 | 640-810 m | 5,8-6,05 km |
+| les Sérus | A 63-106 | 45,637-45,638 / 5,697-5,701 | 870-1 180 m | 6,3-6,5 km |
+- Terrain communal au bout du chemin des Sérus : A 63 (pâture, 7 065 m²) à 15 m du bout de la route, A 64 (taillis, 1,66 ha) à 30 m ; A 212-213 au Vernay.
+
+**Déductions**
+- Le nom « Mollard Rocher » réunit une butte (symbole 2) et un rocher (symbole 3, et le mot « rocher » de la liste), et il porte un amas de pierres « en dolmen » (une masse ouverte par en dessous : la forme du symbole 1). Avec « la Tine » voisine (une dépression : symbole 4), on a quatre correspondances de sens en moins d'un kilomètre, entre le belvédère des Fils et le chemin des Sérus. À vérifier entièrement ; ≈ 30 %.
+- « Tête Dure » pour Le Borgey : appui possible pour « Lève la tête, la route s'arrête » au bout de la route du Borgey (≈ 30 %) ; suppose que l'auteur ait lu cette étude ou une source proche.
+- Rendu LiDAR des Sérus non obtenu (serveur IGN en échec).
