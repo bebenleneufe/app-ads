@@ -50,10 +50,12 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 
 ## 3. La destination (Droit au but)
 
-- Sur la Michelin, trois endroits seulement ont une route qui s'arrête près des cercles du demi-pas (§362, §369) : la Tour de Conspectus (3,33 cm), le tunnel de Dullin sur l'A43 (2,85 cm) et l'aire de covoiturage de Val Guiers (3,33 cm). Les deux derniers sont écartés (autoroute, zone d'activités).
-- **Bout du chemin de la Tour (Saint-Maurice-de-Rotherens)** : seul lieu qui réunit la distance, une route qui s'arrête, un terrain public et un lieu agréable. C'est aussi là que mène la lecture « tête de strophe » de l'utilisateur (demi-pas = remonter à la ligne 3 ; « lève la tête » = début de la portée, la barre par le Borgey et Conspectus), qui ne dépend pas de la valeur du pas.
-- **Visite du 11 déc.** : rien de remarquable. Pas de rocher digne d'une fin de chasse, pas de lianes dans le bosquet, pas de borne. La borne IGN (disparue) était au bord d'une pente raide. Un mètre au nord du poteau du chemin tombe sur la route. Les fils électriques longent le chemin.
-- **Écartés après examen** : belvédère des Fils (falaise, fouillé), Mont Tournier et Pierre Chapautée, « la Montagne » au nord de Rochefort (rien sur la carte, piste qui continue), Marcieux, source de la Lavanche, croix de Sasseigne, grotte de Mandrin, Val Guiers, tunnel de Dullin, croisements avec le GR 65.
+- Demi-pas = 5 km = 3,33 cm depuis l'église de Rochefort. Sur la Michelin, la seule route qui s'arrête sur ce cercle dans un lieu acceptable est celle de la **Tour de Conspectus** (4,84 km ; ≈ 45 %, §413). Val Guiers (parking, zone d'activités) et le tunnel de Dullin (cercle de 2,85 cm) sont écartés.
+- L'ancien croisement « rai + barre + cercle » au chemin de la Tour n'existe plus : le rai passe par Miolans et Yenne (§409), la barre venait de la portée à 5,7 cm.
+- Le texte ne décrit pas la marche. Comme en Haute-Savoie, elle doit venir du dessin (quatre repères dans l'ordre) puis de la super solution, à partir du dernier repère. Là-bas le lieu final était banal et à l'écart du chemin.
+- **Crête du Mont Tournier** (≈ 25 %) : elle revient comme point C de l'énigme 7 (§410) et comme meilleure ressemblance avec le dessin (grotte ou stèle, butte, bloc, creux, §109 et §413). Elle est à 4,38 cm de Rochefort, donc pas à un demi-pas : ce serait la suite à pied, depuis le plateau.
+- **Visite du 11 déc. au bout du chemin de la Tour** : rien de remarquable. Pas de rocher digne d'une fin de chasse, pas de lianes dans le bosquet, pas de borne (la borne IGN, disparue, était au bord d'une pente raide). Un mètre au nord du poteau tombe sur la route. Les fils électriques longent le chemin.
+- **Écartés après examen** : belvédère des Fils (falaise, fouillé), « la Montagne » au nord de Rochefort, Marcieux, source de la Lavanche, croix de Sasseigne, grotte de Mandrin, Val Guiers, tunnel de Dullin, croisements avec le GR 65. Le signal du Mont Tournier et la Pierre Chapautée sont écartés comme points où creuser (§351), pas comme repères.
 
 ## 4. La super solution : non validée
 

@@ -4852,3 +4852,25 @@ Déjà noté au §85 (7 déc.) : le rai Grande Casse → Miolans porte La Forest
 - « Si… hors de portée » se lit aussi sur la portée : Rochefort est juste au-delà de la ligne du SI et avant le début de la flèche (≈ 30 %, joli mais sans conséquence).
 - Le visuel, un cercle et son centre, appelle le cercle d'un demi-pas autour de Rochefort (idée de l'utilisateur, §286). Avec le pas de 10 km : rayon 5 km = 3,33 cm. La Tour de Conspectus est à 4,84 km de l'église (3,23 cm).
 - Rien dans cette énigme ne donne la direction du demi-pas. Les « indices » restent ceux déjà relevés.
+
+## §413 — Énigme 10, Droit au but, reprise (13 déc.)
+
+**Modèle de la Haute-Savoie (relu dans les solutions officielles)**
+- La dernière énigme y menait à un lieu par des jeux de mots sur des noms (Ombre, Cons-Sainte-Colombe), puis à un chemin nommé trouvé hors de la carte (« change d'échelle » → chemin du Pré de la Dame), puis à un **poteau de randonnée**.
+- Le dessin donnait les repères dans l'ordre de la marche : des rochers derrière le poteau, deux buses en béton, un ruisseau à longer, la borne 213. La super solution partait du dernier repère (5 m à l'est de la borne).
+- Le lieu final était banal (un ruisseau, des buses, une borne), à l'écart du chemin.
+
+**Faits pour la Savoie**
+- Demi-pas = 5 km = 3,33 cm depuis l'église de Rochefort (§407, §412). La route doit être visible sur la Michelin (Q83).
+- Sur la Michelin (tour complet de l'anneau, §369), une seule route s'arrête sur ce cercle dans un lieu acceptable : celle de la Tour de Conspectus (4,84 km de l'église). L'autre est le parking de Val Guiers (écarté).
+- OSM compte 178 bouts de voie entre 4,7 et 5,3 km de l'église : inutilisable sans le filtre de la Michelin. Noms relevés sur l'anneau, sans suite : Impasse des 4 Pierres (5,08 km, cap 278°), Route de Sainte-Colombe (5,26 km, cap 273°), Route du Mont Tournier.
+- Repères cartographiés (OSM) le long de la crête du Mont Tournier, du nord au sud : grottes de Recorba et de Glaize (1,16 km au nord du sommet), Pierre Chapautée (0,25 km), sommet (877 m), Pierre qui Vire (0,44 km au sud), croix de la Dronière, col du Mont Tournier (0,79 km). Déjà rapprochés du dessin aux §109-110 et §348-350.
+- Le sommet du Mont Tournier est à 6,57 km de l'église (4,38 cm) : ce n'est pas un demi-pas. D'après le croquis IGN (§349), un chemin carrossable s'y arrête.
+
+**Déductions**
+- Sur la carte, l'énigme 10 désigne toujours le bout de route de la Tour de Conspectus (≈ 45 %). Ce qui a changé : l'ancien croisement « rai + barre + cercle » n'existe plus (le rai passe maintenant par Miolans et Yenne, la barre venait de la portée à 5,7 cm). Il reste le cercle, la route qui s'arrête, « le tour est joué », la plaque Mandrin à la clé.
+- Le texte ne décrit pas la marche. Comme en Haute-Savoie, elle doit être donnée par le dessin (quatre repères dans l'ordre) et finie par la super solution, à partir du dernier repère.
+- Le Mont Tournier revient par deux voies indépendantes : comme point C de l'énigme 7 (§410) et comme meilleure ressemblance avec le dessin (grotte ou stèle, butte, bloc, creux, dans l'ordre du sentier). Mais il n'est pas à un demi-pas. Lecture possible : la route s'arrête sur le plateau (Tour, Rives), et « l'aventure pédestre » monte ensuite par le sentier balisé vers la crête (≈ 25 %).
+- La règle « pas de cache au pied d'une curiosité » (§351) reste valable pour le point où l'on creuse. Elle n'interdit pas que ces curiosités soient les repères du dessin : en Haute-Savoie, on creusait à 5 m du dernier repère, à l'écart du chemin.
+
+**À vérifier sur la Michelin** : une route s'arrête-t-elle près du triangle du Mont Tournier ? Et le sentier de la crête y est-il dessiné ?
