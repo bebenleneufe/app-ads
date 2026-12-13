@@ -5691,3 +5691,22 @@ Carte de situation de « la Roche » par rapport à la Tour, Mauchamp, le villag
 - Les autres fronts de carrière de la base sont tous à Champagneux et Murs-et-Gélignieux (pied de la falaise des Fils), hors commune.
 - Intérêt : le symbole 4 du dessin est le pictogramme « carrière » (§432, ≈ 85 %). Sur ce versant on aurait, de haut en bas : la butte fossoyée de Mauchamp (symbole 2 ?), les rochers de la Roche et « la Table » (symbole 3 ?), la carrière de Rivoire (symbole 4). Le symbole 1 reste sans candidat. Hypothèse à vérifier, ≈ 10 % en l'état.
 - À faire : relief LiDAR et photo aérienne de la carrière ; chemins qui y mènent depuis la Tour, Mauchamp et le village ; pentes ; savoir si la Michelin y imprime quelque chose (l'utilisateur n'a vu qu'un seul U, aux Fils).
+
+## §470 — La carrière de Rivoire, examinée (13 déc.)
+
+Images : `rivoire_carriere_plan.jpg`, `rivoire_carriere_lidar.jpg`, `rivoire_carriere_ortho.jpg` (points rouges : fronts de taille de la BD TOPO).
+
+**Faits**
+- La carte de l'IGN y écrit « **Carr.** ». C'est une vraie carrière à deux niveaux, ouverte dans le versant juste au-dessus de la **route de Saint-Maurice** (la route de Gresin au village), dans le virage où cette route franchit le **ruisseau des Rives**.
+- Accès : une piste part de la route dans le virage (surlargeur en gravier visible, ≈ 45,6079 / 5,6983), monte au carreau bas (≈ 530 m, vers 45,6088 / 5,6972), puis au carreau haut (≈ 45,6096 / 5,6975).
+- Photo aérienne : roche à nu, claire, sur les deux carreaux ; un petit édicule ou dépôt sur le carreau haut ; pas de végétation installée. La carrière sert encore ou a servi récemment (dépôt communal probable). Autour : taillis, et un pré à l'est.
+- Relief : deux fronts en fer à cheval, hauts de plusieurs mètres ; carreaux plats. Hors des carreaux, la parcelle A 1461 est raide (pente médiane 36 %, 86 points sur 135 au-dessus de 30 % ; altitudes 497 à 565 m).
+- Foncier : A 1458 à A 1461, lieu-dit Rivoire, commune de Saint-Maurice-de-Rotherens (3,7 ha en tout).
+- Distances : 3,5-3,6 km de l'église de Rochefort ; 1,4 km à vol d'oiseau du bout du chemin de la Tour ; 550 m du village par la route.
+- Vianey : Rivoire = « lieu où poussent les chênes » ; rien sur la carrière.
+
+**Lecture**
+- Pour : terrain communal ; une carrière réelle, donc le sens exact du symbole 4 ; des carreaux plats ; un franchissement de ruisseau par la route à 100 m (à rapprocher du symbole 1, que l'utilisateur lisait d'abord comme un pont) ; au-dessus, les rochers de la Roche.
+- Contre : c'est en bord de route, pas au bout d'une « aventure pédestre » ; une carrière qui sert de dépôt n'a rien d'un lieu agréable, et creuser sur un carreau de roche est impossible (il faudrait le remblai ou le bord) ; fronts de taille = petites falaises ; rien n'indique que la Michelin l'imprime (FAQ : la route qui s'arrête doit y être, pas la carrière).
+- Estimation : ≈ 7 %. Elle vaut surtout comme repère possible (symbole 4) sur un trajet à pied qui descendrait de Mauchamp ou du village par le GR 65, pas comme lieu de cache.
+- À vérifier par l'utilisateur : Street View au virage de la route de Saint-Maurice (≈ 45.6079, 5.6983) ; la forme du passage du ruisseau sous la route.
