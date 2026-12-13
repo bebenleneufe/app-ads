@@ -38,7 +38,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 | 6 | Du blanc au vert | rai du soleil par Miolans (cap 291°) : La Forest et Volontaz sont dessus à moins de 50 m, seul alignement de trois châteaux avec le soleil sur 116 (§409, ≈ 60 %) ; charade = les quatre châteaux, non fixée ; ancienne lecture « cinq éléments » (§388) en réserve | ouvert |
 | 7 | En pleine terre | trière = Grésy ; C à deux pas. Piste (§410, ≈ 35 %) : C = sommet du Mont Tournier (19,83 km de Grésy), extrêmes mélangés = Saint-Jean-de-Chevelu, où le milieu tombe sur le rai à 135 m près ; gamme do → la cachée dans le texte | ouvert |
 | 8 | Jeu | château de Miolans (Sade, 143 jours ; « elle » = l'oreille percée), premier château vers le soleil en remontant le rai ; 73412 lu à rebours après 73 = 73214, Rochefort (§411) | solide |
-| 9 | Poursuis… | Rochefort (Mandrin, 1755) ; l'hommage = l'étoile à 17 h 55 du cadran de l'église Saint-Blaise | solide |
+| 9 | Poursuis… | Rochefort (Mandrin, 1755) ; l'hommage = l'étoile à 17 h 55 du cadran de l'église Saint-Blaise ; le visuel (cercle et centre) appelle le cercle d'un demi-pas, 3,33 cm (§412) | solide |
 | 10 | Droit au but | un demi-pas depuis Rochefort jusqu'à une route qui s'arrête | ouvert |
 
 - **Valeur du pas (§407)** : 10 km ≈ 60 % (80 = 50 + 30, les 30 en trois pas ; seul calcul qui part du pas de géant, IS 10). 8,55 km ≈ 20 % (portée ajustée sur nos lieux, sans dérivation). 8 km ≈ 15 %. « Trois pas jusqu'à l'Arc » ne tranche pas : l'Arc est à 26,9 km de la flèche au km 50 et à 30 km du km 56 au km 60.

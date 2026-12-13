@@ -4834,3 +4834,21 @@ Déjà noté au §85 (7 déc.) : le rai Grande Casse → Miolans porte La Forest
 - Réserve : le rai a été tracé par Miolans ; que Miolans soit sur le rai ne prouve donc rien de plus. Ce qui est indépendant, c'est Sade (143 jours) et l'IS 14.
 - Passage à l'énigme 9 : « Descends-la du rocher » → ROCHEfort ; 73412 → 73214. Les deux désignent Rochefort (≈ 85 %).
 - Toujours sans emploi : « 143 journées précisément » (l'équivalent du « vaudra 41 » de Haute-Savoie ?), « oreille percée » (pourquoi ces mots), « Elle t'en saura gré ».
+
+## §412 — Énigme 9, Poursuis cette étonnante aventure, reprise (13 déc.)
+
+**Faits (déjà établis, relus)**
+- Mandrin est arrêté au château de Rochefort dans la nuit du 10 au 11 mai 1755 : « Si, rusé, il s'était caché hors de portée, jamais il ne se serait arrêté ». L'énigme 8 y mène aussi (73214, « rocher »).
+- « Rends-lui hommage, remonte le temps » : l'étoile à 17 h 55 du cadran sud de l'église Saint-Blaise (§366). « Point de trésor d'or ici » : le visuel ☉ est le symbole de l'or et du soleil, un cercle avec son point (§145).
+- « Des indices… la bonne voie » : sur place, le cadran ouest donne l'azimut de Compostelle (§363) et les plaques « Sur les terres de Mandrin » jalonnent l'Avant-Pays, dont une à la Tour de Conspectus avec une clé (§367).
+- Sur la portée à 6,67 cm, Rochefort est à 14,07 cm de la flèche (ligne du si : 13,33) et à 7,7 km en arrière du départ de la flèche.
+
+**Vérifications du jour**
+- Le 11 mai à 17 h 55 solaires, à Rochefort, le soleil est à l'azimut 281,9° (hauteur 13,5°) ; l'ombre pointe donc vers 101,9°. **La Grande Casse, le « soleil » de la chasse, est au cap 102,8° depuis Rochefort : 0,9° d'écart.** L'azimut avait été calculé au §2430 puis retiré, sans ce rapprochement. Sur l'année, l'ombre de 17 h 55 balaie de 83° à 106° : une chance sur dix environ de tomber à 1° près. Coïncidence possible.
+- Un demi-pas (5 km) dans ces deux directions : Le Terreau (Novalaise) côté ombre, route de Layat (Saint-Genix) côté soleil. Deux hameaux, rien de notable.
+
+**Déductions**
+- L'énigme tient (≈ 90 %). Le point « là » de l'énigme 10 est Rochefort, au plus précis l'église.
+- « Si… hors de portée » se lit aussi sur la portée : Rochefort est juste au-delà de la ligne du SI et avant le début de la flèche (≈ 30 %, joli mais sans conséquence).
+- Le visuel, un cercle et son centre, appelle le cercle d'un demi-pas autour de Rochefort (idée de l'utilisateur, §286). Avec le pas de 10 km : rayon 5 km = 3,33 cm. La Tour de Conspectus est à 4,84 km de l'église (3,23 cm).
+- Rien dans cette énigme ne donne la direction du demi-pas. Les « indices » restent ceux déjà relevés.
