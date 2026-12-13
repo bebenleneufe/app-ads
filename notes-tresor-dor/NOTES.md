@@ -5226,3 +5226,18 @@ Photos : `sources/legende_michelin/` (deux photos, deux agrandissements).
 - Les deux traits (Grésy – Mont Saint-Michel et le rai du soleil) se croisent donc au Sire, à un pas de Grésy. Les trois conditions de l'énigme 7 sont vérifiées à la règle sur la carte de l'auteur : un pas, mi-chemin, et « salutation au soleil » le long du rai.
 - Énigme 7 : ≈ 90 %. Rai par Miolans : ≈ 85 % (Aigueblanche, Miolans, Le Sire, un château près de Chevelu sur le même trait).
 - À regarder ensuite avec la même méthode (noms imprimés sur le cercle du demi-pas) : sur la photo `michelin_cercles.jpg`, le nom « Le Bornet » est écrit sur le cercle de 3,33 cm, au nord de Saint-Maurice-de-Rotherens, sur la route qui monte au point de vue des Fils. Non mesuré par l'utilisateur.
+
+## §436 — « Le Bornet » à 3,3 cm de Rochefort (utilisateur, 13 déc.) : le demi-pas mène au pied du Mont Tournier
+
+**Faits**
+- Mesure de l'utilisateur sur la Michelin : « Le Bornet » est à **3,3 cm** du rond de Rochefort, soit le demi-pas. (OSM : hameau « Au Bornet », 45,62791 / 5,69889, à 5,39 km de l'église ; la carte généralise.)
+- Sur la Michelin (photo agrandie, §432), la route qui passe au Bornet continue vers le nord-ouest par Le Borgey et **s'arrête au point de vue**, où est imprimé le U de la carrière (le 4e symbole du dessin). C'est le belvédère des Fils.
+- OSM : du Bornet partent aussi la route du Mont Tournier, le chemin des Fils, et le **chemin du Séru**, qui monte plein nord et finit en cul-de-sac aux Sérus (45,63807 / 5,69777), à **320 m de la Pierre qui Vire**. Une piste de 900 m relie le Bornet à la croix de la Dronière.
+- Dépliant officiel « Les balcons de Saint-Maurice-de-Rotherens » (§107) : l'itinéraire balisé va du belvédère des Fils aux Sérus, puis à la Pierre Vire, au sommet du Mont Tournier et au col.
+- La dalle à rigole rectiligne voisine de la Pierre qui Vire (§111, §415) a l'aspect d'une saignée d'extraction ; le 4e symbole est le pictogramme « carrière » (§432).
+
+**Déductions**
+- L'objection principale contre la crête du Mont Tournier (« elle n'est à aucun demi-pas », §413, §415) tombe : le demi-pas donne Le Bornet, au pied de la crête ; « lève la tête » = le Mont Tournier au-dessus ; « la route s'arrête » = au point de vue des Fils sur la Michelin (ou aux Sérus sur le terrain) ; « ce n'est que le commencement de ton aventure pédestre » = l'itinéraire balisé qui monte à la Pierre qui Vire et au sommet. C'est l'idée de l'utilisateur du 7 déc. (§107), avec maintenant une mesure pour l'appuyer.
+- Le dessin se lirait sur ce sentier (§415) : butte du sommet (2), Pierre qui Vire (3, très ressemblante), dalle à rigole = carrière (4). Le symbole 1 reste à trouver sur le trajet (la Pierre Chapautée, rocher pointu, est un candidat moyen).
+- Crête du Mont Tournier : ≈ 40 %. Abords de la Tour de Conspectus : ≈ 25 % (visités, rien de reconnu).
+- Ce qui reste gênant : la Pierre qui Vire est une curiosité fréquentée, sur une micro-parcelle privée, au bord d'un escarpement ; la super solution doit donner un écart depuis un repère, pas le repère lui-même.
