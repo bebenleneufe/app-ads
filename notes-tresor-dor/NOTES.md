@@ -5178,3 +5178,9 @@ Piste nouvelle : le §108 citait, sans les regarder, « aux Rives : croix-oratoi
 - **Règle à retenir** : ne plus proposer, pour le symbole 1, aucun objet à ouverture arrondie (four, pont à arche, porte voûtée, buse, tête de tunnel en plein cintre). Le symbole est un chevron à côtés droits, sommet à peine arrondi, ouvert vers le bas, dans un cadre plus large que haut. Deux refus de suite sur ce motif (§428, §430).
 - État : aucun objet réel identifié pour le symbole 1, ni à la Tour, ni aux Rives, ni ailleurs sur le cercle de 5 km.
 - Vérification encore jamais faite et peu coûteuse : comparer les quatre symboles à la légende imprimée de la Michelin 333 de l'utilisateur (seuls le pont et le tunnel avaient été regardés, §369).
+
+## §431 — Précision de l'utilisateur sur le symbole 1 (13 déc.)
+
+- Correction de ma règle du §430, trop large : l'utilisateur n'a PAS dit que ce n'était pas un pont. Il dit que, si c'en est un, sa voûte n'est clairement pas aussi arrondie que celle du pont de Téloncin.
+- Règle corrigée : un pont reste possible, à condition que l'ouverture soit pointue ou en chevron (pont en dos d'âne à arche brisée, pont de dalles appuyées, passerelle à deux pans). Les arches en demi-cercle restent écartées.
+- L'utilisateur va photographier les symboles (la légende de sa carte Michelin) pour comparaison.
