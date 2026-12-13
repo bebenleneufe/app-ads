@@ -6260,3 +6260,39 @@ Demande de l'utilisateur : revenir sur l'idée que Rochefort n'est peut-être pa
 - Le demi-pas ne peut donc pas, seul, faire préférer la chaîne de la crête : elle repose sur les objets (pierre, rigole, four), pas sur la distance.
 
 **Estimations** : « là » = Rochefort (église ou village) ≈ 55 % ; le Repaire ≈ 8 % ; le château de Mandrin ≈ 12 % ; les Chenevières ≈ 20 % ; autre ≈ 5 %. Tour comme bout de route ≈ 40 % (en légère hausse) ; Le Bornet ≈ 25 %.
+
+## §496 — Le départ et le but repris par les jeux de mots et le latin (13 déc.) — IMPORTANT
+
+Demande de l'utilisateur : oublier Compostelle, reprendre le point de départ « avec des jeux de mots et du latin en tête ». Rappel : IS 9, « Dans ta quête, le latin te sera utile ».
+
+**1. « Ici » et « là » (hic / illic)**
+- Énigme 9 : « Point de trésor d'or **ici** ». « Ici » = Rochefort, où l'on est.
+- Énigme 10 : « De **là**, compte un demi-pas ». En français comme en latin (hic, près de moi ; illic, là-bas), « là » s'oppose à « ici ». Le texte lui-même dit donc que le départ du demi-pas n'est pas l'endroit où l'on se tient à la fin de l'énigme 9, mais celui que désignent ses deux derniers vers : « Des indices tu trouveras / Qui te montreront la bonne voie ».
+- C'est un argument de langue, indépendant de toute mesure, en faveur du doute de l'utilisateur. « Là » ≠ l'église de Rochefort : je passe de 25 % à ≈ 40 %.
+
+**2. « Indices » (latin index)**
+- Index, en latin : « celui qui montre », l'indicateur ; c'est aussi l'aiguille, et le français « style » ou « gnomon » d'un cadran solaire se dit index dans les textes latins de gnomonique. « Des indices… qui te montreront » : les styles des deux cadrans de l'église (l'énigme « donne l'heure »).
+- Le style d'un cadran vertical est dirigé vers le pôle céleste : il montre le nord, en montant (inclinaison = latitude, 45,6°). « Lève la tête » suit naturellement.
+- Le demi-pas plein nord depuis l'église : 45,62725 / 5,72225, dans la forêt communale de « la Montagne », sur le chaînon du Tournier, à 1,8 km à l'est du Bornet. Sur la photo de la Michelin, ce point tombe juste à droite du nom « Le Bornet » (dont l'étiquette est décalée vers l'est), là où l'utilisateur avait mesuré 3,3 cm. (La direction nord avait été essayée avec l'ancien demi-pas de 2,85 cm, §356, jamais avec 3,33 cm.)
+
+**3. « But » (latin meta) — le fait le plus net**
+- Wiktionnaire, d'après le Gaffiot, **mēta** : « 1. cône, pyramide (une colline en forme de cône ; mettre le foin en meules) ; 2. **borne**, en forme de cône ou de pyramide, **autour de laquelle on tournait** dans le cirque ; 3. **but, limite, fin, terme, extrémité** ». Dérivé : metor, « borner, fixer les limites ».
+- Le titre « Droit au but » se dit en latin « recta ad metam » : droit à la borne. Le même mot donne :
+  - le but (titre) ;
+  - la borne (Le Bornet ; et en Haute-Savoie la chasse finissait à une borne, la 213) ;
+  - le terme, la fin (« la route s'arrête ») ;
+  - ce autour de quoi l'on tourne (« le tour est joué ») ;
+  - une forme de cône, de meule ou de colline conique (les symboles 1 et 2 du dessin : une bosse à flancs droits et sommet arrondi, puis une butte).
+- Cinq éléments de l'énigme 10 tiennent dans un seul mot latin. Aucun lieu précis n'en sort, mais le sens est net : **le but est une borne** (ou un objet conique qui en tient lieu), et c'est là que tout s'arrête.
+
+**4. Autres mots, sans suite pour l'instant**
+- « caché » = latin latere, d'où « latent » : simple clin d'œil possible au mot « latin ».
+- « demi-pas » : à Rome, le gradus vaut un demi-passus.
+- « tête » = caput, d'où « cap » (la direction) et « chef » (Route du Chef-Lieu, 3,1 km au sud : rien).
+- « Conspectus » est un mot latin (vue, regard) : le seul nom latin du secteur d'arrivée.
+- Noms de lieux à moins de 6,2 km de l'église relus avec ces mots (voie, vy, vie, borne, terme, cap, point, vue…) : « Impasse de la Grand Vy » (la grande voie ; Marcieux, 4,78 km, cap 45°, déjà vue au §316 : dans le village) ; « Point de Vue » (table des Crozets, 4,81 km) ; « Au Bornet » (5,39 km) ; « Chemin du Bornet » (6,05 km plein sud, autre lieu) ; « Montée de la Vie » (Gresin, 6,1 km).
+
+**Ce que cela change**
+- Le doute sur le départ est fondé par le texte (ici / là).
+- Le but est une borne : il faut chercher une borne (de limite, de forêt, kilométrique, ou un objet conique) au bout de la marche, comme en Haute-Savoie. Le Bornet et « le Termin » (le terme, la borne, à 310 m) portent ce sens dans leur nom ; la forêt communale au-dessus (la Montagne, la Dronière) a des limites bornées.
+- Estimations : but = une borne ≈ 45 % ; secteur Le Bornet / le Termin / forêt communale de la Montagne ≈ 30 % ; Tour de Conspectus ≈ 35 %.
