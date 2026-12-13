@@ -36,7 +36,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 | 4 | Pas à pas | km 50, équerre, trois pas → l'Arc / Saint-Jean-de-Maurienne ; valeur du pas discutée | moyen |
 | 5 | Des paroles en l'air | « Ici » = Saint-Jean-de-Maurienne (30 km à l'équerre du km 50 = trois pas de 10 km) ; « le premier » = Humbert ; consigne : ne plus quitter la Maison de Savoie. Pas de châteaux ici : ils sont à chercher dans la charade de l'énigme 6 (§408) | solide |
 | 6 | Du blanc au vert | rai du soleil par Miolans (cap 291°) : La Forest et Volontaz sont dessus à moins de 50 m, seul alignement de trois châteaux avec le soleil sur 116 (§409, ≈ 60 %) ; charade = les quatre châteaux, non fixée ; ancienne lecture « cinq éléments » (§388) en réserve | ouvert |
-| 7 | En pleine terre | trière = le vapeur de Grésy ; C à deux pas, les extrêmes au milieu, sur le rai. Deux solutions jumelles (§410, §419), ≈ 25 % chacune : C = Mont Tournier avec le milieu à Saint-Jean-de-Chevelu, ou C = Mont Saint-Michel (à 10,0 cm de la flèche sur la Michelin = le do) avec le milieu à La Féclaz ; gamme do → la cachée dans le texte | ouvert |
+| 7 | En pleine terre | trière = le vapeur de Grésy ; C = le Mont Saint-Michel (ligne du do, à deux pas de Grésy) ; extrêmes mélangés = « Le Sire », au-dessus de La Féclaz : SI + RÉ, et « Sire » = le salut au Roi-Soleil ; à un pas de Grésy, à mi-chemin, sur le rai (§420, ≈ 65 %) ; « l'hymne » = Saint-Jean-de-Chevelu, où le rai prolongé recoupe le cercle (≈ 40 %) | bon |
 | 8 | Jeu | château de Miolans (Sade, 143 jours ; « elle » = l'oreille percée), premier château vers le soleil en remontant le rai ; 73412 lu à rebours après 73 = 73214, Rochefort (§411) | solide |
 | 9 | Poursuis… | Rochefort (Mandrin, 1755) ; l'hommage = l'étoile à 17 h 55 du cadran de l'église Saint-Blaise ; le visuel (cercle et centre) appelle le cercle d'un demi-pas, 3,33 cm (§412) | solide |
 | 10 | Droit au but | un demi-pas depuis Rochefort jusqu'à une route qui s'arrête | ouvert |
@@ -46,7 +46,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Ancienne portée à 5,7 cm** (huit de nos lieux sur ses lignes, Rochefort dans le 3e interligne, ligne 3 au Borgey, « demi-pas = demi-ton ») : test circulaire, à tenir pour douteuse.
 - **PETIT = Pt = platine = 78** : confirme probablement le PETIT pas de géant (§407).
 - **Tableau des cinq éléments** (pentagramme chinois, §49) : c'est l'outil de l'auteur. Il relie note, couleur et direction. Trois titres portent les cinq éléments (§390).
-- **Encore à confirmer sur la Michelin** : les châteaux touchés par le rai Grande Casse – Miolans au-delà du col du Chat ; Grésy – Mont Tournier = 13,3 cm avec le milieu sur ce rai.
+- **Encore à confirmer sur la Michelin** : les châteaux touchés par le rai Grande Casse – Miolans au-delà du col du Chat ; « le Sire » près de La Féclaz, à 6,6 cm de Grésy sur la droite Grésy – Mont Saint-Michel.
 
 ## 3. La destination (Droit au but)
 

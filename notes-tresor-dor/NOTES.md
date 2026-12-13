@@ -4998,3 +4998,28 @@ Le rai (soleil → Miolans) coupe le cercle d'un pas autour de Grésy en deux po
 - Pour le Mont Tournier : meilleurs chiffres sur OSM ; châteaux tout autour du milieu ; « hymne » de saint Jean pour Saint-JEAN-de-Chevelu.
 - « À un pas et à mi-chemin » peut aussi se lire « un pas et demi » : c'est exactement la distance entre la ligne du fa (la flèche, où est la trière) et le do.
 - Non tranché : ≈ 25 % chacun. Sur la Michelin, le départage se fait à la règle.
+
+## §420 — Énigme 7 : La Féclaz, le Mont Saint-Michel et « Le Sire » (13 déc.)
+
+**Faits (OSM ; Grésy 45,72138 / 5,93178 ; Mont Saint-Michel, sommet, 45,5520 / 6,0020)**
+- Sur la portée (flèche = fa, écart d'un pas), le do est à 1,5 pas de la flèche. Les points du do situés à deux pas de Grésy sont à 13,2 km le long de la flèche. Le Mont Saint-Michel est à 13,28 km le long de la flèche, à 14,3 km d'écart (9,53 cm ; 10,0 cm mesurés par l'utilisateur sur la Michelin, §1916) et à 19,51 km de Grésy.
+- **« Le Sire » (hameau, 45,6365 / 5,9641) et le « Col du Sire » (1 418 m), au-dessus de La Féclaz** :
+  - à 9,72 km et 9,69 km de Grésy (un pas à 3 % près) ;
+  - à 220 m et 290 m de la droite Grésy → Mont Saint-Michel, donc au milieu (9,7 km d'un côté, 9,8 de l'autre) ;
+  - à 470 m et 490 m du rai soleil → Miolans.
+- Texte : « De C, REgarde… / À un pas et à MI-chemin, / Trouve les extrêmes mélangés / Et FAis ta salutation au SOLeil. /… déjà LÀ. / Poursuis ton raisonnement / Jusqu'à l'hymne retentissant. » La gamme est cachée dans l'ordre : C (do), ré, mi, fa, sol, la ; le si reste à trouver (déjà noté, §241).
+- Haute-Savoie, solution officielle : « Le Soleil fait référence à une personne : le Roi Soleil, Louis XIV ». L'auteur a déjà employé « Soleil » pour un roi.
+- grep : « Le Sire » n'apparaissait nulle part dans nos notes.
+
+**Déductions**
+- **C = le Mont Saint-Michel** : c'est le point de la ligne du do (C) situé à deux pas de la trière. C est ainsi obtenu par la portée, sans le rai, et la lettre C est expliquée (≈ 65 %).
+- **Les extrêmes mélangés = Le Sire** (≈ 65 %) :
+  - « fais ta salutation au soleil » : on salue le Roi-Soleil en disant « Sire » ;
+  - « les extrêmes mélangés » : les notes écrites en syllabes dans le poème vont de RÉ (la première) à SI (la dernière, celle qu'il faut trouver) ; mélangées, elles donnent SI-RE ;
+  - le lieu est à un pas de Grésy, à mi-chemin du point C, et le rai y passe : trois conditions géométriques et deux jeux de mots sur le même nom.
+- « Les quatre victoires sont déjà là » : les châteaux déjà trouvés sur le rai (énigme 6).
+- « Poursuis ton raisonnement jusqu'à l'hymne retentissant » : prolonger le RAI au-delà du Sire ; il recoupe le cercle d'un pas à Saint-JEAN-de-Chevelu, au château de La Forest (hymne de saint Jean, « resonare » = retentir). L'autre croisement du §410 trouve ainsi sa place (≈ 40 %). De là, l'énigme 8 fait se retourner « vers la lumière » : Miolans.
+- La solution jumelle « C = Mont Tournier » (§410) tombe à ≈ 5 % : pas de do, pas de jeu de mots.
+- Contrôles de la portée (flèche = fa, écart d'un pas) : Miolans = mi (IS 14), Mont Saint-Michel = do (C). Deux lieux sur deux notes voulues.
+
+**À vérifier sur la Michelin** : « le Sire » ou le « Col du Sire » y sont-ils écrits, près de La Féclaz ? La règle posée de Grésy au symbole de panorama du Mont Saint-Michel passe-t-elle dessus, à 6,6 cm ?
