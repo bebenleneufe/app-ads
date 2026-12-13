@@ -4962,3 +4962,14 @@ Question posée : le 12 de « duodecim » sert-il à autre chose qu'à compter d
 - La source du 13 reste donc non trouvée. Restent : Droit au but (13 vers, page 13) et Jeu (« un an », 143 = 11 × 13).
 
 **Noté** : Hautecombe sur la droite de la flèche (« Des têtes couronnées, tu croiseras ») : validation possible du départ, ≈ 25 %, sans autre usage.
+
+## §418 — La 13e constellation (question de l'utilisateur, 13 déc.)
+
+**Faits**
+- Liste latine alphabétique (celle qui donne Antlia 2e et Aquarius 4e) : la 13e est **Canes Venatici, les Chiens de chasse**. La 13e depuis la fin (76e) est Serpens.
+- Liste française alphabétique (celle où le Compas est 21e, §303) : la 13e est **la Carène**.
+- La Carène est un morceau du Navire Argo, grande constellation antique que **Lacaille a découpée** en Carène, Poupe et Voiles (la Boussole se trouve à l'emplacement de son mât). Le Navire Argo n'existe plus comme constellation. (grep : Argo et Carène n'apparaissaient nulle part dans nos notes.)
+
+**Déductions (à prendre avec prudence)**
+- « L'embarcation perdue pour toujours » (Inventa) et la trière « perdue pour toujours » (FAQ Q104) peuvent avoir une seconde lecture dans le ciel : le Navire Argo, bateau grec, disparu de la liste, et défait par Lacaille, notre personnage probable d'Inventa (§417). ≈ 30 %. Cela ne remplace pas le vapeur de Grésy, qui est officiel (un vrai bateau à vapeur, Q40).
+- Aucun lien établi entre ces 13es constellations et le rang 13 de la super solution.
