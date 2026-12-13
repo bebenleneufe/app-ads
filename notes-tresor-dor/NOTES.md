@@ -5821,3 +5821,24 @@ Schéma : `cadastre_racine_schema.png` (57 parcelles relevées par l'API du cada
 - La limite de commune (Saint-Maurice / Gresin) suit le rebord de la falaise, 15 à 20 m à l'ouest de la racine.
 - Correction : au §473, j'avais attribué A 1685 à TDF ; TDF n'est que locataire, le sol est à l'intercommunalité.
 - Lecture : racine (symbole 4, dernier repère) → on monte l'escalier → on traverse la route → on est sur le communal (A 1686 / A 881), entre la route et la Tour. C'est là qu'un « rocher », puis « un mètre au nord », aurait sa place sans enfreindre les règles (public, pas de falaise, hors des ruines). ≈ 30 % pour ce carré de 100 m sur 100.
+
+## §476 — Et si le demi-pas ne partait pas de Rochefort ? (question de l'utilisateur, 13 déc.)
+
+L'utilisateur ne se souvient d'aucun rocher dans le bosquet de la Tour et demande si le point de départ n'est pas mal compris (un jeu de mots manqué).
+
+**Ce qui fonde Rochefort** : Jeu → Miolans (Sade, 143 jours) ; Poursuis → Mandrin, arrêté au château de Rochefort dans la nuit du 10 au 11 mai 1755 (« jamais il ne se serait arrêté ») ; « rends-lui hommage » = l'étoile à 17 h 55 du cadran de l'église ; 73412 / 73214 (code de Rochefort). Solide (≈ 90 %) pour le LIEU de l'énigme 9.
+
+**Ce qui est moins solide** : que « De là » (premier mot de Droit au but) désigne l'église. L'énigme 9 ne finit pas à Rochefort : elle finit par « Cherche dans le pays / Point de trésor d'or ici / Mais n'abandonne pas / Des indices tu trouveras / Qui te montreront la bonne voie ». Ces cinq vers n'ont jamais reçu d'emploi vérifié (seulement des suppositions : azimut de Compostelle, plaques Mandrin). Le « là » pourrait être l'endroit où mènent ces indices. ≈ 25 % que le départ du demi-pas ne soit pas l'église ou le village.
+
+**Vérifications faites aujourd'hui**
+1. « Demi-pas » = demi-ton sur la portée actuelle (flèche = fa, lignes tous les 10 km). Écarts à la flèche : Rochefort 21,09 km (14,06 cm), entre si (13,33) et la (16,67), sur aucune note ; déjà constaté (ligne 4750). Le demi-pas compté perpendiculairement à la portée, vers le haut (cap 26,6°), mène en 45,6225 / 5,7510 : **Le Carrel** (hameau de Gerbaix), nom imprimé sur la Michelin à peu près sur le cercle. Hameau, plusieurs impasses de desserte, rien de remarquable. ≈ 3 %.
+2. **Gresin est exactement sur la ligne du si** (écart 20,05 km = 2,00 pas) ; la « Maison forte de la Tour » de Gresin aussi (13,17 cm). Noté sans emploi : le si est la note manquante de la gamme cachée dans En pleine terre (§420).
+3. Noms de lieux à moins de 6,2 km de l'église (1 140 noms OSM) passés au filtre des mots de Droit au but (pas, demi, tête, bout, fin, arrêt, but, droit, rusé, discret, sage, tour, compte…). Nouveaux par rapport au §421 : « **Pas de l'Âne** » (carrefour du GR 65, poteau, 45,60328 / 5,65373, à 5,84 km, cap 294°, vers la chapelle de Pigneux à Saint-Genix) ; « Montée de la Sage » (dans Rochefort même, à 210 m de l'église) ; « Route de la Sage » (5,5 km au sud). Rien de décisif. Aucune légende trouvée en ligne sur le Pas de l'Âne.
+
+**Jeux de mots possibles dans Droit au but, à garder en tête (aucun n'aboutit seul)**
+- « De là » = de la note la (ligne 4285 : déjà essayé, sans résultat).
+- « compte » / « comte » (les comtes de Savoie, fil de l'énigme 5).
+- « Lève la tête » = ôter la première lettre d'un mot ; « un demi-pas » = la moitié du mot « pas ». Essais rapides sur ROCHEFORT, ROUTE, LA : rien de lisible.
+- « la route s'arrête » = l'arête (déjà vu, §437).
+
+**Piste que je retiens** : reprendre la fin de l'énigme 9 (« Cherche dans le pays… indices… bonne voie »), seul passage du parcours resté sans emploi, comme source possible du vrai point de départ.
