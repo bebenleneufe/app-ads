@@ -5146,3 +5146,12 @@ Piste nouvelle : le §108 citait, sans les regarder, « aux Rives : croix-oratoi
 - Lecture possible : le four et le poteau ne sont pas la cache mais le point de départ de la marche (« ce n'est que le commencement de ton aventure pédestre »), comme le poteau de randonnée de Haute-Savoie. Les symboles 2, 3, 4 seraient plus loin sur l'itinéraire qui sort du hameau.
 
 **À vérifier (l'utilisateur s'est garé aux Rives le 11 déc.)** : ce qu'il y a sur la petite parcelle communale au sud-ouest du four ; le puits en pierre et la croix-oratoire ; l'âge de l'auvent ; et, en sortant du hameau à pied, s'il se présente une butte, puis un bloc, puis un creux.
+
+## §428 — Four des Rives refusé comme symbole 1 ; forme exacte du symbole (utilisateur, 13 déc.)
+
+- **Objection de l'utilisateur, retenue** : il se souvient du four ; sa bouche est un demi-cercle parfait, alors que le symbole est nettement « triangulaire ». L'auteur n'aurait pas dessiné un demi-cercle de cette façon. Four des Rives comme symbole 1 : ramené de 35 % à ≈ 10 %.
+- **Forme exacte, vue sur l'agrandissement** (`symboles_1_2_agrandis.png`) :
+  - symbole 1 : un cadre dont le bord du BAS n'est tracé qu'aux deux extrémités ; entre les deux, le trait monte en chevron à côtés droits (≈ 45°) et sommet arrondi, jusqu'aux trois quarts de la hauteur. Il n'y a pas de ligne de base sous le chevron : c'est une masse pleine entaillée par en dessous, ouverte vers le bas ;
+  - symbole 2 : une forme fermée, base plate, sommet arrondi décalé vers la gauche, pente longue et douce à droite.
+- Conséquence pour la recherche : le symbole 1 ne désigne pas une ouverture en plein cintre (four, porte voûtée, buse ronde). Il faut un objet à ouverture en chevron ou en ogive vue de face : un passage sous un linteau en bâtière, un ponceau de dalles, un abri ou un porche à deux pans, une entaille en V dans un mur ou un rocher. Autre lecture possible : une ligne de sol qui fait une bosse, sous un cadre (une butte sous un abri), en pendant du symbole 4 (une ligne de sol qui fait un creux).
+- Reste valable du §427 : le hameau des Rives est à un demi-pas (4,98 km) ; un poteau à fils multiples s'y trouve. Mais plus rien n'y est rattaché au dessin.
