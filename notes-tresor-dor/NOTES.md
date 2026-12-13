@@ -5241,3 +5241,13 @@ Photos : `sources/legende_michelin/` (deux photos, deux agrandissements).
 - Le dessin se lirait sur ce sentier (§415) : butte du sommet (2), Pierre qui Vire (3, très ressemblante), dalle à rigole = carrière (4). Le symbole 1 reste à trouver sur le trajet (la Pierre Chapautée, rocher pointu, est un candidat moyen).
 - Crête du Mont Tournier : ≈ 40 %. Abords de la Tour de Conspectus : ≈ 25 % (visités, rien de reconnu).
 - Ce qui reste gênant : la Pierre qui Vire est une curiosité fréquentée, sur une micro-parcelle privée, au bord d'un escarpement ; la super solution doit donner un écart depuis un repère, pas le repère lui-même.
+
+## §437 — « La route s'arrête » : pas un cul-de-sac au Bornet ; idée de l'utilisateur, l'arête (13 déc.)
+
+- **Utilisateur** : au Bornet le chemin ne s'arrête pas, ni sur la carte ni sur le terrain ; il continue. Il propose un jeu de mots : « s'arrête » / une **arête** géologique. Il ne voit pas d'autre sens.
+- Éléments en faveur :
+  - l'auteur joue déjà sur ce verbe dans l'énigme précédente : « jamais il ne se serait arrêté » (Mandrin, arrêté à Rochefort) ;
+  - une arête, c'est une ligne de crête. Le Mont Tournier est un chaînon étroit nord-sud et le sentier balisé (GR 9 / GR 65) en suit la crête entre la Pierre Chapautée, le sommet et la Pierre qui Vire ;
+  - « Lève la tête » : « tête » désigne aussi un sommet. Les deux moitiés du vers diraient la même chose : monte au sommet, la route se fait arête.
+- Autres sens du mot, notés sans suite : arête de toit (faîtage) ; appareil « en arête de poisson », c'est-à-dire en chevrons (le symbole 1 est un chevron) ; voûte d'arêtes.
+- Lecture qui en découle : demi-pas = Le Bornet (3,3 cm) ; « lève la tête, la route s'arête » = monter sur la crête du Mont Tournier ; l'aventure pédestre = le sentier de crête. ≈ 35 % pour la crête, inchangé : le jeu de mots lève l'objection du cul-de-sac, mais il n'est pas vérifiable.
