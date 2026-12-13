@@ -4915,3 +4915,19 @@ Déjà étudié : §107-111 (7 déc.) et §348-351 (11 déc.). Images du jour : 
 - Obstacle principal : ce sentier n'est à aucun demi-pas de Rochefort, et aucune route ne s'y arrête sur le Plan IGN.
 
 **À vérifier sur la Michelin** : comment la route du Mont Tournier et le col sont dessinés ; une route s'y arrête-t-elle ; à combien de cm de Rochefort.
+
+## §416 — Où le livre donne-t-il le 13 ? (13 déc.)
+
+**Faits**
+- Le livre n'écrit jamais « 13 » ni « treize », hors le numéro de la page 13 (recherche dans `sources/livre_savoie.txt`).
+- Haute-Savoie, Préambule : « Mon huit et mon cinq sont des jeux ». Le 8 était « Terrain de jeu », l'énigme qui donnait le nombre (« Diaphane vaudra 41 ») ; le 5 était l'énigme codée, trop courte pour avoir un 41e mot. Savoie, Prélude : « Mon cinquième et mon huitième sont des jeux » = Des paroles en l'air (codée) et Jeu.
+- IS 3 : « Tout devient possible avec l'arbre du haut des cimes. » FAQ : c'est le même arbre que celui d'Inventa ; « du haut des cimes » doit être décrypté ; les organisateurs écrivent eux-mêmes « l'arbre duodecim » (texte exact relu dans `sources/faq_officielle_verbatim_2026-12-13.txt`).
+- **Dans Inventa, le mot « arbre » est suivi d'exactement douze mots** jusqu'à la fin du texte (adéquat, Il, te, mènera, sans, détour, À, l', embarcation, perdue, pour, toujours). C'est notre 13e mot depuis la fin. (grep : jamais relevé.)
+- Jeu : « Non pas depuis un an / Mais depuis 143 journées précisément ». Un an = 12 mois ; 143 = 11 × 13 = (12 − 1)(12 + 1) (déjà noté ligne 2601).
+- Prélude : 5 + 8 = 13. Mais la même phrase existait en Haute-Savoie, où le nombre était 41 : ce n'est pas une source.
+- Dans neuf énigmes sur dix, le 13e mot depuis la fin est dans l'antépénultième vers. C'est une conséquence mécanique (des vers de 4 à 6 mots), pas un signal.
+- Essai : 143 compté en aller-retour dans chaque texte (« dans un sens comme dans l'autre »), trois variantes, depuis le début et depuis la fin, et aussi 142, 144, 365, 222 : bruit.
+
+**Déductions**
+- Meilleure source trouvée à ce jour : **« l'arbre duodecim » = le mot « arbre » avec douze mots derrière lui**. L'indication officielle nomme un mot de notre liste et lui associe le nombre 12 ; appliquée aux dix énigmes, la même règle (le mot suivi de douze autres) donne la liste. « Tout devient possible… » irait avec « mon tout ». Réserves : l'arbre duodecim a un autre rôle officiel (mener au vapeur, Q37) ; ce serait donc une seconde lecture. ≈ 25 % que ce soit voulu.
+- Avec les appuis déjà connus (Droit au but : 13 vers, page 13 ; Jeu : un an et 143), cela fait trois pointeurs indépendants vers 12 ou 13, aucun décisif seul. La liste comme super solution : ≈ 55 %.
