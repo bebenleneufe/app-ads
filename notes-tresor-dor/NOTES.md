@@ -5377,3 +5377,32 @@ Image : `bornet_edicule_streetview.jpg` (capture d'écran de l'utilisateur).
 
 - Adresse : http://patois.petit.bugey.free.fr/textes/patois-pdf/toponymes_s_m.pdf (site « patois du Petit-Bugey », page personnelle en accès libre ; PDF daté du 15 juin 2010, donc en ligne bien avant la chasse de 2021).
 - Conséquence : un créateur de chasse qui se documente sur Saint-Maurice-de-Rotherens a pu la lire. « La Vi Borgne » (chemin en cul-de-sac, au Bornet), « Tête Dure » (ancien nom du Borgey) et « Terrailler » (remuer la terre) viennent tous de ce seul document. Voulu : ≈ 35 % (au lieu de 30 %). Contre : en Haute-Savoie, l'auteur s'appuyait sur des noms officiels (lieux-dits de la carte, nom de chemin), pas sur des noms de patois.
+
+## §450 — Relecture complète de l'étude de toponymie face aux mots du livre (13 déc.)
+
+Méthode : lu la définition de chacun des 186 noms du glossaire et les tableaux de situation ; cherché les mots de Droit au but et de la liste de la super solution.
+
+**Mots sans aucun écho dans l'étude** : rusé, discret, le premier, astuce, sagacité, maître, toit, aventure, commencement. Donc **aucune preuve décisive** que l'auteur de la chasse s'en soit servi.
+
+**Échos relevés, par mot du livre**
+| Mot du livre | Nom dans l'étude | Définition donnée | Où |
+|---|---|---|---|
+| « la route s'arrête » | la Vi Borgne | chemin en cul-de-sac | au Bornet |
+| « la route s'arrête » (terme) | le Termin, ou Terment | borne, limite (latin *terminus*) | A 389-394, à 310 m à l'est du Bornet, 5,24 km de l'église (3,5 cm) |
+| « lève la tête » | Tête Dure | ancien nom (1730) du Borgey | à 200 m à l'ouest du Bornet |
+| « lève la tête » | Beauregard ; Conspectus | belle vue | A 1252-1262, 4,25 km de l'église ; la Tour |
+| « pour aller creuser » | le Terrailler | remuer la terre ; ancienne voie romaine | des Rives vers l'ouest |
+| « creuser » (trou) | le Puits sans Fond ; la Tine ; le Crozet ; les Selliers | gouffre ; cuve ; petit creux ; creux d'effondrement | bois au-dessus du Bornet ; A 157-164 ; près de la Tour ; sud du col |
+| « arbre » | la route du Tillier | un tilleul au bord de la route du Rive au Borgey, « refuge du Sarvan (sorte de lutin) » | entre Les Rives et Le Borgey |
+| « arbre à lianes » | au Voutière (les Voutières) | « vigne en hautins », c'est-à-dire une vigne qui grimpe dans des arbres | A 1097-1105, 3,86 km de l'église |
+| « lianes » | les Fils ; les Traînes ; la Côte d'Ile | fils de la TSF ; tresses ; « vigne, lierre et clématite sont des plantes grimpantes » | la Charpine ; le Pio ; près de Mauchamp |
+| « rocher » | Mollard Rocher ; la Pierre Historique ; la Table ; Rocheron | éminence rocheuse ; amas « en dolmen » ; rocher en forme de table | nord-est des Fils ; la Roche ; bas de la commune |
+| « quatre », « chemin » | les Quatre Chemins | croisement de deux chemins forestiers | vers le Pio (non situé) |
+| « pas » | le Pas (du Mercier) ; le Pas du Cocu ; le Maupas | passage difficile | le Tournier ; entre le col et la Lattaz |
+| terrain public | la Montagne ; les Communes | « ensemble des bois communaux » du chaînon du Tournier ; communaux | toute la partie boisée |
+| symbole 1 ? | le Pont ; la Planche ; Poncellin | passage de route sur un gros tuyau de ciment ; pont de bois ; petit pont | Beyrin ; A 1127-1134 (4,37 km) ; ruisseau des Rivoires |
+
+**Déductions**
+- Autour du Bornet, l'étude concentre quatre noms qui répondent au même vers : la Vi Borgne (cul-de-sac), le Termin (le terme, la borne), Tête Dure (Le Borgey) et, au-dessus, la Montagne (bois communaux). C'est le groupe le plus dense. Le Bornet comme point du demi-pas : ≈ 50 %.
+- « Vigne en hautins » est une explication littérale possible d'« arbre à lianes » (une vigne est une liane, le hautin est l'arbre qui la porte). Mais le lieu-dit des Voutières est à 3,86 km de l'église, hors du cercle.
+- Rien, dans l'étude, ne désigne un point précis où creuser. Elle éclaire le vers « Lève la tête, la route s'arrête », pas la super solution.
