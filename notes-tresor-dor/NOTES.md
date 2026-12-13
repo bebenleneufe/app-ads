@@ -5986,3 +5986,5 @@ Reproche justifié de l'utilisateur : il avait déjà envoyé ces photos (9 déc
 - Le site 5, « Village de Rochefort », est sur la carte un point à côté du nom : la figure la plus proche du dessin de l'énigme 9 (un point, un rond) serait plutôt celle-là, c'est-à-dire Rochefort même.
 - Le pictogramme « grotte » (dôme à ouverture en arche) est à comparer par l'utilisateur au symbole 1 du dessin de Droit au but. La grotte sans numéro est la grotte de Mandrin (Dullin), à 2,9 km de l'église.
 - Le vocabulaire commun avec le livre reste : « carte aux trésors », « indices », « repère ».
+
+**Complément au §482 (13 déc.)** : troisième vue de la carte du jeu (`sources/jeu_mandrin/carte_aux_tresors_3_repaire.png`) : la croix rouge « Repaire Louis Mandrin » est dessinée au sud-est du point « St Genix sur Guiers », à côté du site 8. C'est bien le musée (qui est aussi l'office de tourisme) : 47 route de Pont-de-Beauvoisin, lieu-dit Pigneux, 45,59841 / 5,63254, sur la sortie sud du bourg, à 7,22 km de l'église de Rochefort. Ce n'est pas une cachette historique de Mandrin.
