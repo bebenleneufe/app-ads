@@ -6321,3 +6321,20 @@ Demande de l'utilisateur : oublier Compostelle, reprendre le point de départ «
 - Le lien meta / borne est trouvé après coup.
 
 **Estimations** : la Pierre qui Vire est le « but » (la borne) de l'énigme ≈ 35 % ; chaîne de la crête ≈ 33 % ; Tour de Conspectus ≈ 33 %. Cache à un mètre au nord de la pierre ≈ 12 %.
+
+## §498 — « De là » et l'ordre des énigmes en Haute-Savoie (questions de l'utilisateur, 13 déc.)
+
+Relu dans `sources/solutions_haute_savoie.txt` (solutions officielles).
+
+**L'ordre** : oui, en Haute-Savoie aussi les énigmes étaient « dans le désordre » dans le livre ; un Préambule servait à les remettre en ordre ; la super solution, elle, se lisait dans l'ordre du livre. Même montage qu'en Savoie.
+
+**« De là » dans les poèmes de Haute-Savoie** (deux emplois, jamais en tête de poème)
+1. À cœur ouvert : « Cherche l'endroit où tout se perpétua / En pleine vallée de Haute-Savoie. / **De là**, regarde vers la grande aiguille ». « Là » = l'endroit que les deux vers précédents viennent de faire trouver (Cluses). Même poème, même lieu.
+2. Premier rayon : « Une fois n'est pas coutume, remonte le temps. / Va jusqu'au point méridional / Et prends la tangente par la grande lucarne. / **De là**, compte 6,36 pas et tu arriveras / À l'endroit adéquat. » « Là » = le lieu nommé au vers précédent (le col de la Fenêtre). Les pas se comptent **le long d'un trait déjà tracé** (la tangente), pas sur un cercle ; deux sens possibles, dont l'un sort de la carte.
+3. Dans la super solution (« De là, tu pars cinq mètres à l'est ») : « là » = le dernier repère atteint (la borne 213).
+
+**Conséquences pour la Savoie**
+- Chez l'auteur, « de là » veut dire « de l'endroit où tu viens d'arriver », sans changement de lieu. Mon argument « ici / là » du §496 (le départ serait ailleurs qu'à Rochefort) est donc affaibli par l'usage de l'auteur : je reviens de ≈ 40 % à ≈ 20 % pour un départ hors de Rochefort.
+- En Savoie, « De là » ouvre le poème : il renvoie à la fin de l'énigme précédente dans le bon ordre (Poursuis). Le lieu atteint y est Rochefort ; au plus précis, le dernier objet désigné (l'église et ses cadrans, par l'« hommage » et l'heure).
+- Le précédent de « Premier rayon » compte davantage : là-bas, « compte N pas » se faisait **le long d'une droite déjà construite**, juste après « remonte le temps » (= reprendre la construction précédente, déjà noté au §185). En Savoie les deux formules se suivent dans le même ordre (« remonte le temps » dans l'énigme 9, « compte un demi-pas » au premier vers de la 10). Le demi-pas devrait donc se porter sur un trait qui passe par Rochefort, et non n'importe où sur un cercle.
+- Quel trait passe par Rochefort dans nos constructions actuelles ? Aucun n'est établi : Rochefort est trouvé par l'histoire de Mandrin, pas par un tracé. C'est le manque le plus net du parcours. Candidats à examiner : la droite Miolans → Rochefort (presque est-ouest, les deux châteaux sont à la même latitude, ligne 1126) ; une ligne de la portée ; le trait Grésy → Rochefort.
