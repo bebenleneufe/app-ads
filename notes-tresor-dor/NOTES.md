@@ -4973,3 +4973,28 @@ Question posée : le 12 de « duodecim » sert-il à autre chose qu'à compter d
 **Déductions (à prendre avec prudence)**
 - « L'embarcation perdue pour toujours » (Inventa) et la trière « perdue pour toujours » (FAQ Q104) peuvent avoir une seconde lecture dans le ciel : le Navire Argo, bateau grec, disparu de la liste, et défait par Lacaille, notre personnage probable d'Inventa (§417). ≈ 30 %. Cela ne remplace pas le vapeur de Grésy, qui est officiel (un vrai bateau à vapeur, Q40).
 - Aucun lien établi entre ces 13es constellations et le rang 13 de la super solution.
+
+## §419 — Le Navire Argo et la trière (13 déc.)
+
+**Faits**
+- Recherche de toponymes (géocodeur IGN, Savoie et voisins) sur trière, trirème, galère, Argo, carène, nef, vaisseau, navire, barque, arche, caravelle, Colomb, poupe, voiles, boussole : rien d'utile (Crêt de la Galère à Gruffy, Carène à La Plagne, Les Barques à Saint-Christophe, sans rapport avec nos tracés). La trière n'est pas un nom de lieu.
+- Le Navire Argo : constellation antique, défaite par Lacaille en Carène, Poupe et Voiles ; elle ne figure plus dans la liste des 88. Dans le ciel, sa voisine immédiate est **la Colombe (Columba, 24e de la liste latine)**, dite « colombe de Noé », qui suit le navire.
+- L'Argo du mythe est un navire à cinquante rames, pas une trière (trois rangs de rames).
+- FAQ : la trière est « perdue pour toujours ! », mêmes mots que l'embarcation d'Inventa ; le steamer était un vrai bateau à vapeur (Q40).
+
+**Déductions**
+- La trière d'En pleine terre = le vapeur de Grésy (≈ 75 %), par l'écho voulu des mots.
+- Seconde lecture possible dans le ciel (≈ 35 %) : la liste des constellations contient à la fois un navire disparu (Argo) et un « Colomb » (Columba) juste à côté. Cela explique que « le ciel étoilé » mène à un bateau nommé Christophe Colomb. Aucun lieu nouveau n'en sort.
+
+**Effet de bord : l'énigme 7 a deux solutions jumelles**
+Le rai (soleil → Miolans) coupe le cercle d'un pas autour de Grésy en deux points (§410). Chacun donne un point C à deux pas, et les deux sont des sommets avec point de vue :
+
+| | Milieu (les « extrêmes ») | C | Grésy → C (OSM) | Milieu ↔ rai | C ↔ flèche |
+|---|---|---|---|---|---|
+| Ouest | Le Vernatel, Saint-Jean-de-Chevelu | Mont Tournier | 19,83 km | 135 m | 10,63 cm |
+| Sud-est | La Féclaz | Mont Saint-Michel (Curienne) | 19,51 km | 370 m | 9,53 cm |
+
+- Pour le Mont Saint-Michel : trois mesures de l'utilisateur sur la Michelin (§32, ligne 1916) : Grésy → La Féclaz 6,6 cm ; encore 6,6 cm → le symbole de panorama du Mont Saint-Michel ; ce symbole à 10,0 cm de la flèche. Or 10,0 cm = 1,5 pas = l'interligne du DO sur la portée à 6,67 cm avec la flèche en fa : « De C » = de do. Et « La FéclAZ » finit par A et Z, les deux bouts de l'alphabet (« extrêmes mélangés » ?).
+- Pour le Mont Tournier : meilleurs chiffres sur OSM ; châteaux tout autour du milieu ; « hymne » de saint Jean pour Saint-JEAN-de-Chevelu.
+- « À un pas et à mi-chemin » peut aussi se lire « un pas et demi » : c'est exactement la distance entre la ligne du fa (la flèche, où est la trière) et le do.
+- Non tranché : ≈ 25 % chacun. Sur la Michelin, le départage se fait à la règle.
