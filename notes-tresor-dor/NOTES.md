@@ -5771,3 +5771,23 @@ Agrandissement de `michelin_cercles.jpg` (photo de l'utilisateur du 12 déc.) : 
 **Questions à l'utilisateur** : à quel endroit de l'escalier (bas, milieu, haut) ? Qu'y a-t-il entre la route et la table, puis entre la table et l'escalier, qui pourrait faire les symboles 1 et 2 ? Le pupitre de la table ressemble-t-il au symbole 3 ? Y a-t-il un rocher près de la racine ?
 
 **Complément au §473 (utilisateur, 13 déc.)** : le pupitre de la table d'orientation des Crozets n'est PAS le symbole 3. Photo `table_crozets_utilisateur.png` : un socle maçonné en pierre, surmonté d'un plateau clair, entre deux barrières de bois ; le plateau a « une forme d'arc-en-ciel », « rien à voir avec le 3e symbole ». Ne plus proposer la table pour le symbole 3. Question posée en retour : cette forme en arc correspond-elle au symbole 1 (réponse attendue ; l'utilisateur a déjà refusé les demi-cercles).
+
+## §474 — La racine est au pied de l'escalier ; relief et photo aérienne du trajet (13 déc.)
+
+**Utilisateur** : la racine est « la première ou la deuxième marche de l'escalier quand on part de la table d'orientation et qu'on arrive à la montée vers le chemin de la Tour ». Donc au PIED de l'escalier, vers **45,61835 / 5,68720** (position OSM du bas du sentier « montée », ± 10 m), à 4,86 km de l'église de Rochefort.
+
+**Images** : `escalier_crozets_lidar.jpg`, `escalier_crozets_ortho.jpg` (rouge : pied de l'escalier ; jaune : haut ; cyan : table ; orange : départ du sentier sur la route ; blanc : Tour).
+
+**Ce qu'on y voit**
+- Depuis le virage du chemin de la Vieille Cure (orange), un sentier de terre bien marqué part au nord-ouest, d'abord entre un pré et une haie, puis le long du rebord de la falaise jusqu'à la table (130 m). Il continue 55 m vers le nord dans une bande boisée, jusqu'au pied de l'escalier.
+- **Le rebord de la falaise est à 10-25 m à l'ouest du sentier** sur tout ce tronçon (barre rocheuse nette sur le relief). Le pied de l'escalier est à ≈ 15 m du rebord.
+- L'escalier monte vers l'est dans le bois et sort sur le chemin des Brosses à côté d'un bâtiment à toit rouge (télécommunications). Juste à l'est du pied de l'escalier, le relief montre un petit ressaut rocheux irrégulier (blocs ou affleurement, ≈ 45,6184 / 5,6875), entre l'escalier et le bâtiment.
+- À l'est du sentier : des prés fauchés (privés). La Tour est dans le bosquet au nord-est, derrière un talus rectiligne.
+- Rien d'identifiable d'en haut pour les symboles 1, 2 et 3 : ce sont des objets à voir au sol.
+
+**Deux sens de marche possibles**
+- Par la Vieille Cure (ce que dessine la Michelin) : virage → table → pied de l'escalier. La racine est la dernière chose avant de monter ; les symboles 1 à 3 sont sur les 185 m précédents.
+- Par le bout du chemin des Brosses (le cul-de-sac réel) : on descend l'escalier et la racine est sur les dernières marches ; les symboles 1 à 3 seraient alors entre le bout de route et le bas, sur 69 m.
+- Dans les deux cas la racine est au point de rencontre des deux sentiers. Non tranché.
+
+**Pour la suite** : « rocher, nord, un mètre » à partir de là. Le seul relief rocheux à moins de 50 m, hors falaise, est le ressaut à l'est du pied de l'escalier. Terrain privé (A 876) et falaise proche : deux règles de l'utilisateur vont contre une cache à cet endroit précis ; la racine vaut comme repère, la cache serait plus loin, dans le sens de la marche.
