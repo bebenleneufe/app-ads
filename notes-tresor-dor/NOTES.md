@@ -5206,3 +5206,16 @@ Photos : `sources/legende_michelin/` (deux photos, deux agrandissements).
 
 - **« Le Sire » est bien imprimé sur la Michelin 333.** L'objection « le nom n'est peut-être pas sur la carte » tombe ; la solution de l'énigme 7 (§420) passe de ≈ 65 % à ≈ 75 %.
 - Aucun pictogramme de pont dans la légende ni sur la carte (confirme le §432). Le rapprochement « symbole 1 ≈ pont » du 8 déc. ne reposait donc pas sur un pictogramme.
+
+## §434 — Mesures de l'utilisateur à la règle sur la Michelin (13 déc.)
+
+1. **Grésy → symbole de panorama du Mont Saint-Michel : 13,3 cm** (deux pas de 6,67 cm, exactement). Le mot « Sire » est à **6,6 cm** de Grésy et le trait Grésy – Mont Saint-Michel **coupe exactement le mot** ; un symbole de montagne voisin est vers 7 cm (identification incertaine).
+2. **Trait Grande Casse – Miolans prolongé** : passe par Aigueblanche ; au-delà du Mont du Chat, il tombe **pile sur un symbole de château nommé « Chevru »** (lecture de l'utilisateur), tout près de Chevelu. Pas de « La Forest » imprimé sur la carte. Réserve de l'utilisateur : sur une telle longueur, la règle a pu dévier un peu. (« Chevru » avait déjà été relevé le 8 déc., ligne 1780, sur un autre trait.)
+3. **Équerre au km 50 de la flèche, 20 cm vers le sud** : tombe juste sous le mot « St-Jean-de-Maurienne », sur un symbole de panorama.
+- Remarque de l'utilisateur, juste : une droite n'a pas de fin ; ma question « où finit le trait » était mal posée (je voulais dire : ce qu'il traverse ensuite).
+- Non précisé : si le trait Grande Casse – Miolans passe lui aussi sur le mot « Sire » (par le calcul, il en passe à ≈ 0,5 km, soit 3 mm).
+
+**Bilan sur la carte de l'auteur**
+- Pas de 10 km : deux contrôles réussis (Mont Saint-Michel à 13,3 cm ; Saint-Jean-de-Maurienne à 20 cm à l'équerre). ≈ 85 %.
+- Énigme 7 (C = Mont Saint-Michel, extrêmes = Le Sire) : nom imprimé, distances exactes, alignement exact. ≈ 85 %.
+- Rai par Miolans : Aigueblanche, Miolans et un château près de Chevelu sur le même trait. ≈ 75 %.
