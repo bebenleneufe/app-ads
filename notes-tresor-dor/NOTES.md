@@ -4794,3 +4794,28 @@ Déjà noté au §85 (7 déc.) : le rai Grande Casse → Miolans porte La Forest
 - Titre : Aigueblanche (blanc) est sur le rai avant Miolans, La Forest (forêt = vert, Bois) après. Sur le visuel, A et B seraient Aigueblanche et La Forest : rapport des distances 27,6 / 85,4 = 0,32 pour 0,35 sur le dessin. X tomberait alors entre 88 et 95 km du soleil : Yenne, le Rhône, le défilé de Pierre-Châtel. ≈ 30 %.
 
 **À vérifier sur la Michelin** : les symboles de château touchés par la règle posée du sommet de la Grande Casse à Miolans, au-delà du col du Chat (secteur Saint-Jean-de-Chevelu – Yenne), et ce que le trait atteint ensuite.
+
+## §410 — Énigme 7, En pleine terre, reprise avec le pas de 10 km et le rai par Miolans (13 déc.)
+
+**Rappels officiels** : C, la trière et les extrêmes mélangés sont alignés (Q115) ; les extrêmes sont en un seul endroit (Q103) ; la trière est « perdue pour toujours » (Q104), comme « l'embarcation perdue pour toujours » d'Inventa : c'est le vapeur, donc Grésy-sur-Aix (on retient la commune, Q39) ; même soleil (Q44) ; quatre victoires de même nature (Q109).
+
+**Lecture posée**
+- « À un pas et à mi-chemin » : les extrêmes sont au milieu de C – trière, à un pas de chacun. Donc C est à deux pas (20 km) de Grésy.
+- « Fais ta salutation au soleil… les quatre victoires sont déjà là » : depuis les extrêmes on regarde le soleil, donc le long du rai de l'énigme 6, où sont déjà les châteaux. Les extrêmes seraient donc SUR le rai.
+
+**Faits (OSM ; Grésy = point de départ de la flèche 45,72138 / 5,93178)**
+- Le rai soleil → Miolans coupe le cercle de 10 km autour de Grésy en deux points : La Féclaz (km 71,1 du rai) et **Le Vernatel, à Saint-Jean-de-Chevelu (km 84,6 ; 45,6813 / 5,8168)**, à 0,9 km du château de La Forest. Aucun château à La Féclaz.
+- Le symétrique de Grésy par rapport au second point est 45,6412 / 5,7018. **Le sommet du Mont Tournier (877 m, point de vue, 45,6402 / 5,7050) en est à 270 m.**
+- Dit autrement : Grésy → Mont Tournier = **19,83 km** (deux pas à 1 % près) ; le milieu du segment (45,6808 / 5,8184) est à 135 m du rai et à 9,91 km de chaque bout.
+- Autour du milieu : hameau du Vernatel ; Champrovent à 380 m ; « Belvédère des Maisons Fortes » à 610 m ; La Forest à 910 m ; mairie de Saint-Jean-de-Chevelu à 915 m. La commune compte de nombreux châteaux et maisons fortes (Chevelu, Champrovent, La Forest, Bergin, Monthoux… d'après Wikipédia), trois d'entre eux gardant la route du col du Chat.
+- Avec l'« Ancien embarcadère » des gorges du Sierroz au lieu du point de Grésy, le symétrique tombe dans l'Ain (Peyrieu) : la lecture ne marche qu'avec le point de la commune.
+- Mont Tournier sur la portée à 6,67 cm : 10,63 cm de la flèche ; le do (C) est à 10,00. Écart 0,63 cm : pas un appui.
+- Mont Tournier est à 6,57 km de l'église de Rochefort, 2,7 km de la Tour de Conspectus.
+
+**Déductions**
+- **C = le sommet du Mont Tournier** (≈ 35 %) : un point de vue (« regarde »), à deux pas de la trière. Le dessin (un chevron avec un point sous la pointe) peut être un sommet avec son repère. La lettre C reste inexpliquée.
+- **Les extrêmes mélangés = Saint-Jean-de-Chevelu** (Le Vernatel, sur le rai, au pied de la Dent du Chat) (≈ 35 %). De là, « salutation au soleil » = regarder le long du rai ; « les quatre victoires sont déjà là » = les châteaux du rai ; « l'hymne retentissant » = l'hymne de saint Jean, pour SAINT-JEAN-de-Chevelu. Le sens des mots « extrêmes mélangés » n'est pas trouvé.
+- Enchaînement avec l'énigme 8 : « Plein d'espoir, regarde vers la lumière » = remonter le rai vers le soleil → Miolans. Cohérent.
+- Réserves : dépend du rai (≈ 60 %) et du pas de 10 km (≈ 60 %) ; deux points de croisement possibles et deux points possibles pour la trière, donc quatre essais pour une réussite à 270 m.
+
+**À vérifier sur la Michelin** : règle de Grésy au triangle du Mont Tournier : mesure-t-on 13,3 cm, et le milieu (6,65 cm) tombe-t-il sur le trait Grande Casse – Miolans prolongé, vers Saint-Jean-de-Chevelu ?

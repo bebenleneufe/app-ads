@@ -36,7 +36,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 | 4 | Pas à pas | km 50, équerre, trois pas → l'Arc / Saint-Jean-de-Maurienne ; valeur du pas discutée | moyen |
 | 5 | Des paroles en l'air | « Ici » = Saint-Jean-de-Maurienne (30 km à l'équerre du km 50 = trois pas de 10 km) ; « le premier » = Humbert ; consigne : ne plus quitter la Maison de Savoie. Pas de châteaux ici : ils sont à chercher dans la charade de l'énigme 6 (§408) | solide |
 | 6 | Du blanc au vert | rai du soleil par Miolans (cap 291°) : La Forest et Volontaz sont dessus à moins de 50 m, seul alignement de trois châteaux avec le soleil sur 116 (§409, ≈ 60 %) ; charade = les quatre châteaux, non fixée ; ancienne lecture « cinq éléments » (§388) en réserve | ouvert |
-| 7 | En pleine terre | C, trière, extrêmes mélangés alignés ; gamme do → la cachée dans le texte | ouvert |
+| 7 | En pleine terre | trière = Grésy ; C à deux pas. Piste (§410, ≈ 35 %) : C = sommet du Mont Tournier (19,83 km de Grésy), extrêmes mélangés = Saint-Jean-de-Chevelu, où le milieu tombe sur le rai à 135 m près ; gamme do → la cachée dans le texte | ouvert |
 | 8 | Jeu | château de Miolans (Sade, 143 jours ; « elle » = l'oreille percée) | solide |
 | 9 | Poursuis… | Rochefort (Mandrin, 1755) ; l'hommage = l'étoile à 17 h 55 du cadran de l'église Saint-Blaise | solide |
 | 10 | Droit au but | un demi-pas depuis Rochefort jusqu'à une route qui s'arrête | ouvert |
@@ -46,7 +46,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Ancienne portée à 5,7 cm** (huit de nos lieux sur ses lignes, Rochefort dans le 3e interligne, ligne 3 au Borgey, « demi-pas = demi-ton ») : test circulaire, à tenir pour douteuse.
 - **PETIT = Pt = platine = 78** : confirme probablement le PETIT pas de géant (§407).
 - **Tableau des cinq éléments** (pentagramme chinois, §49) : c'est l'outil de l'auteur. Il relie note, couleur et direction. Trois titres portent les cinq éléments (§390).
-- **Non résolus** : les quatre châteaux de l'IS 12 ; les « extrêmes mélangés » ; le point C.
+- **Encore à confirmer sur la Michelin** : les châteaux touchés par le rai Grande Casse – Miolans au-delà du col du Chat ; Grésy – Mont Tournier = 13,3 cm avec le milieu sur ce rai.
 
 ## 3. La destination (Droit au but)
 
