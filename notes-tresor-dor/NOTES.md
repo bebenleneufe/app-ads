@@ -6087,3 +6087,5 @@ Schéma du GR 65 autour de la Pierre qui Vire (demande de l'utilisateur, 13 déc
 - Réserve forte : un panneau routier est un objet banal et daté ; il y en a dans tous les villages. À faire juger par l'utilisateur sur la forme. ≈ 12 %.
 
 **Autres idées de forme, sans objet trouvé** : pierre de bouche d'un four à pain (bloc entaillé d'une arche basse) ; linteau à arc en mitre ; dalot sous un chemin.
+
+**Complément au §487 (utilisateur, 13 déc.)** : le panneau « surélévation de chaussée » n'est « vraiment pas ça ». Refusé. Refus cumulés pour le symbole 1 : four des Rives, pont de Téloncin, signal du Mont Tournier, table des Crozets (pour le 3), signe « château d'eau » (pour le dessin de l'énigme 9), panneau routier. Ne plus proposer de panneau ni de pictogramme routier.
