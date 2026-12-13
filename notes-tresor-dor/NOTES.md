@@ -5596,3 +5596,31 @@ Résultat : rien de lisible, nulle part.
 **Bilan**
 - « De C » = do reste la lecture utile : elle place C sur la ligne du do de la portée (Mont Saint-Michel, §420) et le dessin la confirme.
 - « C » = mesure à quatre temps reste un clin d'œil possible (≈ 25 %, un peu abaissé : le dessin ne l'appuie pas), qui expliquerait seulement pourquoi ce poème « donne le tempo » et rend le mot « quatre ». Aucune construction nouvelle sur la carte, aucun lieu nouveau.
+
+## §465 — « Rocher, nord, un mètre » : quels rochers ? Le communal de « la Roche » (13 déc.)
+
+**Inventaire des rochers nommés, repris dans l'étude Vianey (lecture complète des entrées « roche », « rocher », « pierre »)**
+
+| Rocher | Où | Distance à l'église | Terrain | Déjà noté ? |
+|---|---|---|---|---|
+| Pierre qui Vire | crête du Mont Tournier | 6,3 km | privé (A 103) | oui |
+| Pierre Chapotée | crête | 6,8 km | forêt communale | oui, écartée (§351) |
+| Pierre Historique / du Mulet | Mollard Rocher (A 192-211) | 6,1-6,4 km | non vérifié | oui (§447) |
+| **la Table** (« rocher en forme de table ») | lieu-dit **la Roche** | ≈ 4,0 km | **communal** | **non** |
+| rocher du Rocheron (bloc erratique de plusieurs dizaines de tonnes, à demi enterré, « au centre du Rocheron ») | bas de la commune (B 5-14) | ≈ 3,2-3,3 km | privé | **non** |
+| rocher des Cornaches | route de la Lattaz | non situé | — | non |
+
+- Vianey : la commune compte « une demi-douzaine de blocs erratiques » ; **Rotherens = Rocheron = « rocher »** : le nom même de la commune veut dire rocher, peut-être à cause du bloc du Rocheron.
+- La base de l'IGN (BD TOPO, détails du relief) ne recense aucun rocher isolé dans le secteur.
+
+**Le lieu-dit « la Roche » (fait nouveau)**
+- Vianey : « terrain pentu sans être abrupt, à peu de distance du château ; le nom vient surtout des nombreuses pierres et rochers qui affleurent ou dépassent ». Nom oral attaché : « la Table (pierre) ».
+- Cadastre : **A 963 (3,25 ha, pâture) et A 964 (3,34 ha, landes), toutes deux à la commune de Saint-Maurice-de-Rotherens**. Centres : 45,61199 / 5,69458 et 45,61262 / 5,69239. Entre le village et le château de Mauchamp (A 965 et suivantes), à 600-900 m au sud-est de la Tour de Conspectus.
+- **Le GR 65 (chemin de Compostelle) traverse A 963**, de 45,61193 / 5,69573 à 45,61108 / 5,69470 (tronçon en sentier).
+- Distance à l'église de Rochefort : 3,86 à 4,27 km, soit **2,6 à 2,85 cm**. Ce n'est pas le demi-pas de 3,33 cm (pas de 10 km). Le bord ouest de A 964 touche 2,85 cm, l'ancien demi-pas de la portée à 5,7 cm, aujourd'hui abandonné.
+- Il coche : terrain public, pas abrupt, rochers en nombre, un rocher nommé, sentier balisé, ni hameau ni curiosité signalée. Il ne coche pas : le demi-pas, ni une route qui s'arrête sur la carte (celle de la Tour est à 700-900 m).
+- Position exacte de « la Table » : inconnue (nom oral, aucune photo trouvée).
+
+**Estimation** : la Roche comme lieu de la cache ≈ 10 %, à cause de la distance. Elle remonterait nettement si la marche depuis le bout de route de la Tour devait y mener (l'« aventure pédestre » ferait alors 800 m), ce que rien n'indique pour l'instant.
+
+Image : `la_roche_plan.jpg` (jaune : A 964 ; rouge : A 963 ; pointillé : GR 65).
