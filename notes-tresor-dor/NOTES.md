@@ -5111,3 +5111,19 @@ Image : `butte_cupied_lidar.jpg` (LiDAR agrandi quatre fois).
 - Le bois de La Broche ne convient pas dans son ensemble : la règle « pas de pente raide » l'élimine, sauf son rebord supérieur est.
 - Terrains publics plats du secteur, au total : les prés et taillis communaux autour de la Tour (A 880, 881, 882, 885, 887, 888, 1686, déjà parcourus le 11 déc.) et ce rebord haut de La Broche (non parcouru). Tout le reste, entre le carrefour des Rives, Cupied et le poteau « Le Terrailler », est privé ou en pente.
 - Plausibilité du rebord haut de La Broche : ≈ 10 %. Rien ne le désigne précisément ; il est seulement le dernier terrain public plat non vu.
+
+## §426 — Rebord haut de La Broche : relief et photo aérienne (13 déc.)
+
+Images : `broche_rebord_lidar.jpg`, `broche_rebord_ortho.jpg` (contour vert = parcelle communale A 907 ; trait orange = sentier d'après OSM ; cadre de 45,6211 à 45,6233 et de 5,6853 à 5,6882).
+
+**Ce qu'on voit**
+- Photo aérienne : taillis dense et continu, aucune clairière. Deux houppiers plus clairs (essence différente) dans le bois ; rien d'autre. Le replat touche au sud et à l'est des prés de fauche.
+- LiDAR :
+  - le sentier haut est en réalité un **chemin creux bien marqué**, qui entre dans la parcelle par le nord-est, décrit une grande courbe vers l'ouest puis descend vers le sud ; le tracé OSM le simplifie ;
+  - la limite sud du replat, entre le bois et le pré, est soulignée par **un ressaut rocheux ou un mur de pierres rectiligne d'une soixantaine de mètres**, orienté est-ouest ;
+  - l'intérieur du replat a un sol légèrement bosselé, sans bloc isolé ni creux qui ressorte à cette résolution (un bloc d'un mètre ne se verrait pas).
+  - à l'est, hors parcelle communale (prés privés) : des alignements de pierres et une petite levée entaillée.
+
+**Déductions**
+- Rien, vu d'en haut, ne distingue ce replat : pas de repère correspondant aux symboles du dessin. Il reste « le dernier terrain public plat non vu », sans plus (≈ 10 %, inchangé).
+- La recherche à distance est arrivée à sa limite pour ce secteur : sous un taillis, ni la photo aérienne ni le LiDAR ne montrent un rocher de la taille d'une borne.
