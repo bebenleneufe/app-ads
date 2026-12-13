@@ -5251,3 +5251,20 @@ Photos : `sources/legende_michelin/` (deux photos, deux agrandissements).
   - « Lève la tête » : « tête » désigne aussi un sommet. Les deux moitiés du vers diraient la même chose : monte au sommet, la route se fait arête.
 - Autres sens du mot, notés sans suite : arête de toit (faîtage) ; appareil « en arête de poisson », c'est-à-dire en chevrons (le symbole 1 est un chevron) ; voûte d'arêtes.
 - Lecture qui en découle : demi-pas = Le Bornet (3,3 cm) ; « lève la tête, la route s'arête » = monter sur la crête du Mont Tournier ; l'aventure pédestre = le sentier de crête. ≈ 35 % pour la crête, inchangé : le jeu de mots lève l'objection du cul-de-sac, mais il n'est pas vérifiable.
+
+## §438 — Crête du Mont Tournier : recherche du symbole 1 en photos (13 déc.)
+
+L'utilisateur n'est monté ni au sommet ni à la Pierre qui Vire (seulement le belvédère et la tour). Recherche à distance des objets de la crête. Sources : sentier-nature.com (billets de 2014, déc. 2023, juin 2024, mai 2025, photos non recopiées dans le dépôt), altituderando.com.
+
+**Objets vus ou décrits sur la crête**
+- **Signal du sommet** (photo déc. 2023) : un grand trépied métallique à pieds rouge et blanc, donc en forme de Λ à côtés droits, portant en haut deux plaques rectangulaires ; il est planté sur un gros rocher clair. Toujours en place en 2025.
+- **Pierre Chapeautée** (photo déc. 2023) : rocher moussu en dôme, coiffé d'un petit cairn pointu ; un panneau « Pierre Chapeautée » à côté.
+- « Un cairn discret » marque le passage du sentier sur la crête à l'est du sommet ; « carrefour marqué d'un panneau indicateur » sous le plateau sommital.
+- Anciennes plateformes de charbonnage et « tuyaux d'un fourneau à charbon » abandonnés (versant est et nord).
+- Versant de Loisieux (nord, plus loin) : un « abri de pierres sèches couvert d'une dalle » au milieu d'anciennes carrières de pierre ; des bornes forestières numérotées et repeintes (« borne n° 6 ») le long des limites de parcelles. À noter : en Haute-Savoie le repère final était une borne numérotée peinte.
+- Le blog appelle « Mont Chevru » le bout nord du chaînon : c'est sans doute le « Chevru » lu par l'utilisateur sur la carte (§434).
+
+**Déductions**
+- Le seul objet de la crête à chevron franc, à côtés droits, est le **signal** : un Λ surmonté de plaques rectangulaires. Symbole 1 = le signal : ≈ 30 % (le dessin met le chevron dans le rectangle, pas dessous).
+- Avec lui, les quatre symboles tiendraient en 450 m, dans l'ordre de la descente depuis le sommet : signal (1), butte rocheuse du sommet (2), Pierre qui Vire (3), dalle à rigole = carrière (4). Crête du Mont Tournier : ≈ 40 %.
+- Reste à vérifier sur place : la forme exacte du signal vu depuis le sentier, et s'il existe des bornes forestières numérotées autour (forêt communale A 4).
