@@ -13,6 +13,7 @@ Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annon
 - Le message de « Des paroles en l'air » se compte décodé, sans « Tu ».
 
 **Terrain (FAQ et utilisateur)**
+- Symbole 1 du dessin : c'est un chevron à côtés droits, ouvert vers le bas, dans un cadre. Ne plus proposer d'objet à ouverture arrondie (four, pont à arche, voûte, buse) : refusé deux fois (§428, §430).
 - Terrain public, plat. Pas de bord de falaise ni de pente raide, pas de ruine : la Tour de Conspectus est un site archéologique, on n'y creuse pas, ni dedans ni contre ses murs.
 - « Face au soleil » ne veut pas dire « au sud » (ce n'est vrai qu'à midi). Dans la chasse, le soleil est un lieu : la Grande Casse.
 - Lieu agréable (nature, patrimoine, point de vue), calme, à pied. Pas d'autoroute, de zone d'activités ni de hameau.
@@ -52,7 +53,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 
 - Demi-pas = 5 km = 3,33 cm depuis l'église de Rochefort. Sur la Michelin, la seule route qui s'arrête sur ce cercle dans un lieu acceptable est celle de la **Tour de Conspectus** (4,84 km ; ≈ 45 %, §413). Val Guiers (parking, zone d'activités) et le tunnel de Dullin (cercle de 2,85 cm) sont écartés.
 - **Four à pain du hameau des Rives (§427-428)** : à 4,98 km de l'église, mais refusé comme symbole 1 par l'utilisateur (bouche en demi-cercle, alors que le symbole est un chevron à côtés droits, ouvert vers le bas). ≈ 10 %. Ne plus chercher une ouverture en plein cintre pour le symbole 1.
-- **Pont de Téloncin (§429, ≈ 20 %)** : vieux pont de pierres sèches sur le Rondelet, à 4,97 km de l'église (cap 156°), « vestige de l'ancienne voie », sur un sentier à poteaux (cascade du Rondelet, pierre à Coppet). Silhouette proche du symbole 1, mais arche arrondie et terrain privé tout autour. Non visité.
+- **Pont de Téloncin (§429-430)** : à 4,97 km de l'église, refusé par l'utilisateur (arche trop ronde). ≈ 5 %.
 - **Visite du 11 déc.** : l'utilisateur n'a rien vu, à la Tour ni aux Rives, qui ressemble au symbole 1 (chevron ouvert vers le bas).
 - **Carrefour des Rives (§421)** : à 4,94 km de l'église, soit un demi-pas à 1 % près, se séparent le chemin des Brosses (vers la Tour), le chemin de la Tour et le chemin du Terrailler. Ce dernier devient une piste qui s'arrête au bout de 250 m ; des sentiers continuent vers les poteaux de randonnée « Cupied » puis « Le Terrailler » (bois communal de La Broche, A 907). « Terrailler » = remuer la terre ↔ « pour aller creuser ». Piste non visitée (≈ 25 %). Dans ce secteur, le terrain est privé (butte rocheuse de Cupied, §424) ou raide (bois communal de La Broche, 20 à 65 %), sauf le rebord haut du bois vers 45,6220 / 5,6869 (§425, ≈ 10 %).
 - L'ancien croisement « rai + barre + cercle » au chemin de la Tour n'existe plus : le rai passe par Miolans et Yenne (§409), la barre venait de la portée à 5,7 cm.

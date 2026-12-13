@@ -5171,3 +5171,10 @@ Piste nouvelle : le §108 citait, sans les regarder, « aux Rives : croix-oratoi
 **Déductions**
 - Par sa silhouette (un rectangle plein, ouvert par en dessous), un pont est ce qui ressemble le plus au symbole 1, et celui-ci est à un demi-pas à 0,6 % près ; « vestige de l'ancienne voie » irait avec « la route s'arrête » ; lieu de nature et de patrimoine, sur un sentier à poteaux. ≈ 20 %.
 - Contre : son arche est arrondie, pas en chevron (la même objection que pour le four) ; tout le terrain autour est privé ; fond de vallon ; aucune route ne s'y arrête sur la carte (à vérifier sur la Michelin) ; les symboles 2, 3, 4 ne sont pas identifiés (candidats non vérifiés : le point haut de Vergenucle, la pierre à Coppet, un bassin ou la cascade).
+
+## §430 — Pont de Téloncin refusé (utilisateur, 13 déc.) ; règle sur le symbole 1
+
+- L'utilisateur refuse le pont de Téloncin : arche trop ronde, « ça ne ressemble pas au symbole ». Ramené de 20 % à ≈ 5 %.
+- **Règle à retenir** : ne plus proposer, pour le symbole 1, aucun objet à ouverture arrondie (four, pont à arche, porte voûtée, buse, tête de tunnel en plein cintre). Le symbole est un chevron à côtés droits, sommet à peine arrondi, ouvert vers le bas, dans un cadre plus large que haut. Deux refus de suite sur ce motif (§428, §430).
+- État : aucun objet réel identifié pour le symbole 1, ni à la Tour, ni aux Rives, ni ailleurs sur le cercle de 5 km.
+- Vérification encore jamais faite et peu coûteuse : comparer les quatre symboles à la légende imprimée de la Michelin 333 de l'utilisateur (seuls le pont et le tunnel avaient été regardés, §369).
