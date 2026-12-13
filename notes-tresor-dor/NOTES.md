@@ -5952,3 +5952,37 @@ Image : `table_chenevieres_utilisateur.webp`. La plaque du §480 en vient.
 - Pas encore vu : la plaque du jeu Mandrin du même site (silhouette, dessin gravé, mot repère).
 
 **Complément au §481 (13 déc.)** : l'utilisateur n'a pas de photo de la plaque Mandrin des Chenevières. Recherche en ligne : la page « chasse aux trésors » du Repaire Mandrin ne montre qu'un bandeau de la carte (illisible) ; aucune photo ni description des plaques, des dessins gravés ou des mots repères (une recherche étendue). La forme du pictogramme de la plaque n° 4 reste donc invérifiable à distance. Moyens : le Repaire Louis Mandrin / office de tourisme Val Guiers à Saint-Genix (04 76 31 63 16), qui distribue la carte ; ou une photo sur place. La piste « là = les Chenevières » reste à ≈ 35 %, non tranchée.
+
+## §482 — La carte aux trésors « Sur les terres de Mandrin » : photos ENREGISTRÉES et relues (13 déc.)
+
+Reproche justifié de l'utilisateur : il avait déjà envoyé ces photos (9 déc., §257-259) et je ne les avais que décrites, sans les garder. Elles sont maintenant dans le dépôt : `sources/jeu_mandrin/carte_aux_tresors_1.webp`, `carte_aux_tresors_2.webp`, et un agrandissement `agrandissement_sites_4_5_grotte.jpg`. **Ne plus les redemander.**
+
+**Lecture complète (les deux photos se complètent)**
+- Titre : « Carte aux Trésors – Sur les terres de Mandrin ». Rose des vents. Le **Repaire Louis Mandrin** est marqué d'une **croix rouge (X)** à Saint-Genix-sur-Guiers. « France » à l'ouest du Guiers, « Savoie » à l'est.
+- Mode d'emploi : « Trouvez chaque site numéroté… Cherchez la plaque… avec ma silhouette. Griffonnez le dessin gravé et écrivez le mot repère dans la case correspondant au site. Remplissez au moins 6 cases > Retournez au Repaire récupérer un trésor. Remplissez les 12 cases > … deux trésors. 1 seule carte aux trésors par famille ! Vos outils indispensables : un moyen de locomotion, la carte touristique de l'Avant-pays savoyard et un crayon à papier ! »
+- Sites et pictogrammes de la CARTE (pas les dessins gravés des plaques, qui restent inconnus) :
+
+| N° | Case | Pictogramme sur la carte | Lieu |
+|---|---|---|---|
+| 1 | Croix de Sasseigne | croix sur socle | près de Gresin |
+| 2 | (Galletti) | bâtiment à clocher avec des ondes | Saint-Maurice-de-Rotherens |
+| 3 | (Tour de Conspectus) | hors cadre sur les deux photos | — |
+| 4 | **Belvédère des Chenevières** | **un point d'où part un éventail de rayons** (le signe d'un point de vue) | entre Sainte-Marie-d'Alvey et Rochefort |
+| 5 | **Village de Rochefort** | un simple point à côté du nom (une église ou un château est dessiné juste au-dessus sur la photo 1) | Rochefort |
+| 6 | — | château ou église à deux tours | Avressieux |
+| 7 | Église de… | église | près du Guiers, au sud du Repaire |
+| 8 | … de Pigneux | église (chapelle de Pigneux) | à côté du Repaire |
+| 9 | Col du Banchet | silhouette de personnage | col du Banchet |
+| 10 | Église des Carmes | église | Pont-de-Beauvoisin (Savoie) |
+| 11 | Commanderie des Échelles | pistolet | Les Échelles |
+| 12 | — | grotte | Saint-Christophe-la-Grotte |
+| sans numéro | — | **grotte : un dôme avec une ouverture en arche sombre et des blocs devant** | entre Verel-de-Montbel et Dullin (grotte de Mandrin), reliée au col du Banchet par un pointillé |
+
+- Des pointillés relient certains sites (7 → Avressieux → Rochefort → 4 ; Gresin vers l'est ; col du Banchet → grotte), avec un petit cycliste : des itinéraires.
+- Autres noms : Novalaise, Ayn, Dullin, Domessin, La Bridoire, Attignat-Oncin, Saint-Béron, La Bauche, gorges de Chailles, lac d'Aiguebelette, Belmont-Tramonet, Pont-de-Beauvoisin (Dauphiné) et (Savoie).
+
+**Conséquences**
+- Le pictogramme du site 4 n'est pas un disque solaire : c'est un point avec un éventail de rayons, le signe ordinaire d'un belvédère. Ce n'est pas la figure du dessin de l'énigme 9 (cercle fermé avec un point au centre). Le lien « ☉ = plaque 4 » posé au §479 reposait sur ma description du 9 déc. (« symbole soleil ») : il s'affaiblit. « Là » = les Chenevières : ramené de 35 % à **≈ 22 %** (restent la table d'orientation qui « montre la voie », les « indices » et la « carte aux trésors »).
+- Le site 5, « Village de Rochefort », est sur la carte un point à côté du nom : la figure la plus proche du dessin de l'énigme 9 (un point, un rond) serait plutôt celle-là, c'est-à-dire Rochefort même.
+- Le pictogramme « grotte » (dôme à ouverture en arche) est à comparer par l'utilisateur au symbole 1 du dessin de Droit au but. La grotte sans numéro est la grotte de Mandrin (Dullin), à 2,9 km de l'église.
+- Le vocabulaire commun avec le livre reste : « carte aux trésors », « indices », « repère ».

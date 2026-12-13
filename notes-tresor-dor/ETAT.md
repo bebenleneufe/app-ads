@@ -82,7 +82,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 
 ## 5. Ce qui reste ouvert
 
-**DEUX DÉPARTS POSSIBLES POUR LE DEMI-PAS (13 déc., §479)** : (a) l'église de Rochefort → bout de route de la Tour de Conspectus (4,84 km) ; (b) le belvédère des Chenevières, plaque n° 4 du jeu « Sur les terres de Mandrin », pictogramme soleil comme le dessin de l'énigme 9 → bout de route du belvédère des Fils (5,06 km), où la Michelin imprime le U de la carrière (symbole 4). (a) ≈ 55 %, (b) ≈ 30 %. À vérifier : forme du pictogramme et position de la plaque 4, date du jeu.
+**DEUX DÉPARTS POSSIBLES POUR LE DEMI-PAS (13 déc., §479)** : (a) l'église de Rochefort → bout de route de la Tour de Conspectus (4,84 km) ; (b) le belvédère des Chenevières, plaque n° 4 du jeu « Sur les terres de Mandrin », pictogramme soleil comme le dessin de l'énigme 9 → bout de route du belvédère des Fils (5,06 km), où la Michelin imprime le U de la carrière (symbole 4). (a) ≈ 60 %, (b) ≈ 22 % : sur la carte du jeu, le pictogramme du site 4 est un point avec un éventail de rayons (signe de belvédère), pas le cercle pointé du dessin (§482).
 
 **Piste « château d'eau » (§477-478)** : fermée par l'utilisateur (aucun signe sur la carte, et le signe de la légende ne ressemble pas au dessin de l'énigme 9).
 
@@ -104,3 +104,4 @@ Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bor
 - `MESURES.md` : mesures sur la carte. `TERRAIN.md` : fiche de terrain pour la Tour (antérieure à la visite).
 - `carte/` : carte interactive (OSM).
 - `sources/` : livre, FAQ, solutions de Haute-Savoie, dessin de Droit au but, fiches IGN, plaquette des cadrans.
+- **Images déjà fournies par l'utilisateur, à relire avant toute question (ne jamais les redemander)** : `michelin_cercles.jpg` (Michelin autour de Rochefort, avec la règle) ; `sources/legende_michelin/` (légende) ; `sources/jeu_mandrin/` (carte aux trésors « Sur les terres de Mandrin », deux photos, lues au §482) ; `sources/visuels/` (les dix dessins du livre) ; `table_chenevieres_utilisateur.webp`, `chateau_mandrin_plaque_utilisateur.webp`, `table_crozets_utilisateur.png`.
