@@ -6338,3 +6338,26 @@ Relu dans `sources/solutions_haute_savoie.txt` (solutions officielles).
 - En Savoie, « De là » ouvre le poème : il renvoie à la fin de l'énigme précédente dans le bon ordre (Poursuis). Le lieu atteint y est Rochefort ; au plus précis, le dernier objet désigné (l'église et ses cadrans, par l'« hommage » et l'heure).
 - Le précédent de « Premier rayon » compte davantage : là-bas, « compte N pas » se faisait **le long d'une droite déjà construite**, juste après « remonte le temps » (= reprendre la construction précédente, déjà noté au §185). En Savoie les deux formules se suivent dans le même ordre (« remonte le temps » dans l'énigme 9, « compte un demi-pas » au premier vers de la 10). Le demi-pas devrait donc se porter sur un trait qui passe par Rochefort, et non n'importe où sur un cercle.
 - Quel trait passe par Rochefort dans nos constructions actuelles ? Aucun n'est établi : Rochefort est trouvé par l'histoire de Mandrin, pas par un tracé. C'est le manque le plus net du parcours. Candidats à examiner : la droite Miolans → Rochefort (presque est-ouest, les deux châteaux sont à la même latitude, ligne 1126) ; une ligne de la portée ; le trait Grésy → Rochefort.
+
+## §499 — La droite Miolans → Rochefort et le demi-pas (13 déc.)
+
+**Rappel (déjà dans les notes, §71 et §74, 7 déc. ; j'avais écrit à tort au §498 qu'aucun trait n'aboutit à Rochefort)**
+- Rochefort est plein ouest de Miolans : cap 270,3° vers l'église (36,2 km, 24,1 cm), 270,8° vers le château de Mandrin. Lecture d'alors : « mon neuvième donne l'heure » → 9 heures → la gauche du cadran, l'ouest ; « Poursuis… sans hésitation » = tout droit. L'utilisateur l'avait mesuré sur la carte (les deux châteaux à la même hauteur).
+- Il existe donc bien un trait qui arrive à Rochefort : l'horizontale tirée depuis Miolans.
+
+**Le demi-pas porté sur ce trait (précédent de « Premier rayon », §498)**
+
+| Sens | Point à 5 km | Ce qu'il y a |
+|---|---|---|
+| prolongé vers l'ouest, depuis l'église | 45,58228 / 5,65811 | route de Joudin, à 400 m au nord du hameau de Tramonet : une pépinière à 80 m, une ligne électrique, une fromagerie à 300 m ; cultures et prés |
+| prolongé vers l'ouest, depuis le château | 45,58545 / 5,65402 | chemin du Donchat (Saint-Genix), au pied de la colline de Joudin |
+| en revenant vers Miolans, depuis l'église | 45,58178 / 5,78639 | chemin du Déphanix, Les Moulins (Nances) |
+| en revenant vers Miolans, depuis le château | 45,58419 / 5,78228 | route du Menoud, Balléon (Novalaise) |
+
+- Bouts de voie (OSM) à 4,7-5,3 km de l'église et à moins de 400 m de la droite prolongée vers l'ouest : impasse du Camelin, un bout de la route de Sainte-Colombe, le chemin du Donchat (piste), deux dessertes. Tous en plaine cultivée ou habitée. La route et l'impasse des 4 Pierres (§317) sont 700 m plus au nord, hors de la droite ; l'aire de covoiturage de Val Guiers (§363) est 850 m plus au sud.
+- Rien de naturel, rien de public, rien qui évoque « lève la tête ».
+
+**Conclusion**
+- Le demi-pas dans le prolongement de Miolans → Rochefort ne mène à rien d'acceptable : ≈ 3 %.
+- Le trait Miolans → Rochefort garde son intérêt pour l'énigme 9 (il fait arriver à Rochefort par un tracé), pas pour l'énigme 10.
+- Si le demi-pas se porte sur un trait, comme en Haute-Savoie, ce trait reste à trouver. « Lève la tête » pourrait être, comme « prends la tangente » là-bas, l'indication du trait à suivre : vers le haut de la carte (le nord), ou vers le haut de la portée.
