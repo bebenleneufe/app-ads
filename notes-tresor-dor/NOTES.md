@@ -6003,3 +6003,15 @@ Reproche justifié de l'utilisateur : il avait déjà envoyé ces photos (9 déc
 - Lecture « là = la grotte » : « Si, rusé, il s'était caché hors de portée » désignerait la cachette où il aurait dû être. Objection inchangée (§355) : l'énigme 9 se résout par l'arrestation et par l'heure du cadran, pas par la grotte ; et rien, à un demi-pas d'elle, ne se détache.
 
 **Bilan** : rien ne remonte la grotte. Comme lieu de cache ≈ 2 % (fermée, falaise, privée) ; comme départ du demi-pas ≈ 4 %.
+
+## §484 — Photos de la Pierre qui Vire rassemblées (demande de l'utilisateur, 13 déc.)
+
+Onze vues distinctes trouvées en ligne et téléchargées dans le scratchpad (`pqv/img/`, planche `pqv/planche.jpg`). Photos de tiers : non versées au dépôt. Sources :
+- Visorando : deux photos en grand format (n° 85189 : la pierre au bout de la dalle à rigoles, en hiver ; n° 754928 : la pierre vue du sentier, en été). Pages « Boucle de la Lattaz au Mont Tournier » et « Le Mont Tournier à partir de Saint-Maurice ».
+- L'esprit des lieux (lespritdeslieux.fr/media225) : gros plan en 1920 × 1080, pierre entière avec son pied rétréci.
+- Office de tourisme Val Guiers (carte.ccvalguiers.fr, fiche « La Pierre qui Vire ») : une famille assise sur la pierre, ce qui donne l'échelle (≈ 2 m de haut, 3 m de large). Même photo en petit sur lofficiel.net (crédit A. Cottarel).
+- sentier-nature.com : 2007 (pierre sous la neige ; vue depuis la pierre), 2008 (le banc de bois et la dalle à rigole ; croix de la Dronière), 2016 (pierre et dalle).
+- altituderando.com : album de 2009 (« La Pierre qui Vire », « Une des rigoles », « Dans la forêt ») et sortie de 2017 (la rigole rectiligne, avec le banc).
+- Sans image exploitable : Komoot, Wikimedia Commons (limite de requêtes), Panoramax (rien à moins de 240 m), canalblog « curiosités des Alpes » (images non servies), savoie-mont-blanc (accès refusé).
+
+Ce que montrent les photos : un bloc calcaire lité, plus large en haut qu'en bas, posé sur un pied étroit, au bout d'une dalle inclinée entaillée de rigoles droites ; un banc de bois à côté ; bord du versant juste derrière, vue sur le Rhône. Sentier large, lieu aménagé et fréquenté.
