@@ -5506,3 +5506,10 @@ Images : `gr65_la_mare_plan.jpg`, `gr65_la_mare_ortho.jpg`.
 Résultat : rien de lisible, nulle part.
 
 **Seule remarque qui sort du tempo** : Jeu commence par des vers de 5 et 7 mots et finit par des vers de 7 et 5 mots. Le poème a donc le même rythme « dans un sens comme dans l'autre », et 5 + 7 = 12 : dans les deux sens, le 13e mot est celui qui suit ces deux premiers vers (depuis la fin, c'est « rocher », dernier mot du vers 7). Cela rejoint « non pas depuis un an [12] » et l'arbre duodecim. C'est une justification du 13 trouvée après coup, comme les précédentes : ≈ 15 %.
+
+## §458 — Tempo de Jeu avec le titre : dix nombres pour dix énigmes (idée de l'utilisateur, 13 déc.)
+
+- Idée : titre « JEU » + neuf vers = dix nombres, un par énigme. En mots : 1, 5, 7, 7, 5, 5, 5, 4, 7, 5. En lettres : 3, 18, 32, 29, 19, 16, 29, 18, 33, 15 (vers 6 : 32 si l'on compte les chiffres de 143).
+- Appliqué comme rang de mot dans chaque énigme : ordre du livre et de résolution, depuis le début et depuis la fin, clé à l'endroit et à l'envers, titre de l'énigme compté ou non (48 lignes) ; puis comme rang de lettre (16 lignes).
+- Résultat : aucune phrase. Exemples : mots, livre, début : « De laissé la d' l' flèche avancer s' Mon ton » ; mots, livre, fin : « retentissant lui de détour commence pas Elle montreront un tu » ; lettres, livre, début : « regarde illustre Auparavant sur Mon un an hommage pas Et ».
+- La ligne la plus chargée en mots de terrain (lettres, clé inversée, ordre de résolution, depuis la fin) : « chemin tu Tu sommet a Prends mi-chemin percée trésor tour ». Pas de syntaxe, et c'est une ligne sur 48 : hasard probable (≈ 3 %).
