@@ -5310,3 +5310,10 @@ Image : `bornet_edicule_streetview.jpg` (capture d'écran de l'utilisateur).
 - Par analogie avec Les Rives, c'est probablement le four à pain ou le bassin du hameau. Non vérifié.
 - Vu de l'extérieur, rien n'y reproduit le symbole 1 (bosse à flancs droits dans un rectangle) : la porte est rectangulaire, le pignon est un triangle sur un rectangle. Si c'est un four, la bouche est à l'intérieur et sans doute ronde (forme déjà refusée).
 - Ce qu'il apporte quand même : un édifice public, au demi-pas, au départ du chemin des Sérus, avec un toit (« toit » est un des mots de la liste). Symbole 1 = cet édifice : ≈ 10 % en l'état.
+
+## §445 — Édicule du Bornet : autre source de photos (13 déc.)
+
+- Street View, toutes dates : l'utilisateur ne voit pas l'intérieur.
+- Panoramax (photos de rue libres) : cinq vues à moins de 45 m, de sept. 2023 et janv. 2024. Aucune ne montre l'intérieur. Mais la vue de sept. 2023, prise du nord (`bornet_edicule_panoramax_2023.jpg`, CC-BY-SA), montre **une souche de cheminée en brique sur le toit** du petit bâtiment. Avec une cheminée, c'est un four à pain (ou un fournil), pas un bassin ni un simple abri.
+- Aucune photo de l'intérieur trouvée en ligne. Moyens restants : la mairie de Saint-Genix-les-Villages ou une association locale ; ou y passer.
+- Conséquence : si c'est un four, sa bouche est très probablement en arc, forme déjà refusée pour le symbole 1. Édicule du Bornet comme symbole 1 : ≈ 5-10 %.
