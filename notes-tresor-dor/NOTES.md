@@ -5526,3 +5526,11 @@ Résultat : rien de lisible, nulle part.
 - Chance que cela arrive par hasard (deux titres de 13 lettres sur dix, tombant sur les rangs 7 et 9 en croisant les deux ordres) : de l'ordre de 5 à 8 %.
 - Réserves : il faut mélanger les deux ordres dans un même vers ; dans l'ordre du parcours, le 9e (Poursuis) donne déjà une heure bien réelle (17 h 55) ; rien ne dit qu'un tempo soit un nombre de lettres.
 - Estimation : source voulue du 13 ≈ 25 %. C'est, à ce jour, le pointeur le moins faible (devant « 5 + 7 = 12 » du §457 et « arbre » suivi de douze mots du §416). Liste = super solution : ≈ 55 %.
+
+## §460 — « Heure » = quel poème, « tempo » = quel rang (idée de l'utilisateur, 13 déc.)
+
+- Règle testée : le i-ème nombre de l'énigme « heure » désigne un poème (5 mots dans le vers → 5e poème), le i-ème nombre de l'énigme « tempo » désigne le rang dans ce poème (5 mots → 5e mot).
+- Variantes : couples Jeu + Du blanc au vert, En pleine terre + Poursuis, Jeu + Poursuis, En pleine terre + Du blanc au vert ; rôles échangés ; titre compté ou non ; poèmes numérotés dans l'ordre du livre ou du parcours ; rang compté depuis le début ou la fin ; rang de mot ou rang de vers. 128 lignes (`th.out` dans le scratchpad).
+- Résultat : aucune phrase. Exemples : « flèche Mon Mon avancer flèche l' du Mon flèche » ; « sa trace trace la sa laissé modère trace sa ».
+- Raison de fond : les vers ont presque tous 4 à 7 mots. La règle ne peut donc atteindre que les poèmes 3 à 7 et les rangs 3 à 7, et les mêmes cases reviennent sans cesse. Une règle de ce type ne peut pas produire dix mots différents pris dans dix poèmes.
+- Curiosité (une case sur 128 lignes, hasard probable) : premier vers de Jeu = 5 mots → 5e poème du livre = le Prélude ; premier vers de Du blanc au vert = 6 mots → 6e vers = « Mon septième donne le tempo et mon neuvième l'heure ».
