@@ -6068,3 +6068,22 @@ Tracé OSM du GR 65 (relation 15024159), distances mesurées le long du chemin j
 - **Correction** : aux §454-455 j'avais écrit « belvédère des Fils à 175 m du GR 65 ». J'avais pris de mauvaises coordonnées (celles du village). Le parking des Fils est à 597 m du GR ; on rejoint celui-ci au Borgey par la route.
 
 Schéma du GR 65 autour de la Pierre qui Vire (demande de l'utilisateur, 13 déc.) : `gr65_pierre_qui_vire_schema.png` (tracé OSM sur fond de plan IGN, lieux et distances du §486).
+
+## §487 — Symbole 1 le long du chemin de Compostelle : le panneau « surélévation de chaussée » du village (13 déc.)
+
+**Le symbole, regardé de près** (`symbole_1_agrandi.png`, agrandi huit fois depuis le dessin du livre) : un rectangle large et bas ; son bord inférieur est interrompu au milieu par une bosse à flancs droits inclinés à 45° environ, au sommet arrondi. Ce n'est ni une cloche, ni une niche (flancs verticaux), ni un demi-cercle.
+
+**Photos de rue libres (Panoramax) à moins de 25 m du GR 65** : 43 vues, en deux groupes seulement, le carrefour du Borgey et la traversée du village de Saint-Maurice. Le reste du chemin (sentiers, pistes) n'a aucune photo.
+- Au Borgey (45,6285 / 5,6973) : maisons, poteaux, un miroir de carrefour dont le mât porte la marque rouge et blanche du GR. Rien qui ressemble au symbole. (J'avais d'abord pris ce miroir pour un panneau à bosse : faux, vérifié en agrandissant.)
+- **Dans le village, route du Mont Tournier, en 45,61625 / 5,70099 (à 22 m du GR, 4,1 km de l'église de Rochefort)** : un **panneau carré bleu « surélévation de chaussée » (C27)** : dans le carré, un triangle blanc à sommet arrondi, avec une bosse noire à sa base. Photo du 24 janv. 2024, `panneau_surelevation_village_panoramax_2024.jpg` (Panoramax, CC-BY-SA). Derrière, au pied d'un lampadaire, un poteau de randonnée à lames.
+- Forme : un cadre rectangulaire contenant une figure à flancs droits inclinés et sommet arrondi. C'est la première chose trouvée qui ait à la fois le cadre, les flancs droits et le sommet arrondi. Différences : le cadre du panneau est carré, celui du dessin est large et bas ; le triangle du panneau est fermé en bas.
+- Inconnue : le panneau (et le plateau surélevé) existait-il en février 2021 ?
+
+**Ce que cela donnerait**
+- Symbole 1 au village, sur le chemin de Compostelle ET à 250 m du départ du chemin de la Vieille Cure (la route que la Michelin dessine vers « Tour », §472).
+- Vers le nord par le GR : panneau (1) → … → Pierre qui Vire (3) et dalle (4), à 3,3 km.
+- Vers l'ouest par le chemin de la Vieille Cure : panneau (1) → … → racine de l'escalier des Crozets (4), à 1,5 km.
+- Dans les deux cas il manque le symbole 2 (butte) entre les deux, et dans le second le symbole 3 (bloc).
+- Réserve forte : un panneau routier est un objet banal et daté ; il y en a dans tous les villages. À faire juger par l'utilisateur sur la forme. ≈ 12 %.
+
+**Autres idées de forme, sans objet trouvé** : pierre de bouche d'un four à pain (bloc entaillé d'une arche basse) ; linteau à arc en mitre ; dalot sous un chemin.
