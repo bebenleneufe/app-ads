@@ -6231,3 +6231,32 @@ Question de l'utilisateur : « et si on prend le chemin de Compostelle ? » Dist
 - Sur ce trajet le Mont Tournier n'est pas un repère visible (§493) : c'est le mollard qui tient le rôle de la butte.
 - Chaque objet est au bord du chemin, sans détour, ce qui correspond à l'usage de la Haute-Savoie (repères le long de la marche).
 - Reste inconnu : la forme de la bouche du four, l'aspect réel du mollard (jamais vu en photo).
+
+## §495 — Le point de départ de Droit au but, repris avec le chemin de Compostelle en tête (13 déc.)
+
+Demande de l'utilisateur : revenir sur l'idée que Rochefort n'est peut-être pas le point de départ du demi-pas.
+
+**Départs testés aujourd'hui (en plus de ceux du §480)**
+1. **Le point où le rai croise le chemin de Compostelle.** Le rai (soleil → Miolans, cap 291,2°) coupe le GR 65 une seule fois, en 45,70212 / 5,74056, à la sortie ouest de Yenne (Yenne est à 0,7 km du rai). De là : Pierre Chapautée 10,2 km le long du GR, Pierre qui Vire 11,0 km, Le Bornet 12,4 km (7,2 / 7,8 / 8,9 km à vol d'oiseau). Aucun demi-pas ; la Pierre Chapautée est à un pas le long du chemin, à 2 % près, ce qui est curieux mais sans appui dans le texte.
+2. **Cinq kilomètres le long du GR avant ou après Le Bornet et la Pierre qui Vire** : on tombe à Traize (route de Botozel) côté Yenne et à Gresin côté Saint-Genix. Rien de remarquable.
+3. **Le Repaire Louis Mandrin** (la croix rouge de la carte aux trésors, 45,59841 / 5,63254) : bout de route de la Tour (cul-de-sac du chemin des Brosses) à **4,85 km** ; pied de l'escalier des Crozets 4,80 km ; Le Bornet 6,1 km ; parking des Fils 5,8 km.
+4. **La chapelle de Pigneux** (site 8 du jeu, sur le GR 65, mot repère lu « Vers Compostelle », 45,59634 / 5,63999) : village de Saint-Maurice 5,18 km ; Tour 4,46 km ; Le Bornet 5,7 km ; Fils 5,5 km.
+
+**Tableau d'ensemble : chaque départ possible et ce qu'il trouve à un demi-pas (5 km)**
+
+| Départ (« là ») | Pourquoi ce serait lui | À un demi-pas | Écart |
+|---|---|---|---|
+| église de Rochefort | l'étoile de 17 h 55, « rends-lui hommage » | bout de route de la Tour | 4,84 km |
+| Repaire Louis Mandrin | la croix de la carte aux trésors, « rends-lui hommage » | bout de route de la Tour | 4,85 km |
+| château de Mandrin | lieu de l'arrestation | Le Bornet | 4,98 km |
+| belvédère des Chenevières | table d'orientation, plaque 4 | parking des Fils | 5,06 km |
+| chapelle de Pigneux | « Vers Compostelle » | village de Saint-Maurice | 5,18 km |
+| croisement du rai et du GR (Yenne) | « la bonne voie » | rien | — |
+
+**Constats**
+- **La Tour est à la même distance de l'église de Rochefort et du Repaire Mandrin (4,84 et 4,85 km).** Deux lectures indépendantes du « là » mènent au même bout de route, le seul que la Michelin dessine comme une impasse dans ce secteur. C'est un point pour la Tour.
+- Le Bornet n'est au demi-pas que depuis le château de Mandrin.
+- Aucun départ lié au chemin de Compostelle lui-même (Yenne, Pigneux) ne donne Le Bornet ni la Pierre qui Vire.
+- Le demi-pas ne peut donc pas, seul, faire préférer la chaîne de la crête : elle repose sur les objets (pierre, rigole, four), pas sur la distance.
+
+**Estimations** : « là » = Rochefort (église ou village) ≈ 55 % ; le Repaire ≈ 8 % ; le château de Mandrin ≈ 12 % ; les Chenevières ≈ 20 % ; autre ≈ 5 %. Tour comme bout de route ≈ 40 % (en légère hausse) ; Le Bornet ≈ 25 %.
