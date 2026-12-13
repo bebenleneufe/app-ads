@@ -6125,3 +6125,26 @@ Schéma du GR 65 autour de la Pierre qui Vire (demande de l'utilisateur, 13 déc
   - le **Mont TOURnier** porte le mot dans son nom.
 - Les deux secteurs ont donc chacun leur « tour » : le mot imprimé « Tour » sur la Michelin d'un côté ; la pierre qui fait un tour et le Mont Tournier de l'autre. Le vers ne départage pas. Il ne vaut pas plus pour l'un que pour l'autre.
 - Ce que la chaîne de la crête n'explique toujours pas : « la route s'arrête ».
+
+## §490 — « La route s'arrête » au Bornet : la borne (question de l'utilisateur, 13 déc.) — IMPORTANT
+
+Question : « est-ce qu'une borne arrête une route ? »
+
+**Faits (dictionnaires, page « borne » et « borner » du CNRTL, lues ce jour)**
+- **Borner** : « limiter », « restreindre dans certaines limites » ; synonyme relevé : « **mettre un terme** ». Exemple du dictionnaire de l'Académie : « **Borner la vue : l'arrêter**, l'empêcher de s'étendre plus loin. »
+- **Mettre en borne** (moyen français, cité chez Villon) : « **s'arrêter** ».
+- **Borne** : pierre qui marque une limite ; par extension, les pierres qui marquent les distances sur les routes (borne kilométrique).
+- **Borne**, sens régional (Suisse romande ; même mot en Savoie) : « **cheminée** en planches, qui montait jusqu'au toit », « ce type de cheminées à l'ancienne **en forme de pyramide tronquée** et que l'on appelle précisément la borne ».
+- Vianey : Le Bornet se dit en patois « (le) Bornè », donc se prononce comme « borné ». Origine proposée : le tuyau d'une fontaine (« bornyô », « borné ») ou un nom de famille. À 310 m, le lieu-dit « le Termin » = le terme, la borne.
+
+**Lecture**
+- « Lève la tête, la route s'arrête » se laisse lire d'un bout à l'autre avec ce seul mot : lever la tête, c'est porter la vue ; « borner la vue, c'est l'arrêter » ; une route bornée est une route qui s'arrête ; et le lieu s'appelle « Borné ». Le vers n'aurait alors pas besoin d'un vrai cul-de-sac, ce qui lève la principale objection contre Le Bornet (§437, §488).
+- Fait nouveau pour le symbole 1 : une « borne » au sens savoyard est une grande cheminée en pyramide tronquée, ouverte par en dessous, dans la maison. En coupe, c'est un cadre (la pièce) avec une bosse à flancs droits inclinés. Le symbole 1 (rectangle large, bosse à flancs droits à 45°, sommet arrondi, ouverte en bas) pourrait donc être le DESSIN DU MOT « borne », et non un objet à trouver. Le four du Bornet porte d'ailleurs une souche de cheminée en brique (§445).
+- Les deux lectures du symbole 1 (la borne-cheminée comme rébus du nom, ou la bouche du four) désignent le même lieu.
+
+**Réserves**
+- Rien ne prouve que l'auteur connaisse le sens « cheminée » de borne (courant en Haute-Savoie et en Suisse, où il a fait sa première chasse ; à vérifier).
+- La Michelin ne montre toujours pas de route qui s'arrête au Bornet, alors que la FAQ dit que cette route est sur la carte (Q83). Si l'on tient la FAQ au pied de la lettre, la lecture par le jeu de mots ne suffit pas.
+- Lecture trouvée après coup, comme les autres.
+
+**Estimations** : « la route s'arrête » = jeu de mots sur borne / Bornet ≈ 30 % ; symbole 1 = une borne (cheminée) ≈ 20 %, à faire juger par l'utilisateur sur la forme ; chaîne Le Bornet → Mont Tournier → Pierre qui Vire → rigole (§488) : de 20 % à ≈ 28 %.
