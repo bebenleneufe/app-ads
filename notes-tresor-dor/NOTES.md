@@ -5155,3 +5155,19 @@ Piste nouvelle : le §108 citait, sans les regarder, « aux Rives : croix-oratoi
   - symbole 2 : une forme fermée, base plate, sommet arrondi décalé vers la gauche, pente longue et douce à droite.
 - Conséquence pour la recherche : le symbole 1 ne désigne pas une ouverture en plein cintre (four, porte voûtée, buse ronde). Il faut un objet à ouverture en chevron ou en ogive vue de face : un passage sous un linteau en bâtière, un ponceau de dalles, un abri ou un porche à deux pans, une entaille en V dans un mur ou un rocher. Autre lecture possible : une ligne de sol qui fait une bosse, sous un cadre (une butte sous un abri), en pendant du symbole 4 (une ligne de sol qui fait un creux).
 - Reste valable du §427 : le hameau des Rives est à un demi-pas (4,98 km) ; un poteau à fils multiples s'y trouve. Mais plus rien n'y est rattaché au dessin.
+
+## §429 — Rien de tel au hameau des Rives ni à la Tour (utilisateur) ; autre objet sur le cercle : le pont de Téloncin (13 déc.)
+
+- **Utilisateur (13 déc.)** : n'a rien vu, pendant sa visite, qui ressemble au symbole 1 (chevron ouvert vers le bas : pierres appuyées, pont de dalles, porche, entaille). La zone de la Tour et des Rives n'a donc aucun objet reconnu du dessin.
+- Recherche, dans la liste des noms de l'anneau de 5 km (§421), d'un objet du type « masse entaillée par en dessous » : un pont.
+
+**Faits**
+- **Pont de Téloncin** (limite Dullin / La Bridoire, sur le ruisseau du Rondelet) : OSM, passerelle de sentier en 45,54100 / 5,74831, poteau de randonnée « Pont de Téloncin » à 40 m. **Distance à l'église de Rochefort : 4,97 km (3,31 cm), cap 156°.**
+- Dépliant officiel « Boucle du pont de Téloncin » (commune de La Bridoire, 2015, non recopié ici) : « Ce très vieux pont en pierres […] est un vestige de l'ancienne voie de communication reliant Dullin et le bassin du lac d'Aiguebelette à la basse vallée du Guiers. Entièrement construit en pierres sèches, il a été restauré en 2010 par la commune de Dullin. » La photo de couverture montre un mur de pierres sèches à sommet plat, percé d'une seule arche ouverte sur le ruisseau.
+- Autour : sentier balisé avec poteaux (« Pont de Téloncin », « Vallon du Rondelet », « La Crettaz », « Vergenucle d'en bas »), cascade du Rondelet à dix minutes (4,50 km), lieu-dit « la pierre à Coppet » à côté de la cascade (nature de la pierre non trouvée), sentier du Follaton (Dullin), belvédère du « Banc des Dames », point haut de Vergenucle (430 m).
+- Cadastre autour du pont (grille de 30 m) : onze parcelles, neuf à des particuliers, une à ENGIE, une à EDF. Aucune parcelle communale. Le dépliant précise que l'itinéraire traverse des propriétés privées.
+- Tunnel de Dullin (A 43) : têtes à 1,89 cm et 2,56 cm de l'église ; aucune à 3,33 cm.
+
+**Déductions**
+- Par sa silhouette (un rectangle plein, ouvert par en dessous), un pont est ce qui ressemble le plus au symbole 1, et celui-ci est à un demi-pas à 0,6 % près ; « vestige de l'ancienne voie » irait avec « la route s'arrête » ; lieu de nature et de patrimoine, sur un sentier à poteaux. ≈ 20 %.
+- Contre : son arche est arrondie, pas en chevron (la même objection que pour le four) ; tout le terrain autour est privé ; fond de vallon ; aucune route ne s'y arrête sur la carte (à vérifier sur la Michelin) ; les symboles 2, 3, 4 ne sont pas identifiés (candidats non vérifiés : le point haut de Vergenucle, la pierre à Coppet, un bassin ou la cascade).
