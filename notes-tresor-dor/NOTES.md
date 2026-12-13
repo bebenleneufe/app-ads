@@ -6116,3 +6116,12 @@ Schéma du GR 65 autour de la Pierre qui Vire (demande de l'utilisateur, 13 déc
 **Estimation** : la chaîne entière ≈ 20 %. Elle monterait vers 35-40 % si la bouche du four a bien la forme du symbole 1. C'est la seule lecture qui donne un objet à chacun des quatre symboles ; celle de la Tour n'en a qu'un (la racine).
 
 **Vérification décisive** : une photo de la bouche du four du Bornet (porte ouverte ou vue par la baie).
+
+## §489 — « Le tour est joué » dans la chaîne du Bornet et de la crête (objection de l'utilisateur, 13 déc.)
+
+- Objection : la chaîne du §488 n'expliquerait pas « Un peu d'astuce, de sagacité et le tour est joué ».
+- Elle l'explique, autrement que la Tour de Conspectus (rappel de la ligne 1541, 7 déc.) :
+  - la **Pierre qui Vire** est la pierre qui tourne : « virer » = tourner ; la légende dit qu'elle fait un tour sur elle-même la nuit de Noël ; l'étude Vianey la décrit « en forme de toupie », et une toupie est un jouet (« joué ») ;
+  - le **Mont TOURnier** porte le mot dans son nom.
+- Les deux secteurs ont donc chacun leur « tour » : le mot imprimé « Tour » sur la Michelin d'un côté ; la pierre qui fait un tour et le Mont Tournier de l'autre. Le vers ne départage pas. Il ne vaut pas plus pour l'un que pour l'autre.
+- Ce que la chaîne de la crête n'explique toujours pas : « la route s'arrête ».
