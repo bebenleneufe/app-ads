@@ -5438,3 +5438,11 @@ Image : `malbuisson_fin_de_route_streetview.jpg` (capture Street View de l'utili
 - « De là, compte un demi-pas » : 5,0 km ; « la route s'arrête » : le cul-de-sac de Malbuisson (constaté sur Street View) ; « lève la tête » : l'escarpement et, tout en haut, le plateau de la Tour (Conspectus = regard) ; « ce n'est que le commencement de ton aventure pédestre » : la montée par le Terrailler (« remuer la terre ») jusqu'au poteau « Le Terrailler », dans le bois communal de La Broche ; « pour aller creuser ».
 - Symbole 1 : le tunnel sous le réservoir, au départ ? Forme inconnue, non visible depuis la route.
 - Avantages sur Le Bornet : la route s'y arrête vraiment, et la distance est exacte en vrai (5,02 km) et pas seulement sur l'étiquette de la carte. Inconvénient : aucun nom imprimé sur la Michelin à cet endroit, à vérifier.
+
+## §453 — Malbuisson rétrogradé ; la Michelin ne montre qu'un bout de route, à la Tour (utilisateur, 13 déc.)
+
+Image : `malbuisson_vue_aerienne.jpg` (capture de l'utilisateur).
+- **Utilisateur** : le chemin de la Sable ne mène qu'à la maison (une desserte privée) ; on ne voit rien du tunnel sur Street View ; **sur la Michelin, aucune route ne s'arrête entre Gresin et la Tour**. Le seul bout de route est juste à droite du mot « Tour » : le chemin de la Tour. Sur Google Maps, ce chemin va jusqu'à l'ouest de la tour et s'arrête là.
+- Sur la vue aérienne : une trace part des maisons vers l'est à travers le pré et aboutit à un petit carré clair en lisière du bois (le réservoir, vraisemblablement). Non vérifié.
+- Conséquence : la FAQ (Q83) exige que la route soit visible sur la Michelin. Malbuisson ne remplit pas cette condition : ≈ 10 %. Même raisonnement pour Le Bornet, où aucune route ne s'arrête sur la carte : la lecture ne tient que par le jeu de mots (Vi Borgne), ≈ 30 %.
+- La route qui s'arrête sur la carte, au demi-pas, reste celle de la Tour de Conspectus (≈ 35 %). L'autre bout de route dessiné dans le secteur est celui du point de vue des Fils, à 4,1 cm.
