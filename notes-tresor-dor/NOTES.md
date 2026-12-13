@@ -5023,3 +5023,33 @@ Le rai (soleil → Miolans) coupe le cercle d'un pas autour de Grésy en deux po
 - Contrôles de la portée (flèche = fa, écart d'un pas) : Miolans = mi (IS 14), Mont Saint-Michel = do (C). Deux lieux sur deux notes voulues.
 
 **À vérifier sur la Michelin** : « le Sire » ou le « Col du Sire » y sont-ils écrits, près de La Féclaz ? La règle posée de Grésy au symbole de panorama du Mont Saint-Michel passe-t-elle dessus, à 6,6 cm ?
+
+## §421 — Droit au but par les noms de lieux : le carrefour Tour / Terrailler (13 déc.)
+
+Méthode : celle de l'énigme 7 (« Le Sire ») et de la Haute-Savoie (Ombre, Colombe, chemin du Pré de la Dame, poteau de randonnée). Relevé OSM de tous les noms à 4,4-5,6 km de l'église de Rochefort : 421 noms (lieux-dits, sommets, cours d'eau, voies).
+
+**Noms qui accrochent un mot du texte**
+| Nom | Distance, cap | Accroche | Suite |
+|---|---|---|---|
+| Chemin de la Tour, Tour de Conspectus, table d'orientation des Crozets | 4,8-4,95 km, 326-334° | « le tour est joué », « lève la tête » (Conspectus = regard) | voir ci-dessous |
+| **Chemin du Terrailler**, poteau « Le Terrailler » | 4,94 à 5,49 km, 332° | terrailler = remuer la terre, terrasser : « pour aller creuser », « En pleine terre » | voir ci-dessous |
+| poteau « Cupied », chemin de Cupied | 5,32 km, 331° | « aventure pédestre » (faible) | sur le même sentier |
+| Beauregard (lieu-dit) | 4,97 km, 246° | « lève la tête » | rive gauche du Guiers, donc en Isère ; des champs : écarté |
+| Route et impasse des 4 Pierres | 5,0 km, 278° | « quatre », « rocher » | déjà vu §317 : privé, écarté |
+| Chemin de la Marche et un autre « Chemin de la Tour » (Marcieux) | 4,4-4,7 km, 49° | « pédestre », « tour » | village, privé (§330) |
+| Mont Châtel | 5,43 km, 354° | « lève la tête » = nord | aucune route ne s'y arrête (§3204) |
+| Le Petit Chemin, Route de la Sage, Rue du Chef-Lieu, Chemin de la Source | divers | faibles | rien |
+
+**Faits sur le secteur Tour / Terrailler (OSM, cadastre, RGE ALTI)**
+- Un carrefour aux Rives (45,62144 / 5,69245) est à **4,94 km de l'église, soit un demi-pas à 1 % près**. Trois voies en partent : le chemin des Brosses (527 m, finit à la Tour), le chemin de la Tour (351 m vers le nord-est) et le **chemin du Terrailler**.
+- Le chemin du Terrailler est carrossable sur 34 m, puis c'est une piste de 217 m qui **s'arrête** en 45,62331 / 5,69085. De là partent seulement des sentiers : l'un (198 m) mène au poteau de randonnée **« Cupied »** (45,62422 / 5,68933), d'où un autre (464 m, vers l'ouest) mène au poteau **« Le Terrailler »** (45,62383 / 5,68415, 650 m d'altitude, balisage de la communauté de communes Val Guiers). Un troisième sentier (745 m) redescend vers la Tour.
+- Terrain : le poteau « Le Terrailler » est dans la parcelle A 907 « La Broche », 7,2 ha de taillis, **commune de Saint-Maurice-de-Rotherens**. Le bout de la piste (A 838) et le sentier jusqu'à Cupied (A 931, A 601) ne sont pas dans le fichier des personnes morales : privés.
+- Relief autour du poteau « Le Terrailler » : replat à 667-671 m de 50 à 150 m à l'est (une prairie) ; au poteau, pente d'environ 30 % vers l'ouest ; falaise à 100-150 m à l'ouest.
+- Le mot « Terrailler » n'avait jamais été rapproché de « creuser » dans nos notes ; le poteau « Cupied » n'y figurait pas.
+
+**Déductions**
+- Lecture possible de l'énigme 10 (≈ 30 %) : « De là, compte un demi-pas » = le carrefour des Rives ; « Lève la tête, la route s'arrête » = la piste du Terrailler qui finit ; « ce n'est que le commencement de ton aventure pédestre » = les sentiers balisés ; « pour aller creuser » = le Terrailler. Comme en Haute-Savoie, la marche passerait par des poteaux de randonnée, et le dessin donnerait les repères entre eux.
+- Cela reste dans la zone de la Tour (≈ 50 % en tout), mais déplace la recherche : non plus vers la tour par le chemin des Brosses, mais vers l'ouest par le chemin du Terrailler, Cupied et le bois communal de La Broche.
+- Réserves : l'étymologie de « Terrailler » n'est pas vérifiée ; un poteau au bord d'une pente de 30 % ne convient pas pour creuser, le replat est à l'est ; rien ne dit que ces poteaux existaient en 2021.
+
+**À vérifier** : la date des poteaux « Cupied » et « Le Terrailler » ; ce qu'on voit le long du sentier (une chose en arche, une butte, un bloc) ; si la Michelin dessine le chemin du Terrailler.
