@@ -5643,3 +5643,19 @@ Carte de situation de « la Roche » par rapport à la Tour, Mauchamp, le villag
   - à l'ouest et au sud-ouest des deux parcelles, pentes de plus de 60 % (les barres de « Sous la Roche »).
 - Vianey écrivait « pentu sans être abrupt » : c'est vrai au sens où ce n'est pas une falaise, mais la règle de l'utilisateur exclut les pentes raides.
 - Conclusion : « la Roche » ramenée à ≈ 3 %. Seul le coin nord-est de A 963 (≈ 45,6128-45,6132 / 5,6955-5,6962) est praticable, à 100 m d'une ferme et hors du demi-pas.
+
+## §467 — Les blocs erratiques et les autres rochers de la commune (13 déc.)
+
+**Ce que disent les sources**
+- Vianey (2010) : « un demi-douzaine de blocs erratiques (des pierres bises en français local) ». Un seul est situé : celui du Rocheron, « à demi enterré et pesant quelques dizaines de tonnes, approximativement au centre du Rocheron » (bas de la commune, ≈ 3,2-3,3 km de l'église, parcelles privées ; trois micro-parcelles communales de 2, 3 et 34 m² au lieu-dit Rocheron, non situées). Les cinq autres ne sont ni nommés ni situés.
+- Office de tourisme Val Guiers, page « Saint-Jacques de Compostelle », étape Yenne → Saint-Maurice : « chapelles et statues, croix, belvédères, **bloc erratique**, grottes et résurgences ». Un bloc erratique est donc signalé le long du GR 65 entre Yenne et le village, sans nom ni position.
+- Recherches en ligne (deux requêtes, dont une étendue) : aucun inventaire, aucune photo, aucun nom. Les fiches de l'État sur les blocs erratiques ne couvrent que la Haute-Savoie.
+- Noms de 1729 sans emplacement connu : « la Pierre Reyde », « sur le Rocher », « la Pierre du Loud », « Pierre Platte ».
+
+**Le rocher des Cornaches, dit « le Champignon » (fait nouveau)**
+- Vianey : au lieu-dit non cadastré des Cornaches, « au nord-est des Grands Plats », un ancien pré devenu plantation de sapins est « dominé par le rocher des Cornaches. Enfants, nous l'appelions **le Champignon**, car sous un certain angle son aspect rappelait vaguement celui d'un champignon ». Sa surface est un réseau de fentes parallèles (5 à 10 m de long, 1 à 4 m de profondeur). C'est donc un gros rocher calcaire, pas un bloc erratique.
+- **Les Grands Plats** (« grands terrains plats ») : B 466 à B 478, **bois communaux** (B 478 = 6,8 ha), centre ≈ 45,6164 / 5,7156, à l'est du village, sur le chaînon du Tournier, à **3,7-4,1 km de l'église** (2,5-2,7 cm). Le rocher, au nord-est, serait vers 4,2-4,5 km (2,8-3,0 cm) : position à confirmer sur le relief LiDAR (en cours).
+- Un rocher en forme de champignon : à rapprocher du symbole 1 (une bosse à flancs droits et sommet arrondi) ? Rapprochement à faire juger par l'utilisateur, pas par moi.
+- Ne coche pas le demi-pas de 3,33 cm.
+
+**Bilan** : la commune a bien des rochers remarquables, mais aucun de ceux qu'on sait situer n'est à 5 km de l'église sur terrain public et plat. Les blocs erratiques restent impossibles à localiser depuis un écran.
