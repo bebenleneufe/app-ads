@@ -4771,3 +4771,26 @@ Conséquences si 10 km : demi-pas = 5 km = 3,33 cm (cercle qui passe à la Tour 
 - Le titre de l'énigme 6 prolonge la consigne : du Blanc (Humbert aux Blanches Mains) au Vert (Amédée VI, le Comte Vert).
 - « Mon quatrième lui a donné sa voix » peut se lire « lui a donné Savoie », « lui » étant Humbert, que l'on ne doit pas quitter (≈ 40 %). À exploiter dans l'énigme 6.
 - La position sur la portée ne permet pas de reconnaître un château (hasard). Les châteaux doivent être trouvés par les indices de la charade, puis notés sur la carte (IS 13).
+
+## §409 — Énigme 6, Du blanc au vert, reprise : le rai par Miolans (13 déc.)
+
+Déjà noté au §85 (7 déc.) : le rai Grande Casse → Miolans porte La Forest, Choisel et Chambuet, mais sur des coordonnées non vérifiées et sans test du hasard. Repris ici sur OSM.
+
+**Faits (OSM, sommet de la Grande Casse 45,4047 / 6,8289)**
+- Rai soleil → château de Miolans : cap 291,2°. Châteaux nommés à côté du trait (distance au soleil, écart) :
+  - Miolans 53,7 km, 0 m (par construction) ;
+  - **La Forest** (Saint-Jean-de-Chevelu, monument historique) 85,4 km, < 20 m ;
+  - **Volontaz** (Yenne) 87,4 km, 30 à 50 m ;
+  - Château Rochette (Aiguebelle) 44,0 km, 300 m ; Choisel (Saint-Paul-sur-Yenne) 86,6 km, 370 m ; la Dragonnière 90,0 km, 630 m ; ruines de Charbonnière (Aiguebelle) 43,1 km, 760 m.
+- **Test du hasard** : sur les 116 châteaux nommés d'OSM, pour chacun on trace le rai depuis le soleil et on compte les autres châteaux à moins de 50 m. 100 rais n'en ont aucun, 13 en ont un, et **un seul alignement en a trois : Miolans – La Forest – Volontaz**. Qu'un triple existe quelque part : ≈ 35 % par hasard ; qu'il contienne justement Miolans, le seul château confirmé par une indication (IS 14) : ≈ 1 %.
+- Autres lieux sur ce rai : Aigueblanche 27,6 km (écart 0,9 km) ; fort d'Aiton 47,9 km (exclu, c'est un fort) ; **col du Chat 82,7 km (110 m)** ; Dent du Chat et Molard Noir à 1,7 km ; château de Thomas II au Bourget à 1,3 km ; Yenne 89,8 km ; défilé de Pierre-Châtel 93,1 km (0,66 km). Rochefort est à 12,9 km de ce rai.
+- Visuel (mesuré sur l'image, sachant que la FAQ dit qu'aucune mesure n'est requise) : en partant du bout droit, A est à 31 % et B à 90 % de la distance jusqu'à X.
+
+**Déductions**
+- Le rai « vers l'ombre » part du soleil (Q102) et il lui faut un second point : ce sont les châteaux alignés. Le rai passe par Miolans puis par La Forest et Volontaz (≈ 60 %). L'autre rai (Grande Casse → Grand Filon → vers Rochefort, §284) n'a aucun appui de ce genre.
+- Les quatre châteaux de l'IS 12 seraient sur ce rai : Miolans, La Forest, et deux parmi Volontaz, Choisel, Rochette (≈ 50 %). Le quatrième n'est pas fixé : il dépend de ce que la Michelin dessine.
+- « Mon tout » = l'alignement lui-même, le rai : « sois intègre » (droit), « ne te laisse pas distraire » (ne dévie pas), puis « trace un rai » ; et « tout s'éclaircira » se dit d'un rayon de lumière (Q113). ≈ 45 %.
+- Charade sur ces châteaux (fragile, ≈ 30 %) : « le MIEN » = Miolans (MI) ; « un prénom » et « lui a donné sa voix » = Jean et Paul, par les communes Saint-JEAN-de-Chevelu (La Forest) et Saint-PAUL-sur-Yenne (Choisel) : Paul Diacre a écrit l'hymne à saint Jean pour retrouver sa voix (§402), et Choisel = « choisi ». « A perdu sa dent » : non trouvé (le rai franchit le col du Chat, au pied de la Dent du Chat).
+- Titre : Aigueblanche (blanc) est sur le rai avant Miolans, La Forest (forêt = vert, Bois) après. Sur le visuel, A et B seraient Aigueblanche et La Forest : rapport des distances 27,6 / 85,4 = 0,32 pour 0,35 sur le dessin. X tomberait alors entre 88 et 95 km du soleil : Yenne, le Rhône, le défilé de Pierre-Châtel. ≈ 30 %.
+
+**À vérifier sur la Michelin** : les symboles de château touchés par la règle posée du sommet de la Grande Casse à Miolans, au-delà du col du Chat (secteur Saint-Jean-de-Chevelu – Yenne), et ce que le trait atteint ensuite.
