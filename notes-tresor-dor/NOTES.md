@@ -5268,3 +5268,9 @@ L'utilisateur n'est monté ni au sommet ni à la Pierre qui Vire (seulement le b
 - Le seul objet de la crête à chevron franc, à côtés droits, est le **signal** : un Λ surmonté de plaques rectangulaires. Symbole 1 = le signal : ≈ 30 % (le dessin met le chevron dans le rectangle, pas dessous).
 - Avec lui, les quatre symboles tiendraient en 450 m, dans l'ordre de la descente depuis le sommet : signal (1), butte rocheuse du sommet (2), Pierre qui Vire (3), dalle à rigole = carrière (4). Crête du Mont Tournier : ≈ 40 %.
 - Reste à vérifier sur place : la forme exacte du signal vu depuis le sentier, et s'il existe des bornes forestières numérotées autour (forêt communale A 4).
+
+## §439 — Signal refusé ; le symbole 1 est un triangle (utilisateur, 13 déc.)
+
+- L'utilisateur refuse le signal du sommet : « ça ne ressemble pas au symbole, c'est un triangle le symbole ». Signal comme symbole 1 : ≈ 5 %.
+- **Description à retenir pour le symbole 1 : un triangle (base ouverte) dans un rectangle.** Trois refus à ce jour : four des Rives (arche ronde), pont de Téloncin (arche ronde), signal du Mont Tournier (trépied).
+- Idée à soumettre : sur la Michelin, un sommet coté est marqué par un petit triangle (« 876 Δ » au Mont Tournier, « Δ 854 » au Mont Chaffaron, « Δ 727 »). Le symbole 4 étant le pictogramme de la carrière, le symbole 1 pourrait être celui du sommet. Les deux sont imprimés à moins d'un centimètre du Bornet : le triangle du Mont Tournier et le U de la carrière au point de vue des Fils. Le dessin irait alors du sommet (1) à la carrière (4), en passant par une butte (2) et un rocher (3) : c'est le sentier balisé Mont Tournier → Pierre qui Vire → Les Sérus → belvédère des Fils. Non vérifié ; le cadre autour du triangle n'est pas expliqué.
