@@ -5426,3 +5426,15 @@ Image : `bornet_lidar.jpg` (relief LiDAR du hameau et de ses abords ; four, dép
 **Déductions**
 - Terrains publics à portée du Bornet : le four (28 m², dans le hameau) et la forêt communale au-dessus, où se trouve la cavité. Rien d'autre.
 - Le tunnel sous le réservoir de Malbuisson est un objet nouveau, public, à un demi-pas exactement (3,31 cm), dans le secteur de la Tour : une masse ouverte par en dessous. À examiner à part (forme de l'entrée inconnue).
+
+## §452 — Malbuisson : la route s'arrête à 5,0 km de Rochefort, sous la Tour (utilisateur, 13 déc.)
+
+Image : `malbuisson_fin_de_route_streetview.jpg` (capture Street View de l'utilisateur).
+- **Utilisateur** : sur Street View, la route s'arrête ici, devant une maison ; le tunnel serait derrière. Sur la capture : une maison au bout d'une petite route, un chemin empierré qui file à gauche le long d'un muret, un pré, puis un versant boisé raide ; en haut, sur la crête, des pylônes (ceux du plateau, près de la Tour).
+- OSM : c'est le **chemin de la Sable** (voie de desserte de 98 m), qui finit en cul-de-sac en **45,61628 / 5,68000, à 5,02 km de l'église de Rochefort** (le demi-pas à 0,4 %), à 135 m du point « tunnel sous le réservoir de Malbuisson » (45,61654 / 5,68169, parcelle A 1156 de la commune de Gresin). D'autres dessertes voisines finissent aussi en impasse (4,83 à 5,14 km).
+- Le sentier qui descend du poteau « Le Terrailler » vers le sud (686 m, tracé OSM) aboutit en 45,61813 / 5,68368, à 230 m du tunnel : c'est l'ancien chemin qui « monte depuis Gresin par Malbuisson » (récit sentier-nature de 2009), le Terrailler, « ancienne voie romaine » d'après l'étude Vianey.
+
+**Lecture qui en découle (≈ 40 %)**
+- « De là, compte un demi-pas » : 5,0 km ; « la route s'arrête » : le cul-de-sac de Malbuisson (constaté sur Street View) ; « lève la tête » : l'escarpement et, tout en haut, le plateau de la Tour (Conspectus = regard) ; « ce n'est que le commencement de ton aventure pédestre » : la montée par le Terrailler (« remuer la terre ») jusqu'au poteau « Le Terrailler », dans le bois communal de La Broche ; « pour aller creuser ».
+- Symbole 1 : le tunnel sous le réservoir, au départ ? Forme inconnue, non visible depuis la route.
+- Avantages sur Le Bornet : la route s'y arrête vraiment, et la distance est exacte en vrai (5,02 km) et pas seulement sur l'étiquette de la carte. Inconvénient : aucun nom imprimé sur la Michelin à cet endroit, à vérifier.
