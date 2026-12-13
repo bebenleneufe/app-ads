@@ -6089,3 +6089,30 @@ Schéma du GR 65 autour de la Pierre qui Vire (demande de l'utilisateur, 13 déc
 **Autres idées de forme, sans objet trouvé** : pierre de bouche d'un four à pain (bloc entaillé d'une arche basse) ; linteau à arc en mitre ; dalot sous un chemin.
 
 **Complément au §487 (utilisateur, 13 déc.)** : le panneau « surélévation de chaussée » n'est « vraiment pas ça ». Refusé. Refus cumulés pour le symbole 1 : four des Rives, pont de Téloncin, signal du Mont Tournier, table des Crozets (pour le 3), signe « château d'eau » (pour le dessin de l'énigme 9), panneau routier. Ne plus proposer de panneau ni de pictogramme routier.
+
+## §488 — Hypothèse de l'utilisateur : 1 = four du Bornet, 2 = Mont Tournier, 3 = Pierre qui Vire, 4 = rigole (13 déc.)
+
+« C'est possible techniquement ? » Oui. Vérification point par point.
+
+| Symbole | Objet | Position | Statut |
+|---|---|---|---|
+| 1 | four à pain du Bornet | 45,62780 / 5,69841 ; bien de section (public) ; à 64 m du GR 65 | bouche jamais vue (bâtiment fermé sur les photos) ; l'utilisateur admet qu'une bouche de four peut être en arche à flancs droits (§446) |
+| 2 | le Mont Tournier, vers lequel on marche | sommet à 1,47 km du four, cap 21° | relief : le sommet (875 m) est en vue directe depuis le four (717 m), depuis le départ de la piste au Borgey et depuis le milieu de la piste (profils IGN, hors arbres et maisons). L'utilisateur ne le voyait pas du four même (maisons), mais le voyait du chemin des Sérus (§441) |
+| 3 | Pierre qui Vire | 1,35 km de GR après Le Bornet | très ressemblante selon l'utilisateur |
+| 4 | dalle à rigole | 10 m à l'est de la pierre, terrain communal | coupe en travers = le symbole |
+
+**Ce qui va dans le sens de la chaîne**
+- Les quatre objets se suivent sur le même chemin balisé (le GR 65, « la bonne voie »), dans l'ordre du dessin, sur 1,35 km de marche.
+- Le Bornet est à un demi-pas : 3,3 cm de Rochefort mesuré à la règle par l'utilisateur (§435) ; 4,98 km du château de Mandrin (§480).
+- Trois des quatre objets sont sur terrain public (four, dalle, chemin).
+- « Lève la tête » : on monte vers la crête.
+
+**Ce qui gêne**
+- « La route s'arrête » : au Bornet la route continue (vers Le Borgey et les Fils), sur la carte comme sur le terrain. Seul appui : « la Vi Borgne », nom oral d'un cul-de-sac au Bornet (§451).
+- L'ordre des deux derniers : en arrivant par le GR on foule la dalle (4) dix mètres avant la pierre (3). Écart minime, mais réel.
+- Le symbole 1 n'est pas vérifié : il faut voir la bouche du four.
+- La fin : « rocher, nord, un mètre » mène au pied d'une curiosité fréquentée, à 8 m d'une falaise.
+
+**Estimation** : la chaîne entière ≈ 20 %. Elle monterait vers 35-40 % si la bouche du four a bien la forme du symbole 1. C'est la seule lecture qui donne un objet à chacun des quatre symboles ; celle de la Tour n'en a qu'un (la racine).
+
+**Vérification décisive** : une photo de la bouche du four du Bornet (porte ouverte ou vue par la baie).
