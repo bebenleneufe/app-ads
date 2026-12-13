@@ -5372,3 +5372,8 @@ Image : `bornet_edicule_streetview.jpg` (capture d'écran de l'utilisateur).
 - **Trouvé en relisant l'étude** (section VIII, noms relevés en patois, jamais écrits avant 2010) : au **Bornet**, un chemin s'appelle **« la Vi Borgne »**. Définition de l'auteur : « mauvais chemin, ou **chemin en cul de sac** (ce chemin en pente, aujourd'hui déclassé, arrivait dans une cour privative) ». *Vi* = chemin (latin *via*).
 - Rapprochement : « De là, compte un demi-pas » = Le Bornet (3,3 cm) ; « la route s'arrête » = la Vi Borgne, le chemin sans issue du Bornet. L'objection de l'utilisateur (« au Bornet le chemin ne s'arrête pas ») porte sur la route actuelle ; le nom, lui, désigne bien un chemin qui s'arrête, à cet endroit précis.
 - Réserve forte : ce nom n'existe que dans l'oral local et dans cette étude de 2010. Il faut que l'auteur de la chasse l'ait lue, ou ait interrogé des habitants. ≈ 30 % que ce soit voulu.
+
+## §449 — Origine de l'étude de toponymie (utilisateur, 13 déc.)
+
+- Adresse : http://patois.petit.bugey.free.fr/textes/patois-pdf/toponymes_s_m.pdf (site « patois du Petit-Bugey », page personnelle en accès libre ; PDF daté du 15 juin 2010, donc en ligne bien avant la chasse de 2021).
+- Conséquence : un créateur de chasse qui se documente sur Saint-Maurice-de-Rotherens a pu la lire. « La Vi Borgne » (chemin en cul-de-sac, au Bornet), « Tête Dure » (ancien nom du Borgey) et « Terrailler » (remuer la terre) viennent tous de ce seul document. Voulu : ≈ 35 % (au lieu de 30 %). Contre : en Haute-Savoie, l'auteur s'appuyait sur des noms officiels (lieux-dits de la carte, nom de chemin), pas sur des noms de patois.
