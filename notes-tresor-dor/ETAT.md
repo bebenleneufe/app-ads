@@ -64,7 +64,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Visite du 11 déc. au bout du chemin de la Tour** : rien de remarquable. Pas de rocher digne d'une fin de chasse, pas de lianes dans le bosquet, pas de borne (la borne IGN, disparue, était au bord d'une pente raide). Un mètre au nord du poteau tombe sur la route. Les fils électriques longent le chemin.
 - **Écartés après examen** : belvédère des Fils (falaise, fouillé), « la Montagne » au nord de Rochefort, Marcieux, source de la Lavanche, croix de Sasseigne, grotte de Mandrin, Val Guiers, tunnel de Dullin, croisements avec le GR 65. Le signal du Mont Tournier et la Pierre Chapautée sont écartés comme points où creuser (§351), pas comme repères.
 
-## 4. La super solution (≈ 50 %, §414, §416, §417)
+## 4. La super solution (≈ 60 %, §414, §416, §417, §459, §462)
 
 - **Liste** (13e mot depuis la fin de chaque énigme, ordre du livre, règle fixée) :
   **quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître**
@@ -83,7 +83,7 @@ Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bor
 
 1. **Symbole 1** du dessin (bosse à flancs droits et sommet arrondi, ouverte en bas) : non identifié.
 2. **Route qui s'arrête sur la Michelin** : seule celle de la Tour est confirmée..
-3. **Super solution** (≈ 50 %) : la source du 13 n'est pas établie ; meilleur pointeur : les deux titres de 13 lettres sont le 7e du parcours et le 9e du livre, soit le vers « tempo / heure » du Prélude (§459, ≈ 25 %) (clés « tempo » et « 73412 ⇄ 21437 » négatives, §456-457), et la liste des dix mots reste à « décrypter » (FAQ Q81).
+3. **Super solution** (≈ 50 %) : la source du 13 n'est pas établie ; meilleur pointeur : les deux titres de 13 lettres sont le 7e du parcours et le 9e du livre, soit le vers « tempo / heure » du Prélude, et leurs 13es mots depuis la fin sont les deux seuls nombres de la liste, « quatre » et « un » (§459, §462, ≈ 35 %) (clés « tempo » et « 73412 ⇄ 21437 » négatives, §456-457), et la liste des dix mots reste à « décrypter » (FAQ Q81).
 4. L'intérieur du four du Bornet (bouche non vue) ; la Pierre Historique de Mollard Rocher (aucune photo).
 5. La réponse des organisateurs aux quatre questions du 12 déc.
 

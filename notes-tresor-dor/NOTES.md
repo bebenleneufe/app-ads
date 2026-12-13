@@ -5541,3 +5541,25 @@ Résultat : rien de lisible, nulle part.
 - Règle du §460 : un nombre désigne le poème, l'autre le rang. Le numéro du poème est ramené entre 1 et 10 de quatre façons (reste de la division par 10, dernier chiffre, somme des chiffres, chiffre des dizaines). Le rang est pris tel quel (mot), ramené lui aussi entre 1 et 10, ou pris comme rang de lettre. Quatre couples d'énigmes, rôles échangés, titre compté ou non, deux ordres, début et fin : 768 lignes (`th2.out` dans le scratchpad).
 - Tri automatique par nombre de mots de terrain, puis lecture des meilleures : aucune phrase. Les mieux classées : « arbre bras Point un pas elle profite chemin pas » ; « tour tu dans mi-chemin premier or sommet trésor un ici » ; « maître ta seras pas extrêmes Descends Ne un Et ». En rangs de lettre : aucun mot de quatre lettres ou plus.
 - Avec 768 lignes, quelques mots de terrain par ligne sont attendus par hasard. Conclusion : négatif.
+
+## §462 — Les deux titres de 13 lettres donnent les deux nombres de la liste (13 déc.)
+
+**Faits (comptés par programme)**
+- Les deux poèmes à titre de 13 lettres sont En pleine terre et Du blanc au vert (§459).
+- Leur 13e mot depuis la fin : En pleine terre → « **quatre** » (« Les quatre victoires sont déjà là ») ; Du blanc au vert → « **un** » (« Et, un jour viendra »).
+- Ce sont **les deux seuls nombres de la liste** de la super solution (quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître).
+- Dans les huit autres poèmes, aucun mot-nombre ne tombe au 13e rang depuis la fin (rangs des mots-nombres relevés pour les dix poèmes ; ils représentent environ 6 % des mots).
+- Dans le Prélude, « lianes » est le 13e mot depuis la fin (déjà connu) ; « heure » est le 41e mot depuis le début (41 = le nombre de la Haute-Savoie ; coïncidence probable, notée seulement).
+- Dans l'ordre du parcours, les deux titres de 13 lettres se suivent (6e et 7e). Total des lettres des dix titres : 122. Rien à en tirer.
+- Essai : dans chaque poème, le mot dont le rang est le nombre de lettres de son propre titre (début et fin, deux ordres) : rien (« Trouve et route d' Mon un temps le troisième Déplace »).
+
+**Lecture qui en découle (hypothèse)**
+- « Mon septième donne le tempo » : En pleine terre (7e du parcours, titre de 13 lettres) donne « quatre ». Un tempo, une mesure, se compte en temps : à quatre temps.
+- « et mon neuvième l'heure » : Du blanc au vert (9e du livre, titre de 13 lettres) donne « un » : une heure.
+- Le vers du Prélude désignerait donc à la fois le rang (13, par les titres) et les deux mots chiffrés qu'on y trouve (4 et 1). Cela fait deux choses indépendantes qui se recoupent sur les mêmes deux poèmes.
+- Hasard : pour que les deux mots-nombres de la liste tombent précisément dans les deux poèmes à titre de 13 lettres, de l'ordre de 2 % (une paire parmi 45). Mais le constat est fait après coup.
+
+**Estimations**
+- Le 13 vient du vers « tempo / heure » et des deux titres : ≈ 35 % (au lieu de 25 %).
+- La liste est la super solution : ≈ 60 %.
+- Sens des deux nombres : inchangé pour l'instant (« quatre tracent le chemin… nord, un mètre », §414 ; ou « quatre mètres, trace un chemin nord », §371). Lecture « un = une heure = une direction sur un cadran » : ≈ 10 %, écartée par l'utilisateur le 9 déc. (pas d'azimut solaire), notée seulement.
