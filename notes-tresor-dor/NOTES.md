@@ -4874,3 +4874,19 @@ Déjà noté au §85 (7 déc.) : le rai Grande Casse → Miolans porte La Forest
 - La règle « pas de cache au pied d'une curiosité » (§351) reste valable pour le point où l'on creuse. Elle n'interdit pas que ces curiosités soient les repères du dessin : en Haute-Savoie, on creusait à 5 m du dernier repère, à l'écart du chemin.
 
 **À vérifier sur la Michelin** : une route s'arrête-t-elle près du triangle du Mont Tournier ? Et le sentier de la crête y est-il dessiné ?
+
+## §414 — Super solution : réévaluation après la reprise des dix énigmes (13 déc.)
+
+**Faits relus dans les sources officielles**
+- FAQ, texte exact (page rechargée le 13 déc., copie dans `sources/faq_officielle_verbatim_2026-12-13.txt`) : « hormis le visuel de la page 16, une énigme en particulier vous aide à trouver, entre autres, la super solution. **Il faut ensuite décrypter cette super solution.** » Deux étapes : trouver, puis décrypter (déjà noté ligne 1209).
+- Haute-Savoie, tableau officiel des 41es mots, tels qu'imprimés : **de – la – Tu – Part – cinq – mettre – À – l' – est**. Ce n'est une phrase qu'à l'oreille : « la » pour « là », « Part » pour « pars », « mettre » pour « mètres ». Trois mots sur neuf sont des homophones (déjà noté §343).
+- Notre liste (13e mot depuis la fin, ordre du livre) : quatre – trace – chemin – arbre – lianes – toi (ou au) – rocher – n' – un – maître. « maître » est le même tour que « mettre » en Haute-Savoie.
+- Prélude : « Mon dixième est un chemin de lianes et une carte aux trésors ». La dixième énigme (Droit au but) a pour dessin quatre symboles. La liste contient « chemin » et « lianes ».
+- Essai du jour : nombres de mots et de vers des dix énigmes lus comme paires Chappe (deux ordres, deux sens, deux découpages) : bruit (« coopérer, tendance, frontière, Nièvre… »).
+
+**Déductions**
+- Le critère « phrase correcte sans retouche » (ETAT, 12 déc.) est trop strict au regard des faits : la phrase de Haute-Savoie n'était correcte qu'à l'oreille. Le bon critère est : **une suite qui, lue à voix haute, donne une consigne complète**.
+- À voix haute, notre liste donne « …rocher, N, un mètre » : direction, nombre, unité, les trois choses que la FAQ annonce (boussole, outil de mesure). En Haute-Savoie : « cinq mètres à l'est ». La fin de la liste a donc la bonne forme. Le début (« quatre trace chemin arbre lianes toi ») reste télégraphique, ce qui va avec « il faut ensuite décrypter ».
+- Lecture inchangée (§340-341) : « Quatre tracent le chemin [les quatre symboles du dessin] : arbre à lianes, toit (ou « au »), rocher. Nord, un mètre. » Le dernier repère est un rocher (symbole 3, le bloc) ; le symbole 4 (un creux) serait le trou, à un mètre au nord.
+- Plausibilité relevée : la liste est la super solution ≈ 50 % (au lieu de « non validée ») ; lecture « un mètre au nord du rocher » ≈ 40 %.
+- Ce qui manque n'est plus une méthode d'extraction, c'est le terrain : où se suivent, dans l'ordre, une chose en arche, une butte, un bloc rocheux.

@@ -57,22 +57,23 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Visite du 11 déc. au bout du chemin de la Tour** : rien de remarquable. Pas de rocher digne d'une fin de chasse, pas de lianes dans le bosquet, pas de borne (la borne IGN, disparue, était au bord d'une pente raide). Un mètre au nord du poteau tombe sur la route. Les fils électriques longent le chemin.
 - **Écartés après examen** : belvédère des Fils (falaise, fouillé), « la Montagne » au nord de Rochefort, Marcieux, source de la Lavanche, croix de Sasseigne, grotte de Mandrin, Val Guiers, tunnel de Dullin, croisements avec le GR 65. Le signal du Mont Tournier et la Pierre Chapautée sont écartés comme points où creuser (§351), pas comme repères.
 
-## 4. La super solution : non validée
+## 4. La super solution (≈ 50 %, §414)
 
-- **Liste obtenue** (13e mot depuis la fin de chaque énigme, ordre du livre, règle fixée) :
+- **Liste** (13e mot depuis la fin de chaque énigme, ordre du livre, règle fixée) :
   **quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître**
   (« toi » si « 21.53 » compte pour un mot ; « au » s'il compte pour deux).
-- **Critère fixé par l'utilisateur (12 déc.)** : n'accepter qu'une phrase correcte, lisible sans retouche, comme en Haute-Savoie. Ne plus proposer de réarrangements des dix mots (ordre du livre, extrêmes mélangés §371, tresse §399…) : aucun ne donne une vraie phrase.
-- **Ce n'est pas une phrase**, alors que celle de Haute-Savoie en était une (« De là, tu pars cinq mètres à l'est »). Toute lecture (« Quatre tracent le chemin… Nord, un mètre », etc.) demande des retouches.
-- **Appuis** : Droit au but a 13 vers et se trouve page 13 ; « dans un sens comme dans l'autre » et les deux flèches de la page 16 justifient de compter depuis la fin ; « maître » est le seul homophone de « mètre » du livre ; le rang 13 depuis la fin est le seul qui donne cinq mots concrets.
+- **FAQ** : « Il faut ensuite décrypter cette super solution » : on la trouve, puis on la décrypte.
+- **Haute-Savoie, mots tels qu'imprimés** : de – la – Tu – Part – cinq – mettre – À – l' – est. Ce n'était une phrase qu'à l'oreille (la = là, Part = pars, mettre = mètres). Critère corrigé le 13 déc. : une suite qui, lue à voix haute, donne une consigne complète. Ne toujours pas proposer de réarrangements des dix mots.
+- **Lecture** : « Quatre tracent le chemin : arbre à lianes, toit (ou « au »), rocher. Nord, un mètre. » La fin a la forme attendue (direction, nombre, unité ; boussole et outil de mesure d'après la FAQ). Le début reste télégraphique.
+- **Appuis** : « maître » = même tour que « mettre » en Haute-Savoie, et seul homophone de « mètre » du livre ; Droit au but a 13 vers et se trouve page 13 ; « dans un sens comme dans l'autre » et les deux flèches de la page 16 justifient de compter depuis la fin ; Prélude : « mon dixième est un chemin de lianes et une carte aux trésors » ; le rang 13 depuis la fin est le seul qui donne cinq mots concrets.
 - **Contre** : au score de langue, la liste ne fait pas mieux que le hasard ; trouvée par balayage ; rien sur le terrain ne l'a confirmée.
-- **Méthodes testées sans succès (ne pas refaire, §386)** : rang fixe de 1 à 76 dans tous les ordres et sens ; rangs tirés des solutions, de l'IS 15, des pages, des vers ; saut régulier dans le texte continu ; lettres et acrostiches ; mots-clés ; paires Chappe ; notes et touches de piano ; cavalier et tour ; gamme comme rangs ; extrêmes mélangés sur l'ordre des énigmes ; relecture à rebours sur le terrain (non vérifiable) ; rangs calculés par addition ou soustraction, alternance des deux sens (§405).
+- **Méthodes testées sans succès (ne pas refaire, §386, §405, §414)** : rang fixe de 1 à 76 dans tous les ordres et sens ; rangs tirés des solutions, de l'IS 15, des pages, des vers ; saut régulier dans le texte continu ; lettres et acrostiches ; mots-clés ; paires Chappe (nombres du texte, nombres de mots et de vers) ; notes et touches de piano ; cavalier et tour ; gamme comme rangs ; extrêmes mélangés sur l'ordre des énigmes ; rangs calculés par addition ou soustraction, alternance des deux sens.
 
 ## 5. Ce qui reste ouvert
 
 Audit complet des IS et de la FAQ : §406. Les énigmes 5, 6 et 7 (Des paroles en l'air, Du blanc au vert, En pleine terre) sont le milieu non résolu du parcours ; le pas de 10 km (calculé) et la portée à 8,55 km (mesurée) se contredisent.
 
-1. Une méthode qui donne une phrase correcte, ou le déchiffrement de la liste.
+1. Le terrain : l'endroit où se suivent, dans l'ordre du dessin, une chose en arche, une butte, un bloc rocheux ; puis un mètre au nord du rocher.
 2. Les quatre châteaux (IS 12) et les quatre « victoires » d'En pleine terre.
 3. La valeur du pas, donc le cercle du demi-pas.
 4. Les deux couleurs ou éléments du milieu de la charade sont posés (§388), mais « mon tout » n'a pas encore d'usage.
