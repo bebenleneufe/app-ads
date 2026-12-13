@@ -5791,3 +5791,33 @@ Agrandissement de `michelin_cercles.jpg` (photo de l'utilisateur du 12 déc.) : 
 - Dans les deux cas la racine est au point de rencontre des deux sentiers. Non tranché.
 
 **Pour la suite** : « rocher, nord, un mètre » à partir de là. Le seul relief rocheux à moins de 50 m, hors falaise, est le ressaut à l'est du pied de l'escalier. Terrain privé (A 876) et falaise proche : deux règles de l'utilisateur vont contre une cache à cet endroit précis ; la racine vaut comme repère, la cache serait plus loin, dans le sens de la marche.
+
+## §475 — Cadastre autour de la racine, avec schéma (13 déc.)
+
+Schéma : `cadastre_racine_schema.png` (57 parcelles relevées par l'API du cadastre ; propriétaires d'après le fichier des personnes morales 2024 ; tracés des sentiers et du rebord de falaise d'après OSM ; cercles de 25, 50 et 100 m autour de la racine).
+
+**Parcelles dans un rayon de 150 m autour de la racine (45,61835 / 5,68720)**
+
+| Parcelle | Surface | Propriétaire | Position par rapport à la racine |
+|---|---|---|---|
+| A 876 | 6 705 m² | particulier | **contient la racine et tout l'escalier** ; va jusqu'au rebord de la falaise |
+| A 1684 | 760 m² | intercommunalité (ex-District des Vallons du Guiers), louée à TDF par bail à construction | 25-45 m à l'est ; contient le bâtiment à toit rouge |
+| A 1685 | 76 m² | idem | haut de l'escalier |
+| A 1681 | 543 m² | SFR | 50 m au nord-est, le long de la route |
+| A 1675, 1679, 1680, 1676, 1677 | 106 à 1 147 m² | Totem France (pylônes) | 70-150 m au nord, à l'ouest de la route |
+| A 875 | 1 280 m² | particulier | 50-70 m au sud : la table d'orientation |
+| A 872 | 1,7 ha | particulier | sud-est : le sentier depuis le virage |
+| **A 1686** | **2 586 m²** | **commune de Saint-Maurice-de-Rotherens** (pré) | **de l'autre côté de la route, face au haut de l'escalier, 45 à 100 m à l'est** |
+| **A 881** | **4 130 m²** | **commune** (taillis) | 60 à 160 m à l'est-nord-est : **le bosquet que traverse le sentier de la Tour** |
+| A 882, A 885, A 887 | 3 065, 1 060, 955 m² | commune | à l'est et au sud-est de la Tour |
+| A 880, A 888 | 4 910, 4 365 m² | commune (prés) | 100 à 200 m au nord-est, à l'est de la route |
+| A 879, A 1678, A 1683 | — | particuliers | entre la route et les communaux |
+| A 907 (la Broche) | 7,2 ha | commune | à partir de 100 m au nord-ouest, sous le rebord |
+| Gresin A 434 | 3,4 ha | particulier | à l'ouest : la falaise et le versant |
+
+**Ce qu'il faut retenir**
+- La racine, l'escalier, la table et le sentier d'accès sont en terrain privé.
+- **Le terrain communal commence juste en haut de l'escalier, de l'autre côté de la route** : le pré A 1686, puis le taillis A 881 où passe le sentier de 95 m vers la Tour. La Tour elle-même est à la limite de A 881.
+- La limite de commune (Saint-Maurice / Gresin) suit le rebord de la falaise, 15 à 20 m à l'ouest de la racine.
+- Correction : au §473, j'avais attribué A 1685 à TDF ; TDF n'est que locataire, le sol est à l'intercommunalité.
+- Lecture : racine (symbole 4, dernier repère) → on monte l'escalier → on traverse la route → on est sur le communal (A 1686 / A 881), entre la route et la Tour. C'est là qu'un « rocher », puis « un mètre au nord », aurait sa place sans enfreindre les règles (public, pas de falaise, hors des ruines). ≈ 30 % pour ce carré de 100 m sur 100.
