@@ -5406,3 +5406,23 @@ Méthode : lu la définition de chacun des 186 noms du glossaire et les tableaux
 - Autour du Bornet, l'étude concentre quatre noms qui répondent au même vers : la Vi Borgne (cul-de-sac), le Termin (le terme, la borne), Tête Dure (Le Borgey) et, au-dessus, la Montagne (bois communaux). C'est le groupe le plus dense. Le Bornet comme point du demi-pas : ≈ 50 %.
 - « Vigne en hautins » est une explication littérale possible d'« arbre à lianes » (une vigne est une liane, le hautin est l'arbre qui la porte). Mais le lieu-dit des Voutières est à 3,86 km de l'église, hors du cercle.
 - Rien, dans l'étude, ne désigne un point précis où creuser. Elle éclaire le vers « Lève la tête, la route s'arrête », pas la super solution.
+
+## §451 — Le Bornet et la Vi Borgne : ce qu'on peut établir à distance (13 déc.)
+
+Image : `bornet_lidar.jpg` (relief LiDAR du hameau et de ses abords ; four, départ du chemin des Sérus, le Termin, cavité).
+
+**La Vi Borgne**
+- L'étude ne la situe que « au Bornet » et la décrit comme un chemin en pente, déclassé, qui « arrivait dans une cour privative ». Aucune carte ne porte ce nom (OSM, Plan IGN, cadastre). Sur le LiDAR, plusieurs petits chemins descendent du carrefour du four vers les maisons du bas ; impossible de dire lequel.
+- Conséquence : la Vi Borgne aboutit en terrain privé. Elle peut servir de jeu de mots (« la route s'arrête »), pas de lieu de cache.
+
+**Autour du hameau**
+- LiDAR : au nord du hameau, entre le chemin des Sérus et la route du Mont Tournier, une échine de petites buttes rocheuses arrondies (des « mollards ») ; près du Termin, un petit cône isolé et des ressauts rocheux ; au nord-est, dans les bois, un creux allongé.
+- Inventaire national des cavités (Géorisques / BRGM), rayon de 2,5 km :
+  - une cavité naturelle à orifice visible en **45,63127 / 5,70446**, à 590 m au nord-est du Bornet, 5,62 km de l'église : c'est très probablement le « Puits sans Fond » de l'étude (« gouffre étroit et profond au-dessus du village du Bornet »). Parcelle A 10 « Nattage », 44 ha, **commune de Saint-Maurice-de-Rotherens** : forêt communale (« la Montagne ») ;
+  - un « Gouffre » en 45,63535 / 5,70351, à la croix de la Dronière ;
+  - deux ouvrages : « Tunnel à Malbuisson Sous la Roche » (45,61335 / 5,68452, 4,54 km de l'église, terrain privé) et **« Tunnel en dessous du réservoir de Malbuisson » (45,61654 / 5,68169), à 4,96 km de l'église (cap 320°), 600 m à l'ouest de la Tour, sur la parcelle A 1156 (875 m²) de la commune de Gresin**. Nature de ces tunnels non trouvée en ligne.
+- Le Termin (A 390) : privé.
+
+**Déductions**
+- Terrains publics à portée du Bornet : le four (28 m², dans le hameau) et la forêt communale au-dessus, où se trouve la cavité. Rien d'autre.
+- Le tunnel sous le réservoir de Malbuisson est un objet nouveau, public, à un demi-pas exactement (3,31 cm), dans le secteur de la Tour : une masse ouverte par en dessous. À examiner à part (forme de l'entrée inconnue).
