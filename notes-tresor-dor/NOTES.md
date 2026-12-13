@@ -5769,3 +5769,5 @@ Agrandissement de `michelin_cercles.jpg` (photo de l'utilisateur du 12 déc.) : 
 - Estimation : la racine = symbole 4 ≈ 45 % ; secteur Vieille Cure – Crozets – escalier – Tour comme lieu du dessin ≈ 50 %.
 
 **Questions à l'utilisateur** : à quel endroit de l'escalier (bas, milieu, haut) ? Qu'y a-t-il entre la route et la table, puis entre la table et l'escalier, qui pourrait faire les symboles 1 et 2 ? Le pupitre de la table ressemble-t-il au symbole 3 ? Y a-t-il un rocher près de la racine ?
+
+**Complément au §473 (utilisateur, 13 déc.)** : le pupitre de la table d'orientation des Crozets n'est PAS le symbole 3. Photo `table_crozets_utilisateur.png` : un socle maçonné en pierre, surmonté d'un plateau clair, entre deux barrières de bois ; le plateau a « une forme d'arc-en-ciel », « rien à voir avec le 3e symbole ». Ne plus proposer la table pour le symbole 3. Question posée en retour : cette forme en arc correspond-elle au symbole 1 (réponse attendue ; l'utilisateur a déjà refusé les demi-cercles).
