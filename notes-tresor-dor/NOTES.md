@@ -5513,3 +5513,16 @@ Résultat : rien de lisible, nulle part.
 - Appliqué comme rang de mot dans chaque énigme : ordre du livre et de résolution, depuis le début et depuis la fin, clé à l'endroit et à l'envers, titre de l'énigme compté ou non (48 lignes) ; puis comme rang de lettre (16 lignes).
 - Résultat : aucune phrase. Exemples : mots, livre, début : « De laissé la d' l' flèche avancer s' Mon ton » ; mots, livre, fin : « retentissant lui de détour commence pas Elle montreront un tu » ; lettres, livre, début : « regarde illustre Auparavant sur Mon un an hommage pas Et ».
 - La ligne la plus chargée en mots de terrain (lettres, clé inversée, ordre de résolution, depuis la fin) : « chemin tu Tu sommet a Prends mi-chemin percée trésor tour ». Pas de syntaxe, et c'est une ligne sur 48 : hasard probable (≈ 3 %).
+
+## §459 — Tempo d'En pleine terre avec son titre ; « tempo » + « heure » ; les deux titres de 13 lettres (13 déc.)
+
+**Essais demandés par l'utilisateur**
+- Clé d'En pleine terre, titre compris : en mots 3, 6, 6, 4, 6, 4, 6, 3, 5 ; en lettres 13, 22, 17, 25, 26, 16, 28, 23, 24. Neuf nombres : appliqués aux dix énigmes (clé reprise au début pour la dixième), ou à neuf (sans l'énigme codée, ou sans En pleine terre elle-même), deux ordres, début et fin, clé à l'endroit et à l'envers (48 lignes). Aucune phrase (« regarde sa Lève du ordre une Plein il sa cinquantaine », « quatre – n' trouvailles le le t' dans distraire maître »).
+- « L'un donne le tempo, l'autre l'heure » pris comme deux coordonnées : l'une des deux énigmes donne le numéro du vers, l'autre le rang du mot dans ce vers, pour les couples Jeu + Du blanc au vert (7e et 9e du livre) et En pleine terre + Poursuis (7e et 9e du parcours), dans tous les sens (32 lignes). Rien : la plupart des cases sont vides (vers trop courts).
+
+**Ce qui ressort quand même**
+- Lettres des titres : En pleine terre **13**, Des paroles en l'air 16, Droit au but 10, Inventa 7, Prélude 7, Le feu sous la glace 16, Jeu 3, Poursuis cette étonnante aventure 30, Du blanc au vert **13**, Pas à pas 7.
+- Les deux titres de 13 lettres étaient déjà relevés (ligne 2604) et classés « faibles ». Ce qui n'avait pas été vu : **ce sont exactement le « septième » et le « neuvième » du vers du Prélude, un dans chaque ordre**. En pleine terre est la 7e du parcours ; Du blanc au vert est la 9e du livre. « Mon septième donne le tempo et mon neuvième l'heure » désignerait donc deux fois le nombre 13, en lisant l'ordre « dans un sens comme dans l'autre » (les deux flèches de la page 16).
+- Chance que cela arrive par hasard (deux titres de 13 lettres sur dix, tombant sur les rangs 7 et 9 en croisant les deux ordres) : de l'ordre de 5 à 8 %.
+- Réserves : il faut mélanger les deux ordres dans un même vers ; dans l'ordre du parcours, le 9e (Poursuis) donne déjà une heure bien réelle (17 h 55) ; rien ne dit qu'un tempo soit un nombre de lettres.
+- Estimation : source voulue du 13 ≈ 25 %. C'est, à ce jour, le pointeur le moins faible (devant « 5 + 7 = 12 » du §457 et « arbre » suivi de douze mots du §416). Liste = super solution : ≈ 55 %.

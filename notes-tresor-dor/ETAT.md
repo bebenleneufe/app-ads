@@ -83,7 +83,7 @@ Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bor
 
 1. **Symbole 1** du dessin (bosse à flancs droits et sommet arrondi, ouverte en bas) : non identifié.
 2. **Route qui s'arrête sur la Michelin** : seule celle de la Tour est confirmée..
-3. **Super solution** (≈ 50 %) : la source du 13 n'est pas trouvée (clés « tempo » et « 73412 ⇄ 21437 » négatives, §456-457), et la liste des dix mots reste à « décrypter » (FAQ Q81).
+3. **Super solution** (≈ 50 %) : la source du 13 n'est pas établie ; meilleur pointeur : les deux titres de 13 lettres sont le 7e du parcours et le 9e du livre, soit le vers « tempo / heure » du Prélude (§459, ≈ 25 %) (clés « tempo » et « 73412 ⇄ 21437 » négatives, §456-457), et la liste des dix mots reste à « décrypter » (FAQ Q81).
 4. L'intérieur du four du Bornet (bouche non vue) ; la Pierre Historique de Mollard Rocher (aucune photo).
 5. La réponse des organisateurs aux quatre questions du 12 déc.
 
