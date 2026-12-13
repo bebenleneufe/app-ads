@@ -5127,3 +5127,22 @@ Images : `broche_rebord_lidar.jpg`, `broche_rebord_ortho.jpg` (contour vert = pa
 **Déductions**
 - Rien, vu d'en haut, ne distingue ce replat : pas de repère correspondant aux symboles du dessin. Il reste « le dernier terrain public plat non vu », sans plus (≈ 10 %, inchangé).
 - La recherche à distance est arrivée à sa limite pour ce secteur : sous un taillis, ni la photo aérienne ni le LiDAR ne montrent un rocher de la taille d'une borne.
+
+## §427 — Les quatre symboles, repris : le four à pain du hameau des Rives (13 déc.)
+
+**Démarche** : relu les lectures déjà faites des quatre symboles (portique de poteaux, table d'orientation, repères du Mont Tournier, ponceau de Cupied). Idées nouvelles sans suite : neumes grégoriens (torculus, porrectus), pictogrammes de la légende Michelin (non retrouvée en ligne ; à comparer sur la carte de l'utilisateur : grotte, mégalithe, gué).
+Piste nouvelle : le §108 citait, sans les regarder, « aux Rives : croix-oratoire, puits en pierre, four ». Un four à pain de hameau est exactement « un rectangle avec une arche dedans » (la bouche du four dans son massif de maçonnerie).
+
+**Faits**
+- Photos de rue Panoramax du 12 sept. 2023 et du 24 janv. 2024 (`four_des_rives_2023.jpg`, `four_des_rives_2024.jpg`, CC-BY-SA) : au centre du hameau des Rives, **un four à pain en pierre sous un auvent à charpente apparente et toit de tuiles**, adossé à une maison ; devant lui, **un poteau électrique en béton d'où partent des fils dans plusieurs directions** ; au pied, des blocs et un bac de pierre. En face, de l'autre côté de la voie, une pelouse avec une table de pique-nique.
+- Cadastre : le four est sur la parcelle A 745, 54 m², propriétaire « Section de Les Rives » (bien de section, donc public). À 70 m au sud-ouest, A 739, 13 m², à la commune (objet non identifié : puits, bassin ou croix).
+- **Distance église de Rochefort → four : 4,98 km**, soit le demi-pas à 0,4 % près.
+- Les descriptions de randonnée appellent Les Rives un « hameau traditionnel » ; l'itinéraire balisé le traverse (variante courte par le panneau Cupied, puis croix des Rives à 4,88 km).
+
+**Déductions**
+- Symbole 1 = le four à pain des Rives : ressemblance forte, et l'objet est pile sur le cercle du demi-pas (≈ 35 %).
+- La liste de la super solution s'y lit presque objet par objet : « arbre à lianes » = le poteau et ses fils, juste devant ; « toit » = l'auvent du four ; il manquerait le « rocher » (le bac ou un bloc de pierre ?).
+- Contre : c'est un hameau habité (règle de l'utilisateur : pas de cache dans un hameau) ; la route ne s'y arrête pas ; l'auvent peut avoir été refait après 2021 (à dater) ; les symboles 2, 3 et 4 ne sont pas identifiés.
+- Lecture possible : le four et le poteau ne sont pas la cache mais le point de départ de la marche (« ce n'est que le commencement de ton aventure pédestre »), comme le poteau de randonnée de Haute-Savoie. Les symboles 2, 3, 4 seraient plus loin sur l'itinéraire qui sort du hameau.
+
+**À vérifier (l'utilisateur s'est garé aux Rives le 11 déc.)** : ce qu'il y a sur la petite parcelle communale au sud-ouest du four ; le puits en pierre et la croix-oratoire ; l'âge de l'auvent ; et, en sortant du hameau à pied, s'il se présente une butte, puis un bloc, puis un creux.
