@@ -5280,3 +5280,10 @@ L'utilisateur n'est monté ni au sommet ni à la Pierre qui Vire (seulement le b
 - L'utilisateur s'était mal exprimé : c'est le SIGNAL qui est un triangle, **contrairement au symbole**. Le symbole 1 n'est donc PAS un triangle. Le §439 est à lire à l'envers sur ce point ; l'idée « triangle = sommet de la carte » est retirée.
 - Description juste du symbole 1, après ses trois remarques : une bosse à flancs droits et sommet arrondi, ouverte vers le bas, dans un rectangle. **Ni un demi-cercle** (four, pont de Téloncin : trop ronds), **ni un triangle** (signal en trépied : trop pointu). Voir `symboles_1_2_agrandis.png`.
 - Le signal reste refusé.
+
+## §441 — Symbole 2 = la silhouette du Mont Tournier (utilisateur, 13 déc.)
+
+- L'utilisateur envoie le symbole 2 (`symbole_2.png`) et une photo du Mont Tournier « vu du sentier qui y monte » (`mont_tournier_vu_du_sentier.png`) : même profil, une butte basse, sommet décalé à gauche, flanc gauche court, longue pente douce à droite. Il juge la ressemblance réelle. Symbole 2 = le Mont Tournier vu de profil : ≈ 60 %.
+- Conséquence : le symbole 2 ne serait pas un objet posé sur le sentier mais une silhouette vue de loin. Le dessin pourrait donc mêler ce qu'on voit en levant la tête (« Lève la tête ») et ce qu'on rencontre ensuite.
+- Le profil dépend du point de vue : le chaînon étant orienté nord-sud, le côté où tombe la pente longue dit d'où la photo est prise. À préciser par l'utilisateur (lieu et direction de la prise de vue).
+- Crête du Mont Tournier : ≈ 45 % (symboles 2, 3 et 4 identifiés ou plausibles ; le 1 manque).
