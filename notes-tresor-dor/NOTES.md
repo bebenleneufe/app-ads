@@ -6015,3 +6015,31 @@ Onze vues distinctes trouvées en ligne et téléchargées dans le scratchpad (`
 - Sans image exploitable : Komoot, Wikimedia Commons (limite de requêtes), Panoramax (rien à moins de 240 m), canalblog « curiosités des Alpes » (images non servies), savoie-mont-blanc (accès refusé).
 
 Ce que montrent les photos : un bloc calcaire lité, plus large en haut qu'en bas, posé sur un pied étroit, au bout d'une dalle inclinée entaillée de rigoles droites ; un banc de bois à côté ; bord du versant juste derrière, vue sur le Rhône. Sentier large, lieu aménagé et fréquenté.
+
+## §485 — La dalle à rigoles et la Pierre qui Vire : disposition, cadastre, lecture des symboles 3 et 4 (13 déc.)
+
+Schéma : `cadastre_pierre_qui_vire_schema.png`. Photos de référence : §484 (Visorando 85189, Altituderando 2017 « Mont_Tournier_205 », sentier-nature 2008 et 2016).
+
+**Disposition (photos et OSM)**
+- Du GR 65 / GR 9 (piste forestière nord-sud), une amorce de **26 m part plein ouest** et finit à la pierre (45,63705 / 5,70161).
+- Dans l'ordre où l'on arrive : un **banc de bois** (OSM : 7 m à l'est et 6 m au sud de la pierre), puis la **dalle calcaire inclinée**, longue de plusieurs mètres, entaillée d'une **rigole droite** d'environ 20 cm de large et autant de profondeur, avec une ou deux rigoles secondaires ; puis, une dizaine de mètres plus loin, la **pierre**, posée au bord du versant.
+- La rigole court dans l'axe de l'amorce, donc à peu près est-ouest.
+- Le rebord de falaise (OSM) passe **8 m à l'ouest de la pierre**. Point de vue orienté au sud-ouest (225°).
+
+**Cadastre (correction du §415 et du résumé « micro-parcelle privée A 103 »)**
+- La pierre est **sur la limite** entre A 103 (880 m², particulier, une bande étroite côté falaise) et le terrain communal. À la précision d'OSM (quelques mètres), on ne peut pas dire de quel côté elle est.
+- **Le banc, la dalle à rigoles et toute l'amorce depuis le GR sont sur terrain communal** (forêt communale, A 2 de 9 970 m² au nord et la grande parcelle de la Dronière au sud).
+- À l'ouest : A 103, A 104, A 106 (particuliers), puis la falaise.
+
+**Lecture des symboles**
+- Symbole 4 (un trait, un creux en U, un trait) : c'est exactement la **coupe en travers d'une dalle entaillée d'une rigole**. Correspondance de forme aussi bonne que celle de la racine des Crozets (§473) ; les deux restent en concurrence.
+- Symbole 3 (bloc à pans, penché, plus large en haut) : la pierre, vue du sentier ; l'utilisateur l'avait jugée très ressemblante (§436), tout en doutant du lieu.
+- Les deux objets sont à dix mètres l'un de l'autre : c'est le seul endroit connu où deux symboles consécutifs du dessin se touchent.
+- Symbole 2 (butte) : la silhouette du Mont Tournier vue du chemin des Sérus (photo de l'utilisateur, §441), donc avant d'arriver. Symbole 1 : toujours sans candidat.
+
+**Ce qui gêne**
+- L'ordre : en arrivant par le GR, on rencontre la dalle (4) AVANT la pierre (3), à l'inverse du dessin. L'ordre du dessin ne vaut que si l'on vient de la pierre, ou s'il décrit autre chose que l'ordre de marche.
+- « Rocher, nord, un mètre » : un mètre au nord de la pierre tombe sur la limite de parcelle, à 8 m de la falaise, au pied d'une curiosité nommée et fréquentée, avec un banc à 9 m : trois règles de l'utilisateur vont contre (curiosité, falaise, fréquentation). Si l'on part de la dalle (dernier symbole), un mètre au nord est dans l'herbe communale à côté du banc : même objection de fréquentation.
+- Le lieu est à 6,3 km de l'église ; ce n'est plus un motif d'exclusion (§468), mais le bout de route correspondant (chemin des Sérus, ou Le Bornet) n'est pas dessiné comme une impasse sur la Michelin.
+
+**Estimation** : le couple dalle + pierre = symboles 4 et 3 ≈ 30 % (en hausse : forme de la rigole, terrain communal). Cache au pied de la pierre ou de la dalle ≈ 8 %. Le secteur de la crête dans son ensemble ≈ 30 %.
