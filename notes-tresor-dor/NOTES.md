@@ -5726,3 +5726,18 @@ Images : `rivoire_carriere_plan.jpg`, `rivoire_carriere_lidar.jpg`, `rivoire_car
 - Terrain privé des deux côtés, bord de départementale : pas un lieu de cache. Au mieux un repère (symbole 1) avant la carrière (symbole 4) ; mais alors les symboles 2 et 3 devraient se trouver entre les deux, sur 115 m de route : rien de tel sur les images.
 - Estimation : repère voulu ≈ 4 %.
 - À voir par l'utilisateur sur Street View : 45.6084, 5.6994 (la buse) ; 45.6080, 5.6980 (l'entrée de la piste de la carrière).
+
+## §472 — Relecture de la photo de la Michelin autour de « Tour » (13 déc.)
+
+Agrandissement de `michelin_cercles.jpg` (photo de l'utilisateur du 12 déc.) : `michelin_tour_agrandi.jpg`.
+
+**Ce qu'on y lit**
+- La petite route qui s'arrête à « Tour » **part du rond du village de Saint-Maurice-de-Rotherens** et serpente vers l'ouest. Elle ne vient pas du Borgey ni du Bornet.
+- Sur le terrain (OSM), la route qui relie le village à la Tour est le **chemin de la Vieille Cure** : village (45,61397 / 5,69871) → au-dessus du communal de la Roche → embranchement de Mauchamp (desserte de 110 m, 45,61625 / 5,69248) → Vieille Cure → 45,61696 / 5,68842, à 250 m au sud de la Tour, puis elle remonte aux Rives. En réalité elle ne s'arrête pas : la carte la coupe à la Tour.
+- Noms OSM à corriger dans nos notes : le cul-de-sac au pied de la Tour (45,61843 / 5,68783, 4,84 km de l'église) est le bout du **chemin des Brosses** ; le « chemin de la Tour » d'OSM est une autre voie, qui part du carrefour des Rives vers le nord-est et finit en cul-de-sac en 45,62295 / 5,69619 (4,96 km).
+- À côté du mot « Tour » : trois petits ronds (le signe « ruines ») et un contour festonné autour de l'extrémité de la route. Je ne sais pas si ce contour est imprimé ou tracé au crayon par l'utilisateur : à lui demander.
+- Plus au sud-est, entre le village et La Lattaz : un point de vue (éventail bleu) vers la cote 511.
+
+**Conséquence**
+- Le trajet que montre la carte est : village → chemin de la Vieille Cure → Tour. Les lieux examinés aujourd'hui (la Roche, Mauchamp, la carrière de Rivoire en contrebas) sont le long de ce trajet ou juste dessous, pas à l'écart.
+- Le bout de route reste au secteur de la Tour (4,7-4,9 km de l'église, soit « un demi-pas au plus »).
