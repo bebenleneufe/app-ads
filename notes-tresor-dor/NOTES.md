@@ -5930,3 +5930,23 @@ Demande de l'utilisateur : reprendre Rochefort, il doute que ce soit le point de
 | belvédère des Chenevières (plaque « soleil ») | bout de route des Fils | 5,06 km |
 
 - Le plateau de Saint-Maurice est tout entier à environ 5 km de Rochefort : le demi-pas seul ne départage pas ces lieux. Ce qui départage, c'est la carte (route qui s'arrête : Tour et Fils, pas Le Bornet) et le dessin.
+
+## §481 — La table d'orientation du site des Chenevières (photo de l'utilisateur, 13 déc.)
+
+Image : `table_chenevieres_utilisateur.webp`. La plaque du §480 en vient.
+
+**Ce qu'on y lit**
+- Titre : « **De la Chartreuse au Guiers – Site des Chenevières** ». Table en lave émaillée, panorama peint avec des traits de visée vers des sommets nommés (illisibles sur la photo), barrière de bois derrière.
+- Cinq vignettes, de gauche à droite : « Le château de Montfleury – Avressieux » ; « Le Guiers – Église des Carmes – Le Pont-de-Beauvoisin » ; « Falaise de Rochefort » ; « La porte de Savoie – Saint-Genix-sur-Guiers » ; « Le château de Mandrin – Rochefort ».
+- Le panorama regarde vers le sud et l'ouest (Chartreuse, vallée du Guiers). Le plateau de Saint-Maurice (Tour, Fils) est dans le dos du spectateur, au nord-ouest.
+
+**Sur la photo de la Michelin, autour de Rochefort (agrandie)**
+- À l'ouest de l'épingle : « Chau » et trois petits ronds, avec **un bout de route qui finit sur l'un d'eux** : le château de Rochefort (de Mandrin).
+- À l'est : « Chau de Montbel », trois ronds (ruines) entourés d'un éventail bleu complet (signe « panorama »), qui a l'allure d'un soleil rayonnant.
+- Sous l'épingle, un éventail bleu tourné vers le sud-ouest (signe « point de vue » ou « table d'orientation ») : c'est très probablement le site des Chenevières, dont la vue donne dans cette direction.
+
+**Lecture**
+- Une table d'orientation est faite pour « montrer la voie » : des traits qui désignent des lieux nommés. « Des indices tu trouveras / Qui te montreront la bonne voie » s'y applique mot pour mot. Le site est aussi la plaque n° 4 du jeu Mandrin (§479).
+- Cela renforce un peu « là » = les Chenevières (≈ 35 % au lieu de 30 %).
+- Mais la table montre le sud-ouest, pas le plateau : si elle « montre la voie », ce serait vers Avressieux, Le Pont-de-Beauvoisin ou Saint-Genix, pas vers les Fils. Demi-pas depuis les Chenevières dans ces directions : rien de vérifié pour l'instant. La « porte de Savoie » de Saint-Genix fait écho à « Mon tout commence et finit en Savoie ».
+- Pas encore vu : la plaque du jeu Mandrin du même site (silhouette, dessin gravé, mot repère).
