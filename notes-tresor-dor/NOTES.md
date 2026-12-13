@@ -5867,3 +5867,9 @@ L'utilisateur ne se souvient d'aucun rocher dans le bosquet de la Tour et demand
 **Estimation** : le château d'eau de Domessin comme bout de route visé ≈ 15 %. C'est la première alternative sérieuse à la Tour qui explique à la fois le dessin de l'énigme 9 et les deux premiers vers de Droit au but.
 
 **À vérifier par l'utilisateur sur sa carte** : y a-t-il un petit rond bleu avec un point (château d'eau) imprimé près de Domessin, plein sud de Rochefort, vers le cercle de 3,33 cm ? Et ailleurs sur ce cercle ? Une petite route s'y arrête-t-elle ?
+
+**Complément au §477 : les abords du château d'eau de Domessin** (`domessin_chateau_eau_ortho.jpg`)
+- L'« Impasse du Château d'Eau » (278 m) part de la Route de Gatta-Pays (45,53835 / 5,71506) et finit au château d'eau (45,53644 / 5,71663) ; les 54 derniers mètres sont un chemin fermé par un portail (OSM : barrier = gate).
+- Photo aérienne : l'impasse dessert une exploitation agricole (grands bâtiments, fosse ronde) puis quatre ou cinq maisons. L'ouvrage est un petit édicule entre les maisons, pas une haute tour visible de loin. Tout autour : des pâtures closes et des jardins. Aucun bois, aucun sentier, aucun espace public apparent. Un lotissement à 200 m au sud.
+- Cela va contre plusieurs règles (lieu agréable, terrain public, pas de hameau) et contre « l'aventure pédestre » : il n'y a nulle part où marcher ensuite.
+- Estimation ramenée de 15 % à **≈ 6 %**. Le constat « le dessin = signe château d'eau de la légende » reste, lui, un fait utile : il peut désigner un autre château d'eau imprimé sur la carte, à chercher par l'utilisateur.
