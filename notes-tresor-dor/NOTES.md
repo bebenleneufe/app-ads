@@ -5317,3 +5317,15 @@ Image : `bornet_edicule_streetview.jpg` (capture d'écran de l'utilisateur).
 - Panoramax (photos de rue libres) : cinq vues à moins de 45 m, de sept. 2023 et janv. 2024. Aucune ne montre l'intérieur. Mais la vue de sept. 2023, prise du nord (`bornet_edicule_panoramax_2023.jpg`, CC-BY-SA), montre **une souche de cheminée en brique sur le toit** du petit bâtiment. Avec une cheminée, c'est un four à pain (ou un fournil), pas un bassin ni un simple abri.
 - Aucune photo de l'intérieur trouvée en ligne. Moyens restants : la mairie de Saint-Genix-les-Villages ou une association locale ; ou y passer.
 - Conséquence : si c'est un four, sa bouche est très probablement en arc, forme déjà refusée pour le symbole 1. Édicule du Bornet comme symbole 1 : ≈ 5-10 %.
+
+## §446 — Four du Bornet : l'utilisateur ne l'écarte pas (13 déc.)
+
+- Avis de l'utilisateur : la bouche du four du Bornet « pourrait avoir une forme circulaire mais un peu en arche, comme le symbole ». Il ne l'écarte donc pas, contrairement au four des Rives dont il se rappelle la bouche en demi-cercle parfait.
+- Remarque : beaucoup de fours de hameau ont une bouche à piédroits droits légèrement rentrants et sommet cintré, ou une porte en fonte de cette forme : c'est la description du symbole 1 (bosse à flancs droits et sommet arrondi, ouverte vers le bas, dans le rectangle de la façade). Non vérifié pour celui-ci.
+- Four du Bornet comme symbole 1 : ≈ 25 %, à trancher en voyant la bouche.
+- **Lecture complète, dans l'ordre du trajet et du dessin** (≈ 45 %) :
+  1. demi-pas depuis Rochefort : Le Bornet (3,3 cm sur la Michelin) ; son four (symbole 1) ;
+  2. chemin des Sérus, « lève la tête » : la silhouette du Mont Tournier (symbole 2) ;
+  3. « la route s'arrête » aux Sérus, puis à pied : la Pierre qui Vire (symbole 3) ;
+  4. la dalle à rigole voisine, ou la carrière (symbole 4).
+- Reste que la Pierre qui Vire est sur une micro-parcelle privée et très fréquentée : le point où creuser doit se déduire de la super solution, à partir d'un de ces repères.
