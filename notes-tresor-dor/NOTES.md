@@ -5534,3 +5534,10 @@ Résultat : rien de lisible, nulle part.
 - Résultat : aucune phrase. Exemples : « flèche Mon Mon avancer flèche l' du Mon flèche » ; « sa trace trace la sa laissé modère trace sa ».
 - Raison de fond : les vers ont presque tous 4 à 7 mots. La règle ne peut donc atteindre que les poèmes 3 à 7 et les rangs 3 à 7, et les mêmes cases reviennent sans cesse. Une règle de ce type ne peut pas produire dix mots différents pris dans dix poèmes.
 - Curiosité (une case sur 128 lignes, hasard probable) : premier vers de Jeu = 5 mots → 5e poème du livre = le Prélude ; premier vers de Du blanc au vert = 6 mots → 6e vers = « Mon septième donne le tempo et mon neuvième l'heure ».
+
+## §461 — Même règle avec les lettres par vers (13 déc.)
+
+- Nombres de lettres, titre puis vers : Jeu 3, 18, 32, 29, 19, 16, 29, 18, 33, 15 ; Du blanc au vert 13, 22, 20, 23, 27, 29, 22, 15, 21, 20, 15, 17 ; En pleine terre 13, 22, 17, 25, 26, 16, 28, 23, 24 ; Poursuis 30, 31, 24, 29, 21, 17, 19, 17, 21, 26.
+- Règle du §460 : un nombre désigne le poème, l'autre le rang. Le numéro du poème est ramené entre 1 et 10 de quatre façons (reste de la division par 10, dernier chiffre, somme des chiffres, chiffre des dizaines). Le rang est pris tel quel (mot), ramené lui aussi entre 1 et 10, ou pris comme rang de lettre. Quatre couples d'énigmes, rôles échangés, titre compté ou non, deux ordres, début et fin : 768 lignes (`th2.out` dans le scratchpad).
+- Tri automatique par nombre de mots de terrain, puis lecture des meilleures : aucune phrase. Les mieux classées : « arbre bras Point un pas elle profite chemin pas » ; « tour tu dans mi-chemin premier or sommet trésor un ici » ; « maître ta seras pas extrêmes Descends Ne un Et ». En rangs de lettre : aucun mot de quatre lettres ou plus.
+- Avec 768 lignes, quelques mots de terrain par ligne sont attendus par hasard. Conclusion : négatif.
