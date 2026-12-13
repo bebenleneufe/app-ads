@@ -5184,3 +5184,20 @@ Piste nouvelle : le §108 citait, sans les regarder, « aux Rives : croix-oratoi
 - Correction de ma règle du §430, trop large : l'utilisateur n'a PAS dit que ce n'était pas un pont. Il dit que, si c'en est un, sa voûte n'est clairement pas aussi arrondie que celle du pont de Téloncin.
 - Règle corrigée : un pont reste possible, à condition que l'ouverture soit pointue ou en chevron (pont en dos d'âne à arche brisée, pont de dalles appuyées, passerelle à deux pans). Les arches en demi-cercle restent écartées.
 - L'utilisateur va photographier les symboles (la légende de sa carte Michelin) pour comparaison.
+
+## §432 — Légende de la Michelin 333 photographiée par l'utilisateur ; comparaison aux quatre symboles (13 déc.)
+
+Photos : `sources/legende_michelin/` (deux photos, deux agrandissements).
+**Rappel (j'avais oublié, cf. ligne 1920, 8 déc.)** : la comparaison avait déjà été faite par l'utilisateur sur sa carte : 1er symbole ≈ « pont » ; 4e = « clairement » carrière ; 2e peut-être le triangle des autres curiosités ; 3e peut-être le rectangle des châteaux. Et un symbole de carrière est imprimé contre le belvédère des Fils. Le §430 disait à tort que la vérification n'avait jamais été faite.
+
+**Ce que montrent les photos**
+- **Carrière** (signes divers) : un U avec deux petits traits horizontaux aux extrémités. C'est le symbole 4 du dessin (trait, creux en U, trait). Correspondance nette (≈ 85 %).
+- Symbole 1 (chevron ouvert vers le bas dans un cadre) : aucun pictogramme identique. Les plus proches : « monument mégalithique » (une dalle sur deux pieds, ouverte par en dessous, mais l'ouverture est rectangulaire) ; « refuge de montagne » (une hutte à toit pointu, sans cadre) ; « grotte » (arche épaisse, ronde) ; « forte déclivité » (un chevron posé sur une route à deux traits, mais pointant le long de la route). Je ne vois pas de pictogramme « pont » dans ces deux photos : seulement « limites de charge d'un pont » (une pastille chiffrée), « passages de la route » (traits en travers d'une voie ferrée), « hauteur limitée » (étiquette 4m5) et « pont mobile » (triangle rouge).
+- Symbole 3 (hexagone irrégulier) : le seul hexagone de la légende est l'écusson « Les Plus Beaux Villages de France » ; « monument » est un petit carré, « château » un petit rectangle.
+- Symbole 2 (butte basse fermée) : rien de net (« autres curiosités » est un triangle plein).
+
+**Sur la carte elle-même** (photo `michelin_cercles.jpg`, agrandie) : au bout de la route au nord du Borgey, un point de vue et, collé à lui, le U de la carrière ; au-dessus, le triangle du Mont Tournier (876) ; à « Tour », près de Gresin, les trois petits ronds des ruines, sur le cercle de 3,33 cm.
+
+**Déductions**
+- Un seul des quatre symboles (le 4e) est à coup sûr un pictogramme de la carte. Le dessin n'est donc probablement pas une simple suite de pictogrammes Michelin ; ou bien l'auteur a redessiné les autres librement.
+- Le 4e symbole désigne une carrière. La seule dessinée dans le secteur est celle du belvédère des Fils (4,1 cm de Rochefort), déjà visité et fouillé sans résultat.
