@@ -5631,3 +5631,5 @@ Image : `la_roche_plan.jpg` (jaune : A 964 ; rouge : A 963 ; pointillé : GR 65)
 - Aucun bloc ne se détache assez pour être « la Table ». Les mêmes semis de bosses existent dans les prés privés au nord.
 - En haut à gauche du relief : une butte entourée d'un fossé (≈ 45,6147 / 5,6912), le site du château de Mauchamp.
 - Rien ne change dans l'estimation (≈ 10 %).
+
+Carte de situation de « la Roche » par rapport à la Tour, Mauchamp, le village et Le Bornet : `la_roche_situation.jpg` (contour rouge). Point à coller dans Google Maps : 45.6125, 5.6950.
