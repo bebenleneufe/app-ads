@@ -5053,3 +5053,11 @@ Méthode : celle de l'énigme 7 (« Le Sire ») et de la Haute-Savoie (Ombre, Co
 - Réserves : l'étymologie de « Terrailler » n'est pas vérifiée ; un poteau au bord d'une pente de 30 % ne convient pas pour creuser, le replat est à l'est ; rien ne dit que ces poteaux existaient en 2021.
 
 **À vérifier** : la date des poteaux « Cupied » et « Le Terrailler » ; ce qu'on voit le long du sentier (une chose en arche, une butte, un bloc) ; si la Michelin dessine le chemin du Terrailler.
+
+## §422 — Secteur du Terrailler : ce que montrent le Plan IGN et le LiDAR (13 déc.)
+
+Images : `terrailler_plan.jpg`, `terrailler_lidar.jpg`.
+- Plan IGN : la piste part du carrefour des Rives vers le nord-ouest, passe un bâtiment isolé et finit (≈ 250 m). Un sentier continue vers le nord jusqu'au poteau « Cupied », posé **au passage du ruisseau du Revard** (cours d'eau intermittent). De là un sentier longe le ruisseau vers l'ouest jusqu'à un vieux chemin nord-sud, le « chemin de Terrailler », en haut de l'escarpement, où se trouve le poteau « Le Terrailler ». Un autre sentier part de la fin de la piste vers l'ouest, longe le bois de « la Broche » et redescend vers la Tour. Sur le Plan IGN, la voie Les Rives → Tour s'appelle « chemin de la Tour » (OSM dit chemin des Brosses).
+- LiDAR : **une butte nette, arrondie, d'une centaine de mètres de large, juste au nord-ouest du poteau Cupied**, de l'autre côté du ruisseau ; le lit du ruisseau forme un creux marqué ; talus et murets le long de la piste.
+- Rapprochement avec le dessin (non vérifié, ≈ 25 %) : 1 (arche dans un cadre) = un ponceau ou une buse au passage du ruisseau ; 2 = la butte ; 3 = un bloc à trouver ; 4 (trait avec un creux) = le lit du ruisseau. En Haute-Savoie, les repères étaient justement des buses, un ruisseau à longer et une borne, à partir d'un poteau de randonnée.
+- À voir sur place ou en photo : le passage du ruisseau à Cupied (pont, buse ?), la butte, un bloc isolé le long du sentier vers l'ouest.
