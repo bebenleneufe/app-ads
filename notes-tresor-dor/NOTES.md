@@ -6361,3 +6361,18 @@ Relu dans `sources/solutions_haute_savoie.txt` (solutions officielles).
 - Le demi-pas dans le prolongement de Miolans → Rochefort ne mène à rien d'acceptable : ≈ 3 %.
 - Le trait Miolans → Rochefort garde son intérêt pour l'énigme 9 (il fait arriver à Rochefort par un tracé), pas pour l'énigme 10.
 - Si le demi-pas se porte sur un trait, comme en Haute-Savoie, ce trait reste à trouver. « Lève la tête » pourrait être, comme « prends la tangente » là-bas, l'indication du trait à suivre : vers le haut de la carte (le nord), ou vers le haut de la portée.
+
+## §500 — « 9 heures » et le tempo : d'où vient l'heure, et le tempo aide-t-il ? (question de l'utilisateur, 13 déc.)
+
+**D'où vient « 9 heures »** (§71, §74, §96-98, 7 déc.)
+- Prélude : « mon neuvième [donne] l'heure » → neuvième → 9 heures → sur un cadran, la gauche → plein ouest.
+- Vérifié : de Miolans (énigme 8) à Rochefort (énigme 9), le cap est 270,3 à 271,1° ; l'utilisateur avait mesuré 1 mm d'écart sur 24 cm par rapport à un même parallèle de la carte. Deux châteaux trouvés indépendamment (Sade, Mandrin), alignés est-ouest.
+- Le même soir, deux autres trajets tombaient sur une heure ronde : 4 heures (120°) pour Hautecombe → Grésy et pour la flèche, lu avec « 4.5.6. choisis l'arbre adéquat » (l'arbre à douze = le cadran).
+- L'autre lecture de « donne l'heure », 17 h 55 sur le cadran de l'église, n'est pas contradictoire : la première fait arriver à Rochefort, la seconde le confirme sur place.
+
+**Le tempo aide-t-il ?** Si « neuvième → 9 h » donne une direction, « septième → tempo » devrait donner l'autre moitié d'un déplacement : une cadence, donc un nombre de pas.
+- Essai 1 : tempo = quatre temps (le « C » d'En pleine terre, §463) → 4 pas plein ouest depuis Miolans : 45,5802 / 5,6736, route de Bas Bachelin (Saint-Genix), 3,8 km à l'ouest de Rochefort. Rien. Et Rochefort est à 3,62 pas de Miolans, pas à un nombre rond.
+- Essai 2 : tempo = 7 (le rang) → 7 pas : Bourgoin-Jallieu, hors de la Savoie.
+- Dans l'énigme 7 elle-même, le tempo a un emploi plus simple : c'est elle qui compte en pas (« à un pas et à mi-chemin »), sur une portée, avec un métronome en dessin. « Donne le tempo » décrit l'énigme ; il ne fournit pas un nombre à reporter ailleurs.
+- Conclusion : le couple « heure = direction / tempo = distance » ne donne rien de neuf. ≈ 5 %. L'heure comme direction tient pour le trajet 8 → 9 ; le tempo reste une description.
+- Reste ouvert (§98) : une direction en heures pour la fin (« lève la tête » = 12 h, le nord ?). Depuis Rochefort, 11 h (330°) pointait vers les Fils à 1,6° près.
