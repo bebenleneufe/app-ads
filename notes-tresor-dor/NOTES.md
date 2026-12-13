@@ -5659,3 +5659,9 @@ Carte de situation de « la Roche » par rapport à la Tour, Mauchamp, le villag
 - Ne coche pas le demi-pas de 3,33 cm.
 
 **Bilan** : la commune a bien des rochers remarquables, mais aucun de ceux qu'on sait situer n'est à 5 km de l'église sur terrain public et plat. Les blocs erratiques restent impossibles à localiser depuis un écran.
+
+**Complément au §467 : relief LiDAR des Grands Plats** (`grands_plats_lidar.jpg`, `grands_plats_plan.jpg`)
+- Au nord-est du repère B 470, en bordure de la clairière à la mare, le relief montre une butte rocheuse isolée à face sud abrupte, vers **45,6185 / 5,7173** (lecture sur l'image, ± 30 m). C'est le meilleur candidat pour le rocher des Cornaches (« le Champignon ») : au nord-est des Grands Plats, dominant un ancien pré. Identification non confirmée (≈ 50 %).
+- Distance à l'église de Rochefort : ≈ 4,05 km, soit **2,7 cm**. Hors du demi-pas de 3,33 cm.
+- Plus à l'est, plusieurs échines rocheuses allongées (lapiaz du chaînon). La limite communale passe dans ce secteur.
+- Conclusion inchangée : rocher remarquable, sur ou près d'un bois communal plat, mais à 4 km et non à 5.
