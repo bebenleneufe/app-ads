@@ -5879,3 +5879,39 @@ L'utilisateur ne se souvient d'aucun rocher dans le bosquet de la Tour et demand
 - Utilisateur : aucun rond de château d'eau sur la carte autour de Rochefort ; et le rond de la légende « ne ressemble pas » au dessin de l'énigme 9. Piste du §477 fermée (≈ 2 %). Le dessin ☉ garde sa lecture du §145 (or, soleil, « point »).
 - Reproche justifié : j'ai redemandé à l'utilisateur de regarder sa carte alors que la photo `michelin_cercles.jpg` (avec la règle pour l'échelle) est dans le dépôt depuis le 12 déc. Règle ajoutée à ETAT.md : **regarder d'abord cette photo et l'agrandir moi-même ; ne poser une question sur la carte que si la photo ne permet pas de trancher, et le dire.**
 - Ce que la photo permettait de voir sans lui : pas de rond bleu à point près de Domessin ni sur le cercle de 3,33 cm (seulement un étang et un signe « usine » vers La Vavre).
+
+## §479 — Rochefort repris : le « là » du demi-pas pourrait être le belvédère des Chenevières (13 déc.) — IMPORTANT
+
+Demande de l'utilisateur : reprendre Rochefort, il doute que ce soit le point de départ du demi-pas.
+
+**Ce qui fonde Rochefort, trié**
+- Solide : Mandrin arrêté au château de Rochefort en 1755 (« rusé », « caché », « arrêté ») ; « remonte le temps » et le Prélude (« mon neuvième [donne] l'heure ») ↔ l'étoile à 17 h 55 du cadran de l'église.
+- Fragile : « 73412 → 73214 = code de Rochefort ». Le forum (jeritch, validé par zarquos, ligne 1647) lit 73412 comme la date de Sade (12/1772 → 4/1773) : le nombre est déjà employé, la lecture « code INSEE » est de trop.
+- Donc l'énigme 9 se passe bien à Rochefort. Mais ses cinq derniers vers disent de chercher ailleurs : « Cherche dans le pays / Point de trésor d'or ici / … Des indices tu trouveras / Qui te montreront la bonne voie. »
+
+**Le jeu « Sur les terres de Mandrin » (déjà aux §257-259 et §367, jamais utilisé comme point de départ)**
+- Jeu du Repaire Louis Mandrin : douze plaques à la silhouette de Mandrin dans l'Avant-Pays savoyard ; on relève sur une « **carte aux trésors** » le dessin gravé et le mot repère de chacune. Site du Repaire : il faut « trouver des **indices** dans le territoire ».
+- Vocabulaire commun avec le livre : « Rends-lui hommage » (les plaques à son effigie), « Cherche dans le pays » (l'Avant-Pays), « des indices tu trouveras », et le Prélude : « Mon dixième est un chemin de lianes et **une carte aux trésors** ».
+- Plaque n° 5 : village de Rochefort. **Plaque n° 4 : belvédère des Chenevières, pictogramme SOLEIL** (lu sur les photos de l'utilisateur, §258-259). Le dessin de l'énigme 9 est le signe du soleil (☉, §145).
+
+**Mesure nouvelle**
+- Belvédère des Chenevières (aire de pique-nique OSM, 45,59396 / 5,72767 ; 1,39 km au nord-nord-est de l'église).
+- De là au **bout de la route du belvédère des Fils** (parking, 45,63148 / 5,69045) : **5,06 km = 3,38 cm**, cap 325°. C'est un demi-pas à 1,3 % près.
+- De là à la Tour de Conspectus : 4,11 km (2,74 cm) ; au Bornet 4,36 km ; à la Pierre qui Vire 5,18 km.
+- Contrôle sur la photo de la Michelin (échelle : 3,33 cm ≈ 505 pixels) : du point des Chenevières au point de vue des Fils, ≈ 528 pixels, soit ≈ 3,5 cm ; cohérent, compte tenu de la déformation de la photo.
+
+**Ce que cela règle**
+- L'objection contre les Fils était la distance : 4,1 cm depuis Rochefort (§432, §436). Depuis les Chenevières, c'est un demi-pas.
+- Aux Fils, la Michelin dessine une route qui s'arrête, un point de vue et le U de la carrière : le symbole 4 du dessin (constat de l'utilisateur, ligne 1924).
+- « Mon dixième est un chemin de lianes et une carte aux trésors » : les dix FILS de l'antenne de Galletti (§307) et la carte aux trésors du jeu Mandrin, dans le même vers.
+- « Lève la tête » : au pied de la falaise ou sous le mât ; « la route s'arrête » : le parking.
+
+**Réserves**
+- Le pictogramme « soleil » de la plaque 4 n'est connu que par des photos floues : sa forme exacte (cercle pointé ? soleil à rayons ?) n'est pas vérifiée. L'emplacement précis de la plaque non plus (j'ai pris l'aire de pique-nique ; 150 m d'erreur changent la distance de 3 %).
+- Date de création du jeu non vérifiée (doit être antérieure à l'écriture du livre, 2020).
+- L'utilisateur a déjà cherché et creusé aux Fils sans résultat ; le belvédère est en bord de falaise. Avec la règle du §468, la cache serait au bout d'une marche partant du parking, pas au belvédère.
+- Depuis l'église, la Tour est à 4,84 km : les deux lectures donnent chacune un bout de route à un demi-pas.
+
+**Estimations** : le « là » = belvédère des Chenevières ≈ 30 % ; église ou village de Rochefort ≈ 55 % ; autre ≈ 15 %. Bout de route des Fils comme départ de la marche : remonte de « faible » à ≈ 30 % ; Tour de Conspectus ≈ 35 %.
+
+**À vérifier** : forme du pictogramme et position de la plaque 4 (site du Repaire, office de tourisme Val Guiers, ou photo sur place) ; année de création du jeu.
