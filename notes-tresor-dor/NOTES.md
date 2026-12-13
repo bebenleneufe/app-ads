@@ -5988,3 +5988,18 @@ Reproche justifié de l'utilisateur : il avait déjà envoyé ces photos (9 déc
 - Le vocabulaire commun avec le livre reste : « carte aux trésors », « indices », « repère ».
 
 **Complément au §482 (13 déc.)** : troisième vue de la carte du jeu (`sources/jeu_mandrin/carte_aux_tresors_3_repaire.png`) : la croix rouge « Repaire Louis Mandrin » est dessinée au sud-est du point « St Genix sur Guiers », à côté du site 8. C'est bien le musée (qui est aussi l'office de tourisme) : 47 route de Pont-de-Beauvoisin, lieu-dit Pigneux, 45,59841 / 5,63254, sur la sortie sud du bourg, à 7,22 km de l'église de Rochefort. Ce n'est pas une cachette historique de Mandrin.
+
+## §483 — La grotte de Mandrin, reprise (13 déc.)
+
+**Déjà établi (relu, §320-321, §354-355)**
+- Grotte de Mandrin : 45,55591 / 5,73391, dans une barre rocheuse sous le col du Banchet, limite Verel-de-Montbel / Dullin ; à 2,94 km de l'église de Rochefort (cap 162°). Légende locale du trésor de Mandrin (seule légende de trésor localisée).
+- Accès fermé : OSM note « sentier d'accès interdit, non sécurisé » (interdit depuis 2010). Parcelle Verel-de-Montbel A 212, hors forêt publique, probablement privée. Bord de falaise.
+- Estimation d'alors : ≈ 4-5 %.
+
+**Nouveau aujourd'hui**
+- Sur la carte du jeu Mandrin (§482), la grotte est dessinée sans numéro : elle ne fait pas partie des douze sites (logique, puisque l'accès est fermé), mais un pointillé la relie au site 9, le col du Banchet.
+- Sur la photo de la Michelin : à l'emplacement du col du Banchet (cote 590), la carte imprime un éventail bleu de point de vue (le belvédère du Grand Bec), le GR 9 en tirets, et juste au sud le tunnel de l'A43. La grotte n'est pas marquée.
+- Cercle d'un demi-pas (5 km) autour de la grotte, tracé sur la photo (`michelin_cercle_grotte_mandrin.jpg`, cercle vert) : il passe par le col de la Crusille, Novalaise, la rive ouest du lac d'Aiguebelette, La Bridoire et Le Pont-de-Beauvoisin. Je n'y vois aucune petite route qui s'arrête dans un lieu de nature ; la photo est trop peu nette au sud et à l'est pour l'exclure tout à fait.
+- Lecture « là = la grotte » : « Si, rusé, il s'était caché hors de portée » désignerait la cachette où il aurait dû être. Objection inchangée (§355) : l'énigme 9 se résout par l'arrestation et par l'heure du cadran, pas par la grotte ; et rien, à un demi-pas d'elle, ne se détache.
+
+**Bilan** : rien ne remonte la grotte. Comme lieu de cache ≈ 2 % (fermée, falaise, privée) ; comme départ du demi-pas ≈ 4 %.
