@@ -5915,3 +5915,18 @@ Demande de l'utilisateur : reprendre Rochefort, il doute que ce soit le point de
 **Estimations** : le « là » = belvédère des Chenevières ≈ 30 % ; église ou village de Rochefort ≈ 55 % ; autre ≈ 15 %. Bout de route des Fils comme départ de la marche : remonte de « faible » à ≈ 30 % ; Tour de Conspectus ≈ 35 %.
 
 **À vérifier** : forme du pictogramme et position de la plaque 4 (site du Repaire, office de tourisme Val Guiers, ou photo sur place) ; année de création du jeu.
+
+## §480 — Le « château de Mandrin » à Rochefort (question de l'utilisateur, 13 déc.)
+
+- Image de l'utilisateur (`chateau_mandrin_plaque_utilisateur.webp`) : plaque en lave émaillée craquelée, dessin d'un château à deux tours carrées coiffées de toits pointus, sur un socle rocheux, du lierre sur la tour de droite ; légende « Le château de Mandrin – Rochefort ». Provenance de la plaque non précisée (table d'orientation ?).
+- Oui : c'est le château de Rochefort, où Mandrin a été arrêté dans la nuit du 10 au 11 mai 1755. OSM : « Château de Mandrin », 45,58482 / 5,71815, à **440 m au nord-ouest de l'église**. La commune le présente comme le « dernier lieu de liberté du contrebandier » (ligne 2025). Un panneau d'histoire « Le Château de Rochefort » est dans le village (45,58217 / 5,72002). Déjà dans les notes (lignes 1126, 3208), mais jamais pris comme point de départ avec le pas de 10 km.
+- C'est littéralement l'endroit où il « s'est arrêté ». Distances depuis ce château : **Le Bornet 4,98 km = 3,32 cm** ; Tour de Conspectus 4,42 km (2,95 cm) ; bout de route des Fils 5,59 km (3,73 cm) ; belvédère des Chenevières 1,25 km.
+- Constat gênant : selon le point de départ qu'on choisit autour de Rochefort, le demi-pas tombe sur un lieu différent, et chaque fois « juste » :
+
+| Départ | Arrivée à un demi-pas | Distance |
+|---|---|---|
+| église (cadran, étoile de 17 h 55) | bout de route de la Tour de Conspectus | 4,84 km |
+| château de Mandrin (lieu de l'arrestation) | Le Bornet | 4,98 km |
+| belvédère des Chenevières (plaque « soleil ») | bout de route des Fils | 5,06 km |
+
+- Le plateau de Saint-Maurice est tout entier à environ 5 km de Rochefort : le demi-pas seul ne départage pas ces lieux. Ce qui départage, c'est la carte (route qui s'arrête : Tour et Fils, pas Le Bornet) et le dessin.
