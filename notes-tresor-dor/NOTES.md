@@ -5624,3 +5624,10 @@ Résultat : rien de lisible, nulle part.
 **Estimation** : la Roche comme lieu de la cache ≈ 10 %, à cause de la distance. Elle remonterait nettement si la marche depuis le bout de route de la Tour devait y mener (l'« aventure pédestre » ferait alors 800 m), ce que rien n'indique pour l'instant.
 
 Image : `la_roche_plan.jpg` (jaune : A 964 ; rouge : A 963 ; pointillé : GR 65).
+
+**Complément au §465 : photo aérienne et relief LiDAR de « la Roche »** (`la_roche_ortho.jpg`, `la_roche_lidar.jpg` ; jaune A 964, rouge A 963)
+- A 964 (landes) : aujourd'hui entièrement boisée ; versant marqué, avec des barres rocheuses en gradins sur sa limite ouest (pentes fortes). Peu propice.
+- A 963 (pâture) : boisée au sud et à l'ouest ; au nord-est, une clairière en pré (≈ 45,6128-45,6132 / 5,6955-5,6962) où le LiDAR montre des dizaines de petites bosses isolées (blocs ou buissons, indiscernables). Pente douce. Une ferme et la route sont à 100-200 m à l'est. Le GR 65 longe le bord sud-est.
+- Aucun bloc ne se détache assez pour être « la Table ». Les mêmes semis de bosses existent dans les prés privés au nord.
+- En haut à gauche du relief : une butte entourée d'un fossé (≈ 45,6147 / 5,6912), le site du château de Mauchamp.
+- Rien ne change dans l'estimation (≈ 10 %).
