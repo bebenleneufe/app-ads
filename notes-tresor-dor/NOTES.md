@@ -6148,3 +6148,27 @@ Question : « est-ce qu'une borne arrête une route ? »
 - Lecture trouvée après coup, comme les autres.
 
 **Estimations** : « la route s'arrête » = jeu de mots sur borne / Bornet ≈ 30 % ; symbole 1 = une borne (cheminée) ≈ 20 %, à faire juger par l'utilisateur sur la forme ; chaîne Le Bornet → Mont Tournier → Pierre qui Vire → rigole (§488) : de 20 % à ≈ 28 %.
+
+## §491 — La « borne » (cheminée) et le symbole 1, creusé (13 déc.)
+
+**Faits (Wikipédia « Borne (fumoir) », vocabulaire des chalets d'alpage de la préfecture de Haute-Savoie, brochure du CAUE 74 sur Chamonix)**
+- La borne, ou bourne, est une cheminée de bois : « haute et large cheminée-hotte de bois, dans laquelle on fume la cochonaille » ; carrée, quatre parois de planches ; **2 à 3 m de côté à la base, environ 70 cm au sommet** ; fermée en toiture par un large volet manœuvré à la perche. Du francoprovençal borne / beurne, du celte borna. Dite aussi « cheminée burgonde ».
+- Aire : Suisse romande (Fribourg, Vaud), et en Savoie **les Bornes, les Aravis, le Val d'Arly, les hautes vallées d'Abondance et de l'Arve**, c'est-à-dire la Haute-Savoie. Pas l'Avant-Pays savoyard.
+- Le même radical borna (« trou, cavité ») a donné le « bornyô / borné » de Vianey (le tuyau de la fontaine), d'où Le Bornet.
+
+**Comparaison de forme** (`symbole_1_et_borne_comparaison.png`)
+- Points communs : un cadre ; à l'intérieur, une forme à flancs droits qui part du bas, plus étroite en haut ; le bas est ouvert (le foyer).
+- Différences : une vraie borne est haute et raide (flancs à 75-80°) et son sommet est coupé net, à plat. Le symbole est large et bas, flancs à 45°, sommet arrondi. Il faut écraser la coupe et arrondir le haut pour retrouver le dessin.
+- La ressemblance est donc partielle. Le symbole ne « copie » pas une borne ; il pourrait au mieux l'évoquer.
+
+**Ce qui joue pour**
+- L'auteur a fait sa première chasse en Haute-Savoie, le pays des bornes ; le mot y est courant (le massif des Bornes, les « fermes à borne » d'Abondance).
+- Le mot réunit trois choses de l'énigme : le lieu (Le Bornet, prononcé « borné »), le vers (« borner la vue : l'arrêter », « mettre en borne : s'arrêter »), et peut-être le premier dessin.
+- En Haute-Savoie, la super solution partait d'une borne (la borne 213).
+
+**Ce qui joue contre**
+- Pas de borne-cheminée dans l'Avant-Pays ; le lecteur devrait connaître un mot d'une autre vallée.
+- Forme seulement approchée.
+- Aucune indication officielle ne parle de cheminée.
+
+**Estimation** : symbole 1 = dessin d'une borne ≈ 15 % (un peu abaissé après comparaison des formes) ; jeu de mots borner / Bornet pour « la route s'arrête » ≈ 30 % (inchangé). À faire juger par l'utilisateur.
