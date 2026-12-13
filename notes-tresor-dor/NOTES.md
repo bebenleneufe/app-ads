@@ -5201,3 +5201,8 @@ Photos : `sources/legende_michelin/` (deux photos, deux agrandissements).
 **Déductions**
 - Un seul des quatre symboles (le 4e) est à coup sûr un pictogramme de la carte. Le dessin n'est donc probablement pas une simple suite de pictogrammes Michelin ; ou bien l'auteur a redessiné les autres librement.
 - Le 4e symbole désigne une carrière. La seule dessinée dans le secteur est celle du belvédère des Fils (4,1 cm de Rochefort), déjà visité et fouillé sans résultat.
+
+## §433 — Vérifications de l'utilisateur sur la Michelin (13 déc.)
+
+- **« Le Sire » est bien imprimé sur la Michelin 333.** L'objection « le nom n'est peut-être pas sur la carte » tombe ; la solution de l'énigme 7 (§420) passe de ≈ 65 % à ≈ 75 %.
+- Aucun pictogramme de pont dans la légende ni sur la carte (confirme le §432). Le rapprochement « symbole 1 ≈ pont » du 8 déc. ne reposait donc pas sur un pictogramme.
