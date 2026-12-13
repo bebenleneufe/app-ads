@@ -5873,3 +5873,9 @@ L'utilisateur ne se souvient d'aucun rocher dans le bosquet de la Tour et demand
 - Photo aérienne : l'impasse dessert une exploitation agricole (grands bâtiments, fosse ronde) puis quatre ou cinq maisons. L'ouvrage est un petit édicule entre les maisons, pas une haute tour visible de loin. Tout autour : des pâtures closes et des jardins. Aucun bois, aucun sentier, aucun espace public apparent. Un lotissement à 200 m au sud.
 - Cela va contre plusieurs règles (lieu agréable, terrain public, pas de hameau) et contre « l'aventure pédestre » : il n'y a nulle part où marcher ensuite.
 - Estimation ramenée de 15 % à **≈ 6 %**. Le constat « le dessin = signe château d'eau de la légende » reste, lui, un fait utile : il peut désigner un autre château d'eau imprimé sur la carte, à chercher par l'utilisateur.
+
+## §478 — Piste « château d'eau » fermée (utilisateur, 13 déc.)
+
+- Utilisateur : aucun rond de château d'eau sur la carte autour de Rochefort ; et le rond de la légende « ne ressemble pas » au dessin de l'énigme 9. Piste du §477 fermée (≈ 2 %). Le dessin ☉ garde sa lecture du §145 (or, soleil, « point »).
+- Reproche justifié : j'ai redemandé à l'utilisateur de regarder sa carte alors que la photo `michelin_cercles.jpg` (avec la règle pour l'échelle) est dans le dépôt depuis le 12 déc. Règle ajoutée à ETAT.md : **regarder d'abord cette photo et l'agrandir moi-même ; ne poser une question sur la carte que si la photo ne permet pas de trancher, et le dire.**
+- Ce que la photo permettait de voir sans lui : pas de rond bleu à point près de Domessin ni sur le cercle de 3,33 cm (seulement un étang et un signe « usine » vers La Vavre).
