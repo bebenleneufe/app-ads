@@ -5302,3 +5302,11 @@ L'utilisateur n'est monté ni au sommet ni à la Pierre qui Vire (seulement le b
 - IGN (géocodeur des toponymes) : « le Bornet », lieu-dit habité, **45,62776 / 5,69877**, à 5,38 km de l'église de Rochefort (3,59 cm réels ; 3,3 cm mesurés sur la Michelin, qui décale le nom). C'est le hameau à l'est du carrefour d'où part le chemin des Sérus (45,62793 / 5,69613, à 200 m à l'ouest).
 - Cadastre : parcelle **A 349 « Au Bornet », 28 m², « Section du Bornet »** (bien de section, public), centre **45,62780 / 5,69841**. Comme aux Rives (four à pain sur A 745), une si petite parcelle de section porte en général un petit édifice commun : four, bassin, puits ou travail à ferrer. Objet non identifié : à regarder sur Street View.
 - Homonyme : un autre « Bornet » existe à Saint-Alban-de-Montbel (45,5434 / 5,7551), à 4,98 km de l'église, au sud-est. Sur la Michelin de l'utilisateur, le nom mesuré est celui du nord (Saint-Maurice-de-Rotherens).
+
+## §444 — Le petit édifice du Bornet (capture Street View de l'utilisateur, 13 déc.)
+
+Image : `bornet_edicule_streetview.jpg` (capture d'écran de l'utilisateur).
+- Sur la parcelle de section A 349 : un petit bâtiment en pierre, d'environ 3 m sur 4, sous un toit à deux pans couvert de tuiles rouges, avec une baie de porte rectangulaire ouverte, sans vantail, à linteau de bois, sur le long côté. L'utilisateur ne peut pas voir l'intérieur. Recherche web sur un four ou un lavoir du Bornet : rien.
+- Par analogie avec Les Rives, c'est probablement le four à pain ou le bassin du hameau. Non vérifié.
+- Vu de l'extérieur, rien n'y reproduit le symbole 1 (bosse à flancs droits dans un rectangle) : la porte est rectangulaire, le pignon est un triangle sur un rectangle. Si c'est un four, la bouche est à l'intérieur et sans doute ronde (forme déjà refusée).
+- Ce qu'il apporte quand même : un édifice public, au demi-pas, au départ du chemin des Sérus, avec un toit (« toit » est un des mots de la liste). Symbole 1 = cet édifice : ≈ 10 % en l'état.
