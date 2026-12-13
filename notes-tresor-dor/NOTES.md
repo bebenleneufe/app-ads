@@ -5295,3 +5295,10 @@ L'utilisateur n'est monté ni au sommet ni à la Pierre qui Vire (seulement le b
 - Lecture qui en découle : demi-pas = Le Bornet (3,3 cm) ; on prend le chemin des Sérus ; « lève la tête » = on voit le Mont Tournier sous le profil du symbole 2 ; « la route s'arrête » = le chemin des Sérus finit aux Sérus (c'est lui, et non la route du Bornet, qui s'arrête) ; à pied ensuite : Pierre qui Vire (symbole 3) et dalle à rigole (symbole 4). Le symbole 1 serait à chercher au départ, vers Le Bornet ou le long du chemin des Sérus. ≈ 45 %.
 - « Sérus » : étymologie non trouvée (recherche web sans résultat). Supposition non vérifiée : même racine que « sérac » ou « séré » (le fromage de petit-lait, du latin serum), ce qui irait avec une ancienne grange d'alpage (« Grange des Sérus ») ; ou un nom de famille.
 - Photos de rue du chemin des Sérus : serveur Panoramax en erreur au moment de la recherche ; à refaire.
+
+## §443 — Le Bornet : coordonnées et petite parcelle de section (13 déc.)
+
+- Street View (utilisateur) : la voiture ne monte pas jusqu'au bout du chemin des Sérus ; rien, vu de ce chemin, ne ressemble au symbole 1. Google Maps ne sait pas situer « Le Bornet ».
+- IGN (géocodeur des toponymes) : « le Bornet », lieu-dit habité, **45,62776 / 5,69877**, à 5,38 km de l'église de Rochefort (3,59 cm réels ; 3,3 cm mesurés sur la Michelin, qui décale le nom). C'est le hameau à l'est du carrefour d'où part le chemin des Sérus (45,62793 / 5,69613, à 200 m à l'ouest).
+- Cadastre : parcelle **A 349 « Au Bornet », 28 m², « Section du Bornet »** (bien de section, public), centre **45,62780 / 5,69841**. Comme aux Rives (four à pain sur A 745), une si petite parcelle de section porte en général un petit édifice commun : four, bassin, puits ou travail à ferrer. Objet non identifié : à regarder sur Street View.
+- Homonyme : un autre « Bornet » existe à Saint-Alban-de-Montbel (45,5434 / 5,7551), à 4,98 km de l'église, au sud-est. Sur la Michelin de l'utilisateur, le nom mesuré est celui du nord (Saint-Maurice-de-Rotherens).
