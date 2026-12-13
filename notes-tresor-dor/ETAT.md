@@ -31,7 +31,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 | # | Énigme | Solution | État |
 |---|---|---|---|
 | 1 | Prélude | l'ordre des énigmes (L'ÉPERDU) | acquis |
-| 2 | Inventa | Grésy-sur-Aix (vapeur Christophe Colomb) ; Verseau, Mercure, 80 km | solide |
+| 2 | Inventa | liste latine des constellations : 4.5.6 = Aquarius, Aquila, Ara ; l'arbre duodecim = le zodiaque → Aquarius → Aix, Grésy-sur-Aix (vapeur Christophe Colomb, aussi par l'IS 4) ; Eau → Mercure → 80 km (§417) | solide |
 | 3 | Le feu sous la glace | ANTLIA → 78 km ; flèche Grésy → Grande Casse (le soleil) | solide |
 | 4 | Pas à pas | km 50, équerre, trois pas → l'Arc / Saint-Jean-de-Maurienne ; valeur du pas discutée | moyen |
 | 5 | Des paroles en l'air | « Ici » = Saint-Jean-de-Maurienne (30 km à l'équerre du km 50 = trois pas de 10 km) ; « le premier » = Humbert ; consigne : ne plus quitter la Maison de Savoie. Pas de châteaux ici : ils sont à chercher dans la charade de l'énigme 6 (§408) | solide |
@@ -57,7 +57,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Visite du 11 déc. au bout du chemin de la Tour** : rien de remarquable. Pas de rocher digne d'une fin de chasse, pas de lianes dans le bosquet, pas de borne (la borne IGN, disparue, était au bord d'une pente raide). Un mètre au nord du poteau tombe sur la route. Les fils électriques longent le chemin.
 - **Écartés après examen** : belvédère des Fils (falaise, fouillé), « la Montagne » au nord de Rochefort, Marcieux, source de la Lavanche, croix de Sasseigne, grotte de Mandrin, Val Guiers, tunnel de Dullin, croisements avec le GR 65. Le signal du Mont Tournier et la Pierre Chapautée sont écartés comme points où creuser (§351), pas comme repères.
 
-## 4. La super solution (≈ 55 %, §414 et §416)
+## 4. La super solution (≈ 50 %, §414, §416, §417)
 
 - **Liste** (13e mot depuis la fin de chaque énigme, ordre du livre, règle fixée) :
   **quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître**
@@ -65,7 +65,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **FAQ** : « Il faut ensuite décrypter cette super solution » : on la trouve, puis on la décrypte.
 - **Haute-Savoie, mots tels qu'imprimés** : de – la – Tu – Part – cinq – mettre – À – l' – est. Ce n'était une phrase qu'à l'oreille (la = là, Part = pars, mettre = mètres). Critère corrigé le 13 déc. : une suite qui, lue à voix haute, donne une consigne complète. Ne toujours pas proposer de réarrangements des dix mots.
 - **Lecture** : « Quatre tracent le chemin : arbre à lianes, toit (ou « au »), rocher. Nord, un mètre. » La fin a la forme attendue (direction, nombre, unité ; boussole et outil de mesure d'après la FAQ). Le début reste télégraphique.
-- **Source du 13 (§416)** : aucune écrite en clair. Trois pointeurs : IS 3 et FAQ, « l'arbre duodecim » — dans Inventa, « arbre » est suivi d'exactement douze mots ; Droit au but a 13 vers, page 13 ; Jeu, « un an » (12 mois) et 143 = 11 × 13.
+- **Source du 13 : non trouvée** (§416, §417). Pointeurs faibles : Droit au but a 13 vers, page 13 ; Jeu, « un an » (12 mois) et 143 = 11 × 13. « arbre » est suivi de douze mots dans Inventa, mais le 12 de « l'arbre duodecim » s'explique déjà par le zodiaque : coïncidence probable (≈ 10 %).
 - **Appuis** : « maître » = même tour que « mettre » en Haute-Savoie, et seul homophone de « mètre » du livre ; Droit au but a 13 vers et se trouve page 13 ; « dans un sens comme dans l'autre » et les deux flèches de la page 16 justifient de compter depuis la fin ; Prélude : « mon dixième est un chemin de lianes et une carte aux trésors » ; le rang 13 depuis la fin est le seul qui donne cinq mots concrets.
 - **Contre** : au score de langue, la liste ne fait pas mieux que le hasard ; trouvée par balayage ; rien sur le terrain ne l'a confirmée.
 - **Méthodes testées sans succès (ne pas refaire, §386, §405, §414)** : rang fixe de 1 à 76 dans tous les ordres et sens ; rangs tirés des solutions, de l'IS 15, des pages, des vers ; saut régulier dans le texte continu ; lettres et acrostiches ; mots-clés ; paires Chappe (nombres du texte, nombres de mots et de vers) ; notes et touches de piano ; cavalier et tour ; gamme comme rangs ; extrêmes mélangés sur l'ordre des énigmes ; rangs calculés par addition ou soustraction, alternance des deux sens.

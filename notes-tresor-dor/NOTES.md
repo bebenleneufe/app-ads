@@ -4931,3 +4931,34 @@ Déjà étudié : §107-111 (7 déc.) et §348-351 (11 déc.). Images du jour : 
 **Déductions**
 - Meilleure source trouvée à ce jour : **« l'arbre duodecim » = le mot « arbre » avec douze mots derrière lui**. L'indication officielle nomme un mot de notre liste et lui associe le nombre 12 ; appliquée aux dix énigmes, la même règle (le mot suivi de douze autres) donne la liste. « Tout devient possible… » irait avec « mon tout ». Réserves : l'arbre duodecim a un autre rôle officiel (mener au vapeur, Q37) ; ce serait donc une seconde lecture. ≈ 25 % que ce soit voulu.
 - Avec les appuis déjà connus (Droit au but : 13 vers, page 13 ; Jeu : un an et 143), cela fait trois pointeurs indépendants vers 12 ou 13, aucun décisif seul. La liste comme super solution : ≈ 55 %.
+
+## §417 — Inventa repris : à quoi sert « l'arbre duodecim » (13 déc.)
+
+Question posée : le 12 de « duodecim » sert-il à autre chose qu'à compter des mots ? Si oui, la piste du §416 (« arbre » suivi de douze mots) n'est qu'une coïncidence.
+
+**Faits officiels**
+- Q37 : « Le ciel étoilé, combiné à l'arbre du haut des cimes et à "4.5.6.", vous amène au steamer et donc au lieu de départ. » Trois ingrédients.
+- Q26 et Q29 : une liste des constellations « ordonnées dans la bonne langue » sert, pour plusieurs énigmes. IS 9 : le latin.
+- Q35 : l'arbre n'est pas végétal, le mot n'a pas son sens le plus commun. Q38 : « du haut des cimes » doit être décrypté. Q63 : une fois l'arbre duodecim décrypté et la trouvaille appliquée, « 4.5.6. » ne sert plus. Q20 : on peut trouver le bateau sans l'arbre, par l'IS 4.
+- Q42, Q47 : l'élément, la planète et le numéro (IS 5, par le pentagramme) sont à trouver dans Inventa. Q52 : au moins un personnage. Q67 : les deux océans existent.
+
+**Faits vérifiés**
+- Liste latine des 88 constellations, ordre alphabétique : 1 Andromeda, 2 Antlia, 3 Apus, **4 Aquarius, 5 Aquila, 6 Ara**. Des trois, seule Aquarius (le Verseau) est une constellation du zodiaque.
+- Le zodiaque compte douze signes ; en Chine, ce sont les douze « branches terrestres », associées aux dix « tiges célestes » dans le tableau des cinq éléments (§95) : un arbre à douze branches qui n'a rien de végétal.
+- Tableau des cinq éléments : Eau ↔ planète Mercure. Mercure (le métal) : numéro atomique 80.
+- Hautecombe, nécropole de la Maison de Savoie, est à 180 m de la droite de la flèche, 8,1 km en arrière de Grésy (cap Hautecombe → Grande Casse 116,5° ; Grésy → Grande Casse 116,6°).
+
+**Chaîne qui en découle (déjà proposée sur le forum en 2022 et aux §95 et §121 ; ici remise bout à bout)**
+1. Ciel étoilé = la liste latine. « 4.5.6. » = Aquarius, Aquila, Ara.
+2. L'arbre duodecim = le zodiaque, l'arbre aux douze branches. « Choisis l'arbre adéquat » = garder celle des trois qui est dans le zodiaque : Aquarius. Une fois ce choix fait, « 4.5.6. » ne sert plus (Q63).
+3. Aquarius = le porteur d'eau → Aquae = Aix (« adéquat » contient le son « aqua ») → Grésy-sur-Aix et son vapeur des gorges du Sierroz. L'IS 4 y mène plus directement par le nom du bateau (12.10.1492, Christophe Colomb), ce qui est le raccourci de la Q20.
+4. Aquarius → élément Eau → par le pentagramme, planète Mercure → numéro 80 = le pas de géant (IS 5, IS 8).
+- Personnage : Lacaille (cap de Bonne-Espérance = « plein d'espoir », Atlantique et océan Indien = « deux océans », astronome, quatorze constellations « trouvées », dont Antlia), ≈ 45 % (§303 du 11 déc.).
+- Plausibilité de la chaîne : ≈ 65 %. Elle satisfait Q37, Q63, Q20, Q42 et Q47 ensemble.
+
+**Conséquence pour le §416**
+- Le 12 de « duodecim » a un emploi complet dans l'énigme : les douze signes du zodiaque. Il n'a pas besoin d'un comptage de mots.
+- « arbre » suivi de douze mots dans Inventa devient une coïncidence probable (une chance sur cinquante environ). Piste ramenée de 25 % à ≈ 10 %. La liste comme super solution revient à ≈ 50 %.
+- La source du 13 reste donc non trouvée. Restent : Droit au but (13 vers, page 13) et Jeu (« un an », 143 = 11 × 13).
+
+**Noté** : Hautecombe sur la droite de la flèche (« Des têtes couronnées, tu croiseras ») : validation possible du départ, ≈ 25 %, sans autre usage.
