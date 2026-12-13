@@ -14,6 +14,7 @@ Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annon
 
 **Terrain (FAQ et utilisateur)**
 - Symbole 1 du dessin : une bosse à flancs droits et sommet arrondi, ouverte vers le bas, dans un rectangle. Ni un demi-cercle, ni un triangle (précisions de l'utilisateur, §428-440). Refusés : four des Rives et pont de Téloncin (trop ronds), signal en trépied du Mont Tournier (trop pointu). Ce peut être un pont (l'utilisateur ne l'exclut pas), mais alors à voûte nettement pointue ou en chevron, pas en demi-cercle. Ne plus proposer d'objet à arche ronde (four des Rives, pont de Téloncin : refusés, §428, §430-431).
+- **Le demi-pas (5 km de l'église de Rochefort, au plus) fixe le DÉBUT du parcours à pied, là où la route s'arrête. Il ne fixe PAS la cache** (utilisateur, 13 déc., §468). Ne jamais écarter un lieu de cache parce qu'il n'est pas à 5 km de l'église.
 - Terrain public, plat. Pas de bord de falaise ni de pente raide, pas de ruine : la Tour de Conspectus est un site archéologique, on n'y creuse pas, ni dedans ni contre ses murs.
 - « Face au soleil » ne veut pas dire « au sud » (ce n'est vrai qu'à midi). Dans la chasse, le soleil est un lieu : la Grande Casse.
 - Lieu agréable (nature, patrimoine, point de vue), calme, à pied. Pas d'autoroute, de zone d'activités ni de hameau.

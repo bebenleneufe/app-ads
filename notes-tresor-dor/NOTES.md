@@ -5665,3 +5665,21 @@ Carte de situation de « la Roche » par rapport à la Tour, Mauchamp, le villag
 - Distance à l'église de Rochefort : ≈ 4,05 km, soit **2,7 cm**. Hors du demi-pas de 3,33 cm.
 - Plus à l'est, plusieurs échines rocheuses allongées (lapiaz du chaînon). La limite communale passe dans ce secteur.
 - Conclusion inchangée : rocher remarquable, sur ou près d'un bois communal plat, mais à 4 km et non à 5.
+
+## §468 — Correction de l'utilisateur : le demi-pas fixe le départ à pied, pas la cache (13 déc.)
+
+- Utilisateur : « pourquoi tu veux qu'il soit pile à 5 km de l'église ? On n'a jamais dit ça ! Le début du parcours doit être à 5 km de l'église tout au plus. »
+- Il a raison, et le texte le dit : « De là, compte un demi-pas / Lève la tête, la route s'arrête. / Ce n'est que le commencement / De ton aventure pédestre. » Le demi-pas mène au bout de la route ; la cache est au bout de la marche, dont la longueur n'est pas donnée.
+- Erreur commise aux §455, §465, §466 et §467 (et sans doute avant) : j'ai abaissé des lieux de cache parce qu'ils étaient à 4 km ou à 6 km de l'église. Ce critère ne vaut que pour le bout de route. Règle ajoutée à ETAT.md, section 1.
+- Lieux à réévaluer sans ce critère (distance à vol d'oiseau depuis le bout du chemin de la Tour, 45,6200 / 5,6880) :
+
+| Lieu | Distance du bout de route | Terrain | Ce qui reste contre |
+|---|---|---|---|
+| butte rocheuse de Cupied | 0,45 km | privé | privé |
+| communal de la Roche (coin nord-est) | 1,0 km | communal | pentes de 30 à 50 % presque partout ; ferme à 100 m |
+| Pierre Historique, Mollard Rocher | ≈ 1,6 km | non vérifié | jamais vue, position floue |
+| forêt communale de la Dronière (croix, sous la Pierre qui Vire) | 2,0 km | communal | curiosité balisée pour la Pierre elle-même |
+| Grands Plats et rocher des Cornaches | 2,3 km | bois communal plat | de l'autre côté du village : un autre bout de route serait plus logique |
+
+- Aucun de ces lieux ne dépasse ≈ 10 % pris seul ; mais ils ne sont plus écartés pour une raison de distance.
+- Ce qui reste vrai : le bout de route doit être sur la Michelin (FAQ Q83) et à un demi-pas au plus ; celui de la Tour est le seul confirmé.
