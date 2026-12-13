@@ -5842,3 +5842,28 @@ L'utilisateur ne se souvient d'aucun rocher dans le bosquet de la Tour et demand
 - « la route s'arrête » = l'arête (déjà vu, §437).
 
 **Piste que je retiens** : reprendre la fin de l'énigme 9 (« Cherche dans le pays… indices… bonne voie »), seul passage du parcours resté sans emploi, comme source possible du vrai point de départ.
+
+## §477 — Fin de l'énigme 9 : le dessin ☉ est le signe « château d'eau » de la Michelin (13 déc.)
+
+**Faits**
+- Le dessin de l'énigme 9 (p. 22) est un cercle avec un point au centre. Lu jusqu'ici comme le soleil ou l'or (§145).
+- Légende de la Michelin photographiée par l'utilisateur (`sources/legende_michelin/signes_divers_agrandi.jpg`), rubrique « Signes divers », ligne « Château d'eau – Hôpital » : **le château d'eau est un petit cercle avec un point au centre** (bleu). C'est la même figure. (grep : jamais relevé ; « château d'eau » n'apparaissait nulle part dans les notes.)
+- Autres signes de la même légende, notés au passage : Fort = une étoile pentagonale ; Grotte = une arche épaisse ∩ ; Ruines = trois ronds.
+- OSM, ouvrages d'eau à moins de 11 km de l'église de Rochefort (37 objets : réservoirs, cuves) : **un seul est un château d'eau (water_tower)**. Il est à **Domessin, 45,53645 / 5,71678, à 5,06 km de l'église (3,37 cm), cap 185° (plein sud)**. Adresse : **« Impasse du Château d'Eau »**, lieu-dit Le Magnin.
+- À 280 m : la **« Route de Gatta-Pays »**. Vers : « Cherche dans le **pays** ».
+- Sur la photo de la Michelin (`michelin_cercles.jpg`, agrandie), à cet endroit : le rond du village de Domessin juste sous le cercle de 3,33 cm ; au nord-est, un petit étang et un signe « usine » près de La Vavre ; des traits de crayon de l'utilisateur. Je ne distingue pas de signe « château d'eau » imprimé ; la photo n'est pas assez fine pour l'exclure.
+
+**Lecture (hypothèse)**
+- « Cherche dans le pays / Point de trésor d'or ici » : chercher sur la carte, ou dans la légende, le signe du dessin. « Des indices… la bonne voie ».
+- « De là, compte un demi-pas / Lève la tête, la route s'arrête » : à un demi-pas de Rochefort, un château d'eau (on lève la tête) au bout d'une impasse (la route s'arrête).
+- Quatre éléments se recoupent : le dessin, la distance (5,06 km), l'impasse, la tour qu'on regarde d'en bas ; plus le mot « pays » à côté.
+
+**Réserves**
+- Le ☉ a déjà une lecture qui colle au texte (« point », « or », soleil) ; les deux peuvent coexister, ou la seconde être un hasard.
+- Il y a une douzaine d'ouvrages d'eau entre 3 et 5,5 km : qu'un d'eux tombe à 3,33 cm n'est pas rare (≈ 1 chance sur 4). Mais c'est le seul vrai château d'eau, et il a sa propre impasse.
+- C'est un quartier habité de Domessin (lotissement Le Chanterel à 200 m) : pas un lieu de nature. Foncier et abords non encore examinés.
+- La FAQ exige que la route qui s'arrête soit sur la Michelin : à vérifier.
+
+**Estimation** : le château d'eau de Domessin comme bout de route visé ≈ 15 %. C'est la première alternative sérieuse à la Tour qui explique à la fois le dessin de l'énigme 9 et les deux premiers vers de Droit au but.
+
+**À vérifier par l'utilisateur sur sa carte** : y a-t-il un petit rond bleu avec un point (château d'eau) imprimé près de Domessin, plein sud de Rochefort, vers le cercle de 3,33 cm ? Et ailleurs sur ce cercle ? Une petite route s'y arrête-t-elle ?

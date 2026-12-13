@@ -81,6 +81,8 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 
 ## 5. Ce qui reste ouvert
 
+**ALTERNATIVE (13 déc., §476-477)** : le dessin de l'énigme 9 (cercle avec un point) est le signe « château d'eau » de la légende Michelin. Le seul château d'eau du secteur est à Domessin (45,53645 / 5,71678), à 5,06 km plein sud de l'église de Rochefort, au bout de l'« Impasse du Château d'Eau », près de la « Route de Gatta-Pays ». ≈ 15 %. À vérifier sur la carte par l'utilisateur.
+
 **PISTE PRINCIPALE (13 déc., §472-473)** : sur la Michelin, la route de « Tour » part du village = chemin de la Vieille Cure. L'utilisateur a vu sur place, dans l'escalier qui monte de la table d'orientation des Crozets vers la Tour (sentier de 69 m, 45,61835 / 5,68720 → 45,61862 / 5,68768), une racine en travers du chemin qui a exactement la forme du symbole 4. Les symboles 1 à 3 sont donc à chercher avant, entre la Vieille Cure (45,61696 / 5,68842) et l'escalier ; la table d'orientation n'est pas le symbole 3 (utilisateur : plateau en arc-en-ciel). Escalier en terrain privé (A 876). La racine est au pied de l'escalier (§474). Le communal commence en haut, de l'autre côté de la route : pré A 1686 et taillis A 881, entre la route et la Tour (schéma `cadastre_racine_schema.png`, §475).
 
 Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bornet / chemin des Sérus / crête ≈ 30-35 % ; Malbuisson ≈ 10 %. Aucun candidat ne réunit les trois critères : demi-pas, route qui s'arrête sur la Michelin, symboles reconnus sur place.
