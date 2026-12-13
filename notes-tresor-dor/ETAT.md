@@ -85,7 +85,7 @@ Audit complet des IS et de la FAQ : §406. Les énigmes 5, 6 et 7 (Des paroles e
 4. Les deux couleurs ou éléments du milieu de la charade sont posés (§388), mais « mon tout » n'a pas encore d'usage.
 5. La réponse des organisateurs.
 
-**Étude de toponymie locale (Vianey 2010, `sources/toponymie_saint_maurice_vianey_2010.pdf`, §447)** : Le Borgey s'appelait « Tête Dure » en 1730 ; Terrailler = remuer la terre, ancienne voie romaine ; « Puits sans Fond » au-dessus du Bornet ; « Pierre Historique » (amas en dolmen) au lieu-dit Mollard Rocher, à 400-550 m au nord-est du belvédère des Fils ; « la Tine » = dépression ; rigoles de la Pierre Vire naturelles (lapiaz), pas une carrière. L'utilisateur ne croit pas beaucoup à la Pierre qui Vire.
+**Étude de toponymie locale (Vianey 2010, `sources/toponymie_saint_maurice_vianey_2010.pdf`, §447)** : Le Borgey s'appelait « Tête Dure » en 1730 ; Terrailler = remuer la terre, ancienne voie romaine ; « Puits sans Fond » au-dessus du Bornet ; « Pierre Historique » (amas en dolmen) au lieu-dit Mollard Rocher, à 400-550 m au nord-est du belvédère des Fils ; « la Tine » = dépression ; rigoles de la Pierre Vire naturelles (lapiaz), pas une carrière. Au Bornet, un chemin s'appelle « la Vi Borgne » = chemin en cul-de-sac (§448) : à rapprocher de « la route s'arrête ». L'utilisateur ne croit pas beaucoup à la Pierre qui Vire.
 
 ## 6. Fichiers
 

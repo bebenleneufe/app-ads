@@ -5364,3 +5364,11 @@ Image : `bornet_edicule_streetview.jpg` (capture d'écran de l'utilisateur).
 - Le nom « Mollard Rocher » réunit une butte (symbole 2) et un rocher (symbole 3, et le mot « rocher » de la liste), et il porte un amas de pierres « en dolmen » (une masse ouverte par en dessous : la forme du symbole 1). Avec « la Tine » voisine (une dépression : symbole 4), on a quatre correspondances de sens en moins d'un kilomètre, entre le belvédère des Fils et le chemin des Sérus. À vérifier entièrement ; ≈ 30 %.
 - « Tête Dure » pour Le Borgey : appui possible pour « Lève la tête, la route s'arrête » au bout de la route du Borgey (≈ 30 %) ; suppose que l'auteur ait lu cette étude ou une source proche.
 - Rendu LiDAR des Sérus non obtenu (serveur IGN en échec).
+
+## §448 — Photos de la Pierre Historique : rien ; mais « la Vi Borgne » au Bornet (13 déc.)
+
+- **Pierre Historique / Pierre du Mulet** (Mollard Rocher) : aucune photo ni description en ligne (recherche étendue : seuls sortent des résultats sur la Pierre qui Vire). Le nom vient du bulletin paroissial de 1935 ; l'étude Vianey est la seule source. Rendu LiDAR de Mollard Rocher : serveur IGN en échec.
+- Mollard, d'après l'étude : « petite éminence rocheuse arrondie » ; Mollard Rocher en est un exemple.
+- **Trouvé en relisant l'étude** (section VIII, noms relevés en patois, jamais écrits avant 2010) : au **Bornet**, un chemin s'appelle **« la Vi Borgne »**. Définition de l'auteur : « mauvais chemin, ou **chemin en cul de sac** (ce chemin en pente, aujourd'hui déclassé, arrivait dans une cour privative) ». *Vi* = chemin (latin *via*).
+- Rapprochement : « De là, compte un demi-pas » = Le Bornet (3,3 cm) ; « la route s'arrête » = la Vi Borgne, le chemin sans issue du Bornet. L'objection de l'utilisateur (« au Bornet le chemin ne s'arrête pas ») porte sur la route actuelle ; le nom, lui, désigne bien un chemin qui s'arrête, à cet endroit précis.
+- Réserve forte : ce nom n'existe que dans l'oral local et dans cette étude de 2010. Il faut que l'auteur de la chasse l'ait lue, ou ait interrogé des habitants. ≈ 30 % que ce soit voulu.
