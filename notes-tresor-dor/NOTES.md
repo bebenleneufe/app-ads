@@ -5741,3 +5741,31 @@ Agrandissement de `michelin_cercles.jpg` (photo de l'utilisateur du 12 déc.) : 
 **Conséquence**
 - Le trajet que montre la carte est : village → chemin de la Vieille Cure → Tour. Les lieux examinés aujourd'hui (la Roche, Mauchamp, la carrière de Rivoire en contrebas) sont le long de ce trajet ou juste dessous, pas à l'écart.
 - Le bout de route reste au secteur de la Tour (4,7-4,9 km de l'église, soit « un demi-pas au plus »).
+
+## §473 — CONSTAT DE L'UTILISATEUR : une racine en forme de symbole 4 dans l'escalier qui monte des Crozets vers la Tour (13 déc.)
+
+**Réponses de l'utilisateur**
+- Le contour festonné autour de « Tour » sur la photo de la Michelin est son propre trait de crayon.
+- La route de « Tour » part bien du rond du village : « si on se fie à la carte, c'est clairement le chemin de la Vieille Cure qu'il faut suivre ».
+- **« Tout au bout, juste après la table d'orientation des Crozets, quand on monte vers la Tour, je SAIS qu'il y a une racine en plein milieu du chemin, dans les escaliers qui montent vers Conspectus, donc très visible, qui a EXACTEMENT la forme du symbole 4, le trait avec un U au milieu. »** (vu sur place le 11 déc.)
+
+**Le trajet sur OSM**
+1. Chemin de la Vieille Cure depuis le village ; nœud de randonnée « La Vieille Cure » en 45,61636 / 5,68901.
+2. En **45,61696 / 5,68842** (4,68 km de l'église), un sentier balisé de 2 m de large quitte la route vers le nord-ouest.
+3. Après ≈ 130 m : **table d'orientation des Crozets** et point de vue, 45,61786 / 5,68733 (4,81 km). Le sentier longe ensuite le bord de la falaise.
+4. Environ 55 m plus loin, en 45,61835 / 5,68720, un sentier noté « montée », large de 1 m, long de **69 m**, grimpe vers l'est : c'est l'escalier. Il aboutit en 45,61862 / 5,68768 au bout du chemin des Brosses (le cul-de-sac au pied de la Tour), à côté des bâtiments de télécommunication.
+5. De là, un sentier de 95 m mène à la Tour de Conspectus (45,61900 / 5,68863).
+
+**Foncier (cadastre, par points)**
+- Sentier de la jonction à la table : parcelle A 872 (1,7 ha), privée. Table des Crozets : A 875, privée. **Escalier : A 876 (6 705 m²), privée**, de part et d'autre. Haut de l'escalier : A 1685 (76 m², TDF).
+- Le sentier public traverse donc des terrains privés. Terrains publics les plus proches : la forêt communale et le pré communal A 880 / A 888, au nord du bout de route (§ lignes 3336, 3520).
+
+**Lecture**
+- Le symbole 4 est le DERNIER du dessin. Si la racine est bien ce symbole, les trois autres sont AVANT elle sur le trajet, donc entre la Vieille Cure et l'escalier, sur ≈ 250 m.
+- Candidat évident pour le symbole 3 (bloc à pans, penché) : le pupitre de la table d'orientation, juste avant l'escalier (déjà proposé ligne 3050, sans suite à l'époque).
+- « Crozets » = « petits creux » (ligne 3286) : le lieu porte le nom de la forme du symbole 4.
+- La super solution s'applique à partir du dernier repère (comme en Haute-Savoie). « Rocher, nord, un mètre » : un rocher près de l'escalier ou au-dessus, puis un mètre au nord. À chercher sur place ; l'escalier lui-même est en terrain privé, ce qui pose question (règle : pas de cache en terrain privé).
+- Réserve : une racine peut ressembler à un U par hasard ; mais elle est au bout exact du trajet que dessine la carte, à côté d'un lieu nommé « petits creux ».
+- Estimation : la racine = symbole 4 ≈ 45 % ; secteur Vieille Cure – Crozets – escalier – Tour comme lieu du dessin ≈ 50 %.
+
+**Questions à l'utilisateur** : à quel endroit de l'escalier (bas, milieu, haut) ? Qu'y a-t-il entre la route et la table, puis entre la table et l'escalier, qui pourrait faire les symboles 1 et 2 ? Le pupitre de la table ressemble-t-il au symbole 3 ? Y a-t-il un rocher près de la racine ?

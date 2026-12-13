@@ -81,6 +81,8 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 
 ## 5. Ce qui reste ouvert
 
+**PISTE PRINCIPALE (13 déc., §472-473)** : sur la Michelin, la route de « Tour » part du village = chemin de la Vieille Cure. L'utilisateur a vu sur place, dans l'escalier qui monte de la table d'orientation des Crozets vers la Tour (sentier de 69 m, 45,61835 / 5,68720 → 45,61862 / 5,68768), une racine en travers du chemin qui a exactement la forme du symbole 4. Les symboles 1 à 3 sont donc à chercher avant, entre la Vieille Cure (45,61696 / 5,68842) et l'escalier ; candidat pour le 3 : le pupitre de la table d'orientation. Escalier en terrain privé (A 876).
+
 Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bornet / chemin des Sérus / crête ≈ 30-35 % ; Malbuisson ≈ 10 %. Aucun candidat ne réunit les trois critères : demi-pas, route qui s'arrête sur la Michelin, symboles reconnus sur place.
 
 1. **Symbole 1** du dessin (bosse à flancs droits et sommet arrondi, ouverte en bas) : non identifié.
