@@ -5683,3 +5683,11 @@ Carte de situation de « la Roche » par rapport à la Tour, Mauchamp, le villag
 
 - Aucun de ces lieux ne dépasse ≈ 10 % pris seul ; mais ils ne sont plus écartés pour une raison de distance.
 - Ce qui reste vrai : le bout de route doit être sur la Michelin (FAQ Q83) et à un demi-pas au plus ; celui de la Tour est le seul confirmé.
+
+## §469 — Une seconde carrière, sur terrain communal, sous « la Roche » (13 déc.)
+
+- BD TOPO (lignes de relief, nature « Carrière ») : deux fronts de carrière en **45,60927 / 5,69729** (197 m de front) et 45,60854 / 5,69753 (272 m), lieu-dit **Rivoire**, parcelles **A 1461 (3,05 ha, taillis) et A 1458 (0,19 ha, pâture), toutes deux à la commune de Saint-Maurice-de-Rotherens**. (grep : jamais relevée ; les notes ne connaissaient que la carrière du pied des Fils, à Champagneux.)
+- Position : 250 m au sud du communal de la Roche (§465), 280 m du GR 65, 1,4 km à vol d'oiseau du bout du chemin de la Tour, 3,6 km de l'église.
+- Les autres fronts de carrière de la base sont tous à Champagneux et Murs-et-Gélignieux (pied de la falaise des Fils), hors commune.
+- Intérêt : le symbole 4 du dessin est le pictogramme « carrière » (§432, ≈ 85 %). Sur ce versant on aurait, de haut en bas : la butte fossoyée de Mauchamp (symbole 2 ?), les rochers de la Roche et « la Table » (symbole 3 ?), la carrière de Rivoire (symbole 4). Le symbole 1 reste sans candidat. Hypothèse à vérifier, ≈ 10 % en l'état.
+- À faire : relief LiDAR et photo aérienne de la carrière ; chemins qui y mènent depuis la Tour, Mauchamp et le village ; pentes ; savoir si la Michelin y imprime quelque chose (l'utilisateur n'a vu qu'un seul U, aux Fils).
