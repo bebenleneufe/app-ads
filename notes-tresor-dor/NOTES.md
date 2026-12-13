@@ -6192,3 +6192,22 @@ Question : « est-ce qu'une borne arrête une route ? »
 - La bouche existe et elle est visible de la porte, sans entrer : il suffit de se placer face au mur de gauche. Mais sa forme reste inconnue ; aucune image disponible ne la montre de face.
 - Rien de changé dans les estimations : four = symbole 1 ≈ 25 %, chaîne de la crête ≈ 28 %.
 - Seul moyen de trancher : une photo de face, prise sur place depuis la baie. Le bâtiment est public (bien de section) et ouvert.
+
+## §493 — Le symbole 2 vu depuis le chemin de Compostelle (13 déc.)
+
+**Le symbole** (agrandi) : une butte fermée, posée sur un trait de base ; sommet arrondi vers 40 % de la largeur ; flanc gauche plus court et plus raide, flanc droit plus long et plus doux ; environ 3,5 fois plus large que haute.
+
+**Silhouette du Mont Tournier calculée sur le relief de l'IGN** (grille de 40 m, relief nu, œil à 1,6 m ; figure `symbole_2_silhouettes_mont_tournier.png`, angles vrais)
+- Depuis le four du Bornet, le départ de la piste au Borgey, la piste à 300 m et à 600 m, la croix de la Dronière : le sommet n'est **pas une butte isolée**. C'est un ressaut à peine marqué sur une longue échine ; sur la piste, la pente proche (celle qui porte la Pierre qui Vire) monte plus haut dans le champ de vision que le sommet lui-même.
+- Depuis le milieu du chemin des Sérus : une bosse douce, plus raide à gauche, qui retombe lentement à droite. C'est le seul point testé où le relief dessine quelque chose qui approche le symbole, et c'est de là que vient la photo de l'utilisateur (§441), où les arbres accentuent le dôme.
+- Limites : grille grossière, ni arbres ni maisons ; mes points sur la piste sont estimés.
+
+**Conséquence** : le GR 65 ne passe pas par le chemin des Sérus. « Symbole 2 = le Mont Tournier vers lequel on marche » tient donc mal si l'on reste sur le chemin de Compostelle : du GR, on ne voit pas de butte.
+
+**Autre candidat, sur le GR lui-même : un mollard**
+- Relief LiDAR (`bornet_lidar.jpg`) : la piste du GR quitte Le Borgey vers le nord-est et longe, **140 à 200 m après le départ, une petite butte rocheuse ronde d'une quarantaine de mètres de large**, isolée, que la piste contourne (≈ 45,6298 / 5,6987, position lue sur l'image à ± 30 m). D'autres bosses du même type suivent, plus grandes et allongées.
+- C'est ce que l'étude Vianey appelle un mollard : « petite éminence rocheuse arrondie » (§447). Une butte au sens propre, au bord du chemin, entre le four (1) et la pierre (3).
+- Terrain : prés et bois privés le long de la piste (§455). Sans importance pour un repère.
+- Jamais vue en photo ; forme réelle inconnue (flancs, dissymétrie).
+
+**Estimations** : symbole 2 = silhouette du Mont Tournier vue du GR ≈ 8 % ; vue du chemin des Sérus ≈ 20 % (mais hors du GR) ; symbole 2 = le mollard au bord de la piste ≈ 15 %. La chaîne de la crête reste à ≈ 28 %.
