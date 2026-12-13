@@ -6043,3 +6043,26 @@ Schéma : `cadastre_pierre_qui_vire_schema.png`. Photos de référence : §484 (
 - Le lieu est à 6,3 km de l'église ; ce n'est plus un motif d'exclusion (§468), mais le bout de route correspondant (chemin des Sérus, ou Le Bornet) n'est pas dessiné comme une impasse sur la Michelin.
 
 **Estimation** : le couple dalle + pierre = symboles 4 et 3 ≈ 30 % (en hausse : forme de la rigole, terrain communal). Cache au pied de la pierre ou de la dalle ≈ 8 %. Le secteur de la crête dans son ensemble ≈ 30 %.
+
+## §486 — Par où le chemin de Compostelle arrive à la Pierre qui Vire (question de l'utilisateur, 13 déc.)
+
+Tracé OSM du GR 65 (relation 15024159), distances mesurées le long du chemin jusqu'à l'amorce de la Pierre qui Vire :
+
+| Lieu | Écart au GR 65 | Distance le long du GR jusqu'à la pierre |
+|---|---|---|
+| Pierre Chapautée | sur le GR | 0,83 km (au nord : on en vient quand on descend de Yenne) |
+| croix de la Dronière | sur le GR | 0,22 km (au sud) |
+| Le Bornet (four) | 64 m | 1,35 km |
+| La Mare | sur le GR | 1,69 km |
+| croix des Rives | sur le GR | 1,88 km |
+| église de Saint-Maurice | 6 m | 3,07 km |
+| départ du chemin de la Vieille Cure, dans le village | sur le GR | 3,31 km |
+| Gresin | 22 m | 5,90 km |
+| parking du belvédère des Fils | **597 m** | hors GR |
+| Tour de Conspectus, escalier des Crozets | 690-800 m | hors GR |
+| église de Rochefort | 3,86 km | hors GR |
+
+- Le GR 65 ne passe **ni par le belvédère des Fils, ni par Rochefort, ni par la Tour**.
+- Il passe par le **village de Saint-Maurice** : il emprunte les tout premiers mètres du chemin de la Vieille Cure (9 m), puis le quitte pour descendre vers Gresin par un sentier (à travers le communal de la Roche). Le chemin de la Vieille Cure ne le suit donc pas vers la Tour.
+- Depuis le village, en remontant le GR vers le nord : croix des Rives, La Mare, Le Bornet / Le Borgey, piste forestière, croix de la Dronière, puis la pierre : 3,3 km.
+- **Correction** : aux §454-455 j'avais écrit « belvédère des Fils à 175 m du GR 65 ». J'avais pris de mauvaises coordonnées (celles du village). Le parking des Fils est à 597 m du GR ; on rejoint celui-ci au Borgey par la route.
