@@ -6066,3 +6066,5 @@ Tracé OSM du GR 65 (relation 15024159), distances mesurées le long du chemin j
 - Il passe par le **village de Saint-Maurice** : il emprunte les tout premiers mètres du chemin de la Vieille Cure (9 m), puis le quitte pour descendre vers Gresin par un sentier (à travers le communal de la Roche). Le chemin de la Vieille Cure ne le suit donc pas vers la Tour.
 - Depuis le village, en remontant le GR vers le nord : croix des Rives, La Mare, Le Bornet / Le Borgey, piste forestière, croix de la Dronière, puis la pierre : 3,3 km.
 - **Correction** : aux §454-455 j'avais écrit « belvédère des Fils à 175 m du GR 65 ». J'avais pris de mauvaises coordonnées (celles du village). Le parking des Fils est à 597 m du GR ; on rejoint celui-ci au Borgey par la route.
+
+Schéma du GR 65 autour de la Pierre qui Vire (demande de l'utilisateur, 13 déc.) : `gr65_pierre_qui_vire_schema.png` (tracé OSM sur fond de plan IGN, lieux et distances du §486).
