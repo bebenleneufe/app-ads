@@ -5583,3 +5583,16 @@ Résultat : rien de lisible, nulle part.
 - La consigne reste : « … rocher, nord, un mètre » (≈ 40 %), variante « quatre mètres… nord » (§371, ≈ 25 %).
 
 **Estimations** : « C » = quatre temps voulu ≈ 30 % ; 13 h = une heure voulu ≈ 30 % ; source du 13 par les deux titres et le vers du Prélude ≈ 40 % ; liste = super solution ≈ 60 % (inchangé).
+
+## §464 — « De C » et la mesure à quatre temps, creusé (13 déc.)
+
+**Le dessin** (p. 8, agrandi dix fois) : la note est une tête pleine, sans hampe, traversée par un trait court. C'est un do sous la portée, sur sa ligne supplémentaire. Elle n'est ni évidée (blanche, ronde) ni pourvue d'une hampe : le dessin donne une hauteur (do = C), pas une durée. Il ne dit donc rien des « quatre temps ».
+
+**Si C = quatre temps, où cela se verrait-il sur la carte ?** Hypothèse testée : un temps = un pas (10 km), donc une mesure = 4 pas = 40 km.
+- Le pas de géant (80 km) ferait deux mesures ; la barre de mesure tomberait au km 40 de la flèche, soit son milieu à 0,9 km près (flèche 78,2 km).
+- Distances entre les lieux du parcours, en pas (Grésy, Grande Casse, Miolans, Rochefort, Mont Saint-Michel, Le Sire, Tour de Conspectus, Saint-Jean-de-Maurienne, La Forest, km 40 et km 50 de la flèche ; coordonnées de Saint-Jean et de La Forest approximatives) : sur 48 paires qui ne sont pas des distances construites par les énigmes, 6 tombent sur un nombre entier de pas à 6 % près (Grande Casse – Saint-Jean 4,00 ; Rochefort – Le Sire 1,98 ; Le Sire – Saint-Jean 4,99 ; Rochefort – Saint-Jean 5,94 ; Mont Saint-Michel – km 40 : 3,03 ; Mont Saint-Michel – km 50 : 3,94). Le hasard en donne 6 attendues. **Aucun signal.**
+- « Les quatre victoires sont déjà là » comme « les quatre temps » : rien de vérifiable.
+
+**Bilan**
+- « De C » = do reste la lecture utile : elle place C sur la ligne du do de la portée (Mont Saint-Michel, §420) et le dessin la confirme.
+- « C » = mesure à quatre temps reste un clin d'œil possible (≈ 25 %, un peu abaissé : le dessin ne l'appuie pas), qui expliquerait seulement pourquoi ce poème « donne le tempo » et rend le mot « quatre ». Aucune construction nouvelle sur la carte, aucun lieu nouveau.
