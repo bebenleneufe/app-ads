@@ -5456,3 +5456,30 @@ Question de l'utilisateur (un commentaire en ligne parle d'une « jolie partie d
 - Il croise le cercle du demi-pas (5,0 km réels) à 45,62462 / 5,69913, sur un sentier 350 m au sud du Bornet, et à 45,60304 / 5,66585 vers Saint-Genix (déjà noté au §365 : chaussée entre parcelles privées, rien de remarquable).
 - Lien possible avec le livre (hypothèse, déjà notée ligne 2018) : « Des indices tu trouveras qui te montreront la bonne voie » ↔ cadran de Rochefort qui donne l'azimut de Compostelle. Le GR 65 serait « la voie », jalonnée de coquilles. Cela irait dans le sens du secteur Le Bornet – Les Sérus plutôt que de la Tour. ≈ 15 % : rien dans Droit au but ne parle de pèlerin, de coquille ni de chemin balisé, et la lecture « demi-pas le long du GR » n'avait rien donné (§365).
 - Sans effet sur l'estimation de la Pierre qui Vire elle-même (l'utilisateur n'y croit pas ; parcelle privée A 103).
+
+## §455 — Le GR 65 entre la croix des Rives, Le Bornet et la croix de la Dronière (13 déc.)
+
+Tracé OSM (relation 15024159), du bas vers le haut, distances réelles à l'église de Rochefort :
+
+| Tronçon | Nature | Distance à l'église |
+|---|---|---|
+| poteau « Croix des Rives » 45,62292 / 5,69853 | carrefour de pistes, bande boisée | 4,88 km |
+| montée vers La Mare, 195 m | sentier en herbe entre deux prés | 4,88 → 5,04 km |
+| arrivée à La Mare 45,62462 / 5,69913 | début de piste puis de route (dernière maison) | 5,04 km |
+| chemin de la Mare, 145 m | route goudronnée | 5,09 → 5,23 km |
+| chemin de Macalet, 138 m | route | 5,23 → 5,35 km |
+| chemin du Moyon (Le Borgey), 168 m, puis desserte 64 m | route | 5,35 → 5,55 km |
+| piste de 901 m jusqu'à la croix de la Dronière | piste entre prés puis bois | 5,55 → 6,09 km |
+
+Constats :
+- **Le GR ne prend pas le chemin des Sérus** (impasse séparée, 105 m à l'ouest au départ). Il monte par Le Borgey et une piste propre.
+- **Le chemin de la Mare est une route qui s'arrête pour de bon**, à la dernière maison du hameau de La Mare, à **5,04–5,09 km de l'église (3,36–3,39 cm)**. Au-delà, seul le sentier en herbe du GR continue vers le sud. C'est un fait nouveau : La Mare n'avait jamais été regardée. Vianey : « la Mare » A 778-794, lieu-dit oral voisin « la Grange Rouille ».
+- **Foncier** (relevé tous les 40 m, 12 m de part et d'autre, croisé avec le fichier des personnes morales) : de la croix des Rives jusqu'à la croix de la Dronière, **toutes les parcelles riveraines sont privées** (trois appartiennent au GAEC du Bornet, « Au Murailler »). La première parcelle publique est la forêt communale A 4, à la croix de la Dronière (6,08 km = 4,05 cm). Seule la chaussée est publique.
+- Vue aérienne : prés fauchés des deux côtés du sentier ; aucun arbre isolé remarquable, pas de rocher, pas d'édicule entre La Mare et la bande boisée du bas.
+- Pas d'image au sol du sentier (Panoramax ne couvre que la route du Mont Tournier et la piste des Rives).
+
+Lecture :
+- La Mare coche « demi-pas » (à 1 % près) et « la route s'arrête » sur le terrain, et l'« aventure pédestre » y commence sur le chemin de Compostelle. Mais c'est un hameau, bordé de terrains privés, et rien n'indique que la Michelin dessine cette impasse (FAQ Q83). ≈ 10 % en l'état ; à réévaluer si la carte montre un bout de route à cet endroit.
+- **À vérifier par l'utilisateur sur la Michelin** : y a-t-il un petit trait de route qui part vers le sud-est entre « Le Bornet » et la D 916 et qui s'arrête ?
+
+Images : `gr65_la_mare_plan.jpg`, `gr65_la_mare_ortho.jpg`.
