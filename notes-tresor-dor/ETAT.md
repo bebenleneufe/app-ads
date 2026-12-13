@@ -67,7 +67,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Visite du 11 déc. au bout du chemin de la Tour** : rien de remarquable. Pas de rocher digne d'une fin de chasse, pas de lianes dans le bosquet, pas de borne (la borne IGN, disparue, était au bord d'une pente raide). Un mètre au nord du poteau tombe sur la route. Les fils électriques longent le chemin.
 - **Écartés après examen** : belvédère des Fils (falaise, fouillé), « la Montagne » au nord de Rochefort, Marcieux, source de la Lavanche, croix de Sasseigne, grotte de Mandrin, Val Guiers, tunnel de Dullin, croisements avec le GR 65. Le signal du Mont Tournier et la Pierre Chapautée sont écartés comme points où creuser (§351), pas comme repères.
 
-## 4. La super solution (≈ 60 %, §414, §416, §417, §459, §462)
+## 4. La super solution (≈ 50 %, §414, §416, §417, §459, §462, §502 : aucune règle établie ne donne le 13 ; ne plus avancer de justification « après coup » du type 143 = 11 × 13)
 
 - **Liste** (13e mot depuis la fin de chaque énigme, ordre du livre, règle fixée) :
   **quatre – trace – chemin – arbre – lianes – toi – rocher – n' – un – maître**

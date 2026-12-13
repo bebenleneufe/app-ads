@@ -6411,3 +6411,11 @@ Principe (§98) : un cap divisé par 30° donne une heure de cadran ; 9 h = oues
 - Une direction en heures ne distingue que douze secteurs de 30° : une chance sur douze qu'un lieu donné tombe sur une heure ronde à ± 2,5°, une sur six à ± 5°.
 
 **Estimations** : la fin se donne par une heure ≈ 20 % ; si oui, 11 h depuis Rochefort ≈ 60 % (donc la Tour / les Rives). Effet sur le total : Tour de Conspectus ≈ 37 %, chaîne de la crête ≈ 30 %.
+
+## §502 — Objection de l'utilisateur sur « 143 = 11 × 13 » (13 déc.)
+
+- Objection : en Haute-Savoie le nombre était donné en clair (« Diaphane vaudra 41 »). Il est très difficile d'imaginer qu'ici il faille deviner qu'un nombre déjà employé (143, les jours de Sade) veut dire en plus 11 × 13, le 11 étant une heure (un cap depuis Rochefort) et le 13 un rang de mot depuis la fin.
+- Objection retenue. Elle vaut contre toute la famille des justifications « après coup » du 13 : 143 = 11 × 13 ; chiffres extrêmes de 143 ; 13 lettres des titres ; 5 + 7 = 12 ; « arbre » suivi de douze mots. Aucune n'est un énoncé du livre. L'essai à l'aveugle du §333 disait déjà la même chose : personne ne retrouve 13 à partir de 143 sans le connaître.
+- Estimations revues : « 11 = l'heure de la fin » ≈ 5 % (au lieu de 12 %) ; « le 13 vient de 143 » ≈ 8 % ; la fin donnée par une heure ≈ 10 %.
+- Conséquence : la liste des treizièmes mots ne tient que par son contenu (quatre, chemin, rocher, n', un, maître…), pas par une règle établie. Liste = super solution ≈ 50 %. S'il existe, comme en Haute-Savoie, un énoncé en clair qui donne le rang, nous ne l'avons pas reconnu.
+- Le seul nombre que les organisateurs ont eux-mêmes mis de côté « en deuxième lecture » est celui de l'erratum : « Ne brules pas encore tes L.L 21.53 ». Tous les essais faits avec lui ont échoué (lignes 1368, 2415).
