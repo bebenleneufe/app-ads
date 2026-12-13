@@ -4819,3 +4819,18 @@ Déjà noté au §85 (7 déc.) : le rai Grande Casse → Miolans porte La Forest
 - Réserves : dépend du rai (≈ 60 %) et du pas de 10 km (≈ 60 %) ; deux points de croisement possibles et deux points possibles pour la trière, donc quatre essais pour une réussite à 270 m.
 
 **À vérifier sur la Michelin** : règle de Grésy au triangle du Mont Tournier : mesure-t-on 13,3 cm, et le milieu (6,65 cm) tombe-t-il sur le trait Grande Casse – Miolans prolongé, vers Saint-Jean-de-Chevelu ?
+
+## §411 — Énigme 8, Jeu, reprise (13 déc.)
+
+**Faits**
+- Sade est enfermé à Miolans du 9 décembre 1772 à la nuit du 30 avril 1773 : 23 + 31 + 28 + 31 + 30 = **143 jours**, bornes comprises. Miolans est un château sur un rocher (Q36), prison d'État ; personnage (Q86) ; journées calendaires (Q79).
+- Depuis Saint-Jean-de-Chevelu (les « extrêmes » du §410), en remontant le rai vers le soleil, **aucun château nommé d'OSM à moins de 600 m du trait avant Miolans** (31 km plus loin). Miolans est donc le premier château « vers la lumière » (Q80 : la lumière vient du soleil).
+- Visuel 73412 : en gardant 73 et en permutant 4, 1, 2, quatre communes existent (Gilly-sur-Isère 73124, Landry 73142, Rochefort 73214, Sainte-Hélène-sur-Isère 73241 ; déjà noté §389). **Lu à rebours, 412 donne 214 : 73214 = Rochefort, et lui seul.** (La lecture à rebours n'était pas notée.)
+- Ces quatre communes ne dessinent rien : ni sur la flèche, ni sur le rai.
+- Essai « Descends-la » sur la portée (descendre de mi vers ré, do, si, la, sol à l'aplomb de Miolans) : Coise, Saint-Pierre-de-Soucy, La Rochette, Le Moutaret, Saint-Pierre-d'Allevard. Rien.
+
+**Déductions**
+- L'énigme tient (≈ 90 %) et s'enchaîne mieux qu'avant : l'énigme 7 donne le point d'où l'on « regarde vers la lumière », le long du rai.
+- Réserve : le rai a été tracé par Miolans ; que Miolans soit sur le rai ne prouve donc rien de plus. Ce qui est indépendant, c'est Sade (143 jours) et l'IS 14.
+- Passage à l'énigme 9 : « Descends-la du rocher » → ROCHEfort ; 73412 → 73214. Les deux désignent Rochefort (≈ 85 %).
+- Toujours sans emploi : « 143 journées précisément » (l'équivalent du « vaudra 41 » de Haute-Savoie ?), « oreille percée » (pourquoi ces mots), « Elle t'en saura gré ».
