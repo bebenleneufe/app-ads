@@ -6172,3 +6172,5 @@ Question : « est-ce qu'une borne arrête une route ? »
 - Aucune indication officielle ne parle de cheminée.
 
 **Estimation** : symbole 1 = dessin d'une borne ≈ 15 % (un peu abaissé après comparaison des formes) ; jeu de mots borner / Bornet pour « la route s'arrête » ≈ 30 % (inchangé). À faire juger par l'utilisateur.
+
+**Complément au §491 (utilisateur, 13 déc.)** : la borne-cheminée « ne ressemble pas vraiment au symbole 1, à part une fois écrasée ». Lecture « symbole 1 = dessin d'une borne » ramenée à ≈ 5 %, à ne plus mettre en avant. Le jeu de mots borner / Bornet pour « la route s'arrête » (§490) n'en dépend pas et reste à ≈ 30 %.
