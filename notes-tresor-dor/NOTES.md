@@ -6296,3 +6296,28 @@ Demande de l'utilisateur : oublier Compostelle, reprendre le point de départ «
 - Le doute sur le départ est fondé par le texte (ici / là).
 - Le but est une borne : il faut chercher une borne (de limite, de forêt, kilométrique, ou un objet conique) au bout de la marche, comme en Haute-Savoie. Le Bornet et « le Termin » (le terme, la borne, à 310 m) portent ce sens dans leur nom ; la forêt communale au-dessus (la Montagne, la Dronière) a des limites bornées.
 - Estimations : but = une borne ≈ 45 % ; secteur Le Bornet / le Termin / forêt communale de la Montagne ≈ 30 % ; Tour de Conspectus ≈ 35 %.
+
+## §497 — Les bornes de la forêt communale : la Pierre qui Vire est un point de limite (13 déc.) — IMPORTANT
+
+**Sources interrogées**
+- Limites des forêts publiques (BD TOPO de l'IGN, couche « forêt publique ») : « Forêt communale de Saint-Genix-les-Villages – Saint-Maurice-de-Rotherens », huit morceaux. Les trois grands : la Montagne / Nattage / Grands Plats (115,9 ha) ; **la Dronière – Mont Tournier (48,7 ha, 120 sommets de limite, 3,4 km de périmètre)** ; les Sérus – Fils (22,2 ha). Plus la Broche (8,4 ha) et la Roche (6,9 ha). Une « forêt sectionale de Mollard-Rocheron » (8 ha) au nord de Rochefort.
+- Repères géodésiques de l'IGN recensés dans OSM : **borne en granit gravée IGN au sommet du Mont Tournier** (45,64015 / 5,70525, 876,9 m, vue en place en 2003), avec la mire métallique à côté ; borne en granit de la Tour (45,61935 / 5,68740, vue en 2003, non retrouvée par l'utilisateur) ; borne du Mont Chaffaron (45,61040 / 5,72510, « non retrouvée en 2003 »), à 3,15 km plein nord de l'église, près d'un pylône détruit et d'un abri en béton.
+- OSM ne recense aucune borne de limite (pierre de bornage) dans le secteur. Les bornes forestières elles-mêmes (pierres numérotées de l'ONF) ne figurent dans aucune base que je puisse lire : on n'en connaît que les sommets de limite.
+
+**Le fait nouveau**
+- **Un sommet de la limite de la forêt communale de la Dronière tombe à 2 m de la Pierre qui Vire** (45,63704 / 5,70162, sommet n° 67 sur 120). La limite arrive du sud-sud-ouest (côté de 87 m, cap 18°), passe par la pierre, y tourne de 23° et repart **presque plein nord (cap 354°) sur 117 m**, le long du rebord.
+- La Pierre qui Vire est donc un point de bornage de la forêt communale : elle sert de borne, au sens propre. (Cela s'accorde avec le cadastre, §485 : la pierre est sur la limite entre A 103 et le communal.)
+- La croix de la Dronière est à 17 m d'un autre sommet de la même limite.
+- Le point situé à 5 km plein nord de l'église (§496) n'est dans aucune forêt publique (sommet de limite le plus proche à 670 m) : rien de ce côté.
+
+**Lecture, avec le latin du §496**
+- Meta : la borne en forme de cône autour de laquelle on tourne ; le but ; le terme.
+- La Pierre qui Vire : un bloc en forme de toupie (un cône), qui « vire » (tourne), et qui est une borne de la forêt. « Droit au but », « le tour est joué » et la forme du symbole 3 se rejoignent sur le même objet.
+- « Rocher, nord, un mètre » : depuis la pierre, la limite de la forêt part vers le nord. Un mètre au nord du rocher, on est sur cette limite, côté communal à quelques décimètres près.
+
+**Réserves**
+- La précision des limites de la BD TOPO est de quelques mètres : « à 2 m » veut dire « au même endroit », pas davantage.
+- L'utilisateur ne croit pas beaucoup à la Pierre qui Vire ; curiosité nommée et fréquentée, banc à 9 m, falaise à 8 m : ses règles vont contre une cache au pied.
+- Le lien meta / borne est trouvé après coup.
+
+**Estimations** : la Pierre qui Vire est le « but » (la borne) de l'énigme ≈ 35 % ; chaîne de la crête ≈ 33 % ; Tour de Conspectus ≈ 33 %. Cache à un mètre au nord de la pierre ≈ 12 %.
