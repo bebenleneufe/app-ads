@@ -5219,3 +5219,10 @@ Photos : `sources/legende_michelin/` (deux photos, deux agrandissements).
 - Pas de 10 km : deux contrôles réussis (Mont Saint-Michel à 13,3 cm ; Saint-Jean-de-Maurienne à 20 cm à l'équerre). ≈ 85 %.
 - Énigme 7 (C = Mont Saint-Michel, extrêmes = Le Sire) : nom imprimé, distances exactes, alignement exact. ≈ 85 %.
 - Rai par Miolans : Aigueblanche, Miolans et un château près de Chevelu sur le même trait. ≈ 75 %.
+
+## §435 — Le rai passe aussi sur « Le Sire » (utilisateur, 13 déc.)
+
+- Sur la Michelin, le trait Grande Casse – Miolans coupe précisément le « Le » de « Le Sire » et le symbole de montagne associé.
+- Les deux traits (Grésy – Mont Saint-Michel et le rai du soleil) se croisent donc au Sire, à un pas de Grésy. Les trois conditions de l'énigme 7 sont vérifiées à la règle sur la carte de l'auteur : un pas, mi-chemin, et « salutation au soleil » le long du rai.
+- Énigme 7 : ≈ 90 %. Rai par Miolans : ≈ 85 % (Aigueblanche, Miolans, Le Sire, un château près de Chevelu sur le même trait).
+- À regarder ensuite avec la même méthode (noms imprimés sur le cercle du demi-pas) : sur la photo `michelin_cercles.jpg`, le nom « Le Bornet » est écrit sur le cercle de 3,33 cm, au nord de Saint-Maurice-de-Rotherens, sur la route qui monte au point de vue des Fils. Non mesuré par l'utilisateur.
