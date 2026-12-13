@@ -5079,3 +5079,21 @@ Images : `terrailler_plan.jpg`, `terrailler_lidar.jpg`.
 - Le lit du ruisseau forme une entaille nette, d'est en ouest, à quelques mètres au sud du poteau.
 - À une centaine de mètres au sud-est du poteau, au bord du sentier qui vient de la fin de la piste, **une petite butte rocheuse d'une trentaine de mètres, avec un creux au sommet** ; sur la photo aérienne, un bosquet rond isolé au bord du champ.
 - La grande butte (une centaine de mètres) est à 150 m au nord-ouest.
+
+## §424 — La petite butte rocheuse près de Cupied (13 déc.)
+
+Image : `butte_cupied_lidar.jpg` (LiDAR agrandi quatre fois).
+
+**Faits**
+- Position : ≈ 45,6238 / 5,6902, dans l'angle où le chemin creux venant de la fin de la piste rejoint le sentier qui longe le ruisseau.
+- Forme (LiDAR) : une plage ovale d'environ 30 m sur 20, à surface chaotique (blocs ou rocher à nu), bordée au nord-ouest par une entaille en croissant, nette et sombre. Altitudes (RGE ALTI, pas de 4 m) : un ressaut de 3 à 4 m, de 697-698 m côté ouest à 693-694 m côté est. Ce n'est donc pas une butte isolée mais un petit front rocheux avec un creux à son pied : l'aspect d'une ancienne petite carrière ou d'un affleurement entaillé. Nature non vérifiée.
+- Cadastre : parcelles A 931, A 932 et A 930, toutes absentes du fichier des personnes morales, donc **privées**. La parcelle communale la plus proche (A 907) est à 200 m.
+- Photos aériennes ancienne et récente au zoom maximal, plan cadastral : non obtenus (serveur IGN en panne de réponse).
+
+**Parcelle communale A 907 « La Broche » (7,2 ha de taillis, commune de Saint-Maurice-de-Rotherens)**
+- Emprise : de 45,6192 à 45,6243 en latitude, de 5,6840 à 5,6877 en longitude. C'est le versant boisé à l'ouest des champs, entre la Tour (son bord sud est à 110 m de la tour) et le poteau « Le Terrailler » (qui est dedans).
+- **Le sentier balisé Tour → bifurcation du Terrailler la traverse sur environ 500 m** (29 des 72 points du tracé OSM). Deux autres sentiers la touchent près du poteau.
+
+**Déductions**
+- La butte rocheuse ne peut pas être l'endroit où creuser (terrain privé, règlement art. 8). Elle peut au mieux servir de repère visible depuis le sentier (≈ 10 %).
+- Le seul terrain public du secteur traversé par l'itinéraire balisé est le bois communal de La Broche, entre la Tour et le poteau « Le Terrailler ». C'est là qu'une cache respecterait à la fois le règlement et le modèle de Haute-Savoie (un poteau de randonnée, des repères le long du sentier, quelques mètres à l'écart).
