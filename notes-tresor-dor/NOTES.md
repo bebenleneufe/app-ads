@@ -5563,3 +5563,23 @@ Résultat : rien de lisible, nulle part.
 - Le 13 vient du vers « tempo / heure » et des deux titres : ≈ 35 % (au lieu de 25 %).
 - La liste est la super solution : ≈ 60 %.
 - Sens des deux nombres : inchangé pour l'instant (« quatre tracent le chemin… nord, un mètre », §414 ; ou « quatre mètres, trace un chemin nord », §371). Lecture « un = une heure = une direction sur un cadran » : ≈ 10 %, écartée par l'utilisateur le 9 déc. (pas d'azimut solaire), notée seulement.
+
+## §463 — « Quatre temps » et « une heure » (13 déc.)
+
+**Faits**
+- En solfège, la mesure à quatre temps (4/4) se note par la lettre **C** en début de portée. En pleine terre commence par « **De C**, regarde vers la trière ». (grep : jamais relevé ; C n'était lu que comme la note do ou un point de la carte.)
+- Le dessin d'En pleine terre (p. 8) : un chevron avec un point traversé d'un petit trait sous la pointe. Déjà rapproché d'un **métronome** (ligne 427) : l'appareil qui donne le tempo.
+- **13 heures = une heure** de l'après-midi. Du blanc au vert : titre de 13 lettres, 13e mot depuis la fin = « un ».
+- 13 → 1 + 3 = **4**. En pleine terre : titre de 13 lettres, 13e mot depuis la fin = « quatre ».
+
+**Lecture (hypothèse)**
+- « Mon septième donne le tempo » = En pleine terre : dessin en métronome, « C » = quatre temps, et le mot trouvé est « quatre ».
+- « et mon neuvième l'heure » = Du blanc au vert : 13 lettres → 13 heures → une heure, et le mot trouvé est « un ».
+- Les deux poèmes confirmeraient ainsi eux-mêmes le rang 13 : chacun rend un nombre qui redonne 13 (une heure = 13 h ; 4 = 1 + 3). Ce serait l'équivalent du couple de validation de la Haute-Savoie (« Diaphane vaudra 41 » / « Maintenant, tout est limpide »), et non une instruction de plus.
+- Réserves : C note une mesure, pas un tempo à proprement parler ; « 1 + 3 = 4 » est de la numérologie ; « un » est un article dans son vers ; tout est constaté après coup.
+
+**Ce que cela ne donne pas**
+- Aucune nouvelle distance ni direction. « Quatre temps » comme quatre pas et « une heure » comme direction d'horloge : rien dans le texte ne l'appuie, et la liste contient déjà une direction (n') et une unité (maître). ≈ 10 %.
+- La consigne reste : « … rocher, nord, un mètre » (≈ 40 %), variante « quatre mètres… nord » (§371, ≈ 25 %).
+
+**Estimations** : « C » = quatre temps voulu ≈ 30 % ; 13 h = une heure voulu ≈ 30 % ; source du 13 par les deux titres et le vers du Prélude ≈ 40 % ; liste = super solution ≈ 60 % (inchangé).
