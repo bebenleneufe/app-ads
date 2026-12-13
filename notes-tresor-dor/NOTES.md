@@ -6376,3 +6376,38 @@ Relu dans `sources/solutions_haute_savoie.txt` (solutions officielles).
 - Dans l'énigme 7 elle-même, le tempo a un emploi plus simple : c'est elle qui compte en pas (« à un pas et à mi-chemin »), sur une portée, avec un métronome en dessin. « Donne le tempo » décrit l'énigme ; il ne fournit pas un nombre à reporter ailleurs.
 - Conclusion : le couple « heure = direction / tempo = distance » ne donne rien de neuf. ≈ 5 %. L'heure comme direction tient pour le trajet 8 → 9 ; le tempo reste une description.
 - Reste ouvert (§98) : une direction en heures pour la fin (« lève la tête » = 12 h, le nord ?). Depuis Rochefort, 11 h (330°) pointait vers les Fils à 1,6° près.
+
+## §501 — Une direction en heures pour la fin (13 déc.)
+
+Principe (§98) : un cap divisé par 30° donne une heure de cadran ; 9 h = ouest a servi de Miolans à Rochefort.
+
+**Caps depuis les trois départs possibles, en heures**
+
+| Arrivée | depuis l'église | depuis le château de Mandrin | depuis les Chenevières |
+|---|---|---|---|
+| Tour de Conspectus | 327,3° = 10,9 h (−2,7°) | 328,7° = 11,0 h (**−1,3°**) | 312° = 10,4 h |
+| cul-de-sac de la Tour | 326,3° (−3,7°) | 327,5° (−2,5°) | 311° |
+| carrefour des Rives | 331,9° = 11,1 h (**+1,9°**) | 333,7° (+3,7°) | 318° |
+| Le Bornet (four) | 339,8° = 11,3 h (+9,8°) | 342,1° (+12°) | 328,6° = 11,0 h (**−1,4°**) |
+| parking des Fils | 335,6° = 11,2 h (+5,6°) | 337,3° (+7,3°) | 325,0° = 10,8 h (−5,0°) |
+| Pierre qui Vire | 345,2° = 11,5 h | 347,4° | 336,9° = 11,2 h |
+| Mont Chaffaron | 4,1° = 12 h (+4,1°), mais à 3,1 km | 10,8° | 353,7° |
+| croix de Sasseigne | 315,7° | 315,9° | 300,6° = 10,0 h (**+0,6°**) |
+
+- Sur la Michelin, 3° d'écart à 3,33 cm font 1,7 mm : c'est la précision d'une lecture à la règle.
+- **Depuis Rochefort (église ou château), la Tour et le carrefour des Rives sont à 11 heures, à 1 à 4° près.** Le Bornet, les Fils et la Pierre qui Vire sont entre 11 h et midi, sur aucune heure ronde.
+- Depuis les Chenevières, c'est Le Bornet qui est à 11 h et la croix de Sasseigne à 10 h.
+- Le point exactement à 11 h et à un demi-pas de l'église : 45,62119 / 5,69018, à 65 m au nord du chemin des Brosses, 190 m à l'ouest du carrefour des Rives, 290 m avant le cul-de-sac de la Tour. C'est la route de la Tour.
+- « Lève la tête » = midi = plein nord : Mont Chaffaron au cap 4° (pylône détruit, borne IGN non retrouvée), mais à 3,1 km, pas à un demi-pas ; à 5 km plein nord, rien (§496-497).
+
+**D'où viendrait le 11 ?**
+- Le Prélude ne donne pas d'heure pour la dixième énigme (« chemin de lianes », « carte aux trésors »). Le rang 10 donnerait 10 h (300°) : depuis l'église, le demi-pas tombe alors en 45,60464 / 5,66670, près de Truison (Saint-Genix), sans rien.
+- **143 = 11 × 13** (Jeu : « 143 journées précisément »). Le 13 est le rang des mots de la super solution ; le 11 n'avait pas d'emploi (§233 : « 11e énigme » ; MIEN au 11e rang ; Du blanc au vert et Inventa ont 11 vers ; le 11 mai). Lecture possible : **11 = l'heure, donc la direction de la fin**. Le nombre de Jeu donnerait à la fois le cap du dernier trajet (11 h) et le rang des mots (13).
+- Dans cette lecture, l'énigme 8 (Jeu) fournirait la direction de la fin, l'énigme 9 le point de départ, l'énigme 10 la distance (un demi-pas). C'est le montage de « Premier rayon » en Haute-Savoie : un trait, un point, un nombre de pas.
+
+**Réserves**
+- Rien dans le texte ne dit que 11 est une heure ; lecture trouvée après coup.
+- La Tour est à 10,9 h depuis l'église, pas à 11,0 : on est dans la tolérance de la carte, pas dans l'exactitude.
+- Une direction en heures ne distingue que douze secteurs de 30° : une chance sur douze qu'un lieu donné tombe sur une heure ronde à ± 2,5°, une sur six à ± 5°.
+
+**Estimations** : la fin se donne par une heure ≈ 20 % ; si oui, 11 h depuis Rochefort ≈ 60 % (donc la Tour / les Rives). Effet sur le total : Tour de Conspectus ≈ 37 %, chaîne de la crête ≈ 30 %.
