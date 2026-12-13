@@ -5274,3 +5274,9 @@ L'utilisateur n'est monté ni au sommet ni à la Pierre qui Vire (seulement le b
 - L'utilisateur refuse le signal du sommet : « ça ne ressemble pas au symbole, c'est un triangle le symbole ». Signal comme symbole 1 : ≈ 5 %.
 - **Description à retenir pour le symbole 1 : un triangle (base ouverte) dans un rectangle.** Trois refus à ce jour : four des Rives (arche ronde), pont de Téloncin (arche ronde), signal du Mont Tournier (trépied).
 - Idée à soumettre : sur la Michelin, un sommet coté est marqué par un petit triangle (« 876 Δ » au Mont Tournier, « Δ 854 » au Mont Chaffaron, « Δ 727 »). Le symbole 4 étant le pictogramme de la carrière, le symbole 1 pourrait être celui du sommet. Les deux sont imprimés à moins d'un centimètre du Bornet : le triangle du Mont Tournier et le U de la carrière au point de vue des Fils. Le dessin irait alors du sommet (1) à la carrière (4), en passant par une butte (2) et un rocher (3) : c'est le sentier balisé Mont Tournier → Pierre qui Vire → Les Sérus → belvédère des Fils. Non vérifié ; le cadre autour du triangle n'est pas expliqué.
+
+## §440 — Correction de l'utilisateur sur le §439 (13 déc.)
+
+- L'utilisateur s'était mal exprimé : c'est le SIGNAL qui est un triangle, **contrairement au symbole**. Le symbole 1 n'est donc PAS un triangle. Le §439 est à lire à l'envers sur ce point ; l'idée « triangle = sommet de la carte » est retirée.
+- Description juste du symbole 1, après ses trois remarques : une bosse à flancs droits et sommet arrondi, ouverte vers le bas, dans un rectangle. **Ni un demi-cercle** (four, pont de Téloncin : trop ronds), **ni un triangle** (signal en trépied : trop pointu). Voir `symboles_1_2_agrandis.png`.
+- Le signal reste refusé.
