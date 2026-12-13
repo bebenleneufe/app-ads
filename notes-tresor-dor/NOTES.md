@@ -5446,3 +5446,13 @@ Image : `malbuisson_vue_aerienne.jpg` (capture de l'utilisateur).
 - Sur la vue aérienne : une trace part des maisons vers l'est à travers le pré et aboutit à un petit carré clair en lisière du bois (le réservoir, vraisemblablement). Non vérifié.
 - Conséquence : la FAQ (Q83) exige que la route soit visible sur la Michelin. Malbuisson ne remplit pas cette condition : ≈ 10 %. Même raisonnement pour Le Bornet, où aucune route ne s'arrête sur la carte : la lecture ne tient que par le jeu de mots (Vi Borgne), ≈ 30 %.
 - La route qui s'arrête sur la carte, au demi-pas, reste celle de la Tour de Conspectus (≈ 35 %). L'autre bout de route dessiné dans le secteur est celui du point de vue des Fils, à 4,1 cm.
+
+## §454 — La Pierre qui Vire est-elle sur le chemin de Compostelle ? (13 déc.)
+
+Question de l'utilisateur (un commentaire en ligne parle d'une « jolie partie du chemin de Compostelle »).
+
+- **Oui.** Le GR 65 / Via Gebennensis (relation OSM 15024159, tracé relu ce jour) passe à **26 m** de la Pierre qui Vire, à 3 m de la croix de la Dronière (médaillon à la coquille), à 2 m de la Pierre Chapautée et à 131 m du sommet du Mont Tournier. La plaquette officielle (§ ligne 1538) le dit aussi : « GR9-GR65 (Compostelle, coquille jaune) → Pierre Vire ».
+- Plus bas, le même chemin passe à **64 m du four du Bornet** (chemin de Macalet), à 105 m du départ du chemin des Sérus, à 175 m du belvédère des Fils. Il ne passe pas à la Tour de Conspectus (795 m), ni aux Rives (288 m du four, 502 m du carrefour).
+- Il croise le cercle du demi-pas (5,0 km réels) à 45,62462 / 5,69913, sur un sentier 350 m au sud du Bornet, et à 45,60304 / 5,66585 vers Saint-Genix (déjà noté au §365 : chaussée entre parcelles privées, rien de remarquable).
+- Lien possible avec le livre (hypothèse, déjà notée ligne 2018) : « Des indices tu trouveras qui te montreront la bonne voie » ↔ cadran de Rochefort qui donne l'azimut de Compostelle. Le GR 65 serait « la voie », jalonnée de coquilles. Cela irait dans le sens du secteur Le Bornet – Les Sérus plutôt que de la Tour. ≈ 15 % : rien dans Droit au but ne parle de pèlerin, de coquille ni de chemin balisé, et la lecture « demi-pas le long du GR » n'avait rien donné (§365).
+- Sans effet sur l'estimation de la Pierre qui Vire elle-même (l'utilisateur n'y croit pas ; parcelle privée A 103).
