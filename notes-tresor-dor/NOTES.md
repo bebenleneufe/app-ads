@@ -5287,3 +5287,11 @@ L'utilisateur n'est monté ni au sommet ni à la Pierre qui Vire (seulement le b
 - Conséquence : le symbole 2 ne serait pas un objet posé sur le sentier mais une silhouette vue de loin. Le dessin pourrait donc mêler ce qu'on voit en levant la tête (« Lève la tête ») et ce qu'on rencontre ensuite.
 - Le profil dépend du point de vue : le chaînon étant orienté nord-sud, le côté où tombe la pente longue dit d'où la photo est prise. À préciser par l'utilisateur (lieu et direction de la prise de vue).
 - Crête du Mont Tournier : ≈ 45 % (symboles 2, 3 et 4 identifiés ou plausibles ; le 1 manque).
+
+## §442 — La photo du symbole 2 est prise du chemin des Sérus (utilisateur, 13 déc.)
+
+- La vue du Mont Tournier qui ressemble au symbole 2 (§441) est celle qu'on a depuis le **chemin des Sérus**, que l'utilisateur associe au Bornet.
+- OSM : le « chemin du Séru » part du carrefour du Bornet (45,62793 / 5,69613), monte plein nord et finit en cul-de-sac aux Sérus (45,63807 / 5,69777), à 320 m de la Pierre qui Vire. Vu de ce chemin, le chaînon est à l'est : le nord est à gauche, la longue pente douce à droite descend vers la Dronière et le col. Cohérent avec la photo.
+- Lecture qui en découle : demi-pas = Le Bornet (3,3 cm) ; on prend le chemin des Sérus ; « lève la tête » = on voit le Mont Tournier sous le profil du symbole 2 ; « la route s'arrête » = le chemin des Sérus finit aux Sérus (c'est lui, et non la route du Bornet, qui s'arrête) ; à pied ensuite : Pierre qui Vire (symbole 3) et dalle à rigole (symbole 4). Le symbole 1 serait à chercher au départ, vers Le Bornet ou le long du chemin des Sérus. ≈ 45 %.
+- « Sérus » : étymologie non trouvée (recherche web sans résultat). Supposition non vérifiée : même racine que « sérac » ou « séré » (le fromage de petit-lait, du latin serum), ce qui irait avec une ancienne grange d'alpage (« Grange des Sérus ») ; ou un nom de famille.
+- Photos de rue du chemin des Sérus : serveur Panoramax en erreur au moment de la recherche ; à refaire.
