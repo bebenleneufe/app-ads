@@ -6174,3 +6174,21 @@ Question : « est-ce qu'une borne arrête une route ? »
 **Estimation** : symbole 1 = dessin d'une borne ≈ 15 % (un peu abaissé après comparaison des formes) ; jeu de mots borner / Bornet pour « la route s'arrête » ≈ 30 % (inchangé). À faire juger par l'utilisateur.
 
 **Complément au §491 (utilisateur, 13 déc.)** : la borne-cheminée « ne ressemble pas vraiment au symbole 1, à part une fois écrasée ». Lecture « symbole 1 = dessin d'une borne » ramenée à ≈ 5 %, à ne plus mettre en avant. Le jeu de mots borner / Bornet pour « la route s'arrête » (§490) n'en dépend pas et reste à ≈ 30 %.
+
+## §492 — La bouche du four du Bornet : ce qu'on peut en voir à distance (13 déc.)
+
+**Recherches**
+- En ligne : aucune photo, aucune mention du four du Bornet (une recherche étendue ; ni fête du four, ni inventaire du patrimoine).
+- Panoramax : 31 photos de rue à moins de 70 m du four (sept. 2023 et janv. 2024). Toutes prises depuis la route, côté est et nord : elles montrent le mur arrière aveugle, le pignon nord et la souche de cheminée en brique. Aucune ne montre la porte ni l'intérieur.
+- La seule vue de la porte est la capture Street View de l'utilisateur (`bornet_edicule_streetview.jpg`, §445). Je l'ai éclaircie et agrandie : `bornet_four_porte_eclaircie.jpg` (trois réglages).
+
+**Ce que l'image éclaircie montre**
+- Par la baie (linteau de bois, pas de vantail), on voit le mur du fond en moellons, nu.
+- **Sur le mur de gauche en entrant, à mi-hauteur, une ouverture sombre** d'environ un demi-mètre de haut, surmontée d'une pierre en saillie (tablette ou linteau) et posée sur un appui. C'est très probablement la bouche du four, vue presque de profil.
+- À cet angle, on ne peut pas dire si le haut de l'ouverture est droit, cintré ou en arche à flancs inclinés. On ne voit que sa tranche.
+- La cheminée de brique sort du toit au-dessus de ce mur, ce qui confirme que le four est de ce côté.
+
+**Conclusion**
+- La bouche existe et elle est visible de la porte, sans entrer : il suffit de se placer face au mur de gauche. Mais sa forme reste inconnue ; aucune image disponible ne la montre de face.
+- Rien de changé dans les estimations : four = symbole 1 ≈ 25 %, chaîne de la crête ≈ 28 %.
+- Seul moyen de trancher : une photo de face, prise sur place depuis la baie. Le bâtiment est public (bien de section) et ouvert.
