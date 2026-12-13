@@ -5061,3 +5061,21 @@ Images : `terrailler_plan.jpg`, `terrailler_lidar.jpg`.
 - LiDAR : **une butte nette, arrondie, d'une centaine de mètres de large, juste au nord-ouest du poteau Cupied**, de l'autre côté du ruisseau ; le lit du ruisseau forme un creux marqué ; talus et murets le long de la piste.
 - Rapprochement avec le dessin (non vérifié, ≈ 25 %) : 1 (arche dans un cadre) = un ponceau ou une buse au passage du ruisseau ; 2 = la butte ; 3 = un bloc à trouver ; 4 (trait avec un creux) = le lit du ruisseau. En Haute-Savoie, les repères étaient justement des buses, un ruisseau à longer et une borne, à partir d'un poteau de randonnée.
 - À voir sur place ou en photo : le passage du ruisseau à Cupied (pont, buse ?), la butte, un bloc isolé le long du sentier vers l'ouest.
+
+## §423 — Recherche de photos du passage du ruisseau à Cupied (13 déc.)
+
+**Résultat : aucune photo du passage lui-même trouvée.**
+- Panoramax (photos de rue libres, 2023 et 2024) : 145 vues dans le secteur, toutes sur la route ; la plus proche est à 385 m du poteau Cupied. Elles montrent le carrefour des Rives et le départ du chemin du Terrailler : une petite voie goudronnée qui file entre les champs, un grand arbre isolé au carrefour, une ligne de petits poteaux à fils le long de la voie (`carrefour_rives_panoramax.jpg`, CC-BY-SA Panoramax).
+- Wikimedia Commons, Mapillary, KartaView : rien d'accessible. Visorando, sentier-nature, minizousavoie, lac-aiguebelette, Valromey Rando : photos de la Tour, de la table des Crozets, de la croix des Rives, de la Pierre Vire, pas du ruisseau.
+
+**Ce que disent les descriptions de randonnée**
+- Visorando : « poursuivre à droite pour longer le petit ruisseau, le traverser quelques pas plus loin et arriver au carrefour de la route au hameau de Cupied ».
+- sentier-nature (récit de février 2009) : après « la bifurcation du Terrailler », le chemin « suit bientôt une combe boisée en direction de Rives pour franchir le ruisseau et aller au nord traverser la ferme de Cupied ». La bifurcation portait donc déjà ce nom en 2009.
+- Dépliant « Les balcons de Saint-Maurice-de-Rotherens » (repris par quatre sites) : « à l'embranchement du Terrailler prendre à droite en direction de Cupied » ; « au panneau Cupied », une variante courte sort du bois vers le hameau des Rives. Les deux poteaux sont donc des jalons de l'itinéraire balisé officiel, antérieur à 2021.
+- Aucune description ne parle d'un pont, d'une passerelle ou d'une buse.
+
+**Ce que montrent le LiDAR et la photo aérienne zoomés** (`cupied_lidar.jpg`, `cupied_ortho.jpg`)
+- Le poteau Cupied est en lisière nord d'une bande boisée qui suit le ruisseau. Juste au nord, un chemin creux bordé de murets monte vers la ferme de Cupied.
+- Le lit du ruisseau forme une entaille nette, d'est en ouest, à quelques mètres au sud du poteau.
+- À une centaine de mètres au sud-est du poteau, au bord du sentier qui vient de la fin de la piste, **une petite butte rocheuse d'une trentaine de mètres, avec un creux au sommet** ; sur la photo aérienne, un bosquet rond isolé au bord du champ.
+- La grande butte (une centaine de mètres) est à 150 m au nord-ouest.
