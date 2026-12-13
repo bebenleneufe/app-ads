@@ -5494,3 +5494,15 @@ Images : `gr65_la_mare_plan.jpg`, `gr65_la_mare_ortho.jpg`.
 2. **Dessin de Jeu « 73412 » lu avec les deux flèches de la page 16** (→ 73412, ← 21437 : dix chiffres, dix énigmes), et les variantes 21437 + 73412, 73412 deux fois, 21437 deux fois ; rang de mot ou rang de vers ; première moitié depuis le début et seconde depuis la fin, et inversement ; deux ordres. Le §… ligne 1192 l'avait testé sur les mots seulement. Résultat : bruit (« A premier un Pour premier là Il s' a Déplace »). Les vers obtenus ne forment pas non plus un texte.
 
 **Bilan honnête** : l'espace des extractions simples est épuisé. Aucune clé tirée du livre ne fait mieux que le rang 13 depuis la fin, et rien dans le livre ne désigne ce rang. La liste reste à ≈ 50 %, sans changement ; sa lecture « un mètre au nord du rocher » ≈ 40 %. Ce qui pourrait la valider n'est plus un calcul : c'est de voir sur place un rocher précédé des repères du dessin.
+
+## §457 — La Mare rouverte (réponse ambiguë) ; le tempo, suite : tout négatif (13 déc.)
+
+**La Mare** : l'utilisateur précise qu'il ne sait pas où est La Mare sur sa carte ; il voit seulement un chemin qui s'arrête sur le mot « Tour ». La Mare réelle est à 1,0 km à l'est-nord-est de la Tour (6,7 mm sur la carte) et à 350 m au sud du Bornet (2,3 mm). À cette échelle, le bout de route imprimé « sur le mot Tour » peut être le chemin de la Tour ou le chemin de la Mare : indécidable sans voir la carte. La Mare remise à ≈ 8 %, non fermée.
+
+**Tempo (l'utilisateur y croit)**. Essais du jour, en plus du §456 :
+1. Tempo de Jeu (5, 7, 7, 5, 5, 5, 4, 7, 5) comme rythme de sauts sur le texte continu (ordre du livre et de résolution, dans les deux sens, clé à l'endroit et à l'envers), puis dans chaque énigme séparément. Même chose avec les longueurs de vers d'En pleine terre (le « septième » dans l'ordre de résolution), de Du blanc au vert et de Poursuis (les deux « neuvièmes »).
+2. Rangs tirés d'En pleine terre (6, 6, 4, 6, 4, 6, 3, 5), des syllabes des vers de Jeu et d'En pleine terre, des strophes de Jeu (19, 15, 16 mots), des positions cumulées (5, 12, 19…), un rang par énigme.
+3. Tempo de Jeu appliqué vers par vers dans chaque énigme (mot n° k du vers i), depuis le début, depuis la fin, et en remontant les vers.
+Résultat : rien de lisible, nulle part.
+
+**Seule remarque qui sort du tempo** : Jeu commence par des vers de 5 et 7 mots et finit par des vers de 7 et 5 mots. Le poème a donc le même rythme « dans un sens comme dans l'autre », et 5 + 7 = 12 : dans les deux sens, le 13e mot est celui qui suit ces deux premiers vers (depuis la fin, c'est « rocher », dernier mot du vers 7). Cela rejoint « non pas depuis un an [12] » et l'arbre duodecim. C'est une justification du 13 trouvée après coup, comme les précédentes : ≈ 15 %.
