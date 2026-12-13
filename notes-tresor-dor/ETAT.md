@@ -60,7 +60,7 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - L'ancien croisement « rai + barre + cercle » au chemin de la Tour n'existe plus : le rai passe par Miolans et Yenne (§409), la barre venait de la portée à 5,7 cm.
 - Le texte ne décrit pas la marche. Comme en Haute-Savoie, elle doit venir du dessin (quatre repères dans l'ordre) puis de la super solution, à partir du dernier repère. Là-bas le lieu final était banal et à l'écart du chemin.
 - **Le Bornet, le chemin des Sérus et la crête du Mont Tournier (≈ 45 %, §436-446)** : lecture dans l'ordre du trajet et du dessin. (1) Demi-pas = Le Bornet, 3,3 cm sur la Michelin (hameau en 45,62776 / 5,69877) ; son four à pain, sur un bien de section (A 349), serait le symbole 1 (≈ 25 %, bouche non vue). (2) Du chemin des Sérus, « lève la tête » : la silhouette du Mont Tournier ressemble au symbole 2 (photo de l'utilisateur). (3) Le chemin des Sérus finit en cul-de-sac (45,63807 / 5,69777) à 320 m de la Pierre qui Vire (45,63705 / 5,70161), très ressemblante au symbole 3 ; idée de l'utilisateur : « s'arrête » = arête, la crête. (4) La dalle à rigole voisine, ou la carrière de la carte, pour le symbole 4. Limites : Pierre qui Vire sur une micro-parcelle privée, fréquentée, au bord d'un escarpement ; l'utilisateur n'est jamais monté là.
-- **La Mare (§455, ≈ 10 %)** : le chemin de la Mare, sur le GR 65 (chemin de Compostelle), s'arrête à la dernière maison du hameau, à 5,04-5,09 km de l'église ; ensuite un sentier en herbe descend à la croix des Rives. Hameau, terrains riverains tous privés ; présence de cette impasse sur la Michelin non vérifiée.
+- **La Mare (§455-456, fermée, ≈ 3 %)** (l'utilisateur : la Michelin n'y dessine pas d'impasse propre, seulement celle du mot « Tour ») : le chemin de la Mare, sur le GR 65 (chemin de Compostelle), s'arrête à la dernière maison du hameau, à 5,04-5,09 km de l'église ; ensuite un sentier en herbe descend à la croix des Rives. Hameau, terrains riverains tous privés ; présence de cette impasse sur la Michelin non vérifiée.
 - **Visite du 11 déc. au bout du chemin de la Tour** : rien de remarquable. Pas de rocher digne d'une fin de chasse, pas de lianes dans le bosquet, pas de borne (la borne IGN, disparue, était au bord d'une pente raide). Un mètre au nord du poteau tombe sur la route. Les fils électriques longent le chemin.
 - **Écartés après examen** : belvédère des Fils (falaise, fouillé), « la Montagne » au nord de Rochefort, Marcieux, source de la Lavanche, croix de Sasseigne, grotte de Mandrin, Val Guiers, tunnel de Dullin, croisements avec le GR 65. Le signal du Mont Tournier et la Pierre Chapautée sont écartés comme points où creuser (§351), pas comme repères.
 
@@ -79,11 +79,11 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 
 ## 5. Ce qui reste ouvert
 
-Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bornet / chemin des Sérus / crête ≈ 30-35 % ; La Mare ≈ 10 % ; Malbuisson ≈ 10 %. Aucun candidat ne réunit les trois critères : demi-pas, route qui s'arrête sur la Michelin, symboles reconnus sur place.
+Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bornet / chemin des Sérus / crête ≈ 30-35 % ; Malbuisson ≈ 10 %. Aucun candidat ne réunit les trois critères : demi-pas, route qui s'arrête sur la Michelin, symboles reconnus sur place.
 
 1. **Symbole 1** du dessin (bosse à flancs droits et sommet arrondi, ouverte en bas) : non identifié.
-2. **Route qui s'arrête sur la Michelin** : seule celle de la Tour est confirmée. À vérifier : un bout de route au sud-est du Bornet (La Mare, §455).
-3. **Super solution** (≈ 50 %) : la source du 13 n'est pas trouvée, et la liste des dix mots reste à « décrypter » (FAQ Q81).
+2. **Route qui s'arrête sur la Michelin** : seule celle de la Tour est confirmée. (La Mare vérifiée et fermée, §456).
+3. **Super solution** (≈ 50 %) : la source du 13 n'est pas trouvée (clés « tempo de Jeu » et « 73412 ⇄ 21437 » négatives, §456), et la liste des dix mots reste à « décrypter » (FAQ Q81).
 4. L'intérieur du four du Bornet (bouche non vue) ; la Pierre Historique de Mollard Rocher (aucune photo).
 5. La réponse des organisateurs aux quatre questions du 12 déc.
 

@@ -5483,3 +5483,14 @@ Lecture :
 - **À vérifier par l'utilisateur sur la Michelin** : y a-t-il un petit trait de route qui part vers le sud-est entre « Le Bornet » et la D 916 et qui s'arrête ?
 
 Images : `gr65_la_mare_plan.jpg`, `gr65_la_mare_ortho.jpg`.
+
+## §456 — La Mare fermée ; super solution : deux clés de plus, négatives (13 déc.)
+
+**La Mare (réponse de l'utilisateur à la question du §455)** : sur la Michelin, le seul bout de route au sud-est du Bornet est celui qui s'arrête sur le mot « Tour », c'est-à-dire le chemin de la Tour déjà connu. La carte ne dessine donc pas d'impasse propre à La Mare. La Mare ≈ 3 %, fermée. La seule route qui s'arrête au demi-pas sur la carte reste celle de la Tour de Conspectus.
+
+**Super solution, reprise**. Relecture de ce qui a déjà été fait avant tout essai (§154, §233, §243, §253, §333, §342, §371, §405, §414, §416) : rang fixe, rang par clé, lettres, vers, sauts sur le texte continu, entrelacements, ordre « extrêmes mélangés », essai à l'aveugle par trois agents. Deux clés n'avaient pas été appliquées telles quelles :
+
+1. **« Mon septième donne le tempo »** : les longueurs des neuf vers de Jeu (5, 7, 7, 5, 5, 5, 4, 7, 5 mots) prises comme rangs, un par énigme (dix énigmes, ou neuf en sautant l'énigme codée comme en Haute-Savoie, ou neuf en sautant Jeu), ordre du livre et de résolution, depuis le début et depuis la fin, clé à l'endroit et à l'envers ; mots, puis vers entiers. Résultat : bruit (« la trace la monde l' flèche d' hors sa ton », « Jusqu' quitteras de l' commence pas… »).
+2. **Dessin de Jeu « 73412 » lu avec les deux flèches de la page 16** (→ 73412, ← 21437 : dix chiffres, dix énigmes), et les variantes 21437 + 73412, 73412 deux fois, 21437 deux fois ; rang de mot ou rang de vers ; première moitié depuis le début et seconde depuis la fin, et inversement ; deux ordres. Le §… ligne 1192 l'avait testé sur les mots seulement. Résultat : bruit (« A premier un Pour premier là Il s' a Déplace »). Les vers obtenus ne forment pas non plus un texte.
+
+**Bilan honnête** : l'espace des extractions simples est épuisé. Aucune clé tirée du livre ne fait mieux que le rang 13 depuis la fin, et rien dans le livre ne désigne ce rang. La liste reste à ≈ 50 %, sans changement ; sa lecture « un mètre au nord du rocher » ≈ 40 %. Ce qui pourrait la valider n'est plus un calcul : c'est de voir sur place un rocher précédé des repères du dessin.
