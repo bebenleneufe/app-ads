@@ -4890,3 +4890,28 @@ Déjà noté au §85 (7 déc.) : le rai Grande Casse → Miolans porte La Forest
 - Lecture inchangée (§340-341) : « Quatre tracent le chemin [les quatre symboles du dessin] : arbre à lianes, toit (ou « au »), rocher. Nord, un mètre. » Le dernier repère est un rocher (symbole 3, le bloc) ; le symbole 4 (un creux) serait le trou, à un mètre au nord.
 - Plausibilité relevée : la liste est la super solution ≈ 50 % (au lieu de « non validée ») ; lecture « un mètre au nord du rocher » ≈ 40 %.
 - Ce qui manque n'est plus une méthode d'extraction, c'est le terrain : où se suivent, dans l'ordre, une chose en arche, une butte, un bloc rocheux.
+
+## §415 — Le sentier de la crête du Mont Tournier, repris (13 déc.)
+
+Déjà étudié : §107-111 (7 déc.) et §348-351 (11 déc.). Images du jour : `mont_tournier_plan.jpg` (Plan IGN), `mont_tournier_lidar.jpg` (relief LiDAR).
+
+**Faits**
+- **Ordre des curiosités sur le sentier balisé, du nord au sud** (compte rendu Valromey Rando, mai 2013, photos légendées dans l'ordre de la marche) : Pierre Chapautée → signal du sommet → Pierre qui Vire → dalle à rigole et banc → descente et sortie du bois.
+- **Photos de 2013** (donc en place avant 2021) :
+  - Pierre Chapautée : rocher moussu en forme de cloche, ≈ 1 m, posé seul sur un replat de terre en sous-bois, au bord du sentier, petit panneau en bois ;
+  - sommet : butte basse de rochers portant un grand trépied métallique (le signal) ;
+  - Pierre qui Vire : bloc de ≈ 2 m, à facettes, plus large en haut, sur un petit socle, au bord d'un point de vue vers l'ouest, herbe autour ;
+  - juste à côté : une dalle calcaire traversée par une rigole rectiligne, et un banc en bois.
+- **Position de la Pierre qui Vire corrigée** : 45,63705 / 5,70161 (OSM, confirmé par le Plan IGN et le LiDAR : sommet d'un petit escarpement tourné vers l'ouest). L'ancienne coordonnée de nos notes (45,63916 / 5,70362, §109) était fausse. Elle est à 440 m au sud-ouest du sommet et à 220 m de la croix de la Dronière, où passe la route du Mont Tournier.
+- **Terrain** : Pierre Chapautée, sommet et croix sont dans la forêt communale (parcelles A 4 et A 1840, commune de Saint-Maurice-de-Rotherens). La Pierre qui Vire est sur une petite parcelle A 103 (880 m², absente du fichier des personnes morales, donc privée), entourée de terrain communal (A 2 à 10 m au nord, A 4 au sud).
+- **Distances depuis l'église de Rochefort** : croix de la Dronière 6,08 km (4,05 cm) ; Pierre qui Vire 6,29 km (4,19 cm) ; sommet 6,57 km (4,38 cm). Aucun demi-pas (3,33 ou 2,85 cm).
+- Sur le Plan IGN, la route du Mont Tournier ne s'arrête pas à la croix : elle continue vers le col. Le chemin des Sérus, à l'ouest, finit en sentier.
+
+**Déductions**
+- Les quatre symboles se retrouvent dans l'ordre exact du sentier, du nord au sud : 1 (une cloche dans un cadre) = Pierre Chapautée ; 2 (butte basse) = le sommet ; 3 (bloc à facettes) = Pierre qui Vire ; 4 (trait avec un creux) = la dalle à rigole. Le 3 est très ressemblant, le 4 et le 2 bons, le 1 moyen. Nouveau par rapport au §109 : la Chapautée en n° 1 (et non en n° 2, ce que l'utilisateur avait refusé à juste titre : elle est aussi haute que large). Le dessin représente ce sentier ≈ 35 %.
+- Avec « …rocher. Nord, un mètre » :
+  - rocher = Pierre qui Vire : point de vue fréquenté, micro-parcelle privée, bord d'escarpement. Contraire aux règles (≈ 5 %) ;
+  - rocher = Pierre Chapautée : terre meuble, plat, communal, mais curiosité signalée au bord du sentier (≈ 10 %, refusé par l'utilisateur, §351).
+- Obstacle principal : ce sentier n'est à aucun demi-pas de Rochefort, et aucune route ne s'y arrête sur le Plan IGN.
+
+**À vérifier sur la Michelin** : comment la route du Mont Tournier et le col sont dessinés ; une route s'y arrête-t-elle ; à combien de cm de Rochefort.
