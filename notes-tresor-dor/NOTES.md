@@ -6211,3 +6211,23 @@ Question : « est-ce qu'une borne arrête une route ? »
 - Jamais vue en photo ; forme réelle inconnue (flancs, dissymétrie).
 
 **Estimations** : symbole 2 = silhouette du Mont Tournier vue du GR ≈ 8 % ; vue du chemin des Sérus ≈ 20 % (mais hors du GR) ; symbole 2 = le mollard au bord de la piste ≈ 15 %. La chaîne de la crête reste à ≈ 28 %.
+
+## §494 — Le trajet par le chemin de Compostelle, du four du Bornet à la Pierre qui Vire, pas à pas (13 déc.)
+
+Question de l'utilisateur : « et si on prend le chemin de Compostelle ? » Distances le long du GR 65 depuis le point du chemin le plus proche du four (le four est à 64 m de côté), altitudes d'après le relief de l'IGN.
+
+| Distance | Altitude | Ce qu'on a |
+|---|---|---|
+| 0 m | 710 m | Le Bornet : le four (symbole 1 ?), à 64 m du chemin ; on marche d'abord vers le nord-ouest par le chemin du Moyon |
+| 230 m | 715 m | fin du goudron au Borgey ; la piste part au nord-est (cap 40°) |
+| ≈ 400 m | 727 m | **la petite butte ronde (mollard)** au bord de la piste, à une trentaine de mètres ; la piste la contourne (symbole 2 ?) |
+| 400 à 700 m | 727 → 738 m | la piste monte doucement entre des prés et d'autres bosses rocheuses plus grandes |
+| 700 à 1 000 m | 738 → 767 m | plein nord, entrée en forêt |
+| 1 130 m | 778 m | croix de la Dronière ; forêt communale à partir d'ici |
+| 1 330 m | 803 m | amorce de 26 m vers l'ouest : banc, dalle à rigole (symbole 4 ?), Pierre qui Vire (symbole 3 ?) |
+
+- Total : **1,33 km, 93 m de montée**, une vingtaine de minutes.
+- Dans cet ordre de marche on rencontre : four, butte, puis, à dix mètres l'un de l'autre, la dalle et la pierre. Les quatre objets sont dans l'ordre du dessin, à l'inversion près des deux derniers.
+- Sur ce trajet le Mont Tournier n'est pas un repère visible (§493) : c'est le mollard qui tient le rôle de la butte.
+- Chaque objet est au bord du chemin, sans détour, ce qui correspond à l'usage de la Haute-Savoie (repères le long de la marche).
+- Reste inconnu : la forme de la bouche du four, l'aspect réel du mollard (jamais vu en photo).
