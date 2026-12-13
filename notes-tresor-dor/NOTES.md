@@ -5633,3 +5633,13 @@ Image : `la_roche_plan.jpg` (jaune : A 964 ; rouge : A 963 ; pointillé : GR 65)
 - Rien ne change dans l'estimation (≈ 10 %).
 
 Carte de situation de « la Roche » par rapport à la Tour, Mauchamp, le village et Le Bornet : `la_roche_situation.jpg` (contour rouge). Point à coller dans Google Maps : 45.6125, 5.6950.
+
+## §466 — « la Roche » : trop pentue (remarque de l'utilisateur vérifiée, 13 déc.)
+
+- Utilisateur : de souvenir, il y a un gros dénivelé, presque une falaise, autour de Mauchamp.
+- Vérifié sur le modèle de terrain de l'IGN (grille de 25 m) :
+  - A 964 : pente médiane 50 %, 50 points sur 54 au-dessus de 40 %, aucun sous 20 % ; altitudes 556 à 645 m ;
+  - A 963 : pente médiane 31 %, 12 points sur 52 au-dessus de 40 %, 5 seulement sous 20 % (coin nord-est et est, près de la ferme) ; altitudes 547 à 616 m ;
+  - à l'ouest et au sud-ouest des deux parcelles, pentes de plus de 60 % (les barres de « Sous la Roche »).
+- Vianey écrivait « pentu sans être abrupt » : c'est vrai au sens où ce n'est pas une falaise, mais la règle de l'utilisateur exclut les pentes raides.
+- Conclusion : « la Roche » ramenée à ≈ 3 %. Seul le coin nord-est de A 963 (≈ 45,6128-45,6132 / 5,6955-5,6962) est praticable, à 100 m d'une ferme et hors du demi-pas.
