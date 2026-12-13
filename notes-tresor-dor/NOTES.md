@@ -5097,3 +5097,17 @@ Image : `butte_cupied_lidar.jpg` (LiDAR agrandi quatre fois).
 **Déductions**
 - La butte rocheuse ne peut pas être l'endroit où creuser (terrain privé, règlement art. 8). Elle peut au mieux servir de repère visible depuis le sentier (≈ 10 %).
 - Le seul terrain public du secteur traversé par l'itinéraire balisé est le bois communal de La Broche, entre la Tour et le poteau « Le Terrailler ». C'est là qu'une cache respecterait à la fois le règlement et le modèle de Haute-Savoie (un poteau de randonnée, des repères le long du sentier, quelques mètres à l'écart).
+
+## §425 — Bois communal de La Broche (A 907) : pentes (13 déc.)
+
+**Faits (RGE ALTI, grille de 20 m sur toute la parcelle)**
+- Presque tout le bois est un versant raide : 20 à 65 % de pente. Autour du poteau « Le Terrailler » : 25 à 35 %. La moitié sud, vers la Tour : 45 à 65 %.
+- Seule zone douce : **le haut du bois, sur son bord est, vers 45,6220 / 5,6869 (726 m d'altitude)** : deux points à 8-10 %, entourés d'une bande à 13-20 % d'environ 60 m sur 80. C'est le rebord du plateau, là où le bois touche les champs, près de l'inscription « la Broche » du Plan IGN.
+- Ce replat est à 5,2 km de l'église de Rochefort, à 360 m de la Tour, à 340 m de la fin de la piste du Terrailler et à 100 m de l'endroit où le sentier haut (celui qui part de la fin de la piste et longe la lisière) entre dans la parcelle communale (45,6229 / 5,6871).
+- Le sentier balisé Tour → bifurcation du Terrailler, lui, court à flanc dans la partie raide.
+- Rendu LiDAR du bois avec le contour de la parcelle : non obtenu (serveur IGN en délai dépassé).
+
+**Déductions**
+- Le bois de La Broche ne convient pas dans son ensemble : la règle « pas de pente raide » l'élimine, sauf son rebord supérieur est.
+- Terrains publics plats du secteur, au total : les prés et taillis communaux autour de la Tour (A 880, 881, 882, 885, 887, 888, 1686, déjà parcourus le 11 déc.) et ce rebord haut de La Broche (non parcouru). Tout le reste, entre le carrefour des Rives, Cupied et le poteau « Le Terrailler », est privé ou en pente.
+- Plausibilité du rebord haut de La Broche : ≈ 10 %. Rien ne le désigne précisément ; il est seulement le dernier terrain public plat non vu.
