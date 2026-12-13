@@ -5710,3 +5710,19 @@ Images : `rivoire_carriere_plan.jpg`, `rivoire_carriere_lidar.jpg`, `rivoire_car
 - Contre : c'est en bord de route, pas au bout d'une « aventure pédestre » ; une carrière qui sert de dépôt n'a rien d'un lieu agréable, et creuser sur un carreau de roche est impossible (il faudrait le remblai ou le bord) ; fronts de taille = petites falaises ; rien n'indique que la Michelin l'imprime (FAQ : la route qui s'arrête doit y être, pas la carrière).
 - Estimation : ≈ 7 %. Elle vaut surtout comme repère possible (symbole 4) sur un trajet à pied qui descendrait de Mauchamp ou du village par le GR 65, pas comme lieu de cache.
 - À vérifier par l'utilisateur : Street View au virage de la route de Saint-Maurice (≈ 45.6079, 5.6983) ; la forme du passage du ruisseau sous la route.
+
+## §471 — Le passage du ruisseau des Rives sous la route, près de la carrière (13 déc.)
+
+**Faits**
+- OSM : le ruisseau des Rives passe sous la D 42 (route du Mont Tournier, qui devient route de Saint-Maurice 250 m plus à l'ouest) dans une **buse de 9 m** (tunnel = culvert), en **45,60840 / 5,69940**. C'est un passage busé sous le remblai de la route, pas un pont.
+- La piste de la carrière quitte la route 115 m plus à l'ouest (45,60796 / 5,69799) et monte sur 245 m jusqu'au carreau.
+- Distances : 3,42 km de l'église de Rochefort ; 1,56 km à vol d'oiseau du bout du chemin de la Tour.
+- Foncier autour de la buse : A 1453 (1,1 ha) en amont, A 1451 (850 m²) et B 117 en aval : **tout privé**. Seule l'emprise de la route est publique. Le communal (carrière) commence à l'ouest.
+- Aucune photo de rue libre : Panoramax ne couvre que la route du Mollard (13 photos, à plus de 170 m). La D 42 est une route départementale ; Google Street View la couvre sans doute.
+- Rappel : en Haute-Savoie, le lieu final était banal, avec un ruisseau, des buses et une borne.
+
+**Lecture**
+- Une buse dans un mur de tête (une ouverture dans un rectangle de maçonnerie) est une forme possible pour le symbole 1. Mais je n'ai aucune image de celle-ci ; l'utilisateur a déjà refusé deux ouvertures trop rondes (four des Rives, pont de Téloncin), et une buse en ciment est en général un cercle parfait.
+- Terrain privé des deux côtés, bord de départementale : pas un lieu de cache. Au mieux un repère (symbole 1) avant la carrière (symbole 4) ; mais alors les symboles 2 et 3 devraient se trouver entre les deux, sur 115 m de route : rien de tel sur les images.
+- Estimation : repère voulu ≈ 4 %.
+- À voir par l'utilisateur sur Street View : 45.6084, 5.6994 (la buse) ; 45.6080, 5.6980 (l'entrée de la piste de la carrière).
