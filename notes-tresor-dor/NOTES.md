@@ -7931,3 +7931,11 @@ Message décodé : « Ici le premier a laissé sa trace. Tu le trouveras et ne l
 - Appui principal : Droit au but (page 13, 13 lignes, maximum des dix énigmes ; « dans un sens comme dans l'autre » ; flèches du Prélude utiles à la super solution, FAQ). Déclencheur voulu ≈ 35-55 %.
 - Désaccord sur un point : Muse écarte les rangs > 19 parce que le corps le plus court (message décodé de l'énigme 5, ≈ 20 mots) laisse un trou. Or en Haute-Savoie, l'énigme 10 « Proche de l'aulne » comptait moins de 41 mots et était simplement sautée (solution officielle, ligne 717). Un trou n'invalide donc pas un rang.
 - Estimations : extraction voulue ≈ 40 % ; lecture exacte ≈ 30 % ; point de terrain identifiable sans rocher unique < 15 %.
+
+## §598 — Relecture de ChatGPT sur le résumé (14 déc.) : réponses
+- **Pas** : 8 km mieux dérivé (80 → 8,0) — d'accord.
+- **En pleine terre, distance C – trière = 2 pas (FAQ)** : déjà exploité. La trière = le vapeur de Grésy (Inventa), donc C est à 2 pas de Grésy : 16 km (Saint-Jean-d'Arvey, 15,8 km) ou 20 km (Mont Saint-Michel, 19,6 km). Chaque pas a son C ; la distance seule ne tranche pas (§569-574). Ce qui départage, c'est la qualité du milieu : Le Sire (pas ≈ 10 km) bien meilleur que rien d'imprimé (8 km). C'est en fait l'appui principal du pas de 10 km.
+- **Cadran de Rochefort** : l'étoile à 17 h 55 est attestée par la plaquette de la communauté de communes (2012), dont la réponse imprimée en miroir dit : « Une étoile est placée à 17h55. Un clin d'œil à l'enlèvement du célèbre contrebandier Mandrin » (§234). Fait établi.
+- **FAQ « pas besoin de se rendre près de monuments religieux »** : objection valable si le demi-pas part de l'église. Réponse partielle : on mesure depuis l'église sur la carte, on n'y va pas ; mais le point de départ (église ou château) n'est pas fixé par le texte.
+- **Pourcentages** : remarque juste ; ce sont des estimations subjectives, pas des probabilités issues d'un modèle (sauf les tests de hasard chiffrés par simulation, §518, §584).
+- **Super solution, « deux extractions à corriger »** : non précisées par ChatGPT (probablement « toi / au » selon le comptage de « 21.53 », et « n' » compté à part).
