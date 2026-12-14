@@ -6475,3 +6475,11 @@ Déductions :
 - Le seul lieu public et naturel accessible est le bois « Aux Vorgers ». Il est légal et creusable.
 - Contre : aucun vers ne mène de l'aire à ce bois (ni direction, ni distance, ni repère) ; l'« aventure pédestre » commencerait par 640 m de route départementale ; pas de rocher, pas de butte, pas de point de vue pour les symboles ; « lieu sympa » douteux (zone d'activités, autoroute à 400 m) ; lit majeur d'une rivière pour un coffre enterré à 50 cm.
 - Val Guiers redescend de ≈ 12 % à **≈ 6 %**. Ce qui reste solide du §504 est la direction (coquille dorée, azimut de Compostelle), pas ce lieu.
+
+## §506 — Le « lieu sympa » n'est plus un critère (utilisateur, 14 déc.)
+
+- L'utilisateur : « lieu sympa, c'est moi qui l'ai dit et j'avais peut-être tort ». Le principe du §370 venait de lui, pas des organisateurs ni de la FAQ.
+- Fait qui va dans son sens : en Haute-Savoie, le lieu final était banal (un ruisseau, deux buses en béton, une borne, à l'écart du chemin ; §413).
+- Conséquence : ne plus écarter ni abaisser un lieu parce qu'il est laid, bruyant ou sans intérêt. Les lieux écartés au §370 pour cette seule raison sont à rouvrir : tunnel de Dullin, source de la Lavanche, Marcieux, Val Guiers.
+- Val Guiers (§505) : l'argument « zone d'activités, autoroute » tombe. Les autres restent (aucun vers ne mène de l'aire au bois, pas de repère pour les symboles, lit majeur). Estimation ramenée à ≈ 9 %.
+- La buse du ruisseau des Rives sous la D 42 (§471) et la carrière de Rivoire (§469) ressemblent davantage au précédent de Haute-Savoie qu'un belvédère ; leurs autres défauts (terrains privés autour de la buse, carrière en service) demeurent.
