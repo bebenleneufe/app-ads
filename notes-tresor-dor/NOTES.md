@@ -7821,3 +7821,12 @@ Méthode nouvelle : deux résolveurs n'avaient accès qu'au livre, aux dessins, 
 - **« Petite Berge » et « Grande Berge » ne sont PAS imprimées** : la lecture du vers « Pars de la petite ou de la grande » par les Berges perd beaucoup (l'auteur travaille sur la Michelin).
 - Imprimés à ≈ 3-4 cm du barrage : « La Gittaz » (hameau, chapelle), « Col du Bonhomme », « Col de la Croix du Bonhomme » (refuge), GR 5 et TMB. Deux noms « Bonhomme » : candidat faible pour « les pantins » (rien de physique établi).
 - « La petite ou la grande » pourrait renvoyer ici à la petite / grande randonnée (GR 5, TMB, §526) ; générique.
+
+## §583 — Chaîne consolidée de « Muse » (14 déc.) : vérification
+- **« Suivre la ligne fa de la Gittaz vers l'ouest : Gittaz → Charbonnières → Miolans »** : géométriquement impossible. Une ligne de portée est parallèle à la flèche ; la Gittaz est à +24,0 km (NE), Charbonnières / Aiguebelle à −4,55 km et Miolans à −5,12 km (SO). Dans la convention de Muse (sol sur la flèche), la Gittaz est sur la ligne du fa aigu, Charbonnières et Miolans dans l'interligne du fa grave : deux fa à une octave d'écart, pas une même ligne. Et l'IS 14 veut Miolans = mi (§580).
+- **Berges** : non imprimées sur la Michelin (photo, §582).
+- **Inventa** : Muse lit 4.5.6 = Cancer, Lion, Vierge (maîtres : Lune, Soleil, Mercure). Notre lecture (liste latine des constellations : Aquarius, Aquila, Ara) aboutit aussi à Mercure / 80. Sans effet.
+- **Saint-François-de-Sales sur la flèche** (0,55 km) : déjà noté (§545-546, §571). Lien Sade / Sales : François de Sales est patron des sourds (« oreille percée ») — lecture trouvée après coup, à garder en note seulement.
+- **Droit au but** : Malbuisson déjà examiné (§451-453, ≈ 10 %), grotte de Mandrin écartée (§3, ETAT) ; « parking de Dullin à 4,00 km » non vérifié.
+- **Super solution** « 50 m à l'azimut 143° » : invérifiable sans repère.
+- Bilan : la seule nouveauté solide de Muse reste la Gittaz (§581-582) ; le reste de la chaîne repose sur sa portée, qui échoue à l'IS 14.
