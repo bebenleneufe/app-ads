@@ -6419,3 +6419,19 @@ Principe (§98) : un cap divisé par 30° donne une heure de cadran ; 9 h = oues
 - Estimations revues : « 11 = l'heure de la fin » ≈ 5 % (au lieu de 12 %) ; « le 13 vient de 143 » ≈ 8 % ; la fin donnée par une heure ≈ 10 %.
 - Conséquence : la liste des treizièmes mots ne tient que par son contenu (quatre, chemin, rocher, n', un, maître…), pas par une règle établie. Liste = super solution ≈ 50 %. S'il existe, comme en Haute-Savoie, un énoncé en clair qui donne le rang, nous ne l'avons pas reconnu.
 - Le seul nombre que les organisateurs ont eux-mêmes mis de côté « en deuxième lecture » est celui de l'erratum : « Ne brules pas encore tes L.L 21.53 ». Tous les essais faits avec lui ont échoué (lignes 1368, 2415).
+
+## §503 — Le 21.53 de l'erratum, repris (14 déc.)
+
+**Ce qu'on sait (relu : lignes 231, 1459-1470, 1517, 1659, 2415)**
+- Texte : « Réchauffe-toi au soleil / Mais sois prudent / Ne brule pas encore tes Ailes / 21.53 ». Erratum officiel : il faut lire « Ne brules pas encore tes Ailes » ; « en deuxième lecture, voici un indice : Ne brules pas encore tes L.L 21.53 ».
+- La phrase fautive a 25 lettres : c'est la grille 5 × 5 (NEBRU / LESPA / SENCO / RETES / AILES) qui décode le dessin de l'énigme (25.33.43.21.52.25 = ANTLIA). Dans cette grille, **21 = L et 53 = L** : « tes L.L » = « tes ailes ». Le nombre se décode lui-même et confirme la grille.
+- Sur le forum, zarquos (qui valide les bonnes pistes) : « juste un coup de pouce de l'auteur, pas sûr qu'il faille s'attarder là-dessus ».
+- Déjà essayé sans résultat : 21e et 53e mots, lettres et vers de chaque énigme, dans les deux sens ; 21.53 comme clé répétée ; vocabulaire télégraphique (21-53 = « affaissement », 53-21 = « arriver ») ; lecture colonne-ligne de la grille (E.O) ; L.L = 50.50 ; L.L = initiales d'un lieu (La Léchère, écartée).
+
+**Essais du jour**
+- 21,53 comme distance (21,53 km, ou 21,53 cm = 32,3 km) et comme cap (21,5° ou 215,3°) entre 17 lieux du parcours, soit 136 paires : huit rapprochements à moins de 0,35 km ou 1° (Grésy – village de Saint-Maurice 21,50 km ; Grésy – parking des Fils 21,28 km ; Le Sire – Tour 21,56 km ; Le Bornet → Mont Tournier cap 20,6°…). C'est le nombre attendu par hasard pour autant d'essais ; aucun ne se détache.
+
+**Conclusion**
+- Le 21.53 a un emploi complet et suffisant : il valide la grille par le jeu de mots « L.L = ailes ». « Pas encore » et « en deuxième lecture » se comprennent ainsi : on ne peut le lire qu'une fois la grille construite.
+- Ce n'est donc pas l'équivalent de « Diaphane vaudra 41 » : il ne reste pas sans emploi après la résolution de son énigme. Rôle dans la super solution ≈ 5 %.
+- Le livre de Savoie ne contient, à ma connaissance, aucune phrase « reliquat » du type de la Haute-Savoie (un énoncé chiffré qui ne sert à rien dans son énigme). Les deux seuls énoncés sans emploi établi restent « 143 journées précisément » (mais 143 sert : Sade) et la fin de l'énigme 9 (« Des indices… la bonne voie »).
