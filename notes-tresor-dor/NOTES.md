@@ -6993,3 +6993,20 @@ Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versi
 2. Dans un rayon de 3 cm autour de ce point : un point de vue, un télégraphe ou un triangle de sommet est-il imprimé sur le tireté du GR 5 ?
 3. Le long du trait Grésy → Mont Saint-Michel : combien de fois coupe-t-il des tirets verts, et ont-ils l'aspect de la voie verte de la légende ?
 4. La règle posée de la Grande Casse à Miolans touche-t-elle le symbole de château d'Aiguebelle (Charbonnières) ?
+
+## §532 — Ce qui est à 16,0 cm du soleil ; Aiguebelle sur le rai (utilisateur, 14 déc.)
+
+**Mesures de l'utilisateur**
+- À l'équerre de la flèche depuis la Grande Casse, à 16,0 cm (trois pas de 8 km) : **Le Bourget** (Villarodin-Bourget). Un symbole de **point de vue** est imprimé au niveau de **l'Orgère**.
+- La règle Grande Casse → Miolans passe sur Aiguebelle : l'utilisateur l'a déjà dit de nombreuses fois (§72, §139, MESURES « il traverse Aiguebelle »). Ajouté à la liste de ETAT des faits à ne plus redemander. (MESURES du 8 déc. notait par ailleurs qu'aucun symbole de château n'est imprimé à Aiguebelle, Charbonnières ayant été rasé.)
+
+**Faits (OSM)**
+- Le point à 3 × 8 km (45,2121 / 6,6901) est à 20 m d'un sommet nommé **« Rocher des amoureux »** (butte rocheuse au-dessus du Bourget, ≈ 1 160-1 180 m) ; Le Bourget (poteau, 1 160 m) à 0,54 km ; une croix à 0,46 km.
+- L'Orgère : alpage et « Porte de l'Orgère » (entrée du Parc national de la Vanoise, 1 935 m), à 2,3 km du point ; le point de vue OSM le plus proche est à 3,0 km (45,2301 / 6,6618), à 0,74 km du GR 55. Le télégraphe du Plan de l'Ours est à 2,4 km de ce point de vue.
+
+**Déductions (avec prudence : le §531 rappelle que tout point de cette vallée a un nom à moins de 0,5 km)**
+- « Retrouve ton arc » : le point de 16,0 cm tombe sur le versant, au-dessus de la rivière ; l'Arc est à 16,4 cm (calcul) ou 16,5 cm (règle).
+- « Non loin de toi les pantins » : télégraphes à 2,9 km (Courberon) et 3,65 km (Plan de l'Ours).
+- « Va au sommet de la colline » : le Rocher des amoureux, butte au point même d'arrivée, est un candidat ; mais il a été trouvé sur OSM après coup et n'est sans doute pas imprimé sur la carte.
+- « Admire la vue, profite du paysage » : le point de vue imprimé de l'Orgère, sur le sentier qui monte de Modane vers la Vanoise, à 2,3 km du Plan de l'Ours. C'est un élément imprimé sur la carte, ce qui manquait à la lecture « Modane » (§531).
+- Lecture « Modane » : ≈ 36 % (au lieu de 33) ; pas de 8 km ≈ 40 %.

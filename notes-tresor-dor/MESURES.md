@@ -109,3 +109,5 @@ Ne jamais mélanger ces deux repères.
 - Navette, Naves et Grand-Naves : à environ 1, 2 et 3 cm du trait de la flèche (utilisateur, 14 déc.). Petit-Cœur et Grand-Cœur : à côté du trait.
 - Sur la Michelin, « GR 5 » est imprimé au-dessus (au nord) de Modane ; l'utilisateur n'en voit pas d'autre dans le secteur, sans certitude (caractères très petits) (14 déc.).
 - Grésy → Saint-Jean-d'Arvey : 10,5 cm (calcul 10,6). À 5,25 cm de Grésy sur ce trait : un trait vert en pointillé qui va du nord au sud (utilisateur, 14 déc.). Identifié par calcul : limite du Parc naturel régional du Massif des Bauges (à 90 m du milieu exact).
+- Depuis la Grande Casse, à l'équerre de la flèche, à 16,0 cm : Le Bourget (Villarodin-Bourget). Un symbole de point de vue est imprimé au niveau de l'Orgère (utilisateur, 14 déc.).
+- Rappel de l'utilisateur (14 déc.), confirmé « dix fois » : la règle Grande Casse → Miolans passe sur Aiguebelle. NE PLUS LE DEMANDER.
