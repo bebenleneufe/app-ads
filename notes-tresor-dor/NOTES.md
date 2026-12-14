@@ -7939,3 +7939,12 @@ Message décodé : « Ici le premier a laissé sa trace. Tu le trouveras et ne l
 - **FAQ « pas besoin de se rendre près de monuments religieux »** : objection valable si le demi-pas part de l'église. Réponse partielle : on mesure depuis l'église sur la carte, on n'y va pas ; mais le point de départ (église ou château) n'est pas fixé par le texte.
 - **Pourcentages** : remarque juste ; ce sont des estimations subjectives, pas des probabilités issues d'un modèle (sauf les tests de hasard chiffrés par simulation, §518, §584).
 - **Super solution, « deux extractions à corriger »** : non précisées par ChatGPT (probablement « toi / au » selon le comptage de « 21.53 », et « n' » compté à part).
+
+## §599 — Seconde relecture de ChatGPT (14 déc.)
+- Des paroles en l'air : ChatGPT retire son objection (« trace » est bien le 13ᵉ mot depuis la fin).
+- Le feu sous la glace : son tableau est décalé d'un mot. Comptage depuis la fin, texte du livre : (1) 21.53, (2) Ailes, (3) tes, (4) encore, (5) pas, (6) brule, (7) Ne, (8) prudent, (9) sois, (10) Mais, (11) soleil, (12) au, (13) **toi**, (14) Réchauffe. → « toi » si 21.53 = 1 mot ; « au » si 21.53 = 2 ; « Réchauffe » si 21.53 n'est pas compté (déjà au §… ligne 2558).
+- « n' » compté à part : précédent officiel (« l' » extrait en Haute-Savoie, Premier rayon).
+- Rochefort / 17 h 55 : ChatGPT considère Poursuis comme acquis.
+- Dérivation du pas de 10 km : existe (ETAT) : « à la cinquantaine » = km 50 de la flèche de 80 km ; il reste 30 km ; « déplace le séparateur » : 30 → 3,0 = trois ; « en trois pas » → pas = 10 km. Part bien du pas de géant (IS 10) et donne un rôle à la cinquantaine. ChatGPT ne la connaissait pas.
+- Le Sire vérifié : hameau à 9,77 km de Grésy, 0,22 km du trait Grésy – Mont Saint-Michel (milieu exact 9,80 km) ; mot « Sire » coupé par le trait à 6,6 cm (règle).
+- « 50 → 5,0 » (pas de 5 km) : envisagé au début (ligne 256), non retenu (l'IS 10 part du pas de géant).
