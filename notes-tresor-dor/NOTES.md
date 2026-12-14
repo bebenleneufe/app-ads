@@ -7858,3 +7858,10 @@ Méthode nouvelle : deux résolveurs n'avaient accès qu'au livre, aux dessins, 
 - Objections : (1) l'Espérance sert déjà à Jeu (« Plein d'espoir… elle t'attend ») : l'auteur l'utiliserait deux fois pour deux énigmes ; (2) Pas à pas ne mène pas géométriquement à Miolans (km 24,7, 5,1 km au SO de la flèche ; ni km 50, ni trois pas) ; (3) pas de pantins physiques à Miolans ; (4) Miolans et Charbonnières dans le même interligne (−5,12 et −4,55 km) : déjà noté (ligne ≈ 1070).
 - Tour de Bérold à 26,7 km du km 50 (pas de 9 km) : déjà noté (§520, §538 ; ≈ 12 %).
 - Estimation : ≈ 5 %. Ne change pas le classement.
+
+## §588 — Nouvelle suite de « Muse » (14 déc.) : vérifications
+- **Pantins = Sade et son valet (cachots de l'Espérance)** : contraire à la FAQ (les pantins « existent de manière physique ») et à la règle de l'utilisateur. Construction « 3 pas le long de la flèche, puis ≈ 5 km (50 → 5,0) à l'équerre → Miolans » : Miolans est au km 24,7, à 5,12 km ; résidu ≈ 0,8 km, hors tolérance ; « retrouve ton arc » sans objet. ≈ 3 %.
+- **Rai Grande Casse → ruines de Charbonnière prolongé** (calcul, OSM) : château Thomas II à 0,37 km (80,3 km du soleil = 10 pas de 8 km) ; **Signal du Mont du Chat / tour hertzienne TDF à 0,62-0,63 km** (Muse : 0,29 km, non retrouvé ; un petit mât de 20 m est à 0,21 km) ; sommet du Mont du Chat (IGN) 0,64 km ; Dent du Chat 1,3 km. Lecture X-B-A du dessin (A Aiguebelle, B Le Bourget, X le Signal) : B est dans la tolérance, X un peu au-delà. À rapprocher de la lecture « zarquos » (§3439 : Dent du Chat, Molard Noir, Pierre Gravée, Signal TDF = « lui a donné sa voix »).
+- **Méry sur la ligne mi à 0,19 km** : dépend de la portée de Muse (échec IS 14, §580) ; Méry est à 0,77 km du milieu Grésy – Chambéry (§586).
+- **Droit au but / super solution** : Muse ne conclut pas (pas de bout de route unique ; « 50 m à 143° » conditionnel).
+- Bilan : rien qui change les estimations. Le seul fait géométrique nouveau reste l'alignement Grande Casse – Charbonnière – Thomas II (0,37 km), avec le Signal du Mont du Chat à 0,63 km plus loin.
