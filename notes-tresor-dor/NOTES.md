@@ -6738,3 +6738,37 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Estimations : 8 km ≈ 30 % ; 10 km ≈ 25 % ; 8,55 km ≈ 15 % ; 4 km ≈ 5 % ; autre ≈ 25 %.
 
 **Ce qui reste à trancher, dans l'énigme 4 elle-même** : d'où partent les trois pas (« la cinquantaine » ou le soleil) et où sont les pantins réels.
+
+## §520 — Les trois pas : d'où partent-ils ? Profil de l'Arc et postes Chappe de Maurienne (14 déc.)
+
+**Source nouvelle** : article du Département de la Savoie sur le télégraphe Chappe en Haute-Maurienne (extraits dans `sources/telegraphe_chappe_haute_maurienne_patrimoines_savoie_extrait.txt`). Postes de la direction de Turin, 7e division : **Montvernier, Mont-Denis, Valloire, Orelle, Saint-André, Aussois, Sardières** ; côté Lyon, jusqu'à Montgellafrey. Hors toponymes (fort du Télégraphe à Valloire, pointe du Télégraphe à Mont-Denis), aucun vestige n'était connu avant 2002 ; vestiges localisés : Mollard Fleury, Plan de l'Ours, Courberon, la Turra, la Buffaz. Les trois premiers sont restaurés et visitables : ce sont les seuls « pantins » qui « existent physiquement » en Savoie.
+
+**Fait : écart de la rivière Arc à la flèche, à l'équerre, selon le km de départ (tracé OSM)**
+| km | 46 | 48 | 50 | 52 | 54 | 55 | 56-60 | 61-64 | 65-67 | 70 | 74 | 75 | 77 | 78 (soleil) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Arc (km) | 25,2 | 26,4 | 27,0 | 29,1 | 27,3 | 30,3 | 30,4-30,6 | 30,9-31,3 | 30,3-30,7 | 28,8 | 28,0 | 25,5 | 26,3 | 24,6 |
+- Du km 55 au km 67, l'Arc court parallèlement à la flèche, à 30,3-31,3 km : une ligne à trois pas de 10 km suit la vallée sur 12 km (de Saint-Julien-Montdenis à Orelle).
+- Au km 50 exactement : 27,0 km (9,0 km par pas). Depuis le soleil : 24,6 km (8,2 km par pas ; règle de l'utilisateur : 16,5 cm).
+
+**Fait : postes Chappe et repères, projetés sur la flèche**
+| Lieu | km le long | écart à l'équerre | écart / 3 |
+|---|---|---|---|
+| Montvernier (centre de la commune ; poste Chappe, emplacement exact inconnu) | 48,7 | 25,4 km | 8,48 |
+| Tour du Châtel (commune de La Tour-en-Maurienne) | 50,6 | 26,6 km | 8,88 |
+| Cathédrale de Saint-Jean-de-Maurienne | 51,0 | 29,8 km | 9,92 |
+| Pointe du Télégraphe (Mont-Denis) | 53,8 | 27,5 km | 9,16 |
+| Fort du Télégraphe (Valloire) | 61,3 | 32,8 km | 10,93 |
+| Orelle (centre) | 67,5 | 29,7 km | 9,90 |
+| Plan de l'Ours (Saint-André, restauré) | 75,0 | 25,5 km | 8,49 |
+| Courberon (Aussois, restauré) | 79,3 | 21,3 km | 7,09 |
+| Mollard Fleury (Sardières, restauré) | 81,3 | 17,8 km | 5,92 |
+- Montvernier et le Plan de l'Ours sont au même écart de la flèche (25,4 et 25,5 km).
+
+**Déductions**
+- La géométrie seule ne fixe pas le pas : selon le point de départ, « trois pas jusqu'à l'Arc » donne 8,2 km (soleil), 9,0 km (km 50 exact) ou 10,1-10,4 km (km 55 à 67). Chaque valeur candidate a son point de départ. C'est le sens de « la cinquantaine » qui décide.
+- **Lecture 10 km** : « la cinquantaine » = la cinquantaine de kilomètres au sens large (comme un âge, 50 à 59) ; à l'équerre, l'Arc est à 30,4-30,6 km du km 56 au km 60 ; (80 − 50) / 3 = 10. Faiblesse : au km 50 juste, l'Arc est à 27 km ; pas de pantin réel (seulement deux toponymes « Télégraphe »).
+- **Lecture 8 km** : « à la cinquantaine… ex-quadra » est un seul jeu de mots (à cinquante ans on est un ex-quadra), pas une position ; 80 → 8,0 ; on part d'où l'énigme 3 nous a laissés, le soleil ; 24 km à l'équerre, soit 0,6 à 0,8 km avant la rivière, à Modane ; les trois pantins réels sont là (Plan de l'Ours à 3,5 km, Courberon à 2,9 km) ; « la petite ou la grande » = l'Ourse (féminin) ; « sommet de la colline » = le Mollard Fleury ; « ce que tu es venu faire là » = lire un message télégraphique, ce que fait l'énigme 5. Faiblesses : l'énigme 3 dit « ne brûle pas ENCORE tes ailes » et l'énigme 4 « modère ton allure », ce qui se comprend mieux si l'on s'arrête avant le soleil ; « cinquantaine » ne sert qu'au jeu de mots ; Humbert et Saint-Jean sont perdus pour l'énigme 5 (remplacés par Victor-Emmanuel Ier et les forts de l'Esseillon).
+- Le dessin de l'énigme 5 est une tour d'échecs : il convient à une tour de télégraphe, à un fort, à la tour du Châtel, à la commune de La Tour-en-Maurienne. Il ne départage pas.
+- Estimations : 8 km depuis le soleil ≈ 33 % ; 10 km depuis la cinquantaine ≈ 30 % ; 9 km (km 50 exact) ≈ 8 % ; 8,55 km ≈ 9 % ; autre ≈ 20 %.
+
+**Ce qui départagerait sans toucher à la fin** : l'énigme 5. « Ici le premier a laissé sa trace… lui et son illustre maison » désigne-t-il mieux Humbert (Saint-Jean, tour du Châtel) ou Victor-Emmanuel Ier (fort de l'Esseillon, sous les télégraphes) ? Et l'énigme 6, qui doit trouver quatre châteaux « à mi-parcours » en ne « quittant pas » cette maison.
