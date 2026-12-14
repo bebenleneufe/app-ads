@@ -96,3 +96,6 @@ Ne jamais mélanger ces deux repères.
 
 ## Grand Arc sur la flèche (utilisateur, 14 déc.)
 - Triangle 2484 du Grand Arc : à 25,2 cm de Grésy le long de la flèche ; le trait coupe le nom « Grand Arc » et passe à 3 mm du triangle (réserve de l'utilisateur : sur une telle longueur, la règle a pu dévier).
+
+## Hautecombe (utilisateur, 14 déc.)
+- Symbole de l'abbaye de Hautecombe : à 5,5 cm de Grésy (8,25 km). Calcul OSM : abbatiale à 7,93 km (5,29 cm). L'utilisateur n'a pas précisé si le trait prolongé passe sur le symbole.

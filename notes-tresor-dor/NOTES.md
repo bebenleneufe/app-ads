@@ -6626,3 +6626,11 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 **Bilan sur une même droite, avec un pas de 4 km** : Hautecombe (−2 pas), Grésine (−1 pas), Grésy (0), Grand Arc (km 50 − 3 pas), soleil (78 km). Trois lieux nommés tombent sur des multiples entiers à 1-2 % près. Risque de hasard réel : ces lieux ont été cherchés après avoir posé 4 km, et la droite traverse beaucoup de lieux nommés.
 
 **Estimations révisées** : pas de 4 km ≈ 25 % ; 10 km ≈ 30 % ; 8,55 km ≈ 20 % ; 8 km ≈ 15 % ; autre ≈ 10 %.
+
+## §512 — Hautecombe mesurée sur la Michelin : 5,5 cm (utilisateur, 14 déc.)
+
+- Mesure : 5,5 cm de Grésy au symbole de l'abbaye, soit 8,25 km. Calcul : 5,29 cm (7,93 km). Écart de 2 mm, ordinaire pour un symbole de la Michelin (décalage du pictogramme, point de départ dans Grésy).
+- En pas : 5,5 cm = 2,06 pas de 4 km ; 1,03 pas de 8 km ; 0,96 pas de 8,55 km (5,7 cm) ; 0,83 pas de 10 km.
+- La mesure ne départage donc pas 8 km de 8,55 km (5,5 est entre 5,33 et 5,70) et reste compatible avec 4 km. Elle écarte seulement 10 km pour ce lieu.
+- À noter : la moitié, 2,75 cm, est la valeur que l'utilisateur avait mesurée pour le « demi-pas » sur l'ancienne portée (§178, §344).
+- Estimations inchangées (§511). Hautecombe ne compte comme appui que si l'on explique pourquoi elle serait « C ».
