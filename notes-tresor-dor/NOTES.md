@@ -7948,3 +7948,12 @@ Message décodé : « Ici le premier a laissé sa trace. Tu le trouveras et ne l
 - Dérivation du pas de 10 km : existe (ETAT) : « à la cinquantaine » = km 50 de la flèche de 80 km ; il reste 30 km ; « déplace le séparateur » : 30 → 3,0 = trois ; « en trois pas » → pas = 10 km. Part bien du pas de géant (IS 10) et donne un rôle à la cinquantaine. ChatGPT ne la connaissait pas.
 - Le Sire vérifié : hameau à 9,77 km de Grésy, 0,22 km du trait Grésy – Mont Saint-Michel (milieu exact 9,80 km) ; mot « Sire » coupé par le trait à 6,6 cm (règle).
 - « 50 → 5,0 » (pas de 5 km) : envisagé au début (ligne 256), non retenu (l'IS 10 part du pas de géant).
+
+## §600 — Pantins pour la lecture « Saint-Jean, 10 km » : les demoiselles coiffées d'Albiez (ChatGPT, 14 déc.)
+Point théorique (km 50, 30 km au SO) : 45,27798 / 6,33185. Distances (BD TOPO) :
+- le Moine de Champlan (cheminée de fée de plus de 25 m, rochers) : 4,7 km ; la Saussaz (demoiselles coiffées) : 5,3 km. → candidats physiques « personnages », à la même distance que les rochers du Bonhomme pour la Gittaz (5,7 km).
+- Grande Chible : 11,3 km (Petite Chible absente de la BD TOPO dans ce secteur) → trop loin pour « non loin de toi » à l'échelle du reste.
+- « Mollard » : 15 lieux de ce nom à moins de 13 km (Mollard Rocher à 0,7 km, Col du Mollard 7,5 km) : mot générique en Savoie, ne localise rien.
+- Aiguilles d'Arves « Jean-Jean, Gros-Jean, Petit-Jean » (CAI 1889) : masculins, ≈ 20 km.
+- Vocabulaire du télégraphe et construction « km 50 + 80 → 8,0 » : déjà nos lectures Modane et Gittaz.
+Bilan : la lecture Saint-Jean obtient un candidat de pantins physiques (demoiselles coiffées d'Albiez, ≈ 5 km), sans « petite / grande » ni colline nettes. Saint-Jean ≈ 25 %. À vérifier sur la Michelin : « Moine », « Demoiselles », « Chible » imprimés près d'Albiez ?
