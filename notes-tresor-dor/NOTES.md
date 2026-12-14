@@ -7479,3 +7479,30 @@ Distances entre eux : Plan de l'Ours – Courberon 6,04 km ; Courberon – Molla
   | Mais garde le contrôle, sois le maître absolu / Et n'oublie pas ce que tu es venu faire là | le poste du télégraphe (celui qui manœuvre) ; lire le message, c'est-à-dire l'énigme 5 |
 - Pour la première fois, les strophes 2 et 3 ont chacune un appui imprimé (GR 5, point de vue) ou physique (télégraphe restauré), dans l'ordre de la marche. Restent deux trous : l'Arc (1,6 cm plus loin) et la dérivation de 8,5 km.
 - Estimations : lecture « Plan de l'Ours / GR 5 / Orgère » ≈ 45 % ; pas de 8,5 km ≈ 25 % ; 10 km ≈ 33 % ; 8 km ≈ 17 %.
+
+## §562 — Lecture « Plan de l'Ours / GR 5 / Orgère » vérifiée par deux relecteurs : ≈ 8-12 % (14 déc.)
+
+Fichiers de travail : scratchpad sk7txt/ et sceptiques/s7/ (non versionnés).
+
+**Géométrie confirmée**
+- Pied du Plan de l'Ours sur la flèche : 49,97 cm (sphère), 50,03 (ellipsoïde), 49,99 (Lambert 93) ; 95,8 % de la longueur de la flèche (49,8 cm si la flèche tracée fait 52,0 cm). Distances à l'équerre : Plan de l'Ours 25,48 km, Courberon 21,28 km, Mollard Fleury 17,76 km.
+- Sur cette perpendiculaire, l'Arc est à 27,85 km = 18,56 cm (mesure de l'utilisateur 18,6 cm : confirmée).
+
+**Hasard**
+- « Courberon à 2,50 pas » une fois le pas fixé sur le Plan de l'Ours : ≈ 6 % (simulations : télégraphes déplacés au hasard 5,8 % ; témoins Geonames 5,7-10,8 %). Mais le texte ne lui donne aucun rôle ; Mollard Fleury est raté.
+- Pied « remarquable » (50 cm) : ≈ 5 % à ± 0,1 cm, 14 % à ± 0,3 cm ; et les télégraphes de Haute-Maurienne se projettent forcément entre 50 et 54 cm.
+- GR et point de vue : le GR 5 passe à moins de 0,8 km de chacun des trois télégraphes et chacun a un point de vue proche ; dès qu'on va aux télégraphes, ils sont quasi garantis (alors qu'entre Saint-Michel et Fourneaux il n'y a aucun GR).
+
+**Erreurs de la lecture (§559-561)**
+- Le GR 5 ne coupe jamais la perpendiculaire (au moins 1,15 km à l'est) ; au plus près du télégraphe il est 450 m plus bas. C'est le **GR 55** qui la coupe, à 15,9 cm (1 832 m). Le « GR 5 à 17 cm » vient de la généralisation de la carte.
+- Le refuge de l'Orgère (1 933 m) se projette à 15,3 cm : plus près de la flèche que le télégraphe ; on y revient en arrière. Le point de vue OSM le plus proche est à 2,3 km du télégraphe.
+- Aucun sentier balisé à moins de 600 m du télégraphe.
+- « Retrouve ton arc » : aucun arc physique près du télégraphe (pas d'arche ni de lieu-dit ; Saint-Martin-d'Arc à 13,8 km ; le pont de Loutraz, en arc, à 2,4 km). L'Arc n'est à 17,0 cm qu'en partant à 51,6 cm (Loutraz, Modane), et le télégraphe n'est alors plus à trois pas.
+- 8,5 km : aucune dérivation naturelle (toutes opérations simples sur les nombres du livre : niveau du bruit) ; seul 80 → 8,0 est naturel.
+- FAQ : un joueur qui a « une autre carte… avec une autre échelle, doit être capable de trouver les mêmes mesures » : une position « à 50 cm sur la Michelin » est exclue.
+- Ordre du texte inversé : trois pas jusqu'à l'Arc, puis les pantins « non loin » ; la lecture met les pantins au point exact et l'Arc 2,3 km plus loin.
+
+**Comparaison** (règle des pantins physiques) : la lecture « Modane, pas de 8 km depuis le soleil » fait mieux sur presque tous les vers (séparateur 80 → 8,0 ; Arc à 0,6 km ; Courberon « non loin » à 2,9 km) et profite des mêmes GR et point de vue.
+
+**Estimations** : lecture « Plan de l'Ours / 8,5 km » ≈ 10 % ; pas de 8,5 km ≈ 10 % ; lecture « Modane, 8 km depuis le soleil » ≈ 35 % ; pas de 10 km ≈ 38 % ; 8 km ≈ 25 %.
+**Mesures utiles** : sur la perpendiculaire des 50 cm, où coupe-t-on le tireté de randonnée et quel numéro (attendu GR 55 à 15,9 cm) ; position du point de vue de l'Orgère (attendu à 15,3 cm de la flèche, ≈ 0,9 cm à côté du trait, vers le soleil).
