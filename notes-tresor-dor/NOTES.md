@@ -6870,3 +6870,23 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 **Conséquence si la lecture 3 est la bonne** : la strophe 2 parle du dessin, pas d'un lieu. L'objection principale contre Saint-Jean (« pas de pantins réels sur place ») tombe, puisque les pantins « existent physiquement » en tant que télégraphes Chappe, sans avoir à être au bout des trois pas. Il ne reste alors pour placer l'énigme 4 que la strophe 1 (cinquantaine, équerre, trois pas, arc) et l'énigme 5 (Humbert).
 
 **Estimations** : « la petite ou la grande » = les deux barres du pantin ≈ 40 % ; un lieu (Ourse, etc.) ≈ 25 % ; autre ≈ 35 %.
+
+## §526 — « La petite ou la grande » = petite ou grande randonnée (idée de l'utilisateur, 14 déc.)
+
+**Idée** : « Pars de la petite ou de la grande [randonnée] et va au sommet de la colline » = prendre un sentier de petite randonnée (PR) ou de grande randonnée (GR) jusqu'en haut. Le féminin tombe juste, sans rien forcer ; c'est le vocabulaire courant de la marche, dans une énigme intitulée « Pas à pas ».
+
+**Faits**
+- Légende de la Michelin (photo du dépôt, `sources/legende_michelin/legende_2.jpg`) : « Refuge de montagne – Sentier de randonnée » (tireté ; la carte imprime les numéros des GR, par exemple « GR 9 », « GR 65 ») ; « Piste cyclable / Voie Verte » : un carré jaune portant **deux petits personnages rouges** (un marcheur et un cycliste) sur un pointillé vert. Un de ces pictogrammes est visible sur la photo de l'utilisateur près du Rhône (`michelin_cercles.jpg`, vers Cuchet).
+- Itinéraires relevés dans OSM autour des deux arrivées possibles des trois pas :
+  | Secteur | Grande randonnée | Petite randonnée et autres | Divers |
+  |---|---|---|---|
+  | Saint-Jean / Mont-Denis / Hermillon | aucun GR ; le Chemin d'Assise (pèlerinage) | boucles locales, dont « B09 – Le tour de Montdenis », « S12 – De Grenis à Montdenis » | Pointe du Télégraphe, un point de vue (Crêt des Faînes), véloroute de la Maurienne V67 |
+  | Modane / Saint-André | **GR 5, GR 55**, Via Alpina, Grande Traversée des Alpes | sentiers locaux | télégraphe Chappe du Plan de l'Ours, table d'orientation de l'Ouillette, véloroute V67 |
+  | km 50 (Grand-Cœur, Aigueblanche) | Grand Tour de Tarentaise (GR de pays) | « Les coteaux d'Aigueblanche » | belvédère du Grand Jet |
+- L'utilisateur avait relevé « GR 5 » imprimé sur la Michelin près de Fourneaux dès le §9.
+
+**Déductions**
+- La lecture est la meilleure trouvée à ce jour pour le féminin. Elle fait de la strophe 2 une consigne de marche : au bout des trois pas, un sentier balisé mène en haut d'une colline d'où l'on a une vue.
+- Elle favorise le secteur de Modane si l'on exige que le sentier soit imprimé sur la carte (seul endroit avec des GR, et les télégraphes y sont réels), mais « la petite OU la grande » laisse aussi la place à un simple PR, donc à Mont-Denis (pointe du Télégraphe, boucle balisée).
+- Les deux personnages du pictogramme « Voie Verte » sont un candidat nouveau pour des « pantins » qui « existent physiquement » sur la carte. À vérifier par l'utilisateur : y en a-t-il un le long de l'Arc, et où ?
+- Estimations : petite / grande randonnée ≈ 40 % ; les deux barres du pantin ≈ 25 % ; un lieu ≈ 10 % ; autre ≈ 25 %.
