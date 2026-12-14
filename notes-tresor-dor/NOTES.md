@@ -6671,3 +6671,10 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 **Ce qui manque** : pourquoi le lac de Barterand serait « C ». Rien trouvé (pas de « do », pas d'initiale ; le marais voisin s'appelle Saint-Champ, et « en pleine terre » se dit aussi « en plein champ » : rapprochement faible, à ne pas compter). Le lac est dans l'Ain (la FAQ admet des éléments hors de Savoie). « Les quatre victoires » et « l'hymne retentissant » restent sans réponse.
 
 **Estimations** : figure Barterand – Hautecombe – Grésy voulue par l'auteur ≈ 35 % ; pas de 8 km ≈ 32 % ; 10 km ≈ 25 % ; 8,55 km ≈ 18 % ; 4 km ≈ 15 % ; autre ≈ 10 %.
+
+## §516 — Un symbole de point de vue au lac de Barterand (utilisateur, 14 déc.)
+
+- Fait (utilisateur) : sur la Michelin, un symbole de point de vue est imprimé sur le « L » de « L. de Barterand ».
+- Rapprochement : « De C, REGARDE vers la trière ». Un point de vue est l'endroit d'où l'on regarde ; le pictogramme Michelin est un éventail de rayons autour d'un point (déjà vu sur la plaque des Chenevières, §481).
+- À vérifier par l'utilisateur : le sens d'ouverture de l'éventail (vers Hautecombe et Grésy, c'est-à-dire vers l'est-sud-est ?) et sa forme (un arc ouvert peut se lire comme un « C »).
+- Cela ne dit toujours pas pourquoi « C ». Figure Barterand – Hautecombe – Grésy ≈ 40 % (au lieu de 35).

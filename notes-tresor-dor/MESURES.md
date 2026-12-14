@@ -101,3 +101,4 @@ Ne jamais mélanger ces deux repères.
 - Symbole de l'abbaye de Hautecombe : à 5,5 cm de Grésy (8,25 km). Calcul OSM : abbatiale à 7,93 km (5,29 cm). L'utilisateur n'a pas précisé si le trait prolongé passe sur le symbole.
 - Le trait de la flèche prolongé vers l'arrière passe par le point de l'abbaye, à moins de 2 mm (utilisateur, 14 déc.).
 - En reportant une seconde fois la distance Grésy → Hautecombe (5,5 cm) au-delà de l'abbaye, sur le même trait, on arrive « exactement » sur « L. de Barterand » (utilisateur, 14 déc.). Calcul OSM : lac à 16,4 km de Grésy, à 0,3 km de la droite.
+- Un symbole de point de vue est imprimé sur le « L » de « L. de Barterand » (utilisateur, 14 déc.).
