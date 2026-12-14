@@ -7579,3 +7579,22 @@ Et dans la lecture « Modane » le relais est aussi géographique : Modane est l
 - **Bilan : négatif.** Le « chemin de lianes » ne désigne pas un toponyme exploitable autour de Rochefort.
 
 **État de l'inventaire** : toutes les méthodes de Haute-Savoie listées dans `METHODES_HAUTE_SAVOIE.md` ont maintenant été appliquées ou jugées sans objet. Résultats utiles : précision de l'auteur (§551), relais de l'air (§564), pantins = télégraphes restaurés (§558, §563, §566), « la petite ou la grande » = les Ourses (§563).
+
+## §568 — Ce qui reste à résoudre si l'on adopte la lecture « Modane, pas de 8 km » (14 déc.)
+
+| # | Énigme | État avec un pas de 8 km |
+|---|---|---|
+| 1 | Prélude | acquis (ordre, IS 15) ; « tempo », « heure » décrivent les dessins |
+| 2 | Inventa | acquis (Grésy, vapeur, 80 km) ; restent sans emploi : « tour du monde », « deux océans », « têtes couronnées » |
+| 3 | Le feu sous la glace | acquis (Antlia, 78 km, la Grande Casse) ; Antlia relayée par l'air (§564) |
+| 4 | Pas à pas | strophes 2-3 et dessin : bons (Ourses → Plan de l'Ours, mollard → Mollard Fleury, Esseillon, §563) ; **strophe 1 à reprendre** : « à la cinquantaine » sans rôle, « déplace le séparateur » = 80 → 8,0 (bon), l'Arc 0,6 km après les trois pas |
+| 5 | Des paroles en l'air | décodé ; **« Ici » change** : barrière de l'Esseillon (Victor-Emmanuel Ier et sa famille) au lieu de Saint-Jean / Humbert ; à confirmer |
+| 6 | Du blanc au vert | rai du soleil par Miolans (cap ≈ 291°) indépendant du pas ; **charade non résolue, quatre châteaux de l'IS 12 non trouvés**, A, B, X du dessin sans rôle |
+| 7 | En pleine terre | **invalidée** : l'ancienne solution (C = Mont Saint-Michel à 2 pas de 10 km, extrêmes = Le Sire) suppose 10 km ; avec 8 km, C doit être à 16 km de Grésy et les extrêmes à 8 km ; candidats faibles (Saint-Jean-d'Arvey et la limite du parc, §529-531 ; Hautecombe / Barterand, §515-518) ; « De C » = do ; « quatre victoires », « hymne retentissant » à expliquer |
+| 8 | Jeu | acquis (Miolans, Sade, 143 jours) ; 73412 sans lecture unique ; « oreille percée » expliquée par l'IS 14 seulement |
+| 9 | Poursuis | acquis (Rochefort, Mandrin) ; le point exact de « là » (église ou château) reste ouvert ; « des indices… la bonne voie » non tranché |
+| 10 | Droit au but | **invalidée en partie** : demi-pas = 4 km = 2,67 cm (et non 5 km) ; depuis l'église, la Tour de Conspectus (4,84 km) sort du cercle ; depuis le château de Rochefort, le bout du chemin de la Tour est à 2,74-2,81 cm (≈ 4,1-4,2 km, §518) : encore possible à 0,1-0,2 km près ; autre « route qui s'arrête » sur ce cercle : la sortie est du tunnel de Dullin (≈ 2,56-2,86 cm) ; les quatre symboles du dessin ne sont toujours pas identifiés |
+| SS | Super solution | indépendante du pas ; rang 13 non établi |
+| — | Portée (IS 17) | interligne 5,33 cm : Miolans (3,8 cm) dans le mi ; à refaire avec ce pas (les anciennes notes ont été bâties sur 10 km ou 8,55 km) |
+
+**Priorités** : (1) l'énigme 7 avec un pas de 8 km (seule énigme intermédiaire invalidée) ; (2) la charade de l'énigme 6 et les quatre châteaux ; (3) le demi-pas de 4 km autour de Rochefort, centre au château (Tour de Conspectus) ou à l'église (tunnel de Dullin) ; (4) la strophe 1 de Pas à pas.
