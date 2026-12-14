@@ -7925,3 +7925,9 @@ Message décodé : « Ici le premier a laissé sa trace. Tu le trouveras et ne l
 - Humbert aux Blanches-Mains mort à Hermillon / tour du Châtel : déjà noté (§521, §538).
 - Droit au but : non-unicité des bouts de route à 4 et 5 km — d'accord (§575-576).
 - Estimations inchangées.
+
+## §597 — Super solution : pourquoi 13 (échange avec Muse, 14 déc.)
+- Accord : 143 n'est pas un reliquat (il identifie Sade / Miolans) ; 143 = 11 × 13 comme déclencheur voulu ≈ 10 % ; la règle contre les justifications après coup reste. « Tout s'éclaircira » (Du blanc au vert) ↔ « Maintenant, tout est limpide » : écho, verrou voulu ≈ 15 %.
+- Appui principal : Droit au but (page 13, 13 lignes, maximum des dix énigmes ; « dans un sens comme dans l'autre » ; flèches du Prélude utiles à la super solution, FAQ). Déclencheur voulu ≈ 35-55 %.
+- Désaccord sur un point : Muse écarte les rangs > 19 parce que le corps le plus court (message décodé de l'énigme 5, ≈ 20 mots) laisse un trou. Or en Haute-Savoie, l'énigme 10 « Proche de l'aulne » comptait moins de 41 mots et était simplement sautée (solution officielle, ligne 717). Un trou n'invalide donc pas un rang.
+- Estimations : extraction voulue ≈ 40 % ; lecture exacte ≈ 30 % ; point de terrain identifiable sans rocher unique < 15 %.
