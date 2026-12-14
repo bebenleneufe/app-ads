@@ -7530,3 +7530,17 @@ Fichiers de travail : scratchpad sk7txt/ et sceptiques/s7/ (non versionnés).
 
 **Estimations** : strophe 2 = Ourse / Plan de l'Ours → Mollard Fleury ≈ 40 % ; lecture « Modane, 8 km » ≈ 40 % ; pas de 8 km ≈ 30 % ; 10 km ≈ 33 %.
 **À vérifier sur la carte** : « Plan de l'Ours », « Mollard Fleury » ou un signe de télégraphe sont-ils imprimés près de Saint-André et de Sardières ?
+
+## §564 — Méthodes H1 (sens choisi par le bord de la carte) et H2 (un objet relayé d'énigme en énigme) (14 déc.)
+
+**H1, Haute-Savoie** : « Si nous partons à l'est, nous sortons de la carte de référence » : le sens de la tangente est choisi parce que l'autre sort de la carte.
+**Chez nous** : les constructions dont le sens n'est pas dit sont l'équerre de Pas à pas (sud-ouest ou nord-est ?) et le demi-pas de Droit au but. Côté nord-est, trois pas de 8 km depuis le soleil mènent vers Sainte-Foy-Tarentaise (45,59 / 6,97), encore sur la 333 ; autour de Rochefort, les parties de l'Isère et de l'Ain sont imprimées sur la carte de l'utilisateur (Romagnieu, Murs-et-Gélignieux). Le bord de carte ne tranche rien chez nous ; c'est « retrouve ton arc » qui fixe le côté de l'équerre (l'Arc est au sud-ouest). **Négatif, sans objet.**
+
+**H2, Haute-Savoie** : un objet passe d'énigme en énigme en se transformant (« A retenir pour la suite ») : cheval → fer à cheval → chemin de fer → crémaillère du Salève → Tramway du Mont-Blanc (« ta dernière monture »). Le relais relie des lieux successifs.
+**Chez nous** (déductions) : le relais le plus net est l'**air** :
+- énigme 3 : ANTLIA, la **machine pneumatique** (pompe à air) ;
+- énigme 4 : les **pantins** du télégraphe, qui parlent par signaux dans l'air ;
+- énigme 5 : « **Des paroles en l'air** », message en code Chappe.
+Et dans la lecture « Modane » le relais est aussi géographique : Modane est l'entrée française du **tunnel du Fréjus**, premier tunnel ferroviaire sous les Alpes (1857-1871), percé grâce aux perforatrices à air comprimé de Sommeiller, c'est-à-dire des machines pneumatiques (§9, §552). L'énigme 3 (Antlia) annoncerait ainsi le lieu où mènent les trois pas de l'énigme 4, où attendent les pantins de l'énigme 4, qui transmettent le message de l'énigme 5. C'est la forme exacte du relais de Haute-Savoie (un objet qui se transforme et relie des lieux successifs).
+- Réserves : Antlia a déjà un rôle établi (le « 2 » de 80 − 2 = 78) ; un double emploi est permis chez l'auteur (« A retenir »), mais ce relais est trouvé après coup. Le lien air comprimé → Fréjus demande une connaissance historique que rien n'appelle explicitement dans le texte.
+- Estimation : relais « air » voulu ≈ 30 % ; il appuie légèrement la lecture « Modane » (≈ 42 %).

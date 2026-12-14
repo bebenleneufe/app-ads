@@ -96,8 +96,8 @@ Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résul
 
 | # | Méthode | Exemple (ligne des solutions) | Chez nous |
 |---|---|---|---|
-| H1 | Choisir le sens d'un tracé parce que l'autre sort de la carte de référence | « Si nous partons à l'est, nous sortons de la carte de référence » (l. 468) | à faire (≈ 5 %) |
-| H2 | Un objet passe d'énigme en énigme par « A retenir » : cheval → fer à cheval → chemin de fer → crémaillère → Tramway du Mont-Blanc (« ta dernière monture ») | l. 247, 263-265, 307, 405-410 | à faire : nos « A retenir » implicites (flèche, pas, portée) |
+| H1 | Choisir le sens d'un tracé parce que l'autre sort de la carte de référence | « Si nous partons à l'est, nous sortons de la carte de référence » (l. 468) | testé (§564) : sans objet chez nous ; c'est « retrouve ton arc » qui fixe le côté de l'équerre |
+| H2 | Un objet passe d'énigme en énigme par « A retenir » : cheval → fer à cheval → chemin de fer → crémaillère → Tramway du Mont-Blanc (« ta dernière monture ») | l. 247, 263-265, 307, 405-410 | testé (§564) : relais de l'air : Antlia (machine pneumatique) → pantins du télégraphe → « Des paroles en l'air » ; à Modane, le Fréjus percé à l'air comprimé (≈ 30 %) |
 | H3 | Lieu désigné par un record (« la plus grande aiguille au monde », « tout premier train électrique à crémaillère », « le plus haut train à crémaillère de France ») | l. 148-150, 288, 411 | testé (§552) : Humbert (premier comte) reste le plus naturel ; Fréjus (premier tunnel ferroviaire sous les Alpes, air comprimé ↔ Antlia) ≈ 10 % |
 | H4 | Les dimensions réelles d'un lieu redonnent les nombres du texte (Môle : 7 × 5 km ↔ vers de 7 et 5 mots) | l. 167-168 | à faire |
 | H5 | Actualité touristique récente d'un site (« jeune et toute nouvelle remarquable singularité » = spectacles médiévaux) | l. 225-226 | à faire |
