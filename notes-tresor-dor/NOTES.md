@@ -7010,3 +7010,23 @@ Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versi
 - « Va au sommet de la colline » : le Rocher des amoureux, butte au point même d'arrivée, est un candidat ; mais il a été trouvé sur OSM après coup et n'est sans doute pas imprimé sur la carte.
 - « Admire la vue, profite du paysage » : le point de vue imprimé de l'Orgère, sur le sentier qui monte de Modane vers la Vanoise, à 2,3 km du Plan de l'Ours. C'est un élément imprimé sur la carte, ce qui manquait à la lecture « Modane » (§531).
 - Lecture « Modane » : ≈ 36 % (au lieu de 33) ; pas de 8 km ≈ 40 %.
+
+## §533 — Lecture « Modane » poursuivie : l'énigme 5 à l'Esseillon, la strophe 3, « la cinquantaine » (14 déc.)
+
+**1. L'énigme 5 dans cette lecture : la barrière de l'Esseillon (déjà §21, reprise)**
+- Faits : « Fort L'Esseillon ★★ » est imprimé entre Aussois et Avrieux (utilisateur, §23). Forts construits par le royaume de Sardaigne sous la Restauration, aux noms de la famille royale : **Victor-Emmanuel**, Marie-Thérèse (son épouse), Charles-Félix (son frère), Marie-Christine (épouse de Charles-Félix), Charles-Albert (l'héritier). Distances : point d'arrivée des trois pas → fort Victor-Emmanuel 3,6 km ; télégraphe de Courberon → fort Victor-Emmanuel 2,5 km.
+- Lecture du message : « Ici [l'Esseillon] le premier [Victor-Emmanuel Iᵉʳ] a laissé sa trace [le fort qui porte son nom]. Tu le trouveras et ne le quitteras pas, lui et son illustre maison [les autres forts, aux noms de sa femme, de son frère, de sa belle-sœur, de son héritier] » : mot pour mot, sans rien forcer. Et le message arrive par « les paroles en l'air », c'est-à-dire par les télégraphes qui sont juste au-dessus des forts.
+- Clin d'œil possible : la seule paire doublée du message (les nombres s'écrivent en paires doublées dans ce code) est 26-26, « a » ou « trente-huit ». L'utilisateur comptait Victor-Emmanuel Iᵉʳ comme 38ᵉ chef de la maison (§21) ; d'autres décomptes donnent 37 (Charles-Félix 38ᵉ, qui a aussi son fort à l'Esseillon). « a » reste le mot nécessaire à la phrase (§59) : à noter, pas à compter.
+- Contre : le dessin (une tour) est neutre ; « le premier » de la maison est d'abord Humbert ; la FAQ exclut les forts comme « châteaux », mais cela ne vise que les IS 12 et 14, pas l'énigme 5.
+- « Du blanc au vert » n'exige pas qu'Humbert soit « ici » : la consigne « ne le quitteras pas, lui et son illustre maison » suffit à faire suivre la Maison de Savoie dans l'énigme 6 (Aiguebelle sur le rai, Comte Vert).
+
+**2. La strophe 3**
+- « Admire la vue, profite du paysage » : le point de vue imprimé de l'Orgère (§532).
+- « Mais garde le contrôle, sois le maître absolu » : l'Esseillon est une barrière, un point de contrôle de la route du Mont-Cenis, voulue par un roi absolu de la Restauration ; le second pantin se lit « général en chef » (30-73). « maître » porte aussi un mot de la super solution (13e depuis la fin).
+- « Et n'oublie pas ce que tu es venu faire là » : lire le message des télégraphes, c'est-à-dire l'énigme 5.
+
+**3. « À la cinquantaine » : une piste nouvelle, trouvée après coup**
+- La flèche mesure 52 cm sur la carte (mesure de l'utilisateur, §28). « Une cinquantaine » = environ cinquante : à la cinquantaine de centimètres, on est au bout de la flèche, au soleil. Cela donnerait à ce vers le rôle de point de départ, à la place qu'il occupe en tête de strophe (objection du §531). Réserve : la FAQ dit que la mesure du pas de géant est en kilomètres, et rien ailleurs ne compte en centimètres. ≈ 15 %.
+- La lecture « âge » (à cinquante ans on est un ex-quadra, l'équerre) reste la plus simple.
+
+**Estimations** : lecture « Modane » ≈ 40 % ; « Ici » = l'Esseillon ≈ 35 %, Saint-Jean / Humbert ≈ 30 %, Aiguebelle ≈ 15 % ; pas de 8 km ≈ 42 %.
