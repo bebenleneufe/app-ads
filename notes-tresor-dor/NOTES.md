@@ -7690,3 +7690,73 @@ Et dans la lecture « Modane » le relais est aussi géographique : Modane est l
 - Utilisateur (14 déc.) : le **nom** « Mont Saint-Michel » porte une étoile ★, mais il n'y a pas d'éventail de traits (point de vue / panorama). Le « symbole de panorama » des §32, §434 et ETAT était une erreur de lecture : c'est l'étoile Michelin de site, collée au nom (même piège qu'à Miolans, §39).
 - Conséquences : (1) les mesures « 13,2-13,3 cm » visaient probablement l'étoile du nom, pas le sommet : cela peut expliquer les ≈ 0,3 km de trop du §573 ; (2) « Regarde » perd son meilleur appui : il reste un site étoilé (★ = « intéressant » au sens Michelin, sans dire pourquoi), appui faible ; (3) l'ancienne solution repose désormais surtout sur le nom « Sire » (si + ré, salut au Roi-Soleil) et sur la géométrie du do.
 - Estimation de l'ancienne solution revue : ≈ 40 % → **≈ 30 %**. Saint-Jean-d'Arvey ≈ 10-12 % inchangé. Autre ≈ 58 %.
+
+## §575 — Test des deux pas jusqu'au bout (accord de l'utilisateur, 14 déc.)
+
+**Exception à la règle du §519, accordée par l'utilisateur** : on ne lit pas la fin pour confirmer un pas ; on élimine un pas dont la fin ne mène à rien, avec des critères écrits avant le calcul.
+
+**Critères écrits avant calcul**
+- Centre : l'église Saint-Blaise (fixée par l'énigme 9 au §234/ligne 4129, avant ce test). Le château n'est noté qu'en second, puisqu'il n'a servi qu'à sauver la Tour au §568.
+- Rayon : 4,0 km (pas de 8 km) ou 5,0 km (pas de 10 km), tolérance ±0,4 km (précision de l'auteur, §551).
+- Candidat : bout d'une route carrossable en cul-de-sac. FAQ Q83 : **la route doit être visible sur la Michelin 333**.
+- Décision : un pas est éliminé si son cercle ne porte aucun bout de route visible sur la Michelin. Si les deux en portent, le test ne tranche pas.
+
+**Où le pas intervient dans la chaîne**
+- Énigmes 1, 2, 3, 6, 8, 9 et la super solution : indépendantes du pas. La chaîne Grésy → Grande Casse → Miolans → Rochefort ne bouge pas.
+- Énigmes 4 et 5 : une lecture pour chaque pas (« Saint-Jean » pour 10 km, « Modane » pour 8 km) ; aucune n'élimine l'autre.
+- Énigme 7 : ancienne solution (10 km) ≈ 30 %, Saint-Jean-d'Arvey (8 km) ≈ 10-12 % (§570-574). Penche pour 10 km sans l'imposer.
+- Portée (IS 17) : 10 km range un peu mieux (§535). Penche pour 10 km sans l'imposer.
+- **Énigme 10 : le seul endroit où un pas peut être éliminé net.**
+
+**Résultat OSM** (routes classées tertiary/unclassified en cul-de-sac, OSM 14 déc., figure `rochefort_culs_de_sac_4_5_km.png`) : 16 bouts sur le cercle de 4 km, 28 sur celui de 5 km. OSM ne peut donc pas trancher : il montre bien plus de petites routes que la Michelin. La Tour (n° 10, chemin des Brosses, 4,85 km) est le bout déjà vu sur la Michelin pour 5 km. Pour 4 km depuis l'église, la Tour est hors tolérance (0,85 km).
+Remarque : le bout de la Tour est aussi à 4,22 km du château. Si le centre était le château, il servirait les deux pas : le test ne déciderait rien. D'où l'importance de garder le centre fixé à l'avance (l'église).
+
+Légende des numéros (rouge = cercle de 4 km, bleu = cercle de 5 km) :
+```
+ 1  pas 10 km 4.61 km  -  (45.62159, 5.70450)
+ 2  pas 10 km 4.65 km  Impasse de la Grande Pièce  (45.54358, 5.69869)
+ 3  pas 10 km 4.68 km  Chemin de la Roue  (45.55676, 5.77027)
+ 4  pas 10 km 4.71 km  -  (45.62138, 5.74471)
+ 5  pas 10 km 4.74 km  Chemin du Tilleray  (45.54545, 5.75349)
+ 6  pas 10 km 4.75 km  Montée de la Grande Vigne  (45.58228, 5.66126)
+ 7  pas 10 km 4.78 km  Chemin de la Crétaz  (45.57765, 5.78337)
+ 8  pas 10 km 4.79 km  Route de Pré Votie  (45.59376, 5.78154)
+ 9  pas 10 km 4.83 km  Route de Pré Votie  (45.59452, 5.78174)
+10  pas 10 km 4.85 km  Chemin des Brosses  (45.61843, 5.68783)
+11  pas 10 km 4.85 km  Route du Munin  (45.54426, 5.75331)
+12  pas 10 km 4.86 km  Allée du Pivet  (45.57169, 5.66153)
+13  pas 10 km 4.90 km  Place de la Salle des Fêtes  (45.53920, 5.70728)
+14  pas 10 km 4.93 km  Impasse des Châtaigniers  (45.55410, 5.77148)
+15  pas 10 km 4.94 km  Chemin de l'Armoi  (45.62027, 5.75468)
+16  pas 10 km 4.95 km  Chemin du Paviot  (45.56326, 5.77996)
+17  pas 10 km 4.97 km  Chemin de Ravet  (45.59584, 5.78294)
+18  pas 10 km 4.99 km  Chemin de la Combaz Gilly  (45.59633, 5.66153)
+19  pas 10 km 5.08 km  Chemin du Nant  (45.54518, 5.68360)
+20  pas 10 km 5.09 km  Impasse du Château d'Eau  (45.53644, 5.71663)
+21  pas 10 km 5.12 km  -  (45.54809, 5.67785)
+22  pas 10 km 5.17 km  Chemin du Barrage  (45.56623, 5.65981)
+23  pas 10 km 5.26 km  Route de Sainte-Colombe  (45.58423, 5.65480)
+24  pas 10 km 5.27 km  Chemin des Chavannes  (45.56872, 5.78727)
+25  pas 10 km 5.31 km  Chemin de Guetteville  (45.55547, 5.66561)
+26  pas 10 km 5.33 km  Chemin des Giffards  (45.59880, 5.78637)
+27  pas 10 km 5.34 km  Les Etepes  (45.56702, 5.65708)
+28  pas 10 km 5.39 km  Chemin du Rochillon  (45.53948, 5.75545)
+29  pas 8 km  3.65 km  Chemin du Mont Tournier  (45.61477, 5.71909)
+30  pas 8 km  3.67 km  Chemin de Ruissieux  (45.59404, 5.76616)
+31  pas 8 km  3.76 km  Impasse de l'Orme  (45.60709, 5.68974)
+32  pas 8 km  3.79 km  Allée du Cimetière  (45.56187, 5.68300)
+33  pas 8 km  3.79 km  Rue des Artisans  (45.60867, 5.75256)
+34  pas 8 km  3.91 km  Route de la Lintonnière  (45.55182, 5.69668)
+35  pas 8 km  3.95 km  Allée du Blanchard  (45.55338, 5.69232)
+36  pas 8 km  3.97 km  Chemin des Perrets  (45.60113, 5.76533)
+37  pas 8 km  3.98 km  Chemin de Chaffarou  (45.61719, 5.73193)
+38  pas 8 km  4.09 km  Chemin de la Barottière  (45.61827, 5.73139)
+39  pas 8 km  4.09 km  Impasse de la Vie de Parot  (45.54572, 5.71363)
+40  pas 8 km  4.13 km  Chemin de la Côte  (45.61639, 5.70197)
+41  pas 8 km  4.15 km  Chemin du Régy  (45.56705, 5.67337)
+42  pas 8 km  4.18 km  Chemin du Pré Saint-Jean  (45.59423, 5.77303)
+43  pas 8 km  4.21 km  Chemin d'Oncieux  (45.61862, 5.73622)
+44  pas 8 km  4.27 km  Chemin du Bothet  (45.61280, 5.75517)
+```
+
+**Ce qui reste à faire pour conclure** : sur la Michelin, compas de 2,67 cm (4 km) puis 3,33 cm (5 km) centré sur l'église de Rochefort ; noter chaque route qui s'arrête à ±2,7 mm du cercle. Si le cercle de 2,67 cm n'en porte aucune, le pas de 8 km est éliminé. S'il en porte, le test ne tranche pas et il faudra départager sur le terrain ou par la réponse des organisateurs.
