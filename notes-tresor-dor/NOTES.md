@@ -7970,3 +7970,10 @@ Bilan : la lecture Saint-Jean obtient un candidat de pantins physiques (demoisel
 - **Gravures rupestres** (inventaire d'A. Bocquet, cité par ChatGPT ; non retrouvé ici) : 13 figures anthropomorphes au Plan du Clos (Saint-André), rochers gravés au Plan de l'Ours ; personnages dansants (Parc de la Vanoise). Autre candidat physique pour les pantins, au même endroit que le télégraphe. À vérifier sur la source.
 - « Le premier » = Claude Chappe et ses frères : pas de « maison » savoyarde identifiée ; faible. Le nombre 534 (stations en 1855) : numérologie, écarté.
 - Bilan : la lecture Modane gagne en cohérence pour les strophes 2-3 et le relais vers l'énigme 5 ; « à la cinquantaine » toujours sans rôle. Modane ≈ 33 %, Gittaz ≈ 25 %, Saint-Jean ≈ 22 %.
+
+## §603 — Gravures du Plan du Clos : vérifiées (14 déc.)
+- **Inventaire Bocquet (aimebocquet.com, inventaire_meg1, lu ici)** : INV_2217, Plan du Clos (Saint-André), dalle verticale piquetée : « 1 rouelle, 1 cruciforme, **13 anthropomorphes**, inscriptions. Décrochement à la base du bloc : anthropomorphe » ; INV_2221 (4 anthropomorphes), INV_2223 (anthropomorphes), INV_9368 (anthropomorphes filiformes, un peu plus haut) ; Plan de l'Ours : INV_2215 (2 grands cruciformes), INV_2216 (10 cupules). Réf. : Bretaudeau 1993, *Art Rupestre* (GERSAR) n° 38 ; Ballet et Raffaelli 1990 ; Quinet 1983.
+- Position : « Plan du Clos » (BD TOPO, plaine) 45,23279 / 6,59422 → **à 7,8 km du point d'arrivée Modane** (45,21201 / 6,68995 : soleil + 24 km à l'équerre) et 4,4 km du télégraphe du Plan de l'Ours (lui-même à 3,6 km de l'arrivée).
+- « L'art d'écrire dans les airs » : programme JEP Savoie **2022** (correction de ChatGPT) → postérieur au livre ; valeur probante faible.
+- Mécanisme à cordes et poulies (notice ADLFI 2006, Plan de l'Ours d'en Bas) et apprentissage du codage (visites) : cités par ChatGPT, cohérents.
+- Bilan : la lecture Modane a deux familles de pantins physiques (télégraphes à 3,6 km, gravures anthropomorphes à 7,8 km). Les télégraphes restent les meilleurs (proches, et lien avec le code Chappe de l'énigme 5). Modane ≈ 33 %.
