@@ -7057,3 +7057,20 @@ Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versi
 
 **Bilan** : la portée ne fait pas tomber 8 km, mais elle range mieux les lieux avec 10 km (Miolans centré, Mont Saint-Michel exactement do), et le seul accord texte-note supplémentaire (« Si, rusé » / Rochefort = si) va aussi à 10 km. Avantage modéré à 10 km.
 - Estimations : pas de 10 km ≈ 37 % ; 8 km ≈ 33 % ; 8,55 km ≈ 10 % ; 9 km ≈ 8 % ; autre ≈ 12 %. Lecture « Modane » ≈ 33 % ; lecture « Saint-Jean » ≈ 35 %.
+
+## §536 — « À la cinquantaine » repris (14 déc.)
+
+**Faits**
+- Prélude : « Mon quatrième ralentit le rythme. » Pas à pas : « modère ton allure ». Ce vers est donc la prise du Prélude sur l'énigme 4 (comme « tempo » et « heure » décrivent les dessins des énigmes 7 et 9) : son rôle est identifié, il n'a pas à porter de lieu.
+- Énigme 3 : « Et suis RAPIDEMENT sa trajectoire » ; énigme 4 : « À la cinquantaine, MODÈRE ton allure / Déplace le séparateur TRANQUILLEMENT ». Contraste explicite d'une énigme à l'autre (relevé par un relecteur, §531).
+- Solution officielle de Haute-Savoie, dernière ligne : « nous creusons à une cinquantaine de centimètres sous terre ». L'auteur emploie lui-même « une cinquantaine de centimètres ».
+- Vocabulaire Chappe : les paires lues à l'envers donnent toujours un mot (table pleine) ; « cinquantaine » 77-13 → 13-77 « physionomie », « tranquillement » 10-58 → 58-10 « garde », « quarantaine » 50-87 → 87-50 « arrêt ». Bruit, à ne pas compter.
+
+**Trois lectures**
+1. **Le km 50 de la flèche** : on suivait « rapidement » la trajectoire (énigme 3) ; à la cinquantaine de kilomètres, on ralentit et on s'arrête pour partir à l'équerre. Le vers a un rôle de position, à sa place en tête de strophe, et le Prélude l'annonce. Va avec la lecture « Saint-Jean » (Arc à 27,0 km, cathédrale à 29,7 km ; pas de 9 à 10 km). ≈ 40 %.
+2. **L'âge** (à cinquante ans, on est un ex-quadra ; *exquadra* = l'équerre) : jeu de mots sans position. Va avec la lecture « Modane » (départ au soleil). ≈ 30 %.
+3. **Une cinquantaine de centimètres sur la carte** : la flèche mesure 52 cm (mesure de l'utilisateur) ; 50 cm = km 75. Faits déjà relevés (§510, §520) : le télégraphe du Plan de l'Ours est exactement à l'équerre du km 75 (km 74,95), à 25,45 km ; l'Arc y est à 25,5 km. « À la cinquantaine [de cm]… file tout droit ex-quadra, en trois pas retrouve ton arc… non loin de toi les pantins » : on arriverait sur l'Arc au pied même du télégraphe. Le pas vaudrait alors 8,5 km (5,67 cm), c'est-à-dire l'ancien interligne de 5,7 cm, ajusté autrefois sur neuf lieux (§327-328). Contre : aucune dérivation de 8,5 depuis 80 ; la FAQ parle de kilomètres ; lecture assemblée après coup. ≈ 15 %.
+
+**Bilan** : la seule lecture où « à la cinquantaine » est une position est la 1 (km 50), et deux appuis du texte la soutiennent (Prélude, contraste avec « rapidement »). Cela fait repasser la lecture « Saint-Jean » devant : pas de 10 km ≈ 38 %, 8 km ≈ 30 %, 8,5-8,55 km ≈ 14 %, 9 km ≈ 8 %. Lecture « Saint-Jean » ≈ 38 %, « Modane » ≈ 30 %.
+
+**Mesure utile pour la lecture 3** : sur la flèche à 50,0 cm de Grésy, à l'équerre côté sud-ouest : à combien de cm est l'Arc (attendu ≈ 17,0) ?
