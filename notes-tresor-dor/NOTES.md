@@ -6826,3 +6826,11 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Hasard : sept couples sur ≈ 150 × 110 km ; qu'un couple tombe à moins de 0,4 km du trait et entre les km 48 et 52 a une probabilité de l'ordre de 1 % (estimation grossière, à faire recalculer).
 
 **Estimations** : « la petite ou la grande » = Petit-Cœur / Grand-Cœur ≈ 35 % ; le départ des trois pas est bien au km 50 ≈ 65 % (au lieu de ≈ 50) ; pas : 10 km ≈ 30 %, 9 km ≈ 22 %, 8,55 km ≈ 13 %, 8 km ≈ 15 %, autre ≈ 20 %.
+
+## §523 — Le féminin de « la petite ou la grande » face à Petit-Cœur / Grand-Cœur (14 déc.)
+
+- Utilisateur : les deux villages sont bien à côté de la flèche sur la carte, mais il faut une bonne justification du féminin ; il n'en voit pas.
+- Fait trouvé (brochure municipale « Histoire de Grand-Aigueblanche », section Grand-Cœur) : le nom vient de « Cors », « forme romane de curtis ou cortis désignant un domaine rural » ; on trouve « Ecclesia de Cors » vers 1170, « Cors-Decay » (Grand-Cœur) et « Cors-Delay » (Petit-Cœur), **« Ecclesia Grandis Curie » en 1485**, puis Saint-Thomas-de-Cœur et Saint-Eusèbe-de-Cœur ; « Grand-Cœur » et « Petit-Cœur » datent de la Terreur. Le mot d'origine est donc « la cour » (curtis, curia), féminin, comme dans Hautecour, village voisin situé lui aussi sur la flèche (km 53,4).
+- Appuis possibles : l'IS 9 (« le latin te sera utile ») ; « ex-quadra », latin, dans la même strophe.
+- Jugement : ce n'est PAS une bonne justification. Elle demande une érudition toponymique que rien dans le livre n'appelle, et elle a été trouvée après coup pour sauver une lecture. Un chercheur qui lit « la petite ou la grande » devant « Petit-Cœur / Grand-Cœur » corrige de lui-même au masculin ; l'auteur, qui surveille le genre, aurait écrit « du petit ou du grand ».
+- Conséquence : « la petite ou la grande » = Petit-Cœur / Grand-Cœur ramené de ≈ 35 % à ≈ 15 %. Le fait reste utile autrement : le km 50 de la flèche tombe sur un lieu imprimé (Grand-Cœur), ce qui convient à un point de départ. Le féminin reste à trouver ; candidats non écartés : l'Ourse (Plan de l'Ours), l'aiguille (bras du télégraphe, aiguilles d'Arves), Navette / Grand-Naves.
