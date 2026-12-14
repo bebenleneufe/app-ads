@@ -6501,3 +6501,20 @@ Ces trois lieux restent écartés par l'article 8 (terrain public). Rien ne se r
 - Le précédent « banal et court » pèse davantage sur le dessin que sur le lieu : les symboles 1 à 3 n'ont pas à être des curiosités (four, mont, pierre légendaire). Ce peuvent être des objets quelconques, à quelques dizaines de mètres du bout de route.
 - Cela joue pour la piste de la racine (symbole 4 reconnu par l'utilisateur à ≈ 180 m du bout du chemin de la Vieille Cure et à ≈ 60 m du bout du chemin des Brosses) et contre la chaîne de la crête (1,33 km entre le four du Bornet et la Pierre qui Vire, faite de curiosités nommées). Chaîne de la crête ramenée de ≈ 28 % à ≈ 22 %.
 - Le blocage de la piste de la racine reste le même : escalier, table et sentier sont en terrain privé (A 872, 875, 876), et l'utilisateur ne se souvient d'aucun rocher à cet endroit.
+
+## §508 — L'aire de covoiturage de Val Guiers elle-même (14 déc.)
+
+Question de l'utilisateur : et l'aire elle-même, avec le modèle « banal et court » de la Haute-Savoie ? Sources : OSM, cadastre, photo aérienne (`aire_covoiturage_valguiers_ortho.jpg`), 51 photos Panoramax (2017-2026).
+
+Faits :
+- L'aire (70 places, réf. BNCLC 73039-C-001) n'est pas un parking fermé : ce sont des places en épi le long de la bretelle d'accès au péage de Saint-Genix, entre le rond-point de la D 916b et la gare de péage, qui est à 45 m des dernières places.
+- Parcelle A 2166 (2 967 m², « La Jacquière »), propriété de l'État : c'est le domaine autoroutier, exploité par AREA. Tout est goudronné, bordé de glissières et de clôtures.
+- La gare de péage : un auvent plat porté par des poteaux, surmonté d'un grand arc métallique surbaissé, avec un mât haubané ; barrières levantes et feux.
+- À moins de 250 m : zone d'activités au nord (NP Savoie, Beltralog, parcelles privées), autoroute au sud, un bassin de rétention et un ruisseau canalisé à l'est (petites parcelles de la communauté de communes « Aux Vachères », A 2012 à 2014, ≈ 3 000 m² en tout), arrêt de car « Val Guiers » et abri à vélos au rond-point. Aucun sentier ne part de l'aire ; la seule sortie à pied est l'allée Val Guiers, dans la zone d'activités.
+- Le point exact du demi-pas (cap 260°) tombe sur une plateforme de stockage en gravier, 190 m au nord.
+
+Déductions :
+- Pour : au péage, la route s'arrête au sens propre (barrière, feu rouge), et « lève la tête » peut se dire d'une barrière qui se lève. Le pictogramme est sur la carte, sur le trait. Mais ces lectures marcheraient à n'importe quel péage.
+- Contre, comme début de marche : on ne quitte pas une aire de covoiturage à pied, on y change de voiture ; aucun chemin n'en part.
+- Contre, comme lieu de cache : le seul terrain public sur place est le domaine autoroutier (creuser y est exclu) et un bassin de rétention. Rien qui ressemble aux symboles 2, 3 et 4 ; l'arc du péage est un arc de cercle très ouvert, forme déjà refusée pour le symbole 1.
+- Val Guiers reste à ≈ 9 % au total, mais presque tout ce poids est sur la direction, pas sur l'aire : l'aire comme lieu final ≈ 2 %.
