@@ -75,9 +75,9 @@ Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résul
 | # | Méthode | Exemple | Chez nous |
 |---|---|---|---|
 | F1 | Une énigme entière sert à VALIDER les précédentes | Terrain de jeu : les scores des lieux doivent tomber juste | en cours (portée, IS 14 « Miolans = château et note ») |
-| F2 | Une valeur cible désigne plusieurs zones candidates (« Blanc vaudra 6 » → quatre zones) | quatre zones blanches | à faire |
-| F3 | Choisir entre candidats par une condition de vue (« Si, face à toi, tu vois le score optimum ») | 60 = triple 20, en face : la zone du 3 double | à faire : « Lève la tête » (Droit au but) comme condition de choix |
-| F4 | Ne garder que la partie du département (« ce joli coin de Haute-Savoie ») | zone coupée par la limite Savoie / Haute-Savoie | à faire : « Mon tout commence et finit en Savoie » |
+| F2 | Une valeur cible désigne plusieurs zones candidates (« Blanc vaudra 6 » → quatre zones) | quatre zones blanches | testé (§550) : aucun « vaudra » chez nous |
+| F3 | Choisir entre candidats par une condition de vue (« Si, face à toi, tu vois le score optimum ») | 60 = triple 20, en face : la zone du 3 double | testé (§550) : même gabarit dans les deux énigmes 9 (« Si, … » / « la bonne voie ») ; « Lève la tête » choisit la Tour (nord) plutôt que Val Guiers |
+| F4 | Ne garder que la partie du département (« ce joli coin de Haute-Savoie ») | zone coupée par la limite Savoie / Haute-Savoie | testé (§550) : « Cherche dans le pays » = l'Avant-Pays savoyard ; « Point de trésor d'or ici » = pas à Rochefort même |
 
 ## G. Super solution et terrain
 

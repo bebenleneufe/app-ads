@@ -7271,3 +7271,22 @@ Fichiers de travail : scratchpad pas4/ et pas_lecture/, non versionnés.
 - « Un peu d'astuce, de sagacité et le TOUR est joué » (dernier vers de Droit au but) : le même mot. Par la méthode de Haute-Savoie, il dirait de tracer un cercle : c'est ce que nous faisons avec le demi-pas autour de Rochefort (le dessin de l'énigme 9 est d'ailleurs un cercle avec son centre). Cela appuie le cercle contre le trait du §548, sans dire où l'on va sur le cercle.
 - Le dessin de tour de l'énigme 5 pourrait aussi demander un cercle autour d'« Ici » ; aucun texte ne dit par où il passerait. Non testable.
 - Bilan C12 : appliqué ; il conforte la construction actuelle (cercle d'un demi-pas), sans élément nouveau.
+
+## §550 — Méthodes F2-F4 (choisir entre candidats, restreindre la zone) : le parallèle des deux énigmes 9 (14 déc.)
+
+**Fait : les neuvièmes énigmes des deux chasses sont bâties sur le même gabarit**
+| | Haute-Savoie, 9e : « Face aux doutes » | Savoie, 9e : « Poursuis… » |
+|---|---|---|
+| ouverture conditionnelle | « Plusieurs possibilités s'offrent à toi. Il faut faire un choix. **Si,** face à toi, tu vois le score optimum, | « **Si,** rusé, il s'était caché hors de portée / Jamais il ne se serait arrêté. |
+| restriction de zone | « Dans ta zone arc-en-ciel, installe-toi et admire ce joli coin de Haute-Savoie » (= ne garder que la partie haut-savoyarde) | « Cherche dans le pays. Point de trésor d'or ici. » |
+| fin | « Tu seras sur **la bonne voie** » | « Des indices tu trouveras / Qui te montreront **la bonne voie** » |
+Le rapprochement avait été esquissé (§3205), jamais posé vers par vers.
+
+**Ce que la Haute-Savoie dit de ce gabarit** : l'énigme 9 y CHOISIT parmi les candidats produits par l'énigme 8 (quatre zones blanches) grâce à une condition (« face à toi » = la zone diamétralement opposée au 20 triple), puis RESTREINT la zone (partie haut-savoyarde) ; l'énigme 10 part de là par des noms de lieux.
+
+**Application chez nous**
+- F3 (condition de choix) : « Si, rusé, il s'était caché hors de portée, jamais il ne se serait arrêté » = choisir le lieu qui est sur la portée et où Mandrin a été arrêté : Rochefort. C'est déjà notre lecture ; le gabarit la conforte (≈ 85 % inchangé).
+- F4 (restriction) : « Cherche dans le pays » = l'Avant-Pays savoyard (§3486) ; « Point de trésor d'or ici » = pas à Rochefort même. Les candidats du cercle d'un demi-pas en Isère (rive gauche du Guiers) ou dans l'Ain (rive droite du Rhône) sont exclus ; la Tour de Conspectus (Saint-Maurice-de-Rotherens) et Val Guiers (Belmont-Tramonet) sont tous deux dans l'Avant-Pays.
+- F3 appliqué à la fin : en Haute-Savoie la condition était une direction sur la figure (« face à toi » = à l'opposé). Chez nous, le premier vers de l'énigme 10, « **Lève la tête**, la route s'arrête », peut être la condition qui choisit entre les bouts de route du cercle : vers le haut de la carte, c'est-à-dire le nord. Des deux bouts de route imprimés sur le cercle (§369), la Tour (cap ≈ 326°) est au nord, Val Guiers (cap ≈ 260°) à l'ouest : la condition choisit la Tour. Lecture déjà évoquée (§2979, « lève la tête → une tour »), mais sans le précédent du choix.
+- F2 (une valeur cible, « Blanc vaudra 6 ») : aucun équivalent chez nous (pas de « vaudra »).
+- Bilan : méthode appliquée ; elle n'apporte pas de lieu nouveau mais confirme la mécanique : énigme 9 = choix et restriction, énigme 10 = condition « lève la tête » → la Tour plutôt que Val Guiers. Tour de Conspectus ≈ 30 % (au lieu de 25), Val Guiers ≈ 6 %.
