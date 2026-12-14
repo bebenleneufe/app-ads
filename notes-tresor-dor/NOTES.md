@@ -7118,3 +7118,18 @@ Vocabulaire de 1854 (fichier du dépôt) :
 - Chiffre par chiffre : Clémentine, PA, Reis, traîner, affréter, Clémentine.
 - 21.53 : « affaissement » ; 53-21 « arriver » (déjà §… ligne 1469).
 Bilan : rien de cohérent. La table est pleine, toute paire donne un mot. Seule curiosité : « aspirer, aspiration » (25-52) rappelle la machine pneumatique (Antlia), mais elle n'apparaît qu'en lisant à l'envers la dernière paire seulement ; à ne pas compter. Le code est bien une grille de Polybe (validée par l'erratum, 21.53 = L.L).
+
+## §540 — Lecture « Saint-Jean » poursuivie : les pantins, le séparateur (14 déc.)
+
+**Les pantins (point faible)**
+- Recherche des toponymes BD TOPO de Maurienne évoquant des figures ou des signaux : « Pointe du Télégraphe » (Montdenis, sommet, **3,4 km de la tour du Châtel**, 3,8 km de Saint-Jean) ; « Signal du Génie » (7,7 km) ; Roc et col du Bonhomme (7-8 km) ; rien en « pantin », « marionnette », « demoiselle », « poupée ».
+- La FAQ : « Dans Pas à pas, est-ce que les pantins existent réellement ? Oui, les pantins existent bel et bien de manière physique. » Deux lectures : (a) des pantins présents sur place aujourd'hui (alors seuls les télégraphes restaurés de Haute-Maurienne conviennent, ce qui va contre Saint-Jean) ; (b) les pantins du dessin désignent des objets réels, les télégraphes Chappe, qui ont existé physiquement, par opposition à des marionnettes imaginaires. La question posée (« existent réellement ? ») et la réponse (« de manière physique ») penchent vers (b) mais ne l'imposent pas.
+- Dans la lecture (b) : « Non loin de toi » = la page d'en face (le dessin des deux signaux) ou la pointe du Télégraphe, à 3,4 km de la tour, qui porte encore le nom ; « les pantins t'attendent » = le message en signaux Chappe qui attend à l'énigme suivante (« Des paroles en l'air »). Le poste de Mont-Denis était le relais qui voyait Saint-Jean.
+- Estimation : la strophe 2 compatible avec Saint-Jean ≈ 55 %.
+
+**« Déplace le séparateur tranquillement » dans cette lecture**
+- Au km 50, il reste 30 km jusqu'au pas de géant (80). En déplaçant le séparateur, 30 devient 3,0 : les « trois pas ». Le pas vaut donc 10 km. Lecture qui donne un rôle aux deux nombres (50 et 80) et au « trois » du vers suivant. Trouvée après coup, mais simple. ≈ 35 %.
+
+**Estimations** : lecture « Saint-Jean » ≈ 52 % ; « Modane » ≈ 23 %. Pas de 10 km ≈ 48 %.
+
+**Deux vérifications sur la carte** (non encore faites) : le symbole de ruines près du Châtel / Hermillon (distance à la flèche sur l'équerre du km 50 ; attendu ≈ 17,7 cm, à 1 cm environ au nord-est de Saint-Jean) ; et si « Télégraphe » ou « Pointe du Télégraphe » est imprimé au-dessus de Montdenis.
