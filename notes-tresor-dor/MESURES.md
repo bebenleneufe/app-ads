@@ -119,3 +119,8 @@ Ne jamais mélanger ces deux repères.
 - Sur la perpendiculaire partie du cimetière de Hautecour : un sommet « 1722 » imprimé à 18,5 cm de la flèche, avec le nom « Montandré » à côté (utilisateur, 14 déc.). Identifié par calcul : la pointe du Télégraphe (≈ 18,2-18,3 cm).
 - Depuis le point à 50,0 cm de Grésy sur la flèche, à l'équerre, vers 17,0 cm : seulement un chemin, le GR 5 (utilisateur, 14 déc.). Calcul : le télégraphe du Plan de l'Ours (non imprimé) est à 16,99 cm sur cette perpendiculaire.
 - Au point des trois pas (perpendiculaire des 50 cm, ≈ 17 cm), le GR 5 monte vers le point de vue imprimé de l'Orgère (utilisateur, 14 déc.).
+
+## Énigme 7 — mesures du 14 déc. (après §570)
+- Grésy → mot « Sire » : 7,0 cm. Grésy → Mont Saint-Michel (panorama) : 13,2-13,3 cm.
+- Saint-Jean-d'Arvey à l'équerre de la flèche : 7,6 cm ; le pied de la perpendiculaire tombe sur un village (l'utilisateur écrit « Saint Jean de Sale » ; le calcul donne Saint-François-de-Sales, à 0,6 km du pied).
+- Au milieu du trait Grésy → Saint-Jean-d'Arvey (5,25 cm) : les mots « Clarafond » et « Mont » (de « Mont Revard »).
