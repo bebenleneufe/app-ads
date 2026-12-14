@@ -6566,3 +6566,48 @@ Consigne : résoudre à froid, puis juger nos solutions ; lister les vers et dé
 - Tour de Conspectus : de ≈ 35 % à ≈ 25 %.
 - 73412 retiré des appuis de Rochefort (Rochefort tient par Mandrin seul).
 - À reprendre en premier : la valeur du pas (énigme 4), puis le cercle de 2,67 cm autour de Rochefort sur la photo de la Michelin.
+
+## §510 — Énigme 4, Pas à pas, reprise (14 déc.)
+
+Texte : « À la cinquantaine, modère ton allure / Déplace le séparateur tranquillement. / File tout droit ex-quadra / Et en trois pas, retrouve ton arc. // Non loin de toi / Les pantins t'attendent. / Pars de la petite ou de la grande / Et va au sommet de la colline. // Admire la vue, profite du paysage / Mais garde le contrôle, sois le maître absolu / Et n'oublie pas / Ce que tu es venu faire là. »
+Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas ») ; FAQ : l'arc existe physiquement ; les pantins existent physiquement ; le pas est plus petit que le PETIT pas de géant ; les mesures sont en kilomètres. Haute-Savoie : le pas y était la distance entre deux lieux trouvés (Môle → château de Faucigny, 7,5 km), pas une formule.
+
+**Faits mesurés aujourd'hui (géodésie exacte, flèche Grésy → Grande Casse = 78,2 km)**
+| Lieu | Le long de la flèche | Écart à la flèche |
+|---|---|---|
+| Sommet du Grand Arc (2 484 m, croix et table d'orientation) | km 37,7 à 38,3 selon le point de départ dans Grésy | 0,0 à 0,35 km : il est SUR la flèche (≤ 2 mm sur la carte) |
+| Petit Arc (2 365 m, sur l'itinéraire du Grand Arc) | km 37,2 | 0,5 à 0,8 km |
+| Arc (rivière) à l'équerre du km 50 | km 50 | 26,8 km (17,9 cm) |
+| Tour du Châtel (mort d'Humbert selon la tradition) | km 50,7 | 26,5 km |
+| Cathédrale de Saint-Jean-de-Maurienne | km 51,1 | 29,6 km (19,8 cm) |
+| Modane | km 77,6 (au droit du soleil) | 25,65 km (17,10 cm) |
+| Télégraphe Chappe du Plan de l'Ours (restauré) | km 75,0 | 25,45 km (16,96 cm) |
+| Télégraphe de Courberon (restauré) | km 79,3 | 21,3 km |
+| Télégraphe du Mollard Fleury (restauré) | km 81,3 | 17,8 km |
+- Correction : le §393 donnait le Grand Arc « à 1,36 km de côté ». C'est faux : 0 à 0,35 km.
+- Aucun télégraphe Chappe bâti ou restauré trouvé près de Saint-Jean-de-Maurienne ni près du Grand Arc (recherche du jour ; la liste des 33 postes de la ligne n'est pas en ligne). Les trois seuls visitables de Savoie sont ceux de Modane.
+
+**Quatre lectures, vers par vers**
+| | A : équerre au km 50, Saint-Jean | B : 4e ligne de portée, Modane (§178-180, §327) | C : 80 → 8,0 | D (nouvelle) : retour au Grand Arc |
+|---|---|---|---|---|
+| pas | 10 km | 8,55 km | 8 km | 4 km |
+| « cinquantaine » | km 50 | barre au km 50 (faible) | aucun rôle | km 50 |
+| « déplace le séparateur » | coupe 80 en 50 + 30 (faible) | barre de mesure (faible) | la virgule de 80 | la virgule de 40 (« quadra ») |
+| « file tout droit ex-quadra » | à l'équerre | changer de ligne | à l'équerre | tout droit, le long de la flèche |
+| « retrouve ton arc » | la rivière… qui est à 27 km, pas 30 | la ligne est la corde, la rivière le bois | rien à 24 km | le Grand Arc, déjà croisé par la flèche : 12,2 km en arrière = 3 × 4,07 |
+| pantins réels « non loin » | non trouvés | oui : trois télégraphes restaurés | — | non trouvés |
+| « la petite ou la grande » | ? | l'Ourse → Plan de l'Ours | — | Petit Arc / Grand Arc (mais masculin) |
+| « sommet de la colline », « admire la vue » | ? | Mollard Fleury (mollard = colline) | — | sommet du Grand Arc, table d'orientation (mais ce n'est pas une colline) |
+| énigme 5 (« Ici le premier… ») | Humbert, cathédrale : fort | Victor-Emmanuel Ier, forts de l'Esseillon : moyen | — | ? |
+| dérivation du nombre | 80 − 50 = 30 (mais la flèche fait 78) | aucune | simple, comme l'IS 10 | 40 → 4,0, lecture trouvée après la mesure |
+| demi-pas | 5 km = 3,33 cm | 4,28 km = 2,85 cm | 4 km = 2,67 cm | 2 km = 1,33 cm |
+
+**Déductions**
+- Aucune lecture n'explique tout. A explique la strophe 1 et l'énigme 5, pas la strophe 2. B explique la strophe 2 (seule lecture où les pantins « existent physiquement », comme le dit la FAQ) mais n'a pas de nombre. C a le nombre et rien sur la carte.
+- D est nouvelle (grep : le Grand Arc et le Petit Arc étaient « notés, non exploités », §194 ; un pas de 4 km n'a jamais été testé). Son point fort est un fait : la flèche passe sur le sommet du Grand Arc, à 12 km avant le km 50, et « retrouver » se dit de ce qu'on a déjà rencontré. Son point faible : « quadra → 4,0 » est une justification trouvée après la mesure, et la précision (3,9 à 4,1 km) dépend du point de départ dans Grésy.
+- Avec D, Miolans → Rochefort = 36,15 km = 9,04 pas ; aucun autre appui pour l'instant. Demi-pas = 2 km : le bout de piste en forêt communale de Sainte-Marie-d'Alvey (45,59936 / 5,72309, §355) est à 1,93 km plein nord de l'église (« lève la tête »), mais je ne vois pas de bout de route à 1,33 cm sur la photo de la Michelin (`michelin_cercles_133_267.jpg` : cercles de 1,33 cm en vert et 2,67 cm en rose).
+- Estimations : A (10 km) ≈ 35 % ; B (8,55 km) ≈ 25 % ; C (8 km) ≈ 15 % ; D (4 km) ≈ 15 % ; autre ≈ 10 %.
+
+**Ce qui départagerait**
+1. Les pantins réels : savoir s'il existe un télégraphe Chappe (ou autre « pantin ») visitable près de Saint-Jean-de-Maurienne ou du Grand Arc. S'il n'y en a qu'à Modane, B passe devant A.
+2. Sur la Michelin : le triangle 2484 du Grand Arc est-il sous le trait de la flèche, et à combien de cm de Grésy (attendu 25,2 cm, soit 8,1 cm avant le km 50) ?
