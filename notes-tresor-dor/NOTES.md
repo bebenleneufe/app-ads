@@ -6480,6 +6480,24 @@ Déductions :
 
 - L'utilisateur : « lieu sympa, c'est moi qui l'ai dit et j'avais peut-être tort ». Le principe du §370 venait de lui, pas des organisateurs ni de la FAQ.
 - Fait qui va dans son sens : en Haute-Savoie, le lieu final était banal (un ruisseau, deux buses en béton, une borne, à l'écart du chemin ; §413).
-- Conséquence : ne plus écarter ni abaisser un lieu parce qu'il est laid, bruyant ou sans intérêt. Les lieux écartés au §370 pour cette seule raison sont à rouvrir : tunnel de Dullin, source de la Lavanche, Marcieux, Val Guiers.
+- Conséquence : ne plus écarter ni abaisser un lieu parce qu'il est laid, bruyant ou sans intérêt. Seul Val Guiers avait été écarté pour cette raison (les autres lieux du §370 sont privés : voir la correction au §507).
 - Val Guiers (§505) : l'argument « zone d'activités, autoroute » tombe. Les autres restent (aucun vers ne mène de l'aire au bois, pas de repère pour les symboles, lit majeur). Estimation ramenée à ≈ 9 %.
 - La buse du ruisseau des Rives sous la D 42 (§471) et la carrière de Rivoire (§469) ressemblent davantage au précédent de Haute-Savoie qu'un belvédère ; leurs autres défauts (terrains privés autour de la buse, carrière en service) demeurent.
+
+## §507 — Ce que le retrait du « lieu sympa » change réellement (14 déc.)
+
+**Correction du §506** : j'y ai écrit que le tunnel de Dullin, la source de la Lavanche et Marcieux avaient été écartés « pour cette seule raison ». C'est faux. Relu :
+- tunnel de Dullin (§363) : aucune forêt publique à moins de 1,6 km, emprise d'autoroute clôturée, têtes à 1,89 et 2,56 cm ;
+- source de la Lavanche (§360) : hameau habité, terrains agricoles privés ;
+- Marcieux (§316, §330, §357) : bouts de route dans le village, entre des maisons, privé ; aucune route ne s'y arrête sur la Michelin.
+Ces trois lieux restent écartés par l'article 8 (terrain public). Rien ne se rouvre.
+
+**Faits**
+- Le tri des lieux reposait sur trois filtres : route qui s'arrête visible sur la Michelin (Q83), terrain public (art. 8), « lieu sympa ». Les deux premiers suffisaient à tout éliminer sauf la Tour et Val Guiers. Le troisième n'a servi qu'à écarter Val Guiers.
+- Haute-Savoie (§201, §413) : le lieu final était banal ET tout le dessin tenait en quelques dizaines de mètres à partir du poteau de départ (rochers derrière le poteau, talus, buses, borne).
+
+**Déductions**
+- Le seul lieu qui gagne est Val Guiers (≈ 9 %, §506).
+- Le précédent « banal et court » pèse davantage sur le dessin que sur le lieu : les symboles 1 à 3 n'ont pas à être des curiosités (four, mont, pierre légendaire). Ce peuvent être des objets quelconques, à quelques dizaines de mètres du bout de route.
+- Cela joue pour la piste de la racine (symbole 4 reconnu par l'utilisateur à ≈ 180 m du bout du chemin de la Vieille Cure et à ≈ 60 m du bout du chemin des Brosses) et contre la chaîne de la crête (1,33 km entre le four du Bornet et la Pierre qui Vire, faite de curiosités nommées). Chaîne de la crête ramenée de ≈ 28 % à ≈ 22 %.
+- Le blocage de la piste de la racine reste le même : escalier, table et sentier sont en terrain privé (A 872, 875, 876), et l'utilisateur ne se souvient d'aucun rocher à cet endroit.
