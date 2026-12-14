@@ -116,3 +116,4 @@ Ne jamais mélanger ces deux repères.
 - Au sud de Dullin, là où le GR 9 croise le cercle de 3,33 cm (pont de Téloncin) : aucune route ne s'arrête, seulement le tireté du GR 9 (utilisateur, 14 déc.).
 - En partant du cimetière de Hautecour (sur la flèche), la perpendiculaire tombe sur l'Arc à 20,0 cm (utilisateur, 14 déc.).
 - Confirmation de l'utilisateur (14 déc.) : la perpendiculaire part vraiment du cimetière de Hautecour et arrive sur l'Arc à exactement 20,0 cm ; aucun autre endroit entre les km 50 et 59,9 de la flèche ne fait pareil. (Calcul : 19,5 cm ; écart de 5 mm, dans la marge des mesures longues, § 555.)
+- Sur la perpendiculaire partie du cimetière de Hautecour : un sommet « 1722 » imprimé à 18,5 cm de la flèche, avec le nom « Montandré » à côté (utilisateur, 14 déc.). Identifié par calcul : la pointe du Télégraphe (≈ 18,2-18,3 cm).
