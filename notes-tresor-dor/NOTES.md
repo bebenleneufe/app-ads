@@ -6899,3 +6899,24 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - **Chaîne complète dans cette lecture** : pas = 8 km (80 → 8,0) ; du soleil, à l'équerre, trois pas jusqu'à l'Arc à Modane ; « non loin de toi, les pantins t'attendent » = le télégraphe du Plan de l'Ours, à 3,5 km ; « pars de la petite ou de la grande » = prendre le sentier (le GR imprimé sur la carte) ; « va au sommet de la colline, admire la vue » = monter au télégraphe ; « garde le contrôle, sois le maître absolu » = le poste de celui qui manœuvre et lit les signaux ; « n'oublie pas ce que tu es venu faire là » = lire le message, qui est l'énigme 5.
 - Ce qui résiste : « à la cinquantaine » n'y est plus qu'un jeu de mots avec « ex-quadra » ; « ne brûle pas encore tes ailes » (énigme 3) suggère de ne pas aller jusqu'au soleil ; l'énigme 5 désigne plutôt Humbert, qui est à Saint-Jean (§521), à 27 km de là.
 - Estimations : lecture « Modane » (pas de 8 km depuis le soleil) ≈ 38 % ; lecture « Saint-Jean » (9 ou 10 km depuis la cinquantaine) ≈ 32 % ; autre ≈ 30 %.
+
+## §528 — Les trois points qui résistent à la lecture « Modane » (14 déc.)
+
+**1. « Ne brûle pas encore tes ailes » empêcherait d'aller jusqu'au soleil : levé (≈ 75 %)**
+- Texte de l'énigme 3 : « D'un PETIT pas de géant / Tu traverseras le département. / Réchauffe-toi au soleil / Mais sois prudent / Ne brule pas encore tes Ailes / 21.53 ». On se réchauffe AU soleil : on y est.
+- FAQ, mot pour mot : « la mesure du PETIT pas de géant est-elle la distance que doit parcourir la flèche ? Oui. » ; « la flèche part en direction du soleil ». IS 7 : « De ton lieu de départ, lance une flèche et trouve le soleil. »
+- Le vers des ailes a déjà deux rôles établis : il porte le code L.L de l'erratum, et il justifie de s'arrêter à 78 au lieu de 80 (Icare). Il ne demande pas de s'arrêter en chemin.
+- Conséquence : à la fin de l'énigme 3 on est au soleil. Que l'énigme 4 parte de là est la lecture la plus simple ; partir du km 50 suppose de revenir en arrière sur 28 km.
+
+**2. L'énigme 5 désigne Humbert, qui est à Saint-Jean : conciliable (≈ 50 %)**
+- Le message dit « Ici le premier a laissé sa trace. Tu le TROUVERAS… » : un futur. Il n'est pas forcément à l'endroit où l'on reçoit le message.
+- Humbert est comte de Maurienne. « Ici » peut être la Maurienne, la vallée où l'on vient d'arriver.
+- Le titre « Des paroles en l'air » décrit un message qui voyage par les airs. La ligne des télégraphes descend la vallée depuis le Plan de l'Ours : Orelle, Valloire (fort du Télégraphe), Mont-Denis (pointe du Télégraphe, au-dessus de Saint-Jean), Montvernier. Le message mènerait donc de Modane à Saint-Jean, où sont le tombeau d'Humbert (cathédrale) et le lieu de sa mort (Hermillon, tour du Châtel ; le dessin est une tour).
+- Distances à vol d'oiseau depuis le Plan de l'Ours : cathédrale 24,3 km, tour du Châtel 24,4 km (trois fois 8,1 km). Je le note sans le compter : j'ai déjà surestimé ce genre d'accord aujourd'hui, et rien dans le texte de l'énigme 5 ne parle de pas.
+- Les deux lectures de l'énigme 4 ne s'excluraient donc pas sur ce point : on finirait de toute façon à Saint-Jean, par l'équerre du km 50 dans l'une, par la ligne du télégraphe dans l'autre.
+
+**3. « À la cinquantaine » : non résolu**
+- Dans la lecture « Modane », ce n'est qu'un jeu de mots avec « ex-quadra » (à cinquante ans, on est un ex-quadra). C'est le point faible qui reste.
+- Pistes notées, non établies : le vocabulaire du tempo (« modère », « tranquillement », « allure » ; le Prélude dit que la quatrième énigme « ralentit le rythme ») ; « séparateur » = barre de mesure, et l'IS 10 parle de « la mesure du pas » ; le GR 55 part de Modane (mais l'utilisateur ne lit que « GR 5 » sur la carte).
+
+**Estimations** : lecture « Modane » ≈ 45 % ; lecture « Saint-Jean » par l'équerre du km 50 ≈ 28 % ; autre ≈ 27 %. Pas de 8 km ≈ 40 %.
