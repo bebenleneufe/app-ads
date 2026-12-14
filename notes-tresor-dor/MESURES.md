@@ -102,3 +102,7 @@ Ne jamais mélanger ces deux repères.
 - Le trait de la flèche prolongé vers l'arrière passe par le point de l'abbaye, à moins de 2 mm (utilisateur, 14 déc.).
 - En reportant une seconde fois la distance Grésy → Hautecombe (5,5 cm) au-delà de l'abbaye, sur le même trait, on arrive « exactement » sur « L. de Barterand » (utilisateur, 14 déc.). Calcul OSM : lac à 16,4 km de Grésy, à 0,3 km de la droite.
 - Correction de l'utilisateur (14 déc.) : le symbole de point de vue n'est PAS sur « L. de Barterand », il est au-dessus (plus au nord). Il n'appartient pas au lac.
+
+## Mesures du 14 déc. (soir), à la règle
+- De la Grande Casse à la rivière Arc, à l'équerre de la flèche : 16,5 cm, « je crois » (beaucoup de choses imprimées à cet endroit). Calcul OSM : 24,8 km = 16,5 cm.
+- Miolans à l'équerre de la flèche : 3,8 cm (mesure précédente : 3,66 ; calcul : 3,4).

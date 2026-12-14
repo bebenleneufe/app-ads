@@ -6722,3 +6722,19 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 1. De la Grande Casse à la rivière Arc, à l'équerre de la flèche (16,0 cm → 8 km).
 2. Pointe sur le symbole « Chau » de Rochefort, puis sur le rond : distance au bout de la route de « Tour » et à la tête est du tunnel, au demi-millimètre (attendu 3,33 / 2,85 / 2,67).
 3. Miolans à l'équerre de la flèche, mesuré trois fois (3,33 → 10 km ; ≤ 2,9 → 8 ou 8,55).
+
+## §519 — Deux mesures à la règle et une règle de méthode (utilisateur, 14 déc.)
+
+**Règle de méthode (utilisateur)** : ne pas se servir d'éléments de la fin (demi-pas autour de Rochefort, bout de route, tunnel) pour confirmer le pas après coup. Le pas se fixe par l'énigme 4 et ce qui la précède. Ajouté à ETAT, section 1.
+
+**Mesures**
+- Grande Casse → rivière Arc, à l'équerre de la flèche : **16,5 cm** (incertain, carte chargée à cet endroit). Égal au calcul (24,8 km). Divisé par trois : 5,5 cm = 8,25 km.
+- Miolans à l'équerre de la flèche : **3,8 cm** (5,7 km).
+
+**Lecture**
+- La première mesure ne vaut que si les trois pas se comptent depuis le soleil, ce qui est justement l'hypothèse à prouver. Si c'est le cas, elle écarte 10 km (il faudrait 20 cm) et tombe entre 8 km (16,0) et 8,55 km (17,1), sans les départager : à 2,5 mm de l'un et 6 mm de l'autre, sur une rivière et une carte chargée.
+- Miolans à 3,8 cm est dans le premier interligne quel que soit le pas (0,57 interligne pour 10 km ; 0,71 pour 8 km ; 0,67 pour 8,55 km). Il n'est centré pour aucun. L'IS 14 ne départage rien ; l'argument « Miolans centré à 3,33 » en faveur de 10 km tombe.
+- Remarque : les mesures courtes à la règle dépassent encore le calcul de 3 à 4 mm (Miolans 3,8 contre 3,4).
+- Estimations : 8 km ≈ 30 % ; 10 km ≈ 25 % ; 8,55 km ≈ 15 % ; 4 km ≈ 5 % ; autre ≈ 25 %.
+
+**Ce qui reste à trancher, dans l'énigme 4 elle-même** : d'où partent les trois pas (« la cinquantaine » ou le soleil) et où sont les pantins réels.
