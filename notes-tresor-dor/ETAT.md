@@ -28,7 +28,7 @@ Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annon
 - « Arbre à lianes » = poteau ou mât n'est PAS établi : ne pas trier les lieux sur la présence d'un poteau.
 - Une lecture qui marche à n'importe quel endroit (« une cinquantaine de pas », « deux objets face à face ») ne prouve rien.
 
-**Organisateurs** : ils ne donnent aucune indication de méthode. Quatre questions de nature et de terrain leur ont été envoyées le 12 déc. ; réponse en attente.
+**Organisateurs** : ils ne donnent aucune indication de méthode. Quatre questions de nature et de terrain leur ont été envoyées le 12 déc. ; **refus de répondre reçu le 14 déc.** L'utilisateur ne peut pas se rendre souvent en Savoie : les décisions doivent venir du papier.
 
 ## 2. Le parcours sur la carte
 
