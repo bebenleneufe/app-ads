@@ -7881,3 +7881,11 @@ Méthode nouvelle : deux résolveurs n'avaient accès qu'au livre, aux dessins, 
 - Restent faibles : « petite / grande » sous-entendu (retenue), 5,8 km pour « non loin de toi », colline (Rocher du Vent), strophe 3, énigme 5 (Beaufortain sans lien avec la Maison de Savoie).
 - Le désaccord sur la portée subsiste : l'« impossibilité » de Muse repose sur ses ancres (Sales = sol, Chambéry = do), que notre convention n'utilise pas.
 - Estimations (si l'attestation tient) : Gittaz ≈ 22 %, Modane ≈ 30 %, Saint-Jean ≈ 25 % ; pas 8 km ≈ 43 %, 10 km ≈ 30 %.
+
+## §591 — Pantins de la Gittaz : attestation CONFIRMÉE sur les fac-similés (14 déc.)
+- **Saussure, *Voyages dans les Alpes*, t. II, ch. XXVI « Passage du Bon-Homme », § 758, p. 148** (e-rara, PDF 3808276, lu ici) : « [le rocher] auquel appartient proprement le nom de Bon-Homme […] a la forme d'une tour quarrée, & à côté de lui, au levant, est une autre tour semblable, mais plus petite, que l'on dit être la femme du Bon-Homme. »
+- ***Bains de la Suisse*, 1830, t. I, Saint-Gervais, p. 347** (e-rara, PDF 26933658, lu ici) : « au S. le col de Bonhomme (7520), avec les rochers du Bonhomme (9270), et de la Bonne-Femme (9090) ».
+- Transmis par Muse, non relus ici : Raoul-Rochette 1828 (*Lettres sur la Suisse*, lettre XIX, p. 312) ; Civiale 1880 (Pointe du Bonhomme 2 693 m, Pointe de la Bonne Femme 2 620 m).
+- Pas de coordonnée distincte pour la Bonne Femme (« au levant » du Bonhomme) ; IGN actuel : Rocher du Bonhomme seul (45,73307 / 6,71295, à 5,8 km de la Gittaz). Non imprimés sur la Michelin (seuls les cols du Bonhomme et de la Croix du Bonhomme le sont).
+- **Conséquence** : deux rochers-personnages en paire, physiques, attestés depuis 1778, près du barrage → la règle des pantins physiques est remplie au sens large. La lecture « Gittaz, 8 km » devient comparable à « Modane » : Gittaz ≈ 25 %, Modane ≈ 30 %, Saint-Jean ≈ 23 % ; pas 8 km ≈ 45 %, 10 km ≈ 28 %.
+- Restent à trouver pour la Gittaz : « petite / grande » (mot sous-entendu), « sommet de la colline », strophe 3, et surtout l'énigme 5 (« Ici le premier a laissé sa trace… lui et son illustre maison ») dans le Beaufortain / au col du Bonhomme.
