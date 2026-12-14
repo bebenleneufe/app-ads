@@ -112,3 +112,4 @@ Ne jamais mélanger ces deux repères.
 - Depuis la Grande Casse, à l'équerre de la flèche, à 16,0 cm : Le Bourget (Villarodin-Bourget). Un symbole de point de vue est imprimé au niveau de l'Orgère (utilisateur, 14 déc.).
 - Rappel de l'utilisateur (14 déc.), confirmé « dix fois » : la règle Grande Casse → Miolans passe sur Aiguebelle. NE PLUS LE DEMANDER.
 - Entre Le Bourget, l'Orgère et l'Esseillon : seulement la cascade Saint-Benoît, avec un petit triangle bleu (légende : « Autres curiosités ») ; pas de sommet ni de colline nommée repérés (utilisateur, 14 déc.).
+- Sur la flèche à 50,0 cm de Grésy, à l'équerre côté sud-ouest : l'Arc à ≈ 18,6 cm (27,9 km) (utilisateur, 14 déc.). Calcul : 25,5 km (17,0 cm), peu fiable à cet endroit (la rivière fait des méandres ; le profil calculé saute de 28,0 à 25,5 km entre les km 74 et 75).

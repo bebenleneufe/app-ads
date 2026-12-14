@@ -7074,3 +7074,10 @@ Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versi
 **Bilan** : la seule lecture où « à la cinquantaine » est une position est la 1 (km 50), et deux appuis du texte la soutiennent (Prélude, contraste avec « rapidement »). Cela fait repasser la lecture « Saint-Jean » devant : pas de 10 km ≈ 38 %, 8 km ≈ 30 %, 8,5-8,55 km ≈ 14 %, 9 km ≈ 8 %. Lecture « Saint-Jean » ≈ 38 %, « Modane » ≈ 30 %.
 
 **Mesure utile pour la lecture 3** : sur la flèche à 50,0 cm de Grésy, à l'équerre côté sud-ouest : à combien de cm est l'Arc (attendu ≈ 17,0) ?
+
+## §537 — « Une cinquantaine de centimètres » : écartée par la mesure (14 déc.)
+
+- Mesure de l'utilisateur : à 50,0 cm de Grésy sur la flèche, à l'équerre, l'Arc est à ≈ 18,6 cm (27,9 km), et non 17,0 cm comme calculé. Le télégraphe du Plan de l'Ours (≈ 17,0 cm d'après le calcul) n'est donc pas au bord de l'Arc sur cette équerre, et le pas vaudrait 9,3 km, sans dérivation.
+- La lecture 3 du §536 tombe (≈ 3 %). Restent : km 50 (≈ 42 %) et le jeu de mots d'âge (≈ 32 %).
+- Mon calcul du profil de l'Arc est peu fiable près de Modane (écarts de 1,5 cm avec la règle) : ne pas s'appuyer dessus sans mesure.
+- Estimations : pas de 10 km ≈ 40 % ; 8 km ≈ 30 % ; 8,5-8,55 km ≈ 10 % ; 9 km ≈ 9 %. Lecture « Saint-Jean » ≈ 40 %, « Modane » ≈ 30 %.
