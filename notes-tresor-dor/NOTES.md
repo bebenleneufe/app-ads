@@ -6955,3 +6955,41 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Lecture possible : « les extrêmes mélangés » = une limite, l'endroit où deux territoires se touchent par leurs bords (« les extrêmes se touchent »). Le trait coupe la limite en un seul point, ce qui convient à la FAQ (« un seul endroit »). Lecture trouvée après la mesure, à ne pas surévaluer : une limite verte traverse beaucoup de traits possibles.
 - État du contrôle avec un pas de 8 km : C = Saint-Jean-d'Arvey (un Saint-Jean, donc l'ut ; dans l'interligne du do ; 10,5 cm mesurés) ; milieu à 5,25 cm sur une limite imprimée. Avec 10 km : C = Mont Saint-Michel (13,3 cm), milieu = « Le Sire » imprimé (6,6 cm). Les deux tiennent sur le même trait ; aucune des deux n'explique nettement « extrêmes mélangés ».
 - Estimations : pas de 8 km ≈ 42 % ; 10 km ≈ 30 %.
+
+## §531 — Évaluation sceptique des §519-530 par trois relecteurs (14 déc.)
+
+Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versionnés.
+
+**Fait officiel confirmé (FAQ, mot pour mot)** : « Dans Le feu sous la glace, le lieu du soleil et l'endroit où l'on arrive après avoir traversé le département sont-ils un seul et même lieu ? Oui. » Avec « il s'est brûlé les Ailes parce qu'il a voulu prendre un maximum d'altitude pour atteindre le soleil ». L'énigme 3 finit donc au soleil ; le point 1 du §528 est levé (≈ 75 %), et je ne l'avais pas cité.
+
+**Lecture « Modane » : ≈ 33 % (au lieu de 45)**
+- Écart de l'Arc à l'équerre au droit du soleil : 24,59 km (16,39 cm) ; la mesure de 16,5 cm est juste. 24,6 / 3 = 8,2 km : l'écart de 0,6 km est dans l'incertitude mais ne départage rien.
+- Erreurs relevées dans mes §526-528 :
+  - le point à 3 × 8 km (45,2121 / 6,6901) n'est pas « à Modane » : à 1,8 km du centre, à 0,56 km de Le Bourget (Villarodin-Bourget), sur le versant ;
+  - « le GR au-dessus de Modane mène au télégraphe » : faux pour le GR 5 (1,46 km du Plan de l'Ours) ; le GR 55 passe à 0,83 km sans y monter. Aucun télégraphe n'est sur un GR ;
+  - « sommet de la colline » = Plan de l'Ours : faux ; MNT : le Plan de l'Ours (1 787 m) est un replat sur une croupe, Courberon et le Mollard Fleury des épaulements. Aucun télégraphe n'est sur un sommet ;
+  - « la petite ou la grande » = randonnée : le féminin est juste, mais des PR, des GR et des collines existent partout ; le vers ne localise rien ;
+  - la conciliation avec Humbert par la ligne des télégraphes (§528, point 2) n'a aucun appui dans le texte. Si l'on garde Modane, la conciliation honnête est « le premier » = Victor-Emmanuel Ier (forts de l'Esseillon aux prénoms de sa famille, imprimés sur la carte) : Humbert / Victor-Emmanuel ≈ 50/50 dans ce cadre.
+- Arguments contre un départ au soleil que je n'avais pas pesés : l'auteur marque ses départs en tête d'énigme (« De là », « De C »), et « À la cinquantaine » occupe cette place ; « suis rapidement sa trajectoire » (énigme 3) puis « modère ton allure » (énigme 4) se lit comme un ralentissement sur la même trajectoire.
+- Meilleure lecture de la strophe 1 avec départ au soleil (assemblage d'éléments déjà notés) : « À la cinquantaine » ne sert qu'à préparer le double sens d'« ex-quadra » (quadragénaire passé / *exquadra*, l'équerre) ; « modère ton allure » = passer du pas de géant au pas (Prélude : « ralentit le rythme ») ; « déplace le séparateur » = 80 → 8,0 ; « file tout droit ex-quadra » = à l'équerre depuis le soleil ; « retrouve ton arc » = 3 × 8 = 24 km. Appui faible : La Norma (l'équerre, constellation de Lacaille comme Antlia) est imprimée à 1,3 km du point d'arrivée (§12).
+
+**Lecture « Saint-Jean » : ≈ 30 %**
+- Un poste Chappe disparu ne compte pas comme pantin : la FAQ dit « existent bel et bien de manière physique », au présent, même phrase que pour l'arc. La boucle locale « B09 – Le tour de Montdenis » passe à 12 m du sommet de la pointe du Télégraphe (1 719 m), sans vestige ; sans doute pas imprimée sur la Michelin.
+- Le pas n'en sort pas : 8,6 km (tour du Châtel), 9,0 km (Arc), 9,9 km (cathédrale). 30 km tombe à la cathédrale, mais l'Arc est franchi 2 km avant.
+- « Le premier » = Humbert ≈ 65 %, Victor-Emmanuel Ier ≈ 20 %. Mais Humbert est comte de toute la Maurienne, Modane comprise : l'énigme 5 ne départage presque pas.
+- Piste remise en avant (§72, §409, jamais réfutée) : « Ici » = Aiguebelle, château de Charbonnières, « berceau de la Maison de Savoie », à ≈ 0,8 km du rai de l'énigme 6 (cap 290,8° depuis le soleil, Miolans 291,8°), avec Aigueblanche (le « blanc ») sur le même rai. Elle relierait Humbert à l'énigme 6 quelle que soit l'arrivée de l'énigme 4.
+
+**Énigme 7 : elle ne fixe pas le pas**
+- Mont Saint-Michel / Le Sire (10 km) ≈ 25 % ; Saint-Jean-d'Arvey / limite du parc (8 km) ≈ 15 % ; autre ≈ 60 %. Le texte penche légèrement vers 10 km (« regarde » : le Mont Saint-Michel porte un symbole de panorama ; « salutation au soleil » : le Roi-Soleil et le rai près du Sire).
+- Mont Saint-Michel à 19,61 km de Grésy : pas de 9,80 km, pas 10. Saint-Jean-d'Arvey (église) à 15,80 km : pas de 7,90 km.
+- Erreurs dans mon §530 : le trait Grésy → Saint-Jean-d'Arvey coupe la limite du parc TROIS fois (≈ 2,2, 5,5 et 8,5 km) et la longe à moins de 250 m entre 7,8 et 9,1 km : « un seul endroit » est faux. La légende photographiée n'a pas de symbole de limite de parc ; le seul pointillé vert qu'elle montre est « Piste cyclable / Voie verte » : l'identification du trait vert est à confirmer.
+- « Dans l'interligne du do » n'est pas un test (interligne de 8 à 10 km de large). La clé « hymne de saint Jean » sert pour un troisième « C » (après Saint-Jean-de-Chevelu).
+- Test de hasard : 17 Saint-Jean à moins de 60 km ; en avoir un à deux pas arrive 13 à 20 % du temps. Rapport réel en faveur de 8 km ≈ 2. Avec une simple initiale C, 56 valeurs du pas sur 61 trouvent un candidat. « C » = symbole © de chef-lieu de canton (idée notée, jamais testée) : quatre chefs-lieux à 2 × 8 km, aucun milieu notable.
+
+**Estimations après relecture** : pas de 8 km ≈ 38 % ; 10 km (ou 9,8) ≈ 30 % ; 9 km ≈ 10 % ; autre ≈ 22 %. Lecture « Modane » ≈ 33 %, « Saint-Jean » ≈ 30 %.
+
+**Mesures proposées (carte papier)**
+1. Depuis le triangle de la Grande Casse, à l'équerre de la flèche, à 16,0 cm : qu'est-ce qui est imprimé sous la pointe ? Où sont « La Norma » et la rivière ?
+2. Dans un rayon de 3 cm autour de ce point : un point de vue, un télégraphe ou un triangle de sommet est-il imprimé sur le tireté du GR 5 ?
+3. Le long du trait Grésy → Mont Saint-Michel : combien de fois coupe-t-il des tirets verts, et ont-ils l'aspect de la voie verte de la légende ?
+4. La règle posée de la Grande Casse à Miolans touche-t-elle le symbole de château d'Aiguebelle (Charbonnières) ?
