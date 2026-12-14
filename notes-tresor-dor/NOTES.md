@@ -6890,3 +6890,12 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Elle favorise le secteur de Modane si l'on exige que le sentier soit imprimé sur la carte (seul endroit avec des GR, et les télégraphes y sont réels), mais « la petite OU la grande » laisse aussi la place à un simple PR, donc à Mont-Denis (pointe du Télégraphe, boucle balisée).
 - Les deux personnages du pictogramme « Voie Verte » sont un candidat nouveau pour des « pantins » qui « existent physiquement » sur la carte. À vérifier par l'utilisateur : y en a-t-il un le long de l'Arc, et où ?
 - Estimations : petite / grande randonnée ≈ 40 % ; les deux barres du pantin ≈ 25 % ; un lieu ≈ 10 % ; autre ≈ 25 %.
+
+## §527 — Le GR au-dessus de Modane et le télégraphe du Plan de l'Ours (14 déc.)
+
+- Utilisateur : sur la Michelin, « GR 5 » est imprimé au-dessus de Modane ; il n'en voit pas d'autre dans le secteur, sans en être sûr (c'est écrit très petit).
+- Fait (tracés OSM) : le sentier de grande randonnée qui part du centre de Modane vers le nord (GR 55 « La Vanoise », variante nord du GR 5, vers Polset et le col de Chavière) passe à **0,83 km du télégraphe Chappe restauré du Plan de l'Ours** (45,2139 / 6,6437, ≈ 1 800 m). Dans la zone : un sommet nommé « Tour de Modane », plusieurs points de vue, la table d'orientation de l'Ouillette (côté sud).
+- Rappel : à l'équerre de la flèche depuis le soleil, l'Arc est à 24,6 km (règle : 16,5 cm) ; trois pas de 8 km s'arrêtent à 0,6-0,8 km de la rivière, à Modane.
+- **Chaîne complète dans cette lecture** : pas = 8 km (80 → 8,0) ; du soleil, à l'équerre, trois pas jusqu'à l'Arc à Modane ; « non loin de toi, les pantins t'attendent » = le télégraphe du Plan de l'Ours, à 3,5 km ; « pars de la petite ou de la grande » = prendre le sentier (le GR imprimé sur la carte) ; « va au sommet de la colline, admire la vue » = monter au télégraphe ; « garde le contrôle, sois le maître absolu » = le poste de celui qui manœuvre et lit les signaux ; « n'oublie pas ce que tu es venu faire là » = lire le message, qui est l'énigme 5.
+- Ce qui résiste : « à la cinquantaine » n'y est plus qu'un jeu de mots avec « ex-quadra » ; « ne brûle pas encore tes ailes » (énigme 3) suggère de ne pas aller jusqu'au soleil ; l'énigme 5 désigne plutôt Humbert, qui est à Saint-Jean (§521), à 27 km de là.
+- Estimations : lecture « Modane » (pas de 8 km depuis le soleil) ≈ 38 % ; lecture « Saint-Jean » (9 ou 10 km depuis la cinquantaine) ≈ 32 % ; autre ≈ 30 %.
