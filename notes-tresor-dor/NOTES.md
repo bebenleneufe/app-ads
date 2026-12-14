@@ -6518,3 +6518,51 @@ Déductions :
 - Contre, comme début de marche : on ne quitte pas une aire de covoiturage à pied, on y change de voiture ; aucun chemin n'en part.
 - Contre, comme lieu de cache : le seul terrain public sur place est le domaine autoroutier (creuser y est exclu) et un bassin de rétention. Rien qui ressemble aux symboles 2, 3 et 4 ; l'arc du péage est un arc de cercle très ouvert, forme déjà refusée pour le symbole 1.
 - Val Guiers reste à ≈ 9 % au total, mais presque tout ce poids est sur la direction, pas sur l'aire : l'aire comme lieu final ≈ 2 %.
+
+## §509 — Relecture sceptique de toute la chaîne par six relecteurs indépendants (14 déc.)
+
+Consigne : résoudre à froid, puis juger nos solutions ; lister les vers et détails sans rôle ; repérer les ajustements après coup ; tester des lectures de rechange. Fichiers de travail dans le scratchpad (sc2/, sc67/, sk/, ss/), non versionnés.
+
+**Vérifié par moi après coup**
+- Prélude : « Mon septième donne le tempo ». Le septième dans l'ordre de résolution est En pleine terre ; Jeu est le huitième (un « jeu »). Les essais « tempo de Jeu » (§456-458) partaient d'une prémisse fausse.
+- IS 10, texte exact : « Dans la troisième, en partant du pas de géant, détermine la mesure du pas. » Pas à pas : « Déplace le séparateur tranquillement ». Haute-Savoie : pas de 7,5 km.
+- Haute-Savoie : trésor enfoui le 28/01/2022 ; Savoie : 27/02/2021. La Haute-Savoie est donc écrite APRÈS la Savoie : elle reste le seul modèle de l'auteur, mais ses clés explicites (« Diaphane vaudra 41 ») peuvent être une simplification ultérieure.
+- Arc à l'équerre de la flèche (géométrie OSM de la rivière, calcul refait) : 23,6 km au km 44, 26,8 km au km 50, 28,9 au km 52, 30,6 au km 56. À l'équerre du km 50, l'Arc est à 26,8 km (17,9 cm), pas à 30. La rivière est très oblique : « trois pas jusqu'à l'Arc » ne fixe pas la valeur du pas.
+- Miolans à la flèche : 3,39 cm par mon calcul plan ; 3,66 cm à la règle (MESURES.md, qui fait foi) ; ETAT citait 3,38. Le contrôle « Miolans au milieu de l'interligne » (IS 14) n'est donc pas acquis.
+
+**Verdicts des relecteurs (leurs chiffres, non vérifiés un à un)**
+| Énigme | Leur probabilité | Maillon faible |
+|---|---|---|
+| 1 Prélude (ordre) | 97 % | sens des deux flèches |
+| 2 Inventa (Grésy, 80) | 93 % / 90 % | tient par les IS, pas par le texte ; « deux océans » non identifiés |
+| 3 Le feu (78, Grande Casse) | 90 % | le 78 discrimine peu (tous les grands sommets de Vanoise à 78 ± 3 km) ; c'est l'altitude qui désigne la Grande Casse |
+| 4 Pas à pas (pas = 10 km, Saint-Jean) | 40 % | la valeur du pas ; strophes 2 et 3 sans emploi |
+| 5 Des paroles en l'air | décodage 95 % ; « Ici » = Saint-Jean 45 % | dépend de l'énigme 4 |
+| 6 Du blanc au vert | cap ≈ 291° 50 % ; solution complète < 15 % | le rai est défini par Miolans, connu seulement à l'énigme 8 ; charade non résolue ; A, B, X sans rôle |
+| 7 En pleine terre | point 50 % ; « Le Sire » 40 % | trois solutions successives « vérifiées à la règle » ; Mont Saint-Michel choisi sur le cercle de 20 km (circulaire) |
+| 8 Jeu (Miolans) | 90 % | 73412 → Rochefort seulement 25 % : trois lectures qui s'excluent (date de Sade, lettres SOL MI + AN, code INSEE retourné) |
+| 9 Poursuis (Rochefort) | 88 % | le point exact du « là » (église 35 %, château 35 %, rond du village 20 %) |
+| 10 Droit au but (Tour de Conspectus) | 25 % | pas de direction : en Haute-Savoie on comptait les pas sur un trait déjà tracé, jamais sur un cercle ; bout de route à 3,1-3,2 cm, pas 3,33 |
+| Super solution (rang 13 depuis la fin) | 40 % | aucune source du 13 ; la ligne se détache, mais un balayage de 76 lignes en produit une pareille une fois sur trois ; seul « un maître » pèse |
+
+**Points convergents (signalés par plusieurs relecteurs, indépendamment)**
+1. **La valeur du pas** (trois relecteurs). 10 km repose sur « 80 = 50 + 30 » alors que la flèche fait 78 km, et sur deux contrôles faibles (ci-dessus). « Déplace le séparateur » + IS 10 → 80 devient 8,0 km, comme 7,5 en Haute-Savoie. Avec 8 km : demi-pas = 4 km = 2,67 cm ; la Tour, les Rives et le Bornet sortent du cercle.
+2. **Pas à pas, strophes 2 et 3** (deux relecteurs) : pantins (réels d'après la FAQ), « la petite ou la grande », « sommet de la colline », « maître absolu ». Plus gros bloc sans emploi ; il contient « maître ».
+3. **Le trait sur lequel compter le demi-pas** (deux relecteurs) : fin de l'énigme 9 (« remonte le temps… la bonne voie »).
+4. **« tempo » et « heure »** (deux relecteurs) : ils décrivent les dessins (métronome p. 8, cadran p. 22), comme les autres vers du Prélude. Probablement rien à en extraire.
+
+**Lectures de rechange proposées**
+- Pas à pas depuis le soleil : l'équerre abaissée de la Grande Casse couperait l'Arc à Modane (24,6 km = trois pas de 8 km à 0,6 km près) ; trois télégraphes Chappe bâtis autour (pantins), forts de l'Esseillon aux prénoms de la Maison de Savoie. Abandonné au §28 avec l'ancienne flèche. Contre : « cinquantaine » perd son rôle, Humbert disparaît. Non vérifié par moi.
+- Rai défini par le texte : « l'ombre » = Molard Noir (291,2°) au lieu de Miolans (291,5°) : indiscernables à la règle, mais le rai ne dépendrait plus de l'énigme 8.
+- Pente du dessin de l'énigme 6 : 13,5°, celle du rai soleil → Conspectus (§281), pas celle du rai par Miolans (19°). La FAQ dit de ne rien mesurer sur les dessins.
+- Mot 6 de la liste : si « 21.53 » compte pour deux mots, « au » : « …arbre, lianes, au rocher, N, un mètre ».
+- « Montée de la Grande Vigne » (Tramonet), impasse à 4,75 km plein ouest de l'église : pas sur la Michelin, habité, ≈ 3 %.
+- Tests négatifs : mot du milieu de chaque énigme, rangs titres compris, comptages circulaires, aiguilles de 17 h 55, « lève la tête » vers le soleil.
+- Les vers « creux » de Droit au but servent probablement à placer les mots de la super solution (comme « Ne te décourage pas… » en Haute-Savoie, sans rôle dans le corrigé mais porteur du 41e mot) : inutile d'y chercher un nom de lieu.
+- La FAQ cite « de ton aventure pédestre » avec une minuscule, notre PDF « De » : deux compositions du texte ; à comparer si une autre édition est disponible.
+
+**Révisions**
+- Pas = 10 km : de ≈ 85 % à ≈ 50 % ; 8 km : de ≈ 15 % à ≈ 35 %.
+- Tour de Conspectus : de ≈ 35 % à ≈ 25 %.
+- 73412 retiré des appuis de Rochefort (Rochefort tient par Mandrin seul).
+- À reprendre en premier : la valeur du pas (énigme 4), puis le cercle de 2,67 cm autour de Rochefort sur la photo de la Michelin.
