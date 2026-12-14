@@ -118,3 +118,4 @@ Ne jamais mélanger ces deux repères.
 - Confirmation de l'utilisateur (14 déc.) : la perpendiculaire part vraiment du cimetière de Hautecour et arrive sur l'Arc à exactement 20,0 cm ; aucun autre endroit entre les km 50 et 59,9 de la flèche ne fait pareil. (Calcul : 19,5 cm ; écart de 5 mm, dans la marge des mesures longues, § 555.)
 - Sur la perpendiculaire partie du cimetière de Hautecour : un sommet « 1722 » imprimé à 18,5 cm de la flèche, avec le nom « Montandré » à côté (utilisateur, 14 déc.). Identifié par calcul : la pointe du Télégraphe (≈ 18,2-18,3 cm).
 - Depuis le point à 50,0 cm de Grésy sur la flèche, à l'équerre, vers 17,0 cm : seulement un chemin, le GR 5 (utilisateur, 14 déc.). Calcul : le télégraphe du Plan de l'Ours (non imprimé) est à 16,99 cm sur cette perpendiculaire.
+- Au point des trois pas (perpendiculaire des 50 cm, ≈ 17 cm), le GR 5 monte vers le point de vue imprimé de l'Orgère (utilisateur, 14 déc.).

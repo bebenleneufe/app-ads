@@ -7462,3 +7462,20 @@ Distances entre eux : Plan de l'Ours – Courberon 6,04 km ; Courberon – Molla
 - Lecture (déduction) : « en trois pas » (8,5 km × 3 = 25,5 km = 17,0 cm) on tombe sur le GR 5 imprimé, à l'endroit du télégraphe restauré : « Non loin de toi / Les pantins t'attendent. / Pars de la petite ou de la GRANDE [randonnée] / Et va au sommet de la colline. » Le GR imprimé est exactement ce que la carte montre au point des trois pas ; les pantins (le Plan de l'Ours, réel, restauré en 2010) sont là, sans être imprimés.
 - Restent contre : « retrouve ton arc » (la rivière est 1,6 cm plus loin, à 18,6 cm) ; pas de dérivation de 8,5 km depuis 80 ; « sommet de la colline » non identifié (le Plan de l'Ours est un replat sur une croupe, le terrain monte au nord vers 1 830-1 890 m).
 - Estimations : pas de 8,5 km ≈ 22 % ; 10 km ≈ 35 % ; 8 km ≈ 18 %. Lecture « Modane / Plan de l'Ours » ≈ 42 %.
+
+## §561 — Le GR 5 monte vers le point de vue de l'Orgère (utilisateur, 14 déc.)
+
+- Utilisateur : depuis le point des trois pas (≈ 17 cm sur la perpendiculaire des 50 cm), le GR 5 monte vers le point de vue imprimé de l'Orgère (déjà signalé au §532).
+- Lecture complète de Pas à pas dans cette version (déduction) :
+  | Vers | Sur la carte / sur place |
+  |---|---|
+  | À la cinquantaine, modère ton allure | point à 50 cm sur la flèche (pied de la perpendiculaire du Plan de l'Ours : 49,97 cm) |
+  | Déplace le séparateur tranquillement | ? (8,5 km non dérivé de 80) |
+  | File tout droit ex-quadra / Et en trois pas, retrouve ton arc | à l'équerre, 3 × 8,5 km = 17,0 cm ; l'Arc est en fait à 18,6 cm (point faible) |
+  | Non loin de toi / Les pantins t'attendent | télégraphe restauré du Plan de l'Ours, au point même (physique, 2010) |
+  | Pars de la petite ou de la grande | la grande randonnée : le GR 5 imprimé au point des trois pas |
+  | Et va au sommet de la colline | on monte par le GR 5 |
+  | Admire la vue, profite du paysage | le point de vue imprimé de l'Orgère |
+  | Mais garde le contrôle, sois le maître absolu / Et n'oublie pas ce que tu es venu faire là | le poste du télégraphe (celui qui manœuvre) ; lire le message, c'est-à-dire l'énigme 5 |
+- Pour la première fois, les strophes 2 et 3 ont chacune un appui imprimé (GR 5, point de vue) ou physique (télégraphe restauré), dans l'ordre de la marche. Restent deux trous : l'Arc (1,6 cm plus loin) et la dérivation de 8,5 km.
+- Estimations : lecture « Plan de l'Ours / GR 5 / Orgère » ≈ 45 % ; pas de 8,5 km ≈ 25 % ; 10 km ≈ 33 % ; 8 km ≈ 17 %.
