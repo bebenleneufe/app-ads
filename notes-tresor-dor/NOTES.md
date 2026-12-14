@@ -7918,3 +7918,10 @@ Message décodé : « Ici le premier a laissé sa trace. Tu le trouveras et ne l
 - (1) Écart Chambéry (do) – Dent du Chat (mi) : calcul −15,78 et −8,04 km → 5,16 cm d'écart (Muse : 5,30), compatible avec un interligne de 8 km dans SA portée (sol sur la flèche). Mais la Dent du Chat est choisie pour tomber sur une ligne (circularité), Miolans (−5,12 km) n'y est pas, et une mesure à la règle n'ajoute rien aux coordonnées. Non discriminant.
 - (3) Noms imprimés : déjà connus (échec pour les trois lectures).
 - Aucune mesure nouvelle à faire. Estimations de Muse (Modane 30-35 %, Gittaz ≈ 20 %, Saint-Jean 15-20 %) proches des nôtres.
+
+## §596 — « Matrice cinquantaine » de Muse : le point km 50 / −24 km (14 déc.)
+- Point théorique (km 50, 24 km au SO, pas de 8 km) : 45,32615 / 6,36659. À 0,33 km : **la Chaudanne** (hameau, BD TOPO) ; à 0,3-0,6 km : Bois Noir, Roche Noire, ruines du Gerpe. Ni arc ni tour.
+- Tour du Châtel / village du Châtel (Geonames 45,31055 / 6,36428) : km 50,62, −25,63 km → **≈ 1,7 km** du point théorique, hors tolérance ; la rivière Arc est à ≈ 27 km de la flèche au droit du km 50 (§520), soit ≈ 3 km au-delà. Le « symétrique exact de la Gittaz » ne tombe donc sur aucun arc.
+- Humbert aux Blanches-Mains mort à Hermillon / tour du Châtel : déjà noté (§521, §538).
+- Droit au but : non-unicité des bouts de route à 4 et 5 km — d'accord (§575-576).
+- Estimations inchangées.
