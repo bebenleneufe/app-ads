@@ -7341,3 +7341,30 @@ Fichiers de travail : scratchpad sceptiques/s5, inv5, sc5_tests (non versionnés
 - Utilisateur : au sud de Dullin, là où le GR 9 croise le cercle, aucune route ne s'arrête ; il n'y a que le tireté du GR 9.
 - Or « Lève la tête, la route s'arrête » exige une route visible sur la 333 qui s'arrête (FAQ). Le secteur du pont de Téloncin ne remplit pas cette condition : il redescend à ≈ 4 %. Le blason de La Bridoire reste une ressemblance de forme sans lieu qui la porte.
 - Ce qui reste du §552 : rien de nouveau pour le départ du demi-pas. Le seul bout de route imprimé sur le cercle reste celui de la Tour (2,97 cm, cap 325°), avec la sortie du tunnel de Dullin (≈ 2,9 cm) comme seule autre « route qui s'arrête ».
+
+## §554 — Départ au cimetière de Hautecour : la perpendiculaire passe par la pointe du Télégraphe et touche l'Arc à 20,0 cm (14 déc.)
+
+**Mesure de l'utilisateur** : en partant du cimetière de Hautecour, sur la flèche, la perpendiculaire tombe sur l'Arc à 20,0 cm (30 km = trois pas de 10 km).
+
+**Faits (calcul, OSM et Geonames)**
+- Cimetière de Hautecour (45,50775 / 6,54746, à côté de l'église Saint-Étienne) : km 53,45 de la flèche, à 0,25 km du trait (dans la tolérance « sur le trait » de l'auteur, 0,4 km, §551). C'est dans « la cinquantaine » (km 50 à 59).
+- Points de la perpendiculaire, côté Maurienne :
+  | Distance | Sur la carte | Lieu le plus proche |
+  |---|---|---|
+  | 27 km | 18,0 cm | **Pointe du Télégraphe** (1 719 m), à 0,55 km |
+  | 27,5 km | 18,3 cm | la pointe du Télégraphe est à 0,34 km du trait (projetée au km 53,79) |
+  | 30 km | 20,0 cm | **Villargondran**, sur l'Arc, à 0,3-0,5 km |
+- La pointe du Télégraphe est le sommet où se trouvait le poste Chappe de Mont-Denis (poste n° 17 de la ligne, 1807-1814) ; la boucle balisée « B09 – Le tour de Montdenis » passe à 12 m du sommet ; un point de vue (Crêt des Faînes) est à côté (§520, §526, §531).
+
+**Lecture qui en sort (strophes 1 et 2 de Pas à pas, sans rien emprunter à la fin)**
+- « À la cinquantaine, modère ton allure » : on s'arrête sur la flèche à un lieu imprimé de la cinquantaine, Hautecour (cimetière, église).
+- « File tout droit ex-quadra / Et en trois pas, retrouve ton arc » : à l'équerre, 30 km, l'Arc à Villargondran (mesure de l'utilisateur : 20,0 cm, au millimètre).
+- « Non loin de toi / Les pantins t'attendent. / Pars de la petite ou de la grande / Et va au sommet de la colline. / Admire la vue » : sur la même perpendiculaire, 2,5 km avant l'Arc, le sommet de la pointe du Télégraphe, où étaient les pantins (le télégraphe Chappe) ; un sentier de petite randonnée y monte ; point de vue.
+- Pas de 10 km confirmé par une distance mesurée au millimètre, comme en Haute-Savoie (méthode D5), et par un second repère indépendant sur le même trait.
+
+**Hasard** : le point de départ a été choisi pour que l'Arc tombe à 20,0 cm (construction) ; ce qui est indépendant, c'est que la pointe du Télégraphe, seul site Chappe près de Saint-Jean et choisi AVANT (§520, §540), se trouve à 0,34 km de ce trait. Pour un départ quelconque entre les km 50 et 59, la chance que la perpendiculaire passe à moins de 0,4 km de ce sommet est d'environ 9 % (fenêtre de 0,8 km sur 9). S'y ajoute que le départ tombe sur un lieu imprimé (Hautecour) et dans « la cinquantaine ».
+
+**Réserves** : les pantins du poste de Mont-Denis n'existent plus physiquement (seul le nom demeure) ; la FAQ dit qu'ils existent « de manière physique » (lecture possible : les télégraphes Chappe en général, §540). Pourquoi le cimetière plutôt que l'église ou le village : peut-être seulement le symbole imprimé le plus proche du trait. « Hautecour » n'est appelé par aucun mot du texte.
+
+**Estimations** : pas de 10 km ≈ 62 % ; 8 km ≈ 15 %. Lecture « Saint-Jean » (départ dans la cinquantaine, Arc à 30 km, pointe du Télégraphe) ≈ 55 %. Pointe du Télégraphe = « sommet de la colline » ≈ 40 %.
+**À vérifier sur la carte** : la pointe du Télégraphe (ou un triangle 1719, ou « Télégraphe ») est-elle imprimée près de ce trait, vers 18 cm ?

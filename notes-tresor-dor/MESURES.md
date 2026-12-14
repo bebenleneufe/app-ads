@@ -114,3 +114,4 @@ Ne jamais mélanger ces deux repères.
 - Entre Le Bourget, l'Orgère et l'Esseillon : seulement la cascade Saint-Benoît, avec un petit triangle bleu (légende : « Autres curiosités ») ; pas de sommet ni de colline nommée repérés (utilisateur, 14 déc.).
 - Sur la flèche à 50,0 cm de Grésy, à l'équerre côté sud-ouest : l'Arc à ≈ 18,6 cm (27,9 km) (utilisateur, 14 déc.). Calcul : 25,5 km (17,0 cm), peu fiable à cet endroit (la rivière fait des méandres ; le profil calculé saute de 28,0 à 25,5 km entre les km 74 et 75).
 - Au sud de Dullin, là où le GR 9 croise le cercle de 3,33 cm (pont de Téloncin) : aucune route ne s'arrête, seulement le tireté du GR 9 (utilisateur, 14 déc.).
+- En partant du cimetière de Hautecour (sur la flèche), la perpendiculaire tombe sur l'Arc à 20,0 cm (utilisateur, 14 déc.).
