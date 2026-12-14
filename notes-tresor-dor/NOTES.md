@@ -7561,3 +7561,21 @@ Et dans la lecture « Modane » le relais est aussi géographique : Modane est l
 - **Pas à pas** : les seuls pantins qui existent physiquement sont des remises en service récentes : Plan de l'Ours (2010, « premier poste télégraphique réhabilité en Savoie »), Mollard Fleury (2012), Courberon (2018). C'est exactement une « nouveauté touristique » au sens de la Haute-Savoie, et elle explique l'insistance de la FAQ (« les pantins existent bel et bien de manière physique ») : ils n'existaient plus depuis 1814 et ont été reconstruits. Appui supplémentaire, non indépendant, pour la lecture « Modane / télégraphes » (§563).
 - **Poursuis** : « Des indices tu trouveras / Qui te montreront la bonne voie » ↔ les plaques du jeu de piste « Sur les terres de Mandrin » autour de Rochefort et la carte aux trésors du Repaire Louis Mandrin (Saint-Genix), avec leurs « indices » (§254-258). Date de création non trouvée en ligne ; si elle précède 2021, c'est la même méthode. Déjà exploité (plaque de la Tour de Conspectus, §254 ; cadrans, §363), sans résultat décisif.
 - **Bilan** : méthode appliquée ; rien de nouveau, mais elle conforte la lecture des pantins par les télégraphes restaurés (lecture « Modane » ≈ 43 %).
+
+## §567 — Méthode C6 : une plante du texte → un nom de lieu (« chemin de lianes », « arbre à lianes ») (14 déc.)
+
+**Haute-Savoie** : « PROCHE DE L'AULNE » → l'aulne se dit « verne » → La Vernaz, près des Gorges du Pont du Diable (confirmé par la feuille du blason).
+**Chez nous** : Prélude « Mon dixième est un chemin de lianes et une carte aux trésors » ; super solution « arbre … lianes ». Lianes de nos régions : vigne, clématite (« viorne », « herbe aux gueux »), lierre, houblon. Recherche dans les noms OSM à moins de 8,5 km de l'église de Rochefort (3 353 noms) et dans Geonames.
+| Nom | Distance de l'église | Cap | Nature |
+|---|---|---|---|
+| Sur les Vignes (hameau) ; route de Sur les Vignes | 1,6-1,8 km | 250-260° | hameau |
+| Chemin / impasse des Grandes Treilles (Verel-de-Montbel) | 3,2-3,35 km (2,2 cm) | 181-186° | dans le village |
+| **Impasse des Grandes Vignes** (Domessin) | 4,35-4,65 km (2,9-3,1 cm) | 194° | voie dans le village de Domessin ; bout non libre dans OSM |
+| Montée de la Grande Vigne (Tramonet) | 4,75 km | 270° | impasse dans le hameau (déjà §509) |
+| Chemin des Vignes | 6,5 km | 11° | piste |
+- Aucun « viorne », « clématite », « lierre », « liane » ni « houblon » ; aucun nom de patois de ces plantes trouvé.
+- Les seuls noms proches du demi-pas (Grandes Vignes à Domessin, Grande Vigne à Tramonet) sont des voies de village, en terrain privé, sans bout de route imprimé sur la Michelin (photo de l'utilisateur : rien de tel à Domessin ni à Tramonet).
+- Rappel : à la Tour de Conspectus, le lierre (une liane) couvre la tour (§254), lecture déjà faite de « lianes ».
+- **Bilan : négatif.** Le « chemin de lianes » ne désigne pas un toponyme exploitable autour de Rochefort.
+
+**État de l'inventaire** : toutes les méthodes de Haute-Savoie listées dans `METHODES_HAUTE_SAVOIE.md` ont maintenant été appliquées ou jugées sans objet. Résultats utiles : précision de l'auteur (§551), relais de l'air (§564), pantins = télégraphes restaurés (§558, §563, §566), « la petite ou la grande » = les Ourses (§563).
