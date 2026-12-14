@@ -7108,3 +7108,13 @@ Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versi
 **Estimations** : lecture « Saint-Jean » ≈ 50 % ; « Modane » ≈ 25 %. Pas de 10 km ≈ 47 % ; 8 km ≈ 25 %. « Ici » (énigme 5) = tour du Châtel ≈ 45 %, Esseillon ≈ 20 %.
 
 **Mesure utile** : sur l'équerre du km 50 (le trait déjà tracé jusqu'à Saint-Jean), à combien de cm de la flèche est le symbole de ruines du Châtel, et à combien de mm du trait ?
+
+## §539 — 25.33.43.21.52.25 lu en code Chappe (question de l'utilisateur, 14 déc.)
+
+Vocabulaire de 1854 (fichier du dépôt) :
+- Par paires (page-ligne) : 25-33 « tracas », 43-21 « célibataire », 52-25 « natif ». À l'envers : 33-25 « héroïsme », 21-43 « banquier », 25-52 « aspirer, aspiration ».
+- Décalé d'un cran : 33-43 « inadmissible », 21-52 « brigade » (à l'envers : « gouverneur de la Banque de France », « malsain »).
+- Nombres doublés (forme des nombres et syllabes dans ce code) : CI / S / IL / DE / Z / CI, ou 52, 43, 63, 100, z, 52.
+- Chiffre par chiffre : Clémentine, PA, Reis, traîner, affréter, Clémentine.
+- 21.53 : « affaissement » ; 53-21 « arriver » (déjà §… ligne 1469).
+Bilan : rien de cohérent. La table est pleine, toute paire donne un mot. Seule curiosité : « aspirer, aspiration » (25-52) rappelle la machine pneumatique (Antlia), mais elle n'apparaît qu'en lisant à l'envers la dernière paire seulement ; à ne pas compter. Le code est bien une grille de Polybe (validée par l'erratum, 21.53 = L.L).
