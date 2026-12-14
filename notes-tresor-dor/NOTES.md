@@ -6834,3 +6834,26 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Appuis possibles : l'IS 9 (« le latin te sera utile ») ; « ex-quadra », latin, dans la même strophe.
 - Jugement : ce n'est PAS une bonne justification. Elle demande une érudition toponymique que rien dans le livre n'appelle, et elle a été trouvée après coup pour sauver une lecture. Un chercheur qui lit « la petite ou la grande » devant « Petit-Cœur / Grand-Cœur » corrige de lui-même au masculin ; l'auteur, qui surveille le genre, aurait écrit « du petit ou du grand ».
 - Conséquence : « la petite ou la grande » = Petit-Cœur / Grand-Cœur ramené de ≈ 35 % à ≈ 15 %. Le fait reste utile autrement : le km 50 de la flèche tombe sur un lieu imprimé (Grand-Cœur), ce qui convient à un point de départ. Le féminin reste à trouver ; candidats non écartés : l'Ourse (Plan de l'Ours), l'aiguille (bras du télégraphe, aiguilles d'Arves), Navette / Grand-Naves.
+
+## §524 — Tous les couples féminins « Petite X / Grande X » de la région (BD TOPO de l'IGN) (14 déc.)
+
+- Utilisateur : Navette, Naves et Grand-Naves sont à environ 1, 2 et 3 cm du trait : « je ne pense pas que ce soit ça non plus ». Écartés.
+- Recherche systématique : toponymes de la BD TOPO (lieux-dits non habités, détails orographiques, zones d'habitation) contenant « Petite » ou « Grande », entre 5,6° et 7,2° E, 45,0° et 45,95° N : 275 noms, une trentaine de couples de même nom à moins de 6 km. Position de chacun par rapport à la flèche (km le long, écart à l'équerre).
+
+**Couples féminins proches de la flèche, de l'Arc ou d'un télégraphe**
+| Couple | Position | Remarque |
+|---|---|---|
+| **Pointe de la Petite Glière / Pointe de la Grande Glière** | km 75,6 et 75,3 ; à 0,6 et 0,5 km du trait | SUR la flèche, 3 km avant la Grande Casse. À l'équerre de ce point (km 75) : l'Arc à 25,5 km et le télégraphe restauré du Plan de l'Ours (km 74,95 ; 25,5 km) |
+| **la Petite Turra / la Grande Turra** | km 89,4 et 88,5 ; à 12-13 km du trait | « la Turra » est le poste Chappe de Termignon, le voisin du Mollard Fleury sur la ligne (≈ 10 km entre les deux) |
+| Petite / Grande Aiguille de l'Arcelin | km 75,0-75,4 ; à 5 km | au-dessus de Pralognan ; « Arcelin » contient « arc » (à ne pas compter) |
+| Rochers de la Petite / Grande Balme | km 80-82 ; à 5-6 km de l'autre côté | Vanoise, rien d'autre |
+| Montagne de la Petite / Grande Val | km 68-69 ; à 9-10 km | rien d'autre |
+- Aucun couple féminin autour de Saint-Jean-de-Maurienne, d'Hermillon, de Mont-Denis ni du fort du Télégraphe (seulement « Grande Combe », sans sa « petite », à 1,7 km de la tour du Châtel).
+- Aucun « Petite / Grande Ourse » ni « Casse » : l'Ourse ne vient que par « Plan de l'Ours ».
+
+**Deux lectures possibles (non établies)**
+1. **Les Glières** : « Pars de la petite ou de la grande [Glière] » = quitter la flèche à cet endroit ; à l'équerre, trois pas mènent à l'Arc et au télégraphe du Plan de l'Ours : 25,5 km, soit 8,5 km par pas (5,67 cm : l'ancien interligne de 5,7 cm). Contre : ce n'est pas « la cinquantaine » (km 75) ; pas sans dérivation ; les pointes de la Glière figurent-elles sur la Michelin ?
+2. **La Turra** : « Les pantins t'attendent. Pars de la petite ou de la grande [Turra] et va au sommet de la colline [le Mollard Fleury] » = aller d'un poste Chappe au suivant. Lecture sans géométrie, qui explique toute la strophe 2 avec des noms réels et des pantins restaurés. Contre : la Turra figure-t-elle sur la Michelin ? ; le lien avec les trois pas reste à faire.
+- Hasard pour les Glières : une trentaine de couples sur ≈ 150 km de large ; qu'un couple soit à moins de 0,6 km du trait a ≈ 25 % de chances ; qu'il soit en plus au droit d'un télégraphe restauré, de l'ordre de 2 à 3 %. Estimation grossière.
+
+**Estimations** : Turra ≈ 20 % ; Glière ≈ 15 % ; Ourse (Plan de l'Ours) ≈ 20 % ; autre ou inconnu ≈ 45 %. Les trois premières mènent toutes au secteur de Modane.

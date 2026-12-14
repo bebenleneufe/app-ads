@@ -106,3 +106,4 @@ Ne jamais mélanger ces deux repères.
 ## Mesures du 14 déc. (soir), à la règle
 - De la Grande Casse à la rivière Arc, à l'équerre de la flèche : 16,5 cm, « je crois » (beaucoup de choses imprimées à cet endroit). Calcul OSM : 24,8 km = 16,5 cm.
 - Miolans à l'équerre de la flèche : 3,8 cm (mesure précédente : 3,66 ; calcul : 3,4).
+- Navette, Naves et Grand-Naves : à environ 1, 2 et 3 cm du trait de la flèche (utilisateur, 14 déc.). Petit-Cœur et Grand-Cœur : à côté du trait.
