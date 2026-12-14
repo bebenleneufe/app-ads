@@ -6678,3 +6678,9 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Rapprochement : « De C, REGARDE vers la trière ». Un point de vue est l'endroit d'où l'on regarde ; le pictogramme Michelin est un éventail de rayons autour d'un point (déjà vu sur la plaque des Chenevières, §481).
 - À vérifier par l'utilisateur : le sens d'ouverture de l'éventail (vers Hautecombe et Grésy, c'est-à-dire vers l'est-sud-est ?) et sa forme (un arc ouvert peut se lire comme un « C »).
 - Cela ne dit toujours pas pourquoi « C ». Figure Barterand – Hautecombe – Grésy ≈ 40 % (au lieu de 35).
+
+## §517 — Correction : pas de point de vue au lac de Barterand (utilisateur, 14 déc.)
+
+- L'utilisateur s'était trompé : le symbole de point de vue est au-dessus de « L. de Barterand », pas dessus. Le §516 tombe : aucun appui par « regarde », ni forme, ni orientation.
+- La figure lac de Barterand – Hautecombe – Grésy (trois points alignés à 5,5 cm d'intervalle, mesurés à la règle) reste un fait. Elle revient à ≈ 30 % : rien n'explique que le lac soit « C », et un lac quelconque de l'Ain est un point de départ peu naturel.
+- Pas de 8 km ≈ 30 % ; 10 km ≈ 27 % ; 8,55 km ≈ 18 % ; 4 km ≈ 15 % ; autre ≈ 10 %.
