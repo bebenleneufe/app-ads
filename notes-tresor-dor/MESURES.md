@@ -111,3 +111,4 @@ Ne jamais mélanger ces deux repères.
 - Grésy → Saint-Jean-d'Arvey : 10,5 cm (calcul 10,6). À 5,25 cm de Grésy sur ce trait : un trait vert en pointillé qui va du nord au sud (utilisateur, 14 déc.). Identifié par calcul : limite du Parc naturel régional du Massif des Bauges (à 90 m du milieu exact).
 - Depuis la Grande Casse, à l'équerre de la flèche, à 16,0 cm : Le Bourget (Villarodin-Bourget). Un symbole de point de vue est imprimé au niveau de l'Orgère (utilisateur, 14 déc.).
 - Rappel de l'utilisateur (14 déc.), confirmé « dix fois » : la règle Grande Casse → Miolans passe sur Aiguebelle. NE PLUS LE DEMANDER.
+- Entre Le Bourget, l'Orgère et l'Esseillon : seulement la cascade Saint-Benoît, avec un petit triangle bleu (légende : « Autres curiosités ») ; pas de sommet ni de colline nommée repérés (utilisateur, 14 déc.).

@@ -7030,3 +7030,9 @@ Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versi
 - La lecture « âge » (à cinquante ans on est un ex-quadra, l'équerre) reste la plus simple.
 
 **Estimations** : lecture « Modane » ≈ 40 % ; « Ici » = l'Esseillon ≈ 35 %, Saint-Jean / Humbert ≈ 30 %, Aiguebelle ≈ 15 % ; pas de 8 km ≈ 42 %.
+
+## §534 — « Sommet de la colline » à Modane : rien d'imprimé (utilisateur, 14 déc.)
+
+- Utilisateur : entre Le Bourget, l'Orgère et l'Esseillon, il ne voit que la cascade Saint-Benoît avec un petit triangle bleu, et juge que « ça commence à être tiré par les cheveux ». D'accord : le triangle bleu est le signe « Autres curiosités » de la légende, pas un sommet, et une cascade n'est pas une colline.
+- Conséquence : dans la lecture « Modane », « va au sommet de la colline » n'a pas d'objet imprimé. Avec « à la cinquantaine » sans rôle net, deux vers sur douze restent inexpliqués. Ne plus chercher à forcer ces deux vers par des noms trouvés après coup.
+- Estimations inchangées : lecture « Modane » ≈ 38 % ; pas de 8 km ≈ 40 %.
