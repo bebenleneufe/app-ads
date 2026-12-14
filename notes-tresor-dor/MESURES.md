@@ -124,3 +124,4 @@ Ne jamais mélanger ces deux repères.
 - Grésy → mot « Sire » : 7,0 cm. Grésy → Mont Saint-Michel (panorama) : 13,2-13,3 cm.
 - Saint-Jean-d'Arvey à l'équerre de la flèche : 7,6 cm ; le pied de la perpendiculaire tombe sur un village (l'utilisateur écrit « Saint Jean de Sale » ; le calcul donne Saint-François-de-Sales, à 0,6 km du pied).
 - Au milieu du trait Grésy → Saint-Jean-d'Arvey (5,25 cm) : les mots « Clarafond » et « Mont » (de « Mont Revard »).
+- (14 déc., suite) Triangle de sommet sous le mot « Sire » : 7,0 cm de Grésy ; pas de rond de hameau pour Le Sire. Même séance : Grésy → Mont Saint-Michel 13,2 cm ; Grésy → Saint-Jean-d'Arvey 10,45 cm. « Pas de symbole de panorama je crois » au Mont Saint-Michel (contredit la mesure du §32/ligne 5212 : « symbole de panorama du Mont Saint-Michel 13,3 cm »). La carte imprime « Clarafond » seul.

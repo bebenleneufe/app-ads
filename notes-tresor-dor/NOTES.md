@@ -7678,3 +7678,10 @@ Et dans la lecture « Modane » le relais est aussi géographique : Modane est l
 
 **Estimations** : ancienne solution (Mont Saint-Michel / Le Sire) ≈ 40 % ; Saint-Jean-d'Arvey (8 km) ≈ 10-12 % ; autre ≈ 48-50 %. L'énigme 7 ne donne pas de mesure indépendante du pas.
 **Mesures demandées** : (1) Grésy → rond du hameau du Sire (pas le mot) et position du mot par rapport au rond ; (2) depuis le même point de Grésy, dans la même séance, Mont Saint-Michel et Saint-Jean-d'Arvey ; (3) le panorama du Mont Saint-Michel est-il sur le triangle du sommet ou à côté (mm) ; (4) la carte imprime-t-elle « Clarafond » seul ou « Drumettaz-Clarafond », et le trait coupe-t-il ces étiquettes.
+
+## §573 — Nouvelles mesures de l'énigme 7
+- Le triangle sous « Sire » à 7,0 cm (10,5 km) : d'après la BD TOPO c'est **le Mont Kamuniak** (sommet, 10,64 km de Grésy = 7,09 cm, à 0,05 km du trait Grésy → Mont Saint-Michel). Le hameau Le Sire n'a pas de rond sur la Michelin ; seul le mot est imprimé (6,6 cm, coupé par le trait, §434). Donc pas de contradiction entre 6,6 et 7,0 : le mot et le triangle sont deux objets.
+- Milieu de Grésy → Mont Saint-Michel sur la carte : 6,6 cm. Le mot « Sire » y est ; le triangle du Kamuniak est 0,4 cm (0,6 km) plus loin, hors tolérance pour « à mi-chemin ».
+- Même séance : Mont Saint-Michel 13,2 cm, Saint-Jean-d'Arvey 10,45 cm. Rapport 1,263 contre 1,241 calculé (sommet OSM) : le point marqué du Mont Saint-Michel serait ≈ 0,3 km au-delà du sommet OSM, ou bien l'écart est le bruit de la règle (≈ 2 mm). Échelle par Saint-Jean-d'Arvey : 1,51 km/cm.
+- **Symbole de panorama au Mont Saint-Michel : l'utilisateur ne le voit plus** (« pas de symbole de panorama je crois »), alors que le §32 le donnait à 13,3 cm. Si absent, « Regarde » perd son appui pour l'ancienne solution. À revérifier : c'est le point qui compte le plus pour l'énigme 7.
+- Clarafond imprimé seul : piste « Drumettaz-Clarafond » morte.
