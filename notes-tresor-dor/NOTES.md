@@ -7865,3 +7865,11 @@ Méthode nouvelle : deux résolveurs n'avaient accès qu'au livre, aux dessins, 
 - **Méry sur la ligne mi à 0,19 km** : dépend de la portée de Muse (échec IS 14, §580) ; Méry est à 0,77 km du milieu Grésy – Chambéry (§586).
 - **Droit au but / super solution** : Muse ne conclut pas (pas de bout de route unique ; « 50 m à 143° » conditionnel).
 - Bilan : rien qui change les estimations. Le seul fait géométrique nouveau reste l'alignement Grande Casse – Charbonnière – Thomas II (0,37 km), avec le Signal du Mont du Chat à 0,63 km plus loin.
+
+## §589 — « État propre » de Muse (14 déc.) : points vérifiés
+- D'accord avec nos réfutations (pantins Sade/valet, Méry, charade des sommets du Mont du Chat : IS 12 et FAQ exigent quatre châteaux).
+- **« Petite / grande retenue »** (Gittaz / Roselend) : la Michelin imprime « Bge » (barrage, masculin), pas « retenue » ; féminin sous-entendu comme pour « Espérance ». Faible.
+- **Pantins = rochers « le Bonhomme et la Bonne Femme »** : non vérifié. Trois recherches web et la BD TOPO (rayon 16 km) ne donnent que le Rocher du Bonhomme (seul) ; aucune « Bonne Femme ». À 5,8 km de la Gittaz. Tant qu'aucune source n'atteste la paire, la règle des pantins physiques n'est pas remplie.
+- **Thomas II à « 10 pas » du soleil** (80,3 km) : aucun vers ne demande cette distance ; constat après coup.
+- **IS 14 « satisfait par le nom seul »** : recul ; notre convention (flèche = fa, Miolans dans l'interligne du mi) satisfait le nom ET la position.
+- Estimations inchangées : Gittaz ≈ 15 %, Modane ≈ 33 %, Saint-Jean ≈ 27 % ; pas 8 km ≈ 40 %, 10 km ≈ 33 %.
