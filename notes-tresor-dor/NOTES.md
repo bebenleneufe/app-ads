@@ -7256,3 +7256,18 @@ Fichiers de travail : scratchpad pas4/ et pas_lecture/, non versionnés.
 - Réserve : l'orientation de la photo n'est pas parfaitement connue (quelques degrés).
 
 **Bilan** : méthode appliquée aux trois traits passant par Rochefort ; aucun ne mène à un bout de route imprimé. Négatif. Le seul bout de route imprimé près du cercle reste celui de la Tour (cap ≈ 326°, qui n'est sur aucun de ces traits).
+
+## §549 — Méthodes C3 (changement de genre) et C12 (un nom qui dit comment tracer) (14 déc.)
+
+**C3, Haute-Savoie** : « LA jeune fille » et « LE jeune homme » en capitales, justifiés par une autre énigme (Aphrodite → Hermaphrodite) : Mathilde de LA Mole devient LE Môle.
+**Chez nous**
+- Mots en capitales : C, PETIT, MIEN, Ailes. Aucun LA / LE ; aucune énigme ne justifie un changement de genre comme l'Hermaphrodite.
+- Mais l'auteur désigne déjà un lieu masculin par un nom féminin : FAQ, « elle » (Jeu) = l'oreille percée = le château de Miolans. Le féminin de « la petite ou la grande » peut donc venir d'un nom féminin sous-entendu, sans changement de genre.
+- Noms féminins possibles, recensés : randonnée (§526), Ourse (§10), barre du signal (§525), aiguille, et une lecture nouvelle (grep : absente) : **la mesure**. L'IS 7 dit « Cherche la mesure du pas de géant. Détermine la mesure du PETIT pas de géant », l'IS 10 « EN PARTANT du pas de géant, détermine la mesure du pas ». « PARS de la petite ou de la grande » reprendrait ces mots : partir de la mesure du PETIT pas de géant (78, le soleil) ou de celle du pas de géant (80, 2 km plus loin sur la flèche). Les deux mènent au même endroit, la Grande Casse, et « va au sommet » serait le soleil « au zénith » (IS 16). Mais le soleil n'est pas une « colline » et la strophe 1 a déjà fait les trois pas : ≈ 10 %.
+- Bilan C3 : rien qui justifie un changement de genre ; le féminin désigne un nom sous-entendu. Pas de résultat nouveau.
+
+**C12, Haute-Savoie** : « Leur nom évocateur te dira comment procéder » : tours Saint-Jacques → « tour » → tracer un cercle. Le titre « Premier TOUR de piste » et le dessin de tour annonçaient déjà les cercles.
+**Chez nous**
+- « Un peu d'astuce, de sagacité et le TOUR est joué » (dernier vers de Droit au but) : le même mot. Par la méthode de Haute-Savoie, il dirait de tracer un cercle : c'est ce que nous faisons avec le demi-pas autour de Rochefort (le dessin de l'énigme 9 est d'ailleurs un cercle avec son centre). Cela appuie le cercle contre le trait du §548, sans dire où l'on va sur le cercle.
+- Le dessin de tour de l'énigme 5 pourrait aussi demander un cercle autour d'« Ici » ; aucun texte ne dit par où il passerait. Non testable.
+- Bilan C12 : appliqué ; il conforte la construction actuelle (cercle d'un demi-pas), sans élément nouveau.

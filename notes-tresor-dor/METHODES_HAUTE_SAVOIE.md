@@ -31,7 +31,7 @@ Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résul
 |---|---|---|---|
 | C1 | Surnom d'un personnage pour une date-butoir | « Soleil » = Louis XIV → procédé d'avant 1715 (rubis d'horlogerie de Fatio, 1704) | fait (Icare, Sade, Mandrin) |
 | C2 | Couleur du dessin → œuvre littéraire → personnage → lieu par homophonie | cœur rouge sur fond noir → Le Rouge et le Noir → Mathilde de La Mole → Le Môle | à faire : chercher systématiquement les couleurs de nos dessins |
-| C3 | Changement de genre justifié par une autre énigme | Aphrodite → Hermaphrodite → LA Mole = LE Môle | à faire : « la petite ou la grande » pourrait appeler un changement de genre (le petit / le grand) |
+| C3 | Changement de genre justifié par une autre énigme | Aphrodite → Hermaphrodite → LA Mole = LE Môle | testé (§549) : aucun signal de changement de genre ; le féminin vient d'un nom sous-entendu (randonnée, Ourse, mesure…) |
 | C4 | Mythologie pour une notion géographique | Terminus, fils de Jupiter, dieu des bornes → « huit fois le fils de Jupiter » = passer huit fois la frontière ; Neptune = lacs ; phénix = aigle → Nid d'Aigle | fait en partie (Icare, Mercure) |
 | C5 | Traduction latine ou anglaise d'un mot du texte ou du titre | MAGNUS BLUE = le grand bleu ; « marché » = macellum = ancien nom de Saint-Jorioz | fait (Inventa, liste latine, exquadra) |
 | C6 | Nom d'un arbre ou d'une plante → toponyme | aulne = verne → La Vernaz | à faire : « chemin de lianes », « arbre à lianes » → toponyme (Vigne, Lierre, Clématite…) ? |
@@ -40,7 +40,7 @@ Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résul
 | C9 | Initiales d'une expression | Pentagramme Des Géants = PDG | testé (§144) |
 | C10 | Inversion d'une suite quand le dessin le montre (compas « inversé », flèche à double sens) | DDPDG → GDPDD = Gorges Du Pont Du Diable | testé sans résultat (§144) ; notre Prélude a deux flèches opposées |
 | C11 | Synonyme / périphrase d'un toponyme | « grande lucarne » = Col de la Fenêtre ; « pâturage de la dame » = chemin du Pré de la Dame ; « la paix » = colombe → Cons-Sainte-Colombe | fait en partie |
-| C12 | Le nom d'un lieu dit comment tracer | tours Saint-Jacques → « tour » = tracer un cercle | à faire : « le tour est joué » (Droit au but) |
+| C12 | Le nom d'un lieu dit comment tracer | tours Saint-Jacques → « tour » = tracer un cercle | testé (§549) : « le tour est joué » = tracer un cercle, ce que fait déjà le demi-pas autour de Rochefort |
 | C13 | Le titre se lit au pied de la lettre comme un nom de lieu | DE L'OMBRE vers la lumière → localité d'Ombre | testé (§421) |
 | C14 | Homophones dans la phrase finale | la = là, Part = pars, mettre = mètres | fait (« maître » = mètre) |
 
