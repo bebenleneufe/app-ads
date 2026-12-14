@@ -7957,3 +7957,9 @@ Point théorique (km 50, 30 km au SO) : 45,27798 / 6,33185. Distances (BD TOPO) 
 - Aiguilles d'Arves « Jean-Jean, Gros-Jean, Petit-Jean » (CAI 1889) : masculins, ≈ 20 km.
 - Vocabulaire du télégraphe et construction « km 50 + 80 → 8,0 » : déjà nos lectures Modane et Gittaz.
 Bilan : la lecture Saint-Jean obtient un candidat de pantins physiques (demoiselles coiffées d'Albiez, ≈ 5 km), sans « petite / grande » ni colline nettes. Saint-Jean ≈ 25 %. À vérifier sur la Michelin : « Moine », « Demoiselles », « Chible » imprimés près d'Albiez ?
+
+## §601 — Photo de la Michelin autour d'Albiez (utilisateur, 14 déc.)
+- Imprimés : Albiez-le-Jeune, La Cochette, Albiez-Montrond, Crêt de la Chat (1981), **Col du Mollard** et **Le Mollard** (hameau), La Villette, Les Rieux, Montrond, Le Chalmieu, **La Grde Chible 2932**, Pnte des Chaudannes, Pnte d'Emy 2799, Casse Massion, « Ggès » (gorges de l'Arvan) ; plus au nord : Le Châtel, Hermillon, Montandré, Mont-Denis, Ft du Télégraphe, Col du Télégraphe ★.
+- **Non imprimés** : le Moine de Champlan, les Demoiselles (la Saussaz), la Petite Chible. Seule « la Grande » Chible existe sur la carte.
+- Comme pour les rochers du Bonhomme (Gittaz), les pantins candidats de Saint-Jean ne sont pas sur la Michelin ; la FAQ demande seulement qu'ils existent physiquement. « Le Mollard » (colline) est imprimé, à ≈ 7 km du point théorique.
+- Pas de changement d'estimation (Saint-Jean ≈ 25 %).
