@@ -7760,3 +7760,12 @@ Légende des numéros (rouge = cercle de 4 km, bleu = cercle de 5 km) :
 ```
 
 **Ce qui reste à faire pour conclure** : sur la Michelin, compas de 2,67 cm (4 km) puis 3,33 cm (5 km) centré sur l'église de Rochefort ; noter chaque route qui s'arrête à ±2,7 mm du cercle. Si le cercle de 2,67 cm n'en porte aucune, le pas de 8 km est éliminé. S'il en porte, le test ne tranche pas et il faudra départager sur le terrain ou par la réponse des organisateurs.
+
+## §576 — Compas de 2,67 cm sur la Michelin (photo de l'utilisateur, 14 déc.) : test non concluant
+- Cercle de 2,67 cm (4 km) tracé par l'utilisateur autour de l'église. Trois endroits où une route semble s'interrompre près du cercle :
+  1. **Nord : le mot « Mt Chaffaron » coupe deux routes.** Sur l'agrandissement, une route monte de La Lattaz et disparaît sous le mot. OSM confirme de vrais culs-de-sac à cet endroit : chemin de Chaffarou (3,98 km, cap ≈ 11°, presque plein nord), chemin de la Barottière (4,09 km, une piste continue), chemin d'Oncieux (4,21 km). On ne peut pas savoir si la Michelin arrête la route ou si le mot la masque.
+  2. **Est de Dullin : l'autoroute s'arrête** (entrée du tunnel de Dullin). Écarté par le critère fixé d'avance : on ne commence pas une « aventure pédestre » à l'entrée d'un tunnel d'autoroute.
+  3. **Sud : le mot « La Vavre » coupe une route.** OSM n'a aucun cul-de-sac à cet endroit : la route continue sous le mot. Écarté.
+- **Verdict** : le pas de 8 km n'est pas éliminé, mais il ne survit que par un cas douteux (routes masquées par « Mt Chaffaron »). Le pas de 10 km a un bout de route net (la Tour, déjà visité le 11 déc. sans rien trouver). Le test ne tranche pas.
+- Estimations inchangées : pas de 10 km ≈ 38 %, 8 km ≈ 25 %.
+- Bilan de la boucle : sur le papier, toutes les énigmes qui touchent au pas (4, 5, 7, 10, portée) ont été testées pour les deux valeurs, et aucune n'en élimine une. La décision ne peut plus venir que (a) de la réponse des organisateurs, (b) du terrain (bout du chemin de Chaffarou pour 8 km), ou (c) d'une énigme encore non résolue qui dépendrait du pas (charade de l'énigme 6, strophe 1 de Pas à pas).
