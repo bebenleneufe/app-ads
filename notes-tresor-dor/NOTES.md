@@ -7658,3 +7658,23 @@ Et dans la lecture « Modane » le relais est aussi géographique : Modane est l
 - Le pied de la perpendiculaire tombe sur **Saint-François-de-Sales** (calcul : à 0,6 km du pied, 11,0 km de Grésy le long de la flèche). Non annoncé par le texte ; à noter seulement (beaucoup de villages le long de la flèche).
 - **Milieu des 8 km (5,25 cm) : « Clarafond » et « Mont » (Mont Revard) imprimés.** Lecture possible de « trouve les extrêmes mélangés » : *mont* (le haut) et *fond* (le bas) côte à côte. Réserves : lecture trouvée après la mesure ; ce sont des étiquettes (le hameau de Clarafond est à 1,8 km du milieu) ; « fond » est dans un nom de lieu ordinaire.
 - Bilan : l'énigme 7 garde deux lectures liées à deux pas : ancienne (Mont Saint-Michel / Le Sire, pas ≈ 10 km, désormais mesuré 9,9) ≈ 40 % ; Saint-Jean-d'Arvey / Mont-Clarafond (8 km) ≈ 15 %.
+
+## §572 — Relecture sceptique du §571 (deux relecteurs) et corrections
+**Corrections du §571**
+- « Pas ≈ 9,9-10 km, désormais mesuré 9,9 » : **faux, retiré**. Le Mont Saint-Michel a été choisi (§420) parce qu'il tombait à deux pas de 10 km : le pas qu'on en tire est seulement sa distance divisée par deux (9,80 km au sol). La règle ne contrôle que l'échelle ; 9,8 et 10 km diffèrent de 0,27 cm sur deux pas, sous le bruit de la carte. Le milieu ne fixe pas non plus le pas (il est à un pas par construction).
+- Le surplus de la carte n'est **pas constant** : de −0,3 % (Saint-Jean-d'Arvey 10,5 cm) à +12 % (Miolans). Sur le même trait (2° d'écart), rapport mesuré Mont Saint-Michel / Saint-Jean-d'Arvey 1,262 contre 1,241 calculé : une des deux mesures est fausse d'environ 2 mm, ou les mesures ne partent pas du même point de Grésy, ou le panorama est ≈ 0,3 km au-delà du sommet.
+- Le Sire : deux mesures du mot qui se contredisent, 6,6 cm (§434) et 7,0 cm (14 déc.). Le point du hameau (calcul 6,51 cm) est à 0,04 km du milieu le long du trait et à 0,22 km en écart : **dans la tolérance de l'auteur** ; le mot à 7,0 cm serait 0,56 km plus loin, hors tolérance si l'on prend le mot. Chance qu'un lieu nommé quelconque tombe à < 0,4 km de ce milieu ≈ 17 % : ce qui pèse est le nom « Sire », pas la position.
+- Pied de la perpendiculaire depuis Saint-Jean-d'Arvey : **Le Noyer à 0,32 km**, Saint-François-de-Sales à 0,71 km (et non 0,6). Hasard ≈ 10 %, sans appui dans le texte : poids nul.
+- « Clarafond » et « Mont » sont des **étiquettes** : le hameau de Clarafond est à 1,9 km du milieu des 8 km, le Mont Revard à 2,0 km.
+
+**« Mont + Clarafond » = extrêmes mélangés : très faible**
+- L'auteur n'utilise jamais d'étiquette à la place d'un lieu en Haute-Savoie (vérifié dans METHODES_HAUTE_SAVOIE.md et la solution officielle).
+- La lecture coupe deux noms (garde « Mont », jette « Revard » ; garde « fond », jette « Clara »).
+- Étymologie : *Clarafons* (1232), « source claire » : pas de « fond ». L'auteur aime le latin.
+- Hasard : avec ≈ 9 noms autour d'un point, une paire de contraires (six axes) apparaît dans 18-25 % des cas ; 40-60 % pour un lecteur libre. Au même milieu il y a aussi La Féclaz (feu/glace, 1,80 km), Le Sire (1,87 km), l'Enclume / Souffle-Cendres.
+- **Argument nouveau** : Le Sire est aussi près du milieu des 8 km (1,87 km) que Clarafond (1,86) ; ces « extrêmes » ne départagent pas 8 et 10 km. Seul le nom Saint-Jean le fait.
+- Drumettaz-Clarafond (deux paroisses réunies en 1723) : pas des contraires ; ≤ 3 % sauf si la carte imprime le nom composé.
+- Le Sire reste meilleur (nom entier, lieu sur le trait, lien avec le soleil du vers suivant) ; mais si/ré ne sont pas les extrêmes de la gamme et sont accolés, pas mélangés. L'argument du texte pour l'ancienne solution tient surtout à « Regarde » (panorama) et à « Sire » (Roi-Soleil).
+
+**Estimations** : ancienne solution (Mont Saint-Michel / Le Sire) ≈ 40 % ; Saint-Jean-d'Arvey (8 km) ≈ 10-12 % ; autre ≈ 48-50 %. L'énigme 7 ne donne pas de mesure indépendante du pas.
+**Mesures demandées** : (1) Grésy → rond du hameau du Sire (pas le mot) et position du mot par rapport au rond ; (2) depuis le même point de Grésy, dans la même séance, Mont Saint-Michel et Saint-Jean-d'Arvey ; (3) le panorama du Mont Saint-Michel est-il sur le triangle du sommet ou à côté (mm) ; (4) la carte imprime-t-elle « Clarafond » seul ou « Drumettaz-Clarafond », et le trait coupe-t-il ces étiquettes.
