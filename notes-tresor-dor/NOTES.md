@@ -7912,3 +7912,9 @@ Message décodé : « Ici le premier a laissé sa trace. Tu le trouveras et ne l
 - Critère corrigé : une bonne lecture transmet à l'énigme suivante un objet identifiable (lieu, note, tracé, nombre, thème, personnage) confirmé indépendamment.
 - Faits apportés par Muse (non revérifiés ici) : Humbert Iᵉʳ à Saint-Jean = cénotaphe sous le porche (tradition du XVᵉ s. ; inhumation probable aux Échelles selon L. Ripart) ; tour du Châtel à 3,14 km de la cathédrale ; point « km 50 + 3 × 10 km » à 1,02 km de la cathédrale. Esseillon : forts du XIXᵉ s. (et la FAQ exclut les forts des quatre châteaux de Du blanc au vert, pas de l'énigme 5) ; Victor-Emmanuel Iᵉʳ « premier » par son numéro seulement.
 - Bilan : Saint-Jean gagne le relais dynastique, Modane le relais Chappe, Gittaz la construction et les pantins. Aucune chaîne complète. Estimations inchangées (Gittaz ≈ 25 %, Modane ≈ 30 %, Saint-Jean ≈ 23 %).
+
+## §595 — « Test discriminant » proposé par Muse (14 déc.)
+- (2) Pivot km 50, marque NE à 24 km (Gittaz) et SO à 30 km (Saint-Jean) : **déjà mesuré** par l'utilisateur (Gittaz : exactement à 16,0 cm, MESURES.md ; Saint-Jean à 20,0 cm à l'équerre du km 50, §538).
+- (1) Écart Chambéry (do) – Dent du Chat (mi) : calcul −15,78 et −8,04 km → 5,16 cm d'écart (Muse : 5,30), compatible avec un interligne de 8 km dans SA portée (sol sur la flèche). Mais la Dent du Chat est choisie pour tomber sur une ligne (circularité), Miolans (−5,12 km) n'y est pas, et une mesure à la règle n'ajoute rien aux coordonnées. Non discriminant.
+- (3) Noms imprimés : déjà connus (échec pour les trois lectures).
+- Aucune mesure nouvelle à faire. Estimations de Muse (Modane 30-35 %, Gittaz ≈ 20 %, Saint-Jean 15-20 %) proches des nôtres.
