@@ -6788,3 +6788,41 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - À cet endroit, trois lieux d'Humbert s'offrent sur la même équerre : l'Arc (27,0 km), la tour du Châtel (26,6 km ; une tour, comme le dessin ; lieu de sa mort) et la cathédrale (29,8 km ; son tombeau). Le pas vaut donc 9,0 km si l'on s'arrête à la rivière ou à la tour, 10 km si l'on va au tombeau. « Retrouve ton arc » dit la rivière ; le calcul (80 − 50) / 3 dit 10.
 - La strophe 2 reste le trou de cette lecture : les pantins qui « existent physiquement » ne sont qu'à Modane. Sur place il n'y a que le nom « pointe du Télégraphe » (Mont-Denis), sommet d'une colline au-dessus de la vallée, à 4 km de Saint-Jean.
 - Estimations : pas de 10 km ≈ 35 % ; 9 km ≈ 12 % ; 8 km (depuis le soleil) ≈ 22 % ; 8,55 km ≈ 8 % ; autre ≈ 23 %.
+
+## §522 — « Pars de la petite ou de la grande » : Petit-Cœur et Grand-Cœur sont sur la flèche, à la cinquantaine (14 déc.)
+
+**Question de l'utilisateur** : que peuvent être d'autre les pantins et l'arc (FAQ : ils « existent bel et bien de manière physique », même phrase pour les deux) ? Et « la petite ou la grande », jugée très importante par l'utilisateur.
+
+**Vérifications négatives**
+- Arc de Campanus (Aix-les-Bains) : à 3,9 km de Grésy, 49,9 km du km 50, 77,7 km du soleil. Aucun multiple de 8, 9 ou 10 km. Écarté.
+- Jacquemart, sémaphore ou automates conservés en Maurienne : rien trouvé.
+- « Petite Casse » ou autre couple féminin près du soleil : rien dans le répertoire (seulement « Grande Motte », « Grande Chible », sans leur « petite »).
+
+**Fait nouveau (répertoire Geonames, 5 262 noms de la région ; positions calculées par rapport à la flèche)**
+- Sur toute la région, sept couples « Petit X / Grand X » seulement. Un seul est sur la flèche : **Petit-Cœur (km 48,5, à 0,4 km du trait) et Grand-Cœur (km 50,1, à 0,3 km)**. C'est exactement « la cinquantaine ». L'utilisateur avait placé sa croix du km 50 « à Grand-Cœur / Villargerel » dès le §29, sans que le couple de noms soit relevé.
+- Tout près, côté nord : Navette (km 49,8, à 0,9 km) et Naves (km 49,1 ; le hameau du haut s'appelle Grand-Naves). « Navette » est un diminutif féminin ; « Grand-Naves » a le « grand » invariable des féminins anciens (grand-mère, grand-rue).
+- À l'équerre, côté Maurienne :
+  | Départ sur la flèche | Arrivée à l'équerre | Écart |
+  |---|---|---|
+  | Petit-Cœur, km 48,5 | Montvernier (km 48,6-48,7), poste Chappe, tête de la direction de Turin | 25,4 km |
+  | Grand-Cœur, km 50,1 | Le Châtel (km 50,4-50,6), tour de Bérold dite tour du Châtel (km 50,6) | 25,8 à 26,6 km |
+  | — | l'Arc en dessous (Pontamafrey, Hermillon ; commune de La Tour-en-Maurienne) | 26,4 à 27,1 km |
+  | — | cathédrale de Saint-Jean | 29,8 km |
+
+**Lecture proposée (à faire juger)**
+- « À la cinquantaine, modère ton allure… tranquillement » : le km 50, à Grand-Cœur (conseil de santé pour le cœur à cinquante ans).
+- « File tout droit ex-quadra et en trois pas, retrouve ton arc » : à l'équerre, jusqu'à l'Arc.
+- « Non loin de toi, les pantins t'attendent » : le poste Chappe de Montvernier, sur la hauteur voisine.
+- « Pars de la petite ou de la grande » : de Petit-Cœur ou de Grand-Cœur (ou de Navette ou de Grand-Naves), les deux équerres arrivant sur deux hauteurs voisines, Montvernier et Le Châtel, à 2 km l'une de l'autre.
+- « Va au sommet de la colline. Admire la vue » : la tour du Châtel sur sa butte.
+- Énigme 5 : dessin = une tour ; « Ici le premier a laissé sa trace » = Humbert, mort à Hermillon selon la tradition, au pied de cette tour.
+- Pas correspondant : 25,4 à 27,1 km en trois pas, soit **8,5 à 9,0 km**. Ni 8 ni 10.
+
+**Réserves**
+- Le genre : le texte dit « la petite ou la grande », et « Cœur » est masculin. Navette / Grand-Naves conviendrait pour le genre, mais ces hameaux sont à 0,9 et 4,5 km du trait.
+- Les pantins de Montvernier n'« existent » plus physiquement (emplacement même inconnu), contre la lettre de la FAQ.
+- « Cœur → modère ton allure » est une lecture trouvée après coup.
+- Le pas obtenu (8,5 à 9,0) n'a pas de dérivation depuis 80 et n'est pas « précis ».
+- Hasard : sept couples sur ≈ 150 × 110 km ; qu'un couple tombe à moins de 0,4 km du trait et entre les km 48 et 52 a une probabilité de l'ordre de 1 % (estimation grossière, à faire recalculer).
+
+**Estimations** : « la petite ou la grande » = Petit-Cœur / Grand-Cœur ≈ 35 % ; le départ des trois pas est bien au km 50 ≈ 65 % (au lieu de ≈ 50) ; pas : 10 km ≈ 30 %, 9 km ≈ 22 %, 8,55 km ≈ 13 %, 8 km ≈ 15 %, autre ≈ 20 %.
