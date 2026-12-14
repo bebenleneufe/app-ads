@@ -7685,3 +7685,8 @@ Et dans la lecture « Modane » le relais est aussi géographique : Modane est l
 - Même séance : Mont Saint-Michel 13,2 cm, Saint-Jean-d'Arvey 10,45 cm. Rapport 1,263 contre 1,241 calculé (sommet OSM) : le point marqué du Mont Saint-Michel serait ≈ 0,3 km au-delà du sommet OSM, ou bien l'écart est le bruit de la règle (≈ 2 mm). Échelle par Saint-Jean-d'Arvey : 1,51 km/cm.
 - **Symbole de panorama au Mont Saint-Michel : l'utilisateur ne le voit plus** (« pas de symbole de panorama je crois »), alors que le §32 le donnait à 13,3 cm. Si absent, « Regarde » perd son appui pour l'ancienne solution. À revérifier : c'est le point qui compte le plus pour l'énigme 7.
 - Clarafond imprimé seul : piste « Drumettaz-Clarafond » morte.
+
+## §574 — Le Mont Saint-Michel n'a pas de symbole de panorama
+- Utilisateur (14 déc.) : le **nom** « Mont Saint-Michel » porte une étoile ★, mais il n'y a pas d'éventail de traits (point de vue / panorama). Le « symbole de panorama » des §32, §434 et ETAT était une erreur de lecture : c'est l'étoile Michelin de site, collée au nom (même piège qu'à Miolans, §39).
+- Conséquences : (1) les mesures « 13,2-13,3 cm » visaient probablement l'étoile du nom, pas le sommet : cela peut expliquer les ≈ 0,3 km de trop du §573 ; (2) « Regarde » perd son meilleur appui : il reste un site étoilé (★ = « intéressant » au sens Michelin, sans dire pourquoi), appui faible ; (3) l'ancienne solution repose désormais surtout sur le nom « Sire » (si + ré, salut au Roi-Soleil) et sur la géométrie du do.
+- Estimation de l'ancienne solution revue : ≈ 40 % → **≈ 30 %**. Saint-Jean-d'Arvey ≈ 10-12 % inchangé. Autre ≈ 58 %.
