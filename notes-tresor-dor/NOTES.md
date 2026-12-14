@@ -6435,3 +6435,26 @@ Principe (§98) : un cap divisé par 30° donne une heure de cadran ; 9 h = oues
 - Le 21.53 a un emploi complet et suffisant : il valide la grille par le jeu de mots « L.L = ailes ». « Pas encore » et « en deuxième lecture » se comprennent ainsi : on ne peut le lire qu'une fois la grille construite.
 - Ce n'est donc pas l'équivalent de « Diaphane vaudra 41 » : il ne reste pas sans emploi après la résolution de son énigme. Rôle dans la super solution ≈ 5 %.
 - Le livre de Savoie ne contient, à ma connaissance, aucune phrase « reliquat » du type de la Haute-Savoie (un énoncé chiffré qui ne sert à rien dans son énigme). Les deux seuls énoncés sans emploi établi restent « 143 journées précisément » (mais 143 sert : Sade) et la fin de l'énigme 9 (« Des indices… la bonne voie »).
+
+## §504 — Fin de l'énigme 9, reprise avec la plaquette des cadrans (14 déc.)
+
+Relecture de `sources/plaquette_cadrans_rochefort.txt` en regard des cinq derniers vers (« Cherche dans le pays / Point de trésor d'or ici / Mais n'abandonne pas / Des indices tu trouveras / Qui te montreront la bonne voie »).
+
+**Ce que la plaquette contient, mot pour mot**
+- Cadran sud : il « comporte une **énigme** en relation avec l'histoire de Rochefort. Il faut être **observateur et perspicace** pour en découvrir le sens. » Réponse imprimée à l'envers, « à l'aide d'un miroir » : l'étoile à 17 h 55, clin d'œil à l'enlèvement de Mandrin (déjà noté, ligne 2752). Écho dans Droit au but : « un peu d'astuce, de sagacité ».
+- Cadran ouest : sous le cadran, « une **coquille Saint-Jacques dorée** » au centre d'un panneau ; la courbe du bas donne les heures où le soleil passe à l'azimut de Saint-Jacques-de-Compostelle ; note : « la verticale du soleil **indique** alors **la direction** à l'horizon ».
+- « Depuis la place de l'église on peut admirer un magnifique **paysage** » (au sud la Chartreuse, à l'ouest la vallée du Guiers).
+
+**Lecture vers par vers**
+- « Cherche dans le pays » : le pays-age vu de la place de l'église, ou l'Avant-Pays.
+- « Point de trésor d'or ici » : la coquille DORÉE n'est pas le trésor.
+- « Des indices… qui te montreront la bonne voie » : le panneau sous la coquille INDIQUE LA DIRECTION de Compostelle.
+- C'est la seule lecture où chacun des cinq vers trouve un objet réel à Rochefort, dans un document que l'auteur a très probablement eu en main (c'est lui qui donne l'étoile de 17 h 55). Elle était déjà au §363 ; je l'avais classée à 10 % à cause du lieu d'arrivée.
+
+**Où mène cette direction** (rappel des §363-364)
+- Cap 260,3° depuis l'église ; un demi-pas → 45,57459 / 5,65815, à Val Guiers. L'utilisateur avait vu sur sa Michelin, le 8 déc., que le trait à 3,3 cm dans cette direction coupe « précisément » le pictogramme de covoiturage. L'aire existait en 2021.
+- J'avais écarté le lieu parce que le point lui-même est une zone d'activités. Or, depuis la règle du §468, le demi-pas ne fixe que l'endroit où la route s'arrête et où l'on continue à pied. Une aire de covoiturage est exactement cela : on y laisse la voiture.
+- À pied depuis l'aire (OSM, relevé du jour) : vers l'ouest, la rive du Guiers à 600-900 m, avec des sentiers, trois plans d'eau, un « Impasse du Guiers » ; le bois communal de Belmont-Tramonet « Aux Vorgers » et des terrains de la communauté de communes (§364). Le Guiers est l'ancienne frontière : « Mon tout commence et finit en Savoie ».
+- Contre : zone inondable ; passage sous ou le long de l'autoroute ; rien de reconnu pour les quatre symboles ; lieu sans charme à l'arrivée en voiture (pylônes de 43 m, péage).
+
+**Estimation** : la lecture « coquille dorée / direction de Compostelle » pour la fin de l'énigme 9 ≈ 30 % (c'est la mieux ancrée dans un texte réel). Val Guiers et la rive du Guiers comme secteur de la fin : de 7 % à ≈ 12 %. À comparer : Tour ≈ 35 %, crête ≈ 30 %.
