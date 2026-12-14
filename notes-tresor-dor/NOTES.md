@@ -6652,3 +6652,10 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 **Réserves** : « décès » est une lecture trouvée après avoir posé Hautecombe ; les pantins réels de l'énigme 4 manquent toujours avec cette lecture ; Hautecombe avait déjà servi à d'autres lectures abandonnées (§96-97, Inventa).
 
 **Estimations** : C = Hautecombe ≈ 40 % ; pas de 4 km ≈ 35 % ; 10 km ≈ 25 % ; 8,55 km ≈ 15 % ; 8 km ≈ 15 % ; autre ≈ 10 %.
+
+## §514 — Le milieu Hautecombe – Grésy tombe dans l'eau (utilisateur, 14 déc.)
+
+- Utilisateur : sur la Michelin, le milieu du segment tombe dans la baie de Grésine, dans le lac : « probablement pas ça ». Retenu : avec C = Hautecombe et un pas de 4 km, les « extrêmes mélangés » seraient dans l'eau, sans rien d'imprimé. La lecture du §513 est affaiblie.
+- Variante testée : les « extrêmes mélangés » seraient Hautecombe elle-même (HAUTE + COMBE : le haut et le creux dans un même nom), à UN pas de la trière (5,5 cm = 8,25 km, donc un pas d'environ 8 km), et C serait deux fois plus loin sur la même droite. Calcul : à 15,9-16,5 km de Grésy sur la droite on est dans l'Ain, à Pollieu / Saint-Champ, près du lac de Barterand (16,4 km, à 0,3 km de la droite) ; Cressin-Rochefort est à 14,7 km, à 0,6 km de la droite. Aucun lieu en « C » net à la bonne distance. Non concluant.
+- Ce qui reste acquis : Hautecombe est sur le trait, à 5,5 cm de Grésy (règle) ; le Grand Arc est sur le trait à 25,2 cm. La lecture « Grand Arc » de l'énigme 4 (§510) ne dépend pas de Hautecombe.
+- Estimations révisées : C = Hautecombe ≈ 20 % ; Hautecombe = les extrêmes mélangés ≈ 15 % ; pas de 4 km ≈ 25 % ; 10 km ≈ 30 % ; 8 km ≈ 17 % ; 8,55 km ≈ 18 % ; autre ≈ 10 %.
