@@ -6920,3 +6920,30 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Pistes notées, non établies : le vocabulaire du tempo (« modère », « tranquillement », « allure » ; le Prélude dit que la quatrième énigme « ralentit le rythme ») ; « séparateur » = barre de mesure, et l'IS 10 parle de « la mesure du pas » ; le GR 55 part de Modane (mais l'utilisateur ne lit que « GR 5 » sur la carte).
 
 **Estimations** : lecture « Modane » ≈ 45 % ; lecture « Saint-Jean » par l'équerre du km 50 ≈ 28 % ; autre ≈ 27 %. Pas de 8 km ≈ 40 %.
+
+## §529 — Énigme 7 avec un pas de 8 km : ce qu'il y a à 16 km de Grésy (14 déc.)
+
+**Méthode** : répertoire Geonames ; tous les lieux à 15,2-16,9 km de Grésy (C, à deux pas) dont le milieu avec Grésy tombe à moins de 0,5 km d'un autre lieu nommé (les extrêmes mélangés, à un pas).
+
+**Résultat : sept couples, dont un seul parle au texte**
+| C (à ≈ 16 km) | Milieu (à ≈ 8 km) | Remarque |
+|---|---|---|
+| **Saint-Jean-d'Arvey**, 15,90 km, cap 162° | **gorge de l'Enclume**, 7,94 km (à 100 m du milieu exact) ; gorge de Souffle-Cendres à côté | voir ci-dessous |
+| lac de Barterand, 16,37 km | abbaye de Hautecombe, 7,99 km | déjà jugé (§515-518) |
+| Saint-Alban-Leysse, Chesses | Sérarges | rien |
+| Montagne de Parves | Mont de la Charvaz | rien |
+| Balmont ; Mollard Dessus | Chainaz-les-Frasses ; La Chambotte | rien |
+- À un pas de 8 km de Grésy, on trouve aussi Saint-Jean-de-Chevelu (8,36 km, cap 251°).
+
+**Saint-Jean-d'Arvey : faits**
+- 15,90 km de Grésy, soit deux fois 7,95 km.
+- À 11,3 km de la flèche : dans l'interligne du do, que le pas vaille 8 ou 10 km.
+- La droite Grésy → Saint-Jean-d'Arvey est la même, à 2° près, que celle de l'ancienne solution : « Le Sire » est dessus à 9,74 km (écart 0,55 km), le Mont Saint-Michel au-delà à 19,6 km. Les deux solutions sont donc sur un seul trait, déjà tracé par l'utilisateur.
+
+**Lecture possible** : « De C » = de l'ut, donc d'un Saint-Jean (l'hymne à saint Jean donne leur nom aux notes, et l'énigme finit sur « l'hymne retentissant ») ; Saint-Jean-d'Arvey est dans l'interligne du do ; de là on regarde vers la trière ; à un pas et à mi-chemin, les extrêmes mélangés.
+
+**Ce qui manque** : au milieu exact il n'y a que deux gorges (l'Enclume, Souffle-Cendres), sans doute absentes de la Michelin ; rien n'y dit « extrêmes mélangés ». « Le Sire », imprimé sur la carte, est 1,8 km plus loin sur le trait (9,74 km), ce qui correspond à un pas de 10 km et non de 8.
+
+**Bilan** : sur ce trait, 8 km a le meilleur « C » (un Saint-Jean, dans le do, à deux pas juste) ; 10 km a le meilleur milieu (« Le Sire », imprimé). Le contrôle ne tranche pas. Hasard : sept couples de ce genre sur une soixantaine de lieux dans l'anneau, donc un couple aligné n'a rien de rare ; seul le sens (Saint-Jean, do) pèse.
+- Estimations inchangées : pas de 8 km ≈ 40 % ; 10 km ≈ 30 %.
+- À mesurer par l'utilisateur, sur le trait Grésy → Mont Saint-Michel déjà tracé : la distance de Grésy à Saint-Jean-d'Arvey (attendu 10,6 cm) et ce qui est imprimé à 5,3 cm de Grésy.
