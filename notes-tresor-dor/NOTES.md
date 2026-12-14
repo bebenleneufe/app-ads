@@ -7454,3 +7454,11 @@ Distances entre eux : Plan de l'Ours – Courberon 6,04 km ; Courberon – Molla
 
 **Estimations** : pas de 8,5 km ≈ 18 % (au lieu de ≈ 8) ; 10 km ≈ 38 % ; 8 km ≈ 20 %.
 **À mesurer par l'utilisateur** : à 50,0 cm de Grésy sur la flèche, la perpendiculaire passe-t-elle sur quelque chose d'imprimé vers 17,0 cm (Saint-André, Plan de l'Ours, Le Bourget, un signe de télégraphe ou de point de vue) ?
+
+## §560 — À 17,0 cm sur la perpendiculaire des 50 cm : le GR 5 imprimé (utilisateur, 14 déc.)
+
+- Utilisateur : sur la perpendiculaire partie du point à 50,0 cm de Grésy, vers 17,0 cm, il n'y a qu'un chemin, le **GR 5**.
+- Faits : le télégraphe du Plan de l'Ours (non imprimé) est par calcul à 16,99 cm sur cette perpendiculaire ; les tracés OSM mettent le GR 55 à 0,83 km du télégraphe et le GR 5 à 1,46 km (§531) ; la carte généralise les sentiers, et l'utilisateur voit le GR 5 à l'endroit des trois pas.
+- Lecture (déduction) : « en trois pas » (8,5 km × 3 = 25,5 km = 17,0 cm) on tombe sur le GR 5 imprimé, à l'endroit du télégraphe restauré : « Non loin de toi / Les pantins t'attendent. / Pars de la petite ou de la GRANDE [randonnée] / Et va au sommet de la colline. » Le GR imprimé est exactement ce que la carte montre au point des trois pas ; les pantins (le Plan de l'Ours, réel, restauré en 2010) sont là, sans être imprimés.
+- Restent contre : « retrouve ton arc » (la rivière est 1,6 cm plus loin, à 18,6 cm) ; pas de dérivation de 8,5 km depuis 80 ; « sommet de la colline » non identifié (le Plan de l'Ours est un replat sur une croupe, le terrain monte au nord vers 1 830-1 890 m).
+- Estimations : pas de 8,5 km ≈ 22 % ; 10 km ≈ 35 % ; 8 km ≈ 18 %. Lecture « Modane / Plan de l'Ours » ≈ 42 %.
