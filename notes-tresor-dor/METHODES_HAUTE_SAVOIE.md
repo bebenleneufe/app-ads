@@ -1,0 +1,101 @@
+# Méthodes de décryptage de l'auteur — solutions officielles de Haute-Savoie
+
+Source : `sources/solutions_haute_savoie.txt` et le PDF officiel des solutions (27 pages, relu le 14 déc. avec ses images : grille du cavalier, fer à cheval, cible). Remplace et complète l'inventaire du §143 de NOTES.md.
+Rappel : la Haute-Savoie a été enfouie APRÈS la Savoie (28/01/2022 contre 27/02/2021). C'est le même auteur, mais pas forcément le même degré de difficulté.
+
+Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résultat ; à faire = jamais essayé sous cette forme.
+
+## A. Structure du livre et ordre des énigmes
+
+| # | Méthode | Exemple en Haute-Savoie | Chez nous |
+|---|---|---|---|
+| A1 | Une énigme-charade donne l'ordre (« Mon premier… mon dixième ») ; chaque vers décrit l'énigme visée par son titre, son dessin ou sa couleur | Préambule : « Mon deuxième est le fruit d'Aphrodite » = À cœur ouvert (cœur rouge) | fait (Prélude) |
+| A2 | Les couleurs de la couverture (prisme de Newton) fixent l'ordre et servent plus tard (cercles colorés, scores) | rouge, orange, jaune, vert, bleu, violet | à faire : la couverture de Savoie a-t-elle un symbole qui resservirait ? |
+| A3 | Ordre par élimination et par « jeux » repérables (« Mon huit et mon cinq sont des jeux ») | Terrain de jeu (titre), Proche de l'aulne (nombres) | fait |
+| A4 | Les vers de la charade servent PLUS TARD (« A retenir : certaines phrases en relation avec les énigmes ») | « fruit d'Aphrodite » resservi pour LA / LE | à faire : chaque vers du Prélude resservi ailleurs ? (« tempo », « heure », « chemin de lianes ») |
+
+## B. Lire la forme du texte
+
+| # | Méthode | Exemple | Chez nous |
+|---|---|---|---|
+| B1 | Compter les mots par vers : une structure régulière donne des nombres | À cœur ouvert : 7 5 7 5… (12 vers) → « 7 et 5, utiles pour la mesure » | testé (§195, §542) : seul Jeu (5/7 sauf un 4) |
+| B2 | Nombre total de mots = une grille | Premier tour de piste : 8 vers × 8 mots = 64 = échiquier | testé : aucun texte de 64 mots |
+| B3 | Parcourir la grille de mots selon une pièce d'échecs suggérée par le texte et le dessin ; les mots touchés forment un message caché | dessin = tour d'échecs ; « destriers montés d'hommes » = cavalier ; sauts en L → « LE jeune homme est Le centre de tout » | à faire : notre énigme 5 a AUSSI une tour pour dessin ; grille possible = le message Chappe (18 paires) ? |
+| B4 | Mots en capitales = signaux ; LA / LE = changement de genre | « LA jeune fille », « LE jeune homme », « Soleil » | fait (PETIT, MIEN, Ailes) ; MIEN toujours ouvert |
+| B5 | Champ lexical du poème = thème de l'énigme | le temps (horlogerie), le cercle | partiellement (solfège, tempo) |
+| B6 | Les vers « creux » portent les mots de la super solution (ex. « Ne te décourage pas, la victoire est bientôt là » porte « est ») | 41e mot | fait (hypothèse du 13) |
+
+## C. Références culturelles et jeux de mots
+
+| # | Méthode | Exemple | Chez nous |
+|---|---|---|---|
+| C1 | Surnom d'un personnage pour une date-butoir | « Soleil » = Louis XIV → procédé d'avant 1715 (rubis d'horlogerie de Fatio, 1704) | fait (Icare, Sade, Mandrin) |
+| C2 | Couleur du dessin → œuvre littéraire → personnage → lieu par homophonie | cœur rouge sur fond noir → Le Rouge et le Noir → Mathilde de La Mole → Le Môle | à faire : chercher systématiquement les couleurs de nos dessins |
+| C3 | Changement de genre justifié par une autre énigme | Aphrodite → Hermaphrodite → LA Mole = LE Môle | à faire : « la petite ou la grande » pourrait appeler un changement de genre (le petit / le grand) |
+| C4 | Mythologie pour une notion géographique | Terminus, fils de Jupiter, dieu des bornes → « huit fois le fils de Jupiter » = passer huit fois la frontière ; Neptune = lacs ; phénix = aigle → Nid d'Aigle | fait en partie (Icare, Mercure) |
+| C5 | Traduction latine ou anglaise d'un mot du texte ou du titre | MAGNUS BLUE = le grand bleu ; « marché » = macellum = ancien nom de Saint-Jorioz | fait (Inventa, liste latine, exquadra) |
+| C6 | Nom d'un arbre ou d'une plante → toponyme | aulne = verne → La Vernaz | à faire : « chemin de lianes », « arbre à lianes » → toponyme (Vigne, Lierre, Clématite…) ? |
+| C7 | Blason d'une commune confirme le lieu | feuille du dessin = blason de La Vernaz ; trois chabots = blason de Saint-Jorioz | à faire : blasons de Saint-Jean-de-Maurienne, Hermillon, Rochefort, Modane, Aussois… comparés à nos dessins |
+| C8 | Mot prononcé comme une lettre → initiales | « Lance deux fois ton dé » = DD | fait (L.L = ailes) |
+| C9 | Initiales d'une expression | Pentagramme Des Géants = PDG | testé (§144) |
+| C10 | Inversion d'une suite quand le dessin le montre (compas « inversé », flèche à double sens) | DDPDG → GDPDD = Gorges Du Pont Du Diable | testé sans résultat (§144) ; notre Prélude a deux flèches opposées |
+| C11 | Synonyme / périphrase d'un toponyme | « grande lucarne » = Col de la Fenêtre ; « pâturage de la dame » = chemin du Pré de la Dame ; « la paix » = colombe → Cons-Sainte-Colombe | fait en partie |
+| C12 | Le nom d'un lieu dit comment tracer | tours Saint-Jacques → « tour » = tracer un cercle | à faire : « le tour est joué » (Droit au but) |
+| C13 | Le titre se lit au pied de la lettre comme un nom de lieu | DE L'OMBRE vers la lumière → localité d'Ombre | testé (§421) |
+| C14 | Homophones dans la phrase finale | la = là, Part = pars, mettre = mètres | fait (« maître » = mètre) |
+
+## D. Nombres et codes
+
+| # | Méthode | Exemple | Chez nous |
+|---|---|---|---|
+| D1 | Date cachée : un chiffre sur deux, dans un sens puis dans l'autre, autour d'un objet (fer à cheval « inverse sa tournure ») | 27.99.0841 → 29.04.1897 | fait (IS 4 : 92.14.1012 → 12.10.1492) |
+| D2 | Une date historique → un trajet → un terminus → un nombre tiré du nom du lieu | Sissi, 29 avril 1897, train du Salève, terminus « Treize Arbres » → « nombre feuillu » = 13 | à faire : nos dates (1755, 17 h 55, 1772-1773) ont-elles un terminus nommé par un nombre ? |
+| D3 | Calcul simple annoncé par le texte sur un nombre déjà trouvé | « Le nombre feuillu − 10 » = 3 | fait (80 − 2 = 78) |
+| D4 | Le nombre obtenu sert de clé à un code (César + 3, nombres alphabétiques collés) | « 924 415241112… » → « Pars de la grande aiguille… » | fait (grille de Polybe, Chappe) |
+| D5 | Le pas = deux nombres donnés avant (7 et 5), puis CONFIRMÉ par la distance entre deux lieux trouvés (« le premier pas » : Môle → château de Faucigny = 7,5 km) | 7,5 km | en cours : lecture « Saint-Jean » (km 50 → Saint-Jean = 30 km = 3 × 10, règle 20,0 cm) |
+| D6 | Compter N pas (même non entier : 6,36) le long d'un trait déjà tracé | 6,36 × 7,5 = 47,7 km sur la tangente | à faire : le demi-pas de Droit au but le long d'un trait (pas sur un cercle) |
+| D7 | Les nombres du jeu de fléchettes : scores des lieux trouvés selon leur zone | Rouge 50, Orange 25, Jaune 11, Vert 3, Bleu 15, Violet 14 ou 38 | à faire : notre équivalent est la portée (notes des lieux) |
+
+## E. Tracés sur la carte
+
+| # | Méthode | Exemple | Chez nous |
+|---|---|---|---|
+| E1 | Trait entre deux lieux trouvés, puis chercher le lieu suivant SUR ce trait | Cluses → horloge fleurie de Genève : le Môle est dessus | fait (flèche, rai) |
+| E2 | Un point central unique ; chaque énigme ajoute un cercle centré sur lui passant par son lieu (« Poursuis ton cycle », « de plus en plus grand ») | cinq cercles autour du Môle | non : notre figure est une portée (lignes parallèles) ; à vérifier qu'aucun cercle n'est demandé |
+| E3 | Un lieu de contrôle sur le tracé (« Aide-toi ici précisément de la pointe éloignée ») | le cercle passe aussi par la pointe d'Andey | à faire : chercher les contrôles de ce type dans nos textes |
+| E4 | Conditions multiples à satisfaire par un même tracé | cercle bleu : trois lacs, huit passages de frontière, Nid d'Aigle, Saint-Jorioz | partiellement |
+| E5 | « Remonte le temps » = revenir à la construction PRÉCÉDENTE et repartir d'elle | point le plus au sud du cercle bleu, tangente | fait (§497-499) |
+| E6 | Tangente à un cercle en un point cardinal, passant par un lieu nommé | point méridional → tangente par le col de la Fenêtre | à faire si nos tracés comportent un cercle |
+| E7 | « Lance une flèche en plein cœur » = trait d'un lieu vers le centre de la figure | tours Saint-Jacques → Môle = « premier rayon » | fait (flèche vers le soleil) |
+| E8 | Instrument suggéré par le texte (« répétiteur pour dix-neuf utilisations ») → figure complète | 20 rayons à 18° = cible de fléchettes | à faire : nos figures complètes (portée de 5 lignes) |
+| E9 | « Change d'échelle » = quitter la carte de référence pour un plan détaillé (nom de chemin) | chemin du Pré de la Dame | testé ; FAQ Savoie : la 333 suffit, la route y est visible |
+
+## F. Auto-validation et choix
+
+| # | Méthode | Exemple | Chez nous |
+|---|---|---|---|
+| F1 | Une énigme entière sert à VALIDER les précédentes | Terrain de jeu : les scores des lieux doivent tomber juste | en cours (portée, IS 14 « Miolans = château et note ») |
+| F2 | Une valeur cible désigne plusieurs zones candidates (« Blanc vaudra 6 » → quatre zones) | quatre zones blanches | à faire |
+| F3 | Choisir entre candidats par une condition de vue (« Si, face à toi, tu vois le score optimum ») | 60 = triple 20, en face : la zone du 3 double | à faire : « Lève la tête » (Droit au but) comme condition de choix |
+| F4 | Ne garder que la partie du département (« ce joli coin de Haute-Savoie ») | zone coupée par la limite Savoie / Haute-Savoie | à faire : « Mon tout commence et finit en Savoie » |
+
+## G. Super solution et terrain
+
+| # | Méthode | Exemple | Chez nous |
+|---|---|---|---|
+| G1 | Deux « reliquats » sans emploi, l'un donne un nombre, l'autre dit d'appliquer (« Diaphane vaudra 41 » / « Maintenant, tout est limpide ») | 41 | non trouvé : aucune phrase du livre ne donne notre nombre (le 13 est une hypothèse) |
+| G2 | Le Ne mot de CHAQUE corps d'énigme, dans l'ORDRE DU LIVRE, titres exclus | 41e mot | fait (13e depuis la fin) |
+| G3 | Les énigmes codées se comptent DÉCODÉES ; une énigme trop courte « referme la phrase » | Proche de l'aulne (moins de 41 mots) | fait (message Chappe décodé) |
+| G4 | Comptage : élisions = un mot (l', d') ; trait d'union sépare ? (« À l'est » : l' compté) | « l' » est un mot | fait (§260, §383) |
+| G5 | La phrase n'est correcte qu'à l'oreille (homophones) | « De la tu Part cinq mettre À l' est » | fait |
+| G6 | Le dessin de la dernière énigme = plan d'approche sur place, dans l'ordre de la marche | poteau de randonnée, rochers, buses en béton, cours d'eau, tracé en pointillé, borne 213 | en cours (quatre symboles) |
+| G7 | La super solution s'applique depuis le DERNIER repère, boussole posée en son centre, mesure depuis son pied | borne 213, 5 m à l'est | en attente |
+| G8 | Profondeur ≈ « une cinquantaine de centimètres » | — | identique (FAQ) |
+
+## Ce que cet inventaire suggère de reprendre en priorité
+
+1. **B3 — la tour et le cavalier.** Le seul dessin commun aux deux chasses est la tour d'échecs ; en Haute-Savoie elle signalait une grille de mots à parcourir. Notre énigme 5 (dessin : une tour) contient un message en 18 paires de nombres : à tester comme grille (6 × 6 nombres, 36 cases).
+2. **D5 / D6 — le pas confirmé par une distance, puis compté le long d'un trait.** Cohérent avec la lecture « Saint-Jean » ; pour Droit au but, chercher le trait sur lequel compter le demi-pas.
+3. **C7 — les blasons.** Jamais confrontés systématiquement à nos dessins (notamment les quatre symboles de Droit au but).
+4. **C3 / C12 — genre et nom de lieu qui dit comment tracer** : « la petite ou la grande », « le tour est joué ».
+5. **F2-F4 — choix entre candidats** par une valeur cible et une condition de vue (« Lève la tête »).

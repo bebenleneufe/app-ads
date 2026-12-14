@@ -126,5 +126,6 @@ Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bor
 - `NOTES.md` : journal détaillé (§1 à §390).
 - `MESURES.md` : mesures sur la carte. `TERRAIN.md` : fiche de terrain pour la Tour (antérieure à la visite).
 - `carte/` : carte interactive (OSM).
+- `METHODES_HAUTE_SAVOIE.md` : inventaire complet des méthodes de décryptage des solutions officielles de Haute-Savoie (≈ 50 méthodes, colonne « chez nous » : fait / testé / à faire), 14 déc.
 - `sources/` : livre, FAQ, solutions de Haute-Savoie, dessin de Droit au but, fiches IGN, plaquette des cadrans.
 - **Images déjà fournies par l'utilisateur, à relire avant toute question (ne jamais les redemander)** : `michelin_cercles.jpg` (Michelin autour de Rochefort, avec la règle) ; `sources/legende_michelin/` (légende) ; `sources/jeu_mandrin/` (carte aux trésors « Sur les terres de Mandrin », deux photos, lues au §482) ; `sources/visuels/` (les dix dessins du livre) ; `table_chenevieres_utilisateur.webp`, `chateau_mandrin_plaque_utilisateur.webp`, `table_crozets_utilisateur.png`.

@@ -7158,3 +7158,9 @@ Recompté (mots par vers, règle de l'auteur ; déjà au §195) :
 - 7,5 km (5,0 cm) : ne colle à aucun contrôle (3 pas = 22,5 km : ni l'Arc au km 50, ni l'Arc au droit du soleil).
 - 5,7 : c'est exactement l'ancien interligne mesuré par l'utilisateur (5,7 cm = 8,55 km : Molard Noir, Crève-Tête, et 3 × 5,7 = 17,1 cm par Modane et le Granier, §177-180, §327). Curieux, mais ce serait des centimètres, alors que l'auteur compte en kilomètres (FAQ), et cela viendrait de l'énigme 8.
 - Conclusion : pas d'alternance utilisable pour le pas. La structure de Jeu reste un signal non expliqué (≈ 2 % de hasard d'après le §195), à garder pour la super solution ou la portée.
+
+## §543 — Inventaire complet des méthodes de Haute-Savoie (14 déc.)
+
+Relu le PDF officiel des solutions (fourni par l'utilisateur ; texte identique à `sources/solutions_haute_savoie.txt`, images en plus : grille du cavalier, fer à cheval, cible). Inventaire de ≈ 50 méthodes en sept familles dans `METHODES_HAUTE_SAVOIE.md`, avec ce qui a déjà été fait, testé ou jamais essayé chez nous. Il remplace le §143.
+Détails nouveaux tirés des images : le message caché du cavalier est « LE jeune homme est Le centre de tout » (sauts en L sur la grille 8 × 8 de mots) ; le fer à cheval porte 2, 9, 0, 4 / 1, 8, 9, 7 et « 27.99.0841 », lus un chiffre sur deux dans un sens puis dans l'autre → 29.04.1897.
+Priorités suggérées : (1) la tour d'échecs, seul dessin commun aux deux chasses, signalait en Haute-Savoie une grille de mots à parcourir au cavalier → tester le message de notre énigme 5 ; (2) le pas confirmé par une distance entre deux lieux puis compté le long d'un trait ; (3) les blasons des communes face à nos dessins ; (4) genre (« la petite ou la grande ») et nom de lieu qui dit comment tracer (« le tour est joué ») ; (5) choix entre candidats par une condition de vue (« Lève la tête »).
