@@ -7963,3 +7963,10 @@ Bilan : la lecture Saint-Jean obtient un candidat de pantins physiques (demoisel
 - **Non imprimés** : le Moine de Champlan, les Demoiselles (la Saussaz), la Petite Chible. Seule « la Grande » Chible existe sur la carte.
 - Comme pour les rochers du Bonhomme (Gittaz), les pantins candidats de Saint-Jean ne sont pas sur la Michelin ; la FAQ demande seulement qu'ils existent physiquement. « Le Mollard » (colline) est imprimé, à ≈ 7 km du point théorique.
 - Pas de changement d'estimation (Saint-Jean ≈ 25 %).
+
+## §602 — Piste Modane renforcée (ChatGPT, 14 déc.)
+- **« Le télégraphe Chappe, l'art d'écrire dans les airs »** : animation des Journées européennes du patrimoine en Haute-Maurienne (échange de messages codés entre Saint-André, Avrieux et Sollières-Sardières ; « des 23 postes réhabilités, les trois de Haute-Maurienne sont les seuls en France à pouvoir communiquer entre eux ») — confirmé (europeanheritagedays.com) ; l'année 2020 avancée par ChatGPT n'est pas confirmée ici. Écho net avec le titre « Des paroles en l'air ».
+- Visiteurs initiés au codage / décodage ; mécanisme de poulies, cordes et leviers (brochure du poste de Saint-André, citée par ChatGPT, non relue) → strophe 3 : « garde le contrôle, sois le maître absolu, ce que tu es venu faire là ».
+- **Gravures rupestres** (inventaire d'A. Bocquet, cité par ChatGPT ; non retrouvé ici) : 13 figures anthropomorphes au Plan du Clos (Saint-André), rochers gravés au Plan de l'Ours ; personnages dansants (Parc de la Vanoise). Autre candidat physique pour les pantins, au même endroit que le télégraphe. À vérifier sur la source.
+- « Le premier » = Claude Chappe et ses frères : pas de « maison » savoyarde identifiée ; faible. Le nombre 534 (stations en 1855) : numérologie, écarté.
+- Bilan : la lecture Modane gagne en cohérence pour les strophes 2-3 et le relais vers l'énigme 5 ; « à la cinquantaine » toujours sans rôle. Modane ≈ 33 %, Gittaz ≈ 25 %, Saint-Jean ≈ 22 %.
