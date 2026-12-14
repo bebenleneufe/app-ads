@@ -7081,3 +7081,30 @@ Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versi
 - La lecture 3 du §536 tombe (≈ 3 %). Restent : km 50 (≈ 42 %) et le jeu de mots d'âge (≈ 32 %).
 - Mon calcul du profil de l'Arc est peu fiable près de Modane (écarts de 1,5 cm avec la règle) : ne pas s'appuyer dessus sans mesure.
 - Estimations : pas de 10 km ≈ 40 % ; 8 km ≈ 30 % ; 8,5-8,55 km ≈ 10 % ; 9 km ≈ 9 %. Lecture « Saint-Jean » ≈ 40 %, « Modane » ≈ 30 %.
+
+## §538 — Lecture « Saint-Jean » : la tour du Châtel, « berceau de la Maison de Savoie » (14 déc.)
+
+**Correction de méthode** : depuis le §510 j'écris « au km 50, l'Arc est à 27,0 km (calcul) ». Or les mesures de l'utilisateur, qui priment, donnent à l'équerre du km 50 : **l'Arc à 19,35 cm (29,0 km) et Saint-Jean à 20,0 cm (30 km)** (MESURES.md, §29-30). Mon calcul du profil de l'Arc s'est révélé faux de 1,6 cm au km 75 (§537) : l'objection « l'Arc à 27 km, pas 30 » tombe. Sur la carte, trois pas de 10 km à l'équerre du km 50 arrivent dans Saint-Jean, sur l'Arc.
+
+**Faits nouveaux (OSM, réseau de sentiers balisés de la communauté de communes 3CMA ; tourisme)**
+- La **tour du Châtel** (La Tour-en-Maurienne, ancienne commune du Châtel, au-dessus d'Hermillon), aussi appelée **tour de Bérold**, est classée monument historique (1900). Les fiches touristiques la présentent comme le « véritable berceau de la Maison de Savoie » : donjon du château d'Hermillon, rénové selon la légende par Bérold de Saxe, ancêtre d'Humbert aux Blanches Mains ; restaurée en 1828 (sous Charles-Félix, date non recoupée). Elle est sur un **promontoire** (≈ 675 m), avec un **point de vue** annoncé : « panorama unique sur la vallée de la Maurienne et de l'Arvan avec les Aiguilles d'Arves ».
+- Deux sentiers de **petite randonnée** balisés y mènent : **« EN01 – Le berceau de la Maison de Savoie »** (boucle de 1,9 km, balisage vert, facile) et **« L02 – Du Ventour à la tour de la Maison de Savoie »**.
+- Position : km 50,6 de la flèche, 26,6 km à l'équerre (calcul ; à mesurer). L'utilisateur avait vu un symbole de ruines près du Châtel / Hermillon sur la carte (ligne 1270).
+
+**La lecture complète, vers par vers**
+- « À la cinquantaine, modère ton allure » : au km 50, on ralentit (Prélude : « ralentit le rythme » ; énigme 3 : « rapidement »).
+- « Déplace le séparateur tranquillement » : 80 coupé en 50 | 30.
+- « File tout droit ex-quadra / Et en trois pas, retrouve ton arc » : à l'équerre, 3 × 10 km = 20 cm, l'Arc à Saint-Jean.
+- « Non loin de toi / Les pantins t'attendent » : faible. Soit le message en signaux Chappe qui attend à l'énigme suivante (le dessin, §525), soit le poste disparu de Mont-Denis.
+- « Pars de la petite ou de la grande » : la petite randonnée (EN01, L02).
+- « Et va au sommet de la colline » : le promontoire du Châtel et sa tour.
+- « Admire la vue, profite du paysage » : le panorama annoncé sur la Maurienne et les Aiguilles d'Arves.
+- « Mais garde le contrôle, sois le maître absolu » : le donjon qui commandait la vallée.
+- « Et n'oublie pas ce que tu es venu faire là » : lire le message de l'énigme 5.
+- Énigme 5 : « Ici le premier a laissé sa trace [la tour du berceau, Humbert]. Tu le trouveras et ne le quitteras pas, lui et son illustre maison » ; le dessin est une tour.
+
+**Réserves** : les noms des sentiers ont été trouvés après avoir posé l'hypothèse ; mais « berceau de la Maison de Savoie » est une désignation patrimoniale ancienne, et l'accord avec « lui et son illustre maison » et le dessin de la tour ne dépend pas de ma recherche. Les pantins restent le point faible. Les sentiers ne sont sans doute pas imprimés sur la Michelin ; la tour (ruines) l'est peut-être.
+
+**Estimations** : lecture « Saint-Jean » ≈ 50 % ; « Modane » ≈ 25 %. Pas de 10 km ≈ 47 % ; 8 km ≈ 25 %. « Ici » (énigme 5) = tour du Châtel ≈ 45 %, Esseillon ≈ 20 %.
+
+**Mesure utile** : sur l'équerre du km 50 (le trait déjà tracé jusqu'à Saint-Jean), à combien de cm de la flèche est le symbole de ruines du Châtel, et à combien de mm du trait ?
