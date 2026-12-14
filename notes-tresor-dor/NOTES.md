@@ -7625,3 +7625,29 @@ Et dans la lecture « Modane » le relais est aussi géographique : Modane est l
 
 **Estimations** : énigme 7 = Saint-Jean-d'Arvey (C) avec un pas de 8 km ≈ 25 % ; ancienne solution Mont Saint-Michel / Le Sire (10 km) ≈ 20 % ; autre ≈ 55 %.
 **À vérifier sur la carte** : au milieu du trait Grésy → Saint-Jean-d'Arvey (5,25 cm), y a-t-il un nom (Revard, gorge, belvédère), un point de vue ou un triangle de sommet à moins de 3 mm du trait ?
+
+## §570 — Relecture sceptique de l'énigme 7 avec un pas de 8 km (deux relecteurs)
+
+**Relecteur « géométrie et hasard »** (fichiers : scratchpad sceptiques/s8geo/)
+- Calculs du §569 confirmés : église Saint-Jean-Baptiste de Saint-Jean-d'Arvey à 15,79 km de Grésy (10,53 cm), à 11,31 km de la flèche (7,54 cm calculés, ≈ 7,9-8,0 cm attendus sur la carte avec le décalage habituel de +0,4 cm) → do, écart −0,17 demi-interligne.
+- **La portée ne départage pas les pas** : pour un point situé à deux pas de Grésy, la note vaut 2·sin θ interlignes (θ = angle avec la flèche). Elle ne dépend pas du pas. Le do couvre θ de 30° à 150°, soit les deux tiers du côté sud-ouest. « C tombe dans le do » ne prouve presque rien.
+- **Même figure à deux échelles** : caps depuis Grésy : Saint-Jean-d'Arvey 162,1°, Mont Saint-Michel 163,8°, Le Sire 164,8°. Rapport des distances Mont Saint-Michel / Saint-Jean-d'Arvey = 1,24 (10/8 = 1,25). Le Sire (9,75 km) est la moitié de Grésy → Mont Saint-Michel (9,80). Les solutions à 8 et à 10 km ne sont pas deux confirmations indépendantes.
+- Hasard : en balayant tous les pas de 6 à 12 km, un seul « Saint-Jean » (Geonames, < 30 km) tombe à deux pas ± 3 % et dans le do : Saint-Jean-d'Arvey, pour un pas de 7,7-8,1 km. Chance a priori ≈ 7 % ; 20-30 % si l'on compte les églises Saint-Jean-Baptiste (non vérifié, Overpass indisponible). Sans critère de nom, un couple « C dans le do + lieu nommé au milieu » existe pour presque tous les pas.
+- Faille : le do et le nom « Saint-Jean » comptent deux fois le même indice C.
+- Le Sire est à 0,46 km du trait Grésy → Saint-Jean-d'Arvey (hors tolérance), à 0,17 km du trait Grésy → Mont Saint-Michel.
+- Estimation : Saint-Jean-d'Arvey ≈ 20 % (55-60 % si le pas vaut 8 km).
+
+**Relecteur « texte »** (fichiers : scratchpad sk8_texte/)
+- Milieu des 8 km : falaises du Revard, gorge de l'Enclume (0,08 km) ; rien qui mêle deux contraires, aucune anagramme.
+- Anagrammes de deux notes dans les noms Geonames de Savoie : **« Le Sire » (ré + si) est le seul à moins de 39 km de Grésy**.
+- Rai Grande Casse → Miolans : Col du Sire à 0,20 km, Le Sire à 0,32 km, milieu des 8 km à 1,45 km, Saint-Jean-d'Arvey à 4,7 km. Col du Sire à 0,05 km du trait Grésy → Mont Saint-Michel.
+- **Intervisibilité** (altimétrie IGN, 400 points, réfraction) : la Grande Casse est cachée (le Margériaz fait écran) depuis tous les points testés, pour les deux solutions. « Salutation au soleil » ne signifie donc pas « voir le soleil ».
+- « Quatre victoires » : seuls deux sommets sur le trait (Nivolet, Pennay) ; aucun lieu « Victoire/Triomphe » en Savoie. Non résolu.
+- Vers par vers : « Regarde », « extrêmes mélangés » et « salutation au soleil » ne trouvent rien à 8 km. Pour l'ancienne solution : panorama du Mont Saint-Michel, Le Sire, rai passant au Sire (« Sire » = salut au Roi-Soleil). « Hymne » : avec 8 km, l'hymne est le C lui-même (circulaire, alors que le texte le place à la fin) ; avec l'ancienne, Saint-Jean-d'Arvey à 0,6 km du trait ou Saint-Jean-de-Chevelu au bout du rai (§420).
+- Idée nouvelle sur le titre : le Mont-Saint-Michel célèbre est « au péril de la mer » ; celui-ci est « en pleine terre ».
+- Solution proposée : l'ancienne, resserrée : C = panorama du Mont Saint-Michel ; extrêmes mélangés = Col du Sire (croisée du trait, du rai et du cercle d'un pas) ; hymne = un Saint-Jean sur le prolongement. Elle impose un pas ≈ 9,7-10 km.
+- Estimation : Saint-Jean-d'Arvey ≈ 10 % ; ancienne solution ≈ 50 %.
+
+**Synthèse** : la lecture Saint-Jean-d'Arvey du §569 ne tient que par le nom ; tout le reste du texte (regarde, extrêmes, salutation) fonctionne mieux avec l'ancienne solution. **L'énigme 7 penche pour un pas ≈ 9,8-10 km, contre la lecture « Modane, 8 km ».** C'est un désaccord à trancher, pas une réfutation : l'ancienne solution n'est pas prouvée non plus (« quatre victoires » non résolu, intervisibilité négative).
+**Estimations révisées** : énigme 7 = ancienne solution Mont Saint-Michel / Le Sire ≈ 40 % ; Saint-Jean-d'Arvey ≈ 12 % ; autre ≈ 48 %. Pas de 10 km (ou 9,7-10) ≈ 38 % ; 8 km ≈ 25 %.
+**Mesures demandées** (si possible) : (1) Grésy → « Sire » et Grésy → panorama du Mont Saint-Michel au millimètre (6,5/13,0 cm → pas 9,7-9,8 km ; 6,67/13,3 cm → 10 km) ; (2) distance de Saint-Jean-d'Arvey à la flèche (attendu 7,9-8,0 cm) ; (3) ce qui est imprimé entre 5,0 et 5,5 cm sur le trait Grésy → Saint-Jean-d'Arvey, et si le tireté vert ressemble à la « voie verte » de la légende.
