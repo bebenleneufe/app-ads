@@ -7335,3 +7335,9 @@ Fichiers de travail : scratchpad sceptiques/s5, inv5, sc5_tests (non versionnés
 - Contre : voûte réelle ronde (refusée en photo) ; terrain privé autour du pont ; pas de route qui s'arrête nettement sur la carte ; symboles 2-4 non vérifiés.
 - Estimation : secteur du pont de Téloncin ≈ 8 % (au lieu de 3-5).
 - À vérifier par l'utilisateur sur la carte : au sud de Dullin, là où le GR 9 croise le cercle, une route s'arrête-t-elle ?
+
+## §553 — Pont de Téloncin : pas de route qui s'arrête sur la carte (utilisateur, 14 déc.)
+
+- Utilisateur : au sud de Dullin, là où le GR 9 croise le cercle, aucune route ne s'arrête ; il n'y a que le tireté du GR 9.
+- Or « Lève la tête, la route s'arrête » exige une route visible sur la 333 qui s'arrête (FAQ). Le secteur du pont de Téloncin ne remplit pas cette condition : il redescend à ≈ 4 %. Le blason de La Bridoire reste une ressemblance de forme sans lieu qui la porte.
+- Ce qui reste du §552 : rien de nouveau pour le départ du demi-pas. Le seul bout de route imprimé sur le cercle reste celui de la Tour (2,97 cm, cap 325°), avec la sortie du tunnel de Dullin (≈ 2,9 cm) comme seule autre « route qui s'arrête ».
