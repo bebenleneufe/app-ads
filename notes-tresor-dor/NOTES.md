@@ -7146,3 +7146,15 @@ Bilan : rien de cohérent. La table est pleine, toute paire donne un mot. Seule 
 - L'argument « 80 → 8,0, comme en Haute-Savoie » perd son appui de précédent. « Déplace le séparateur » reste à lire dans le texte de Savoie seul.
 - Le vrai précédent est la méthode : nombres donnés, puis **contrôle par une distance entre deux lieux**. Les deux lectures ont leur contrôle : km 50 → Saint-Jean = 30 km = 3 × 10 (règle : 20,0 cm) ; soleil → Arc = 24,6 km ≈ 3 × 8 (règle : 16,5 cm, il faudrait 16,0). Le contrôle de la lecture « Saint-Jean » tombe juste à la règle ; celui de « Modane » est à 5 mm.
 - Estimations : pas de 10 km ≈ 52 % ; 8 km ≈ 22 %. Lecture « Saint-Jean » ≈ 55 %.
+
+## §542 — Une alternance 7 / 5 chez nous ? (question de l'utilisateur, 14 déc.)
+
+Recompté (mots par vers, règle de l'auteur ; déjà au §195) :
+- **Jeu** : 5, 7, 7 – 5, 5, 5 – 4, 7, 5. Uniquement des 5 et des 7, sauf « Descends-la du rocher » (4). C'est le seul poème qui ressemble à l'« À cœur ouvert » de Haute-Savoie (7 5 7 5…), mais l'alternance n'est pas régulière.
+- **Pas à pas** : 6, 4, 5, 7 – 4, 4, 8, 7 – 6, 8, 4, 7 : aucune structure. Inventa : presque tout en 5. Les autres : rien (§195). Lettres par vers : rien.
+
+**Peut-il donner le pas ?**
+- En Haute-Savoie, le « 7 et 5 » venait de l'énigme 2, AVANT l'énigme du pas. Chez nous, Jeu est la 8e énigme, APRÈS Pas à pas ; et l'IS 10 dit que la mesure du pas se détermine dans la troisième des trois énigmes qui se suivent (Pas à pas), « en partant du pas de géant ». Jeu ne peut donc pas fixer le pas.
+- 7,5 km (5,0 cm) : ne colle à aucun contrôle (3 pas = 22,5 km : ni l'Arc au km 50, ni l'Arc au droit du soleil).
+- 5,7 : c'est exactement l'ancien interligne mesuré par l'utilisateur (5,7 cm = 8,55 km : Molard Noir, Crève-Tête, et 3 × 5,7 = 17,1 cm par Modane et le Granier, §177-180, §327). Curieux, mais ce serait des centimètres, alors que l'auteur compte en kilomètres (FAQ), et cela viendrait de l'énigme 8.
+- Conclusion : pas d'alternance utilisable pour le pas. La structure de Jeu reste un signal non expliqué (≈ 2 % de hasard d'après le §195), à garder pour la super solution ou la portée.
