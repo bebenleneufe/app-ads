@@ -7797,3 +7797,19 @@ Méthode nouvelle : deux résolveurs n'avaient accès qu'au livre, aux dessins, 
 - **Conséquence : la convention échoue au seul contrôle officiel (IS 14).** Avec le sol sur la flèche et 8 km entre les lignes, Miolans (5,1 km = 0,64 interligne) tombe dans l'interligne du **fa**, pas sur le mi. Pour que Miolans soit un mi dans cette convention, il faudrait un pas d'environ 5 km, et alors Chambéry ne serait plus sur le do. Notre convention (flèche = ligne du haut, fa ; Miolans dans le premier interligne = mi) passe l'IS 14 pour 8 comme pour 10 km.
 - Les autres concordances (Chambéry, Aime) sont des villes choisies parmi beaucoup : niveau du hasard.
 - Le reste de l'avis est déjà dans nos notes (Prélude = ordre, Grésy / vapeur Christophe Collomb, Miolans / Sade / 143 jours, arc = Grand Arc ou rivière, quatre châteaux de l'IS 12) ; Muse n'a pas décodé la crypto du Feu sous la glace (chez nous : ANTLIA → 78).
+
+## §581 — « Muse » : l'arc = un barrage, la Gittaz à 3 pas à l'équerre du km 50, côté nord-est (14 déc.) — vérifié
+**Lecture** : pas de 8 km (80 → 8,0) ; « À la cinquantaine » = km 50 de la flèche ; « file tout droit ex-quadra » = à l'équerre (*exquadra*), mais **vers le nord-est** (nous n'avions cherché que vers le sud-ouest, l'Arc) ; « en trois pas, retrouve ton arc » = 24 km → un **barrage arqué**, objet physique (FAQ).
+**Vérification (OSM, géométrie de la flèche, 14 déc.)** :
+| Lieu | km le long de la flèche | écart (NE +) |
+|---|---|---|
+| Barrage de la Gittaz (barrage poids arqué, EDF) | **50,13** | **+24,01** |
+| Barrage de Roselend (voûte) | 49,72 | +20,59 |
+| La Grande Berge (point de vue, 2 055 m) | 51,55 | +20,57 |
+| La Petite Berge (2 060 m, chalet) | 51,93 | +21,41 |
+| Cormet de Roselend | 54,22 | +23,61 |
+- **La Gittaz tombe à 0,13 km du point théorique (km 50, 24 km)** : c'est la précision de l'auteur en Haute-Savoie (0,1 km). C'est la meilleure concordance jamais trouvée pour l'énigme 4.
+- Strophe 2 : « Pars de la petite ou de la grande » = **La Petite Berge / La Grande Berge** (féminin, enfin justifié), deux sommets arrondis au-dessus du lac de Roselend, à ≈ 2,7-3,5 km de la Gittaz ; « va au sommet de la colline, admire la vue » : La Grande Berge porte un point de vue (OSM).
+- Points faibles : (1) **les pantins** ne sont pas identifiés (règle : ils doivent exister physiquement) ; (2) « colline » pour des sommets de 2 060 m ; (3) Gittaz = barrage « poids arqué » (EDF), pas une voûte pure ; (4) « garde le contrôle, sois le maître absolu » et l'énigme 5 (« Ici le premier… ») sont à relire dans ce secteur ; (5) la portée de Muse (sol sur la flèche) reste fausse (IS 14, §580) : la lecture de la Gittaz n'en dépend pas.
+- Estimation provisoire, avant relecture sceptique : lecture « Gittaz, 8 km » ≈ 35 % ; pas de 8 km ≈ 40 %, 10 km ≈ 28 %.
+**À mesurer sur la Michelin** : à 33,3 cm de Grésy sur la flèche (km 50), perpendiculaire vers le nord-est, 16,0 cm : tombe-t-on sur le barrage de la Gittaz ? Les Berges sont-elles imprimées ?
