@@ -7421,3 +7421,36 @@ Fichiers de travail : scratchpad s6t/ et sk6/ (non versionnés).
 - Seule exception notée : à 400 m du cimetière de Hautecour, le sentier artistique « Les Éphémères alpines » (une quarantaine à soixante-dix œuvres en bois, pierre, paille, fer ; renouvelées chaque année, souvent éphémères). Des figures y existent physiquement, mais rien n'indique des pantins, et des œuvres éphémères conviennent mal à une chasse de plusieurs années : ≈ 3 %.
 - **Les seuls pantins qui existent physiquement en Savoie sont les trois télégraphes Chappe restaurés de Haute-Maurienne** : Plan de l'Ours (Saint-André, remis en service en 2010), Mollard Fleury (Sardières, 2012), Courberon (Aussois / Avrieux, 2018). Tous existaient quand le livre a été écrit (2021). Cela redonne l'avantage, pour la strophe 2, à la lecture « Modane » (§527-533).
 - Estimations : lecture « Modane » ≈ 40 % ; lecture « Saint-Jean » ≈ 33 % ; pas de 10 km ≈ 45 % ; 8 km ≈ 25 %.
+
+## §559 — Les trois télégraphes restaurés projetés sur la flèche : quel pas en donne trois ? (demande de l'utilisateur, 14 déc.)
+
+**Calcul (géodésique ; flèche Grésy → Grande Casse = 78,22 km = 52,14 cm)**
+| Télégraphe | Pied de la perpendiculaire sur la flèche | Distance à l'équerre |
+|---|---|---|
+| Plan de l'Ours (Saint-André) | km 74,95 = **49,97 cm** | 25,48 km = 16,99 cm |
+| Courberon (Avrieux / Aussois) | km 79,29 = 52,86 cm (au-delà du soleil) | 21,28 km = 14,19 cm |
+| Mollard Fleury (Sardières) | km 81,28 = 54,19 cm (au-delà du soleil) | 17,75 km = 11,84 cm |
+Distances entre eux : Plan de l'Ours – Courberon 6,04 km ; Courberon – Mollard Fleury 4,05 km ; Plan de l'Ours – Mollard Fleury 9,99 km.
+
+**Distance à l'équerre exprimée en pas**
+| Pas | 7,5 | 7,8 | 8 | 8,25 | **8,48-8,5** | 8,55 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|
+| Plan de l'Ours | 3,40 | 3,27 | 3,18 | 3,09 | **3,00** | 2,98 | 2,83 | 2,55 |
+| Courberon | 2,84 | 2,73 | 2,66 | 2,58 | **2,50** | 2,49 | 2,36 | 2,13 |
+| Mollard Fleury | 2,37 | 2,28 | 2,22 | 2,15 | **2,09** | 2,08 | 1,97 | 1,78 |
+
+**Faits**
+- **Seul un pas de 8,5 km donne « trois pas » jusqu'à un télégraphe** : le Plan de l'Ours à 3,00 pas (25,48 km pour 25,5 : 20 m d'écart). Avec le même pas, Courberon est à 2,50 pas (30 m d'écart) ; Mollard Fleury à 2,09 pas (0,75 km d'écart, hors de la précision de l'auteur).
+- Le pied de la perpendiculaire du Plan de l'Ours tombe sur la flèche à **49,97 cm de Grésy** : exactement « une cinquantaine » de centimètres (§536, lecture 3).
+- 8,5 km = 5,67 cm : c'est l'interligne de 5,7 cm que l'utilisateur avait trouvé de façon empirique au début (Molard Noir, Crève-Tête, ligne 4 par Modane, §177-180, §327). Sur une portée d'interligne 8,5 km, le Plan de l'Ours est sur la 4e ligne (sol), Courberon au milieu de l'interligne suivant (la), Mollard Fleury près de la 3e ligne (si, à 0,75 km).
+- Aucune autre valeur ne donne de nombre entier : 8 km (3,18 / 2,66 / 2,22), 10 km (2,55 / 2,13 / 1,78), 9 km (seul Mollard Fleury à 1,97).
+
+**Lecture possible (à faire juger)** : « À la cinquantaine [de centimètres, sur la flèche], modère ton allure. […] File tout droit ex-quadra [à l'équerre] et en trois pas […] Non loin de toi, les pantins t'attendent » : trois pas de 8,5 km depuis le point à 50 cm mènent exactement au télégraphe restauré du Plan de l'Ours.
+
+**Contre**
+- « En trois pas, retrouve ton ARC » : au bout des trois pas, on est au télégraphe, pas sur la rivière ; l'Arc est à 18,6 cm sur cette équerre (mesure de l'utilisateur, §537), 1,6 cm plus loin. Il faudrait que « ton arc » soit autre chose que la rivière, ou que les pantins soient seulement « non loin » du point des trois pas.
+- 8,5 km n'a pas de dérivation simple depuis 80 (IS 10) ; la FAQ dit que la mesure du pas de géant est en kilomètres, ce qui gêne la « cinquantaine de centimètres ».
+- Le pas est choisi ici pour tomber sur le télégraphe (une valeur sur un continuum) : seul compte que les deux autres tombent aussi près de multiples (Courberon à 2,5 pas, à 30 m : notable ; Mollard Fleury raté).
+
+**Estimations** : pas de 8,5 km ≈ 18 % (au lieu de ≈ 8) ; 10 km ≈ 38 % ; 8 km ≈ 20 %.
+**À mesurer par l'utilisateur** : à 50,0 cm de Grésy sur la flèche, la perpendiculaire passe-t-elle sur quelque chose d'imprimé vers 17,0 cm (Saint-André, Plan de l'Ours, Le Bourget, un signe de télégraphe ou de point de vue) ?
