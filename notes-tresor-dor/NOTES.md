@@ -7214,3 +7214,28 @@ Fichiers de travail : scratchpad pas4/ et pas_lecture/, non versionnés.
 - Autres sens : renvoi à l'énigme précédente « Pas à pas » (« Ici » = où elle t'a mené) ≈ 35 % ; une mesure à appliquer depuis « Ici » ≈ 20 % ; doublon du « pas » en clair ≈ 15 %.
 - Au total, « PAS confirme 10 km par Saint-François-de-Sales » ≈ 3 %. **La trouvaille ne doit presque rien changer à l'estimation du pas** : retour aux valeurs du §541 (10 km ≈ 52 %, 8 km ≈ 22 %).
 - À vérifier : l'édition papier 2021 (mêmes coupures ?) ; ce qu'il y a sur la flèche à 5,3 cm de Grésy (8 km) : si un lieu s'y trouve aussi, la lecture marcherait pour toute valeur du pas.
+
+## §547 — Méthode C7 de Haute-Savoie : les blasons des communes face à nos dessins (14 déc.)
+
+**Méthode** (solutions officielles de Haute-Savoie) : un élément du dessin se retrouve dans le blason de la commune du lieu cherché (feuille du dessin = blason de La Vernaz ; trois poissons = trois chabots de Saint-Jorioz).
+**Sources** : « Armorial des communes de la Savoie » (Wikipédia, 88 communes avec blason) et pages des communes. Beaucoup de communes n'ont pas d'armoiries officielles (Grésy-sur-Aix, Hermillon, La Tour-en-Maurienne, Rochefort, Saint-Maurice-de-Rotherens, Aussois, Saint-François-de-Sales… : rien trouvé).
+
+**Blasons des communes liées à nos solutions**
+| Commune | Blason | Dessin qui pourrait y répondre |
+|---|---|---|
+| Saint-Jean-de-Maurienne | D'azur à la main bénissant d'argent (reliques de saint Jean-Baptiste) | aucun (pas de main dessinée) |
+| Modane | … une tour crénelée de cinq pièces d'or, ouverte de sable, sur une croix… | **la tour de l'énigme 5** |
+| Mercury | D'azur au chevron d'or chargé d'un chevron de gueules, accompagné de trois lionceaux | **le chevron de l'énigme 7** |
+| Fourneaux | … un four au trait de sable, inscription APUD FORNELLOS, étoile… | Le feu sous la glace (Fornax) : rien de dessiné |
+| Le Bourget-du-Lac | D'azur à trois besants d'or (disques) | cercle de l'énigme 9 ? (un seul cercle, avec un point) |
+| Aix-les-Bains | De gueules à une étoile d'or au point du chef | pentagramme d'Inventa ? (étoile à cinq branches dans un cercle) |
+| Saint-Pierre-d'Albigny (Miolans) | tiare papale et clefs en sautoir | rien |
+| Aiguebelle | Savoie, et trois anguilles | rien |
+| Saint-Genix-sur-Guiers (Rochefort) | mur crénelé ouvert de trois portes, chef de Savoie | tour de l'énigme 5 (faible) |
+| Saint-Michel-de-Maurienne | De sable au vol d'argent (une paire d'ailes) | « tes Ailes » (énigme 3), pas de dessin |
+
+**Ce qu'il faut en retenir**
+- **Énigme 5 (tour)** : par cette méthode, la commune d'« Ici » porterait une tour. **Modane** en porte une ; Saint-Jean-de-Maurienne non (une main). Mais 15 des 88 blasons de Savoie ont une tour (Albertville, Beaufort, Grésy-sur-Isère, Saint-Genix-sur-Guiers…) : appui faible pour la lecture « Modane / Esseillon », léger recul pour « Saint-Jean » (à moins que « La Tour-en-Maurienne », dont le nom même est « la tour », compte comme réponse ; elle n'a pas de blason connu).
+- **Énigme 7 (chevron)** : seuls trois blasons portent un chevron (Aiguebelette-le-Lac, Mercury, Villard-Léger). **Mercury** est aussi la commune du château de Chevron et le nom de Mercure (pas de géant). Rapprochement déjà fait au §35 pour le château ; le blason l'appuie. Mais la géométrie de l'énigme 7 ne marche pas depuis le château de Chevron (§509 : C à 31,9 km de Grésy, rien d'utile à un pas ni au milieu).
+- Rien pour les quatre symboles de Droit au but (aucun blason n'a d'arche dans un rectangle, de butte, de bloc ou de creux).
+- Bilan : méthode appliquée, résultat faible. Estimations inchangées, sauf « Ici » (énigme 5) : tour du Châtel ≈ 42 %, Esseillon / Modane ≈ 25 %.

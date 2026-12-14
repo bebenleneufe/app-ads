@@ -35,7 +35,7 @@ Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résul
 | C4 | Mythologie pour une notion géographique | Terminus, fils de Jupiter, dieu des bornes → « huit fois le fils de Jupiter » = passer huit fois la frontière ; Neptune = lacs ; phénix = aigle → Nid d'Aigle | fait en partie (Icare, Mercure) |
 | C5 | Traduction latine ou anglaise d'un mot du texte ou du titre | MAGNUS BLUE = le grand bleu ; « marché » = macellum = ancien nom de Saint-Jorioz | fait (Inventa, liste latine, exquadra) |
 | C6 | Nom d'un arbre ou d'une plante → toponyme | aulne = verne → La Vernaz | à faire : « chemin de lianes », « arbre à lianes » → toponyme (Vigne, Lierre, Clématite…) ? |
-| C7 | Blason d'une commune confirme le lieu | feuille du dessin = blason de La Vernaz ; trois chabots = blason de Saint-Jorioz | à faire : blasons de Saint-Jean-de-Maurienne, Hermillon, Rochefort, Modane, Aussois… comparés à nos dessins |
+| C7 | Blason d'une commune confirme le lieu | feuille du dessin = blason de La Vernaz ; trois chabots = blason de Saint-Jorioz | testé (§547) : Modane porte une tour (énigme 5), Mercury un chevron (énigme 7), Saint-Jean une main ; appuis faibles (15 blasons sur 88 ont une tour) |
 | C8 | Mot prononcé comme une lettre → initiales | « Lance deux fois ton dé » = DD | fait (L.L = ailes) |
 | C9 | Initiales d'une expression | Pentagramme Des Géants = PDG | testé (§144) |
 | C10 | Inversion d'une suite quand le dessin le montre (compas « inversé », flèche à double sens) | DDPDG → GDPDD = Gorges Du Pont Du Diable | testé sans résultat (§144) ; notre Prélude a deux flèches opposées |
