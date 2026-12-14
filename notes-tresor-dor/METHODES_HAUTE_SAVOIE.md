@@ -53,7 +53,7 @@ Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résul
 | D3 | Calcul simple annoncé par le texte sur un nombre déjà trouvé | « Le nombre feuillu − 10 » = 3 | fait (80 − 2 = 78) |
 | D4 | Le nombre obtenu sert de clé à un code (César + 3, nombres alphabétiques collés) | « 924 415241112… » → « Pars de la grande aiguille… » | fait (grille de Polybe, Chappe) |
 | D5 | Le pas = deux nombres donnés avant (7 et 5), puis CONFIRMÉ par la distance entre deux lieux trouvés (« le premier pas » : Môle → château de Faucigny = 7,5 km) | 7,5 km | en cours : lecture « Saint-Jean » (km 50 → Saint-Jean = 30 km = 3 × 10, règle 20,0 cm) |
-| D6 | Compter N pas (même non entier : 6,36) le long d'un trait déjà tracé | 6,36 × 7,5 = 47,7 km sur la tangente | à faire : le demi-pas de Droit au but le long d'un trait (pas sur un cercle) |
+| D6 | Compter N pas (même non entier : 6,36) le long d'un trait déjà tracé | 6,36 × 7,5 = 47,7 km sur la tangente | testé (§499, §548) : traits Miolans → Rochefort, portée, Grésy → Rochefort ; aucun bout de route imprimé à un demi-pas |
 | D7 | Les nombres du jeu de fléchettes : scores des lieux trouvés selon leur zone | Rouge 50, Orange 25, Jaune 11, Vert 3, Bleu 15, Violet 14 ou 38 | à faire : notre équivalent est la portée (notes des lieux) |
 
 ## E. Tracés sur la carte

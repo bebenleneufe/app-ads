@@ -7239,3 +7239,20 @@ Fichiers de travail : scratchpad pas4/ et pas_lecture/, non versionnés.
 - **Énigme 7 (chevron)** : seuls trois blasons portent un chevron (Aiguebelette-le-Lac, Mercury, Villard-Léger). **Mercury** est aussi la commune du château de Chevron et le nom de Mercure (pas de géant). Rapprochement déjà fait au §35 pour le château ; le blason l'appuie. Mais la géométrie de l'énigme 7 ne marche pas depuis le château de Chevron (§509 : C à 31,9 km de Grésy, rien d'utile à un pas ni au milieu).
 - Rien pour les quatre symboles de Droit au but (aucun blason n'a d'arche dans un rectangle, de butte, de bloc ou de creux).
 - Bilan : méthode appliquée, résultat faible. Estimations inchangées, sauf « Ici » (énigme 5) : tour du Châtel ≈ 42 %, Esseillon / Modane ≈ 25 %.
+
+## §548 — Méthode D6 de Haute-Savoie : compter le demi-pas le long d'un trait déjà tracé (14 déc.)
+
+**Méthode** (Haute-Savoie, « Premier rayon ») : « remonte le temps » = revenir à la construction précédente ; « De là, compte 6,36 pas » se compte le long d'un trait déjà tracé (la tangente), jamais sur un cercle. Chez nous, l'énigme 9 dit aussi « remonte le temps », et l'énigme 10 « De là, compte un demi-pas ».
+
+**Test** : trois traits passent par Rochefort : (1) Miolans → Rochefort, plein ouest (déjà fait au §499 : terres agricoles, ≈ 3 %) ; (2) la ligne de portée parallèle à la flèche (cap 296° / 116°) ; (3) le trait Grésy → Rochefort (prolongé au sud-ouest, ou en revenant vers Grésy au nord-est). Demi-pas de 5 km (et 4 km), depuis l'église et depuis le château. Recherche des bouts de voie dans OSM à moins de 400 m, puis lecture de la photo de la Michelin de l'utilisateur (`michelin_demi_pas_traits.jpg` : rouge = portée vers le nord-ouest, magenta = portée vers le sud-est, vert = vers Grésy, bleu = Grésy prolongé, orange = Miolans prolongé ; cercles de 3,33 cm).
+
+| Trait, sens | À 5 km | Sur la Michelin |
+|---|---|---|
+| portée, nord-ouest | près de la D 916 à La Ferrandière / Duisse (Saint-Genix) ; un chemin finit à 55 m (OSM) | sur la route principale, aucun bout de route |
+| portée, sud-est | Chemin du Paviot (Ayn / Saint-Alban-de-Montbel) | sur l'autoroute A43 près du Gojat |
+| vers Grésy (nord-est) | Marcieux : impasse de la Grand Vy (« la grande voie »), chemin des Drevets (déjà §316, §330 : dans le village, privé) | croisement de la D 921, pas de bout de route |
+| Grésy prolongé (sud-ouest) | Belmont-Tramonet, les Chaudannes | dans le village, sur la D 35 |
+- OSM a des bouts de voie près de presque chaque point : le critère ne discrimine pas ; seule la Michelin compte (FAQ : la route est visible sur la 333), et elle n'en montre aucun.
+- Réserve : l'orientation de la photo n'est pas parfaitement connue (quelques degrés).
+
+**Bilan** : méthode appliquée aux trois traits passant par Rochefort ; aucun ne mène à un bout de route imprimé. Négatif. Le seul bout de route imprimé près du cercle reste celui de la Tour (cap ≈ 326°, qui n'est sur aucun de ces traits).
