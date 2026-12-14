@@ -7598,3 +7598,30 @@ Et dans la lecture « Modane » le relais est aussi géographique : Modane est l
 | — | Portée (IS 17) | interligne 5,33 cm : Miolans (3,8 cm) dans le mi ; à refaire avec ce pas (les anciennes notes ont été bâties sur 10 km ou 8,55 km) |
 
 **Priorités** : (1) l'énigme 7 avec un pas de 8 km (seule énigme intermédiaire invalidée) ; (2) la charade de l'énigme 6 et les quatre châteaux ; (3) le demi-pas de 4 km autour de Rochefort, centre au château (Tour de Conspectus) ou à l'église (tunnel de Dullin) ; (4) la strophe 1 de Pas à pas.
+
+## §569 — Énigme 7 reprise avec un pas de 8 km (14 déc.)
+
+**Contraintes** (texte, FAQ) : « De C, regarde vers la trière. / A un pas et à mi-chemin, / Trouve les extrêmes mélangés / Et fais ta salutation au soleil. » ; C, la trière et les extrêmes alignés ; les extrêmes à un seul endroit, à la fois à un pas et à mi-chemin, donc C à deux pas (16 km) de la trière (Grésy) ; « De C » = do (§509-518) ; portée d'interligne 8 km = 5,33 cm, la flèche étant la ligne du fa : le do est l'interligne centré à 12 km (8,0 cm) de la flèche, côté sud-ouest.
+
+**Test** : tous les lieux Geonames à 15,6-16,4 km de Grésy, côté sud-ouest, avec leur note sur cette portée :
+| Lieu | Distance de Grésy | Écart à la flèche | Note | Milieu (à 8 km) |
+|---|---|---|---|---|
+| **Saint-Jean-d'Arvey** | 15,9 km | 11,3 km | **do** (−0,19) | gorge de l'Enclume (0,1 km), gorge de Souffle-Cendres (0,6 km) |
+| Leysse, Saint-Alban-Leysse | 15,8-16,3 | 12,9-13,1 | do (+0,23-0,27) | Sérarges |
+| La Chapelle-Saint-Martin | 15,8 | 13,4 | do (+0,35) | Bourdeau |
+| Bassens | 15,6 | 13,7 | do (+0,41) | Sérarges |
+| Montaugier, Bissy, Maunand, La Boisse | 15,8-16,1 | 14,8-15,9 | si | Viviers-du-Lac, Le Molard, Bourdeau |
+| Aillon-le-Jeune, Montagne de Parves | 15,9-16,3 | 5,0-5,1 | mi | Col des Ebats ; Mont de la Charvaz |
+
+**Lecture qui ressort** (déduction)
+- Seul lieu dont le nom répond aussi au texte : **Saint-Jean-d'Arvey**. Il est au centre de l'interligne du **do** (« De C »), et son nom renvoie à l'hymne de saint Jean, « Ut queant laxis », d'où vient le nom des notes (ut = do) : « Poursuis ton raisonnement / Jusqu'à l'hymne retentissant ». Le do de la portée et le Saint-Jean du nom désignent le même lieu par deux voies.
+- « Regarde vers la trière » : de Saint-Jean-d'Arvey, on regarde vers Grésy (nord-nord-ouest) ; mesure de l'utilisateur : 10,5 cm (§530).
+- « A un pas et à mi-chemin » : à 8 km, au milieu, le rebord du plateau du Revard, au-dessus des gorges de l'Enclume et de Souffle-Cendres ; sur la carte, l'utilisateur y voit seulement un tireté vert (5,25 cm, §530), probablement la limite du Parc naturel régional des Bauges (les relecteurs : la limite coupe le trait trois fois, et la légende photographiée ne montre pas ce signe).
+- « Trouve les extrêmes mélangés » : non résolu. Pistes notées sans les retenir : les noms de forge (enclume, souffle, cendres : le chaud et le froid mêlés en trempant le fer) ; la limite entre deux territoires (Grand Lac et Grand Chambéry, Aix et Chambéry, les « extrêmes » du lac).
+- « Fais ta salutation au soleil » : le rebord du Revard est un balcon célèbre sur les Alpes ; vue vers la Vanoise (la Grande Casse) à vérifier.
+- « Les quatre victoires sont déjà là » : non résolu.
+
+**Comparaison avec l'ancienne solution (pas de 10 km)** : Mont Saint-Michel (do, point de vue imprimé) et Le Sire (imprimé, « si + ré »). Les deux sont sur le même trait (Grésy → Saint-Jean-d'Arvey → Mont Saint-Michel, à 2° près). Avec 8 km, le C devient Saint-Jean-d'Arvey, mieux appuyé par le nom (hymne) ; le milieu devient plus faible (rien d'imprimé d'évident).
+
+**Estimations** : énigme 7 = Saint-Jean-d'Arvey (C) avec un pas de 8 km ≈ 25 % ; ancienne solution Mont Saint-Michel / Le Sire (10 km) ≈ 20 % ; autre ≈ 55 %.
+**À vérifier sur la carte** : au milieu du trait Grésy → Saint-Jean-d'Arvey (5,25 cm), y a-t-il un nom (Revard, gorge, belvédère), un point de vue ou un triangle de sommet à moins de 3 mm du trait ?
