@@ -20,7 +20,7 @@ Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résul
 |---|---|---|---|
 | B1 | Compter les mots par vers : une structure régulière donne des nombres | À cœur ouvert : 7 5 7 5… (12 vers) → « 7 et 5, utiles pour la mesure » | testé (§195, §542) : seul Jeu (5/7 sauf un 4) |
 | B2 | Nombre total de mots = une grille | Premier tour de piste : 8 vers × 8 mots = 64 = échiquier | testé : aucun texte de 64 mots |
-| B3 | Parcourir la grille de mots selon une pièce d'échecs suggérée par le texte et le dessin ; les mots touchés forment un message caché | dessin = tour d'échecs ; « destriers montés d'hommes » = cavalier ; sauts en L → « LE jeune homme est Le centre de tout » | à faire : notre énigme 5 a AUSSI une tour pour dessin ; grille possible = le message Chappe (18 paires) ? |
+| B3 | Parcourir la grille de mots selon une pièce d'échecs suggérée par le texte et le dessin ; les mots touchés forment un message caché | dessin = tour d'échecs ; « destriers montés d'hommes » = cavalier ; sauts en L → « LE jeune homme est Le centre de tout » | testé (§544) : les 36 nombres de l'énigme 5 en grille 6 × 6, parcourus au cavalier : rien |
 | B4 | Mots en capitales = signaux ; LA / LE = changement de genre | « LA jeune fille », « LE jeune homme », « Soleil » | fait (PETIT, MIEN, Ailes) ; MIEN toujours ouvert |
 | B5 | Champ lexical du poème = thème de l'énigme | le temps (horlogerie), le cercle | partiellement (solfège, tempo) |
 | B6 | Les vers « creux » portent les mots de la super solution (ex. « Ne te décourage pas, la victoire est bientôt là » porte « est ») | 41e mot | fait (hypothèse du 13) |
