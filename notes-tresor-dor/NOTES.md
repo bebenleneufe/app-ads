@@ -6611,3 +6611,18 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 **Ce qui départagerait**
 1. Les pantins réels : savoir s'il existe un télégraphe Chappe (ou autre « pantin ») visitable près de Saint-Jean-de-Maurienne ou du Grand Arc. S'il n'y en a qu'à Modane, B passe devant A.
 2. Sur la Michelin : le triangle 2484 du Grand Arc est-il sous le trait de la flèche, et à combien de cm de Grésy (attendu 25,2 cm, soit 8,1 cm avant le km 50) ?
+
+## §511 — Le Grand Arc mesuré sur la Michelin ; l'abbaye de Hautecombe à 8 km sur la même droite (14 déc.)
+
+**Mesure de l'utilisateur** : triangle 2484 du Grand Arc à 25,2 cm de Grésy (attendu 25,2) ; le trait coupe le nom « Grand Arc » et passe à 3 mm du triangle (la règle a pu dévier sur cette longueur). Du km 50 (33,33 cm) au Grand Arc : 8,13 cm = 12,2 km = 3 × 4,07 km.
+
+**Fait nouveau (calcul, coordonnées OSM)** : l'abbatiale de Hautecombe (45,75266 / 5,84000) est sur le prolongement arrière de la flèche, à 50 m de la droite, à **7,93 km de Grésy**. Qu'elle soit sur la droite était noté (ligne 635) ; la distance ne l'était pas.
+- 7,93 km = 2 pas de 4 km (à 1 %) ou 1 pas de 8 km (à 1 %). Ni 10 km ni 8,55 km.
+- Hautecombe est la nécropole de la Maison de Savoie : écho direct du message de l'énigme 5 (« lui et son illustre maison »).
+- Le milieu Hautecombe – Grésy (45,7370 / 5,8859, à 3,97 km de chacun) tombe à 170 m de la **baie de Grésine** (port de Grésine, lieu-dit « Le Clos Vert », Brison-Saint-Innocent), site palafittique du lac du Bourget.
+
+**Lecture possible d'En pleine terre avec un pas de 4 km (non établie)** : « De C [Hautecombe ?], regarde vers la trière [Grésy] » = on regarde le long de la flèche, donc vers le soleil (« fais ta salutation au soleil ») ; « à un pas et à mi-chemin » : les deux conditions sont vraies ensemble parce que C est à deux pas ; on tombe sur Grésine. Non expliqué : pourquoi Hautecombe serait « C » ; en quoi Grésine serait « les extrêmes mélangés ».
+
+**Bilan sur une même droite, avec un pas de 4 km** : Hautecombe (−2 pas), Grésine (−1 pas), Grésy (0), Grand Arc (km 50 − 3 pas), soleil (78 km). Trois lieux nommés tombent sur des multiples entiers à 1-2 % près. Risque de hasard réel : ces lieux ont été cherchés après avoir posé 4 km, et la droite traverse beaucoup de lieux nommés.
+
+**Estimations révisées** : pas de 4 km ≈ 25 % ; 10 km ≈ 30 % ; 8,55 km ≈ 20 % ; 8 km ≈ 15 % ; autre ≈ 10 %.

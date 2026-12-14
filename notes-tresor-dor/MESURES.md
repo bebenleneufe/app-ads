@@ -93,3 +93,6 @@ Ne jamais mélanger ces deux repères.
 - Rochefort : deux symboles, « Chau » et rond du village ; « Chau de Montbel » avec les trois points.
 - Aucune route ne s'arrête à Leschaux ni au bord du Rhône sous la falaise.
 - Le trait à l'équerre (km 50, 20 cm) finit dans la ville de Saint-Jean, que l'Arc traverse.
+
+## Grand Arc sur la flèche (utilisateur, 14 déc.)
+- Triangle 2484 du Grand Arc : à 25,2 cm de Grésy le long de la flèche ; le trait coupe le nom « Grand Arc » et passe à 3 mm du triangle (réserve de l'utilisateur : sur une telle longueur, la règle a pu dévier).
