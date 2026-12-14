@@ -7191,3 +7191,26 @@ Priorités suggérées : (1) la tour d'échecs, seul dessin commun aux deux chas
 **Réserves** : la FAQ fait de « elle » (énigme 8) l'oreille percée = Miolans, ce qui avait écarté Saint-François-de-Sales comme solution de Jeu (§194, §2970) ; ici il s'agit d'une autre énigme (5). Le dessin de l'énigme 5 (une tour) ne s'explique pas par Saint-François-de-Sales. « Ici » désignait jusqu'ici un lieu de Maurienne ou la tour du Châtel ; les deux lectures pourraient coexister (le message dit le lieu ET le premier pas). Lecture trouvée après coup sur une idée de l'utilisateur.
 
 **Estimations** : longueurs de lignes voulues (PAS) ≈ 35 % ; si oui, « le premier pas » = Saint-François-de-Sales, à un pas de 10 km de Grésy ≈ 55 %. Pas de 10 km ≈ 58 % ; 8 km ≈ 18 %.
+
+## §546 — « PAS » vérifié par deux relecteurs sceptiques (14 déc.)
+
+Fichiers de travail : scratchpad pas4/ et pas_lecture/, non versionnés.
+
+**Faits confirmés**
+- PDF du livre (« Version PDF », février 2022), page de « Des paroles en l'air » : six lignes de 4, 8, 4, 10, 4, 6 nombres, alignées à gauche ; la plus longue s'arrête à 281 pt sur 595. Aucune contrainte de largeur : « lui et son illustre maison » tenait sur une ligne. La coupure « lui et / son illustre maison » est un choix. Édition papier 2021 non vue.
+- Lecture ligne-colonne (celle que valide 21.53 = L.L) : 24 25 23 = P A S.
+- La clé « 27-3 » est vide dans la table numérisée ; le §2789 note que le scan de 1854 donne 27-03 = « pas ». Le mot caché répéterait un mot déjà écrit en clair dans le message.
+- Saint-François-de-Sales : chef-lieu à 10,59 km de Grésy (7,06 cm), église 10,61 km, à 0,25-0,34 km du trait ; 3,7 mm de plus que la mesure de 6,7 cm (§190).
+- Haute-Savoie : aucun message tiré de la longueur des lignes d'un code ; les 7 5 7 5 et 8 × 8 comptaient les mots des vers d'un poème.
+
+**Hasard**
+- Les quatre premières lignes (2, 4, 2, 5) suivent les coupures naturelles de la phrase : « PA » est imposé. Seule la coupure de « lui et son illustre maison » compte : en deux morceaux, elle donne PAR (1|4 ou 4|1), PAS (2|3) ou PAE (3|2). Hasard pour PAS ≈ 12 % ; pour « un mot intéressant » ≈ 20 %.
+- Une dizaine de lectures de la suite étaient possibles ; deux autres donnent déjà quelque chose d'« intéressant » (24-25 = « André » dans le vocabulaire Chappe ; « château »).
+- Contrôle (mon calcul) : la même lecture appliquée aux mots par vers des neuf autres énigmes ne donne aucun mot (la plupart des vers dépassent 5 mots, hors grille) : appui faible, pas un vrai test.
+- Estimation commune : PAS voulu ≈ 20 % (au lieu de 35).
+
+**Sens, si voulu**
+- « Le premier pas » → Saint-François-de-Sales : ≈ 15 % seulement. Failles : grammaire (« lui et son illustre maison » renverrait à un pas) ; raisonnement circulaire (lieu choisi parce qu'il est vers 10 km, puis servant à confirmer 10 km) ; aucune énigme ne mène à ce village ; François de Sales n'est « le premier » de rien et la maison de Sales n'est pas dite « illustre », alors que « premier comte » (Humbert) et « illustre maison de Savoie » vont de soi ; la tour du dessin va à la tour du Châtel.
+- Autres sens : renvoi à l'énigme précédente « Pas à pas » (« Ici » = où elle t'a mené) ≈ 35 % ; une mesure à appliquer depuis « Ici » ≈ 20 % ; doublon du « pas » en clair ≈ 15 %.
+- Au total, « PAS confirme 10 km par Saint-François-de-Sales » ≈ 3 %. **La trouvaille ne doit presque rien changer à l'estimation du pas** : retour aux valeurs du §541 (10 km ≈ 52 %, 8 km ≈ 22 %).
+- À vérifier : l'édition papier 2021 (mêmes coupures ?) ; ce qu'il y a sur la flèche à 5,3 cm de Grésy (8 km) : si un lieu s'y trouve aussi, la lecture marcherait pour toute valeur du pas.
