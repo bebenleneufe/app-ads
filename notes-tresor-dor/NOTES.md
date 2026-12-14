@@ -7851,3 +7851,10 @@ Méthode nouvelle : deux résolveurs n'avaient accès qu'au livre, aux dessins, 
 - **Méry** (énigme 7) : à 0,77 km du milieu Grésy – Chambéry (hors tolérance 0,4) ; Grésy – Chambéry = 17,3 km, pas deux pas de 8 km. « Chambéry + Grésy → Méry » : lecture trouvée après coup.
 - **Fin** : Malbuisson déjà examiné (§451-453) ; « 50 m à l'azimut 143° » invérifiable.
 - Bilan : un seul fait nouveau vérifiable, l'alignement Grande Casse – Charbonnières – Thomas II à 0,37 km ; à faire relire si on reprend la charade.
+
+## §587 — « Muse » : « Pars de la petite ou de la grande » = Petite / Grande Espérance (cachots de Miolans)
+- Fait déjà noté (§… lignes 1208, 1639, 1981-1991) : cachots de Miolans Enfer, Purgatoire, Paradis, Trésor, Petite et Grande Espérance ; Sade à la Grande, son valet à la Petite. Confirmé par le web (techno-science.net, France Today). Nous l'avions utilisé pour Jeu (« Plein d'espoir »), jamais pour Pas à pas.
+- Lecture nouvelle : féminin sous-entendu « Espérance », paire non toponymique (cohérent avec l'absence de paire Petite / Grande X sur la Michelin).
+- Objections : (1) l'Espérance sert déjà à Jeu (« Plein d'espoir… elle t'attend ») : l'auteur l'utiliserait deux fois pour deux énigmes ; (2) Pas à pas ne mène pas géométriquement à Miolans (km 24,7, 5,1 km au SO de la flèche ; ni km 50, ni trois pas) ; (3) pas de pantins physiques à Miolans ; (4) Miolans et Charbonnières dans le même interligne (−5,12 et −4,55 km) : déjà noté (ligne ≈ 1070).
+- Tour de Bérold à 26,7 km du km 50 (pas de 9 km) : déjà noté (§520, §538 ; ≈ 12 %).
+- Estimation : ≈ 5 %. Ne change pas le classement.
