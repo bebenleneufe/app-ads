@@ -7873,3 +7873,11 @@ Méthode nouvelle : deux résolveurs n'avaient accès qu'au livre, aux dessins, 
 - **Thomas II à « 10 pas » du soleil** (80,3 km) : aucun vers ne demande cette distance ; constat après coup.
 - **IS 14 « satisfait par le nom seul »** : recul ; notre convention (flèche = fa, Miolans dans l'interligne du mi) satisfait le nom ET la position.
 - Estimations inchangées : Gittaz ≈ 15 %, Modane ≈ 33 %, Saint-Jean ≈ 27 % ; pas 8 km ≈ 40 %, 10 km ≈ 33 %.
+
+## §590 — Pantins de la Gittaz : « le Bonhomme et la Bonne Femme » (attestations transmises par Muse, 14 déc.)
+- Selon Muse : Saussure (*Voyages dans les Alpes*, passage du 17 juillet 1778) décrit le rocher du Bon-Homme, tour carrée, flanqué à l'est d'une tour plus petite « la femme du Bon-Homme » ; Raoul Rochette (1828) ; un texte de 1830 : « les rochers du Bonhomme et de la Bonne-Femme » ; Civiale (1880) : Pointe du Bonhomme 2 693 m, Pointe de la Bonne Femme 2 620 m.
+- **Vérification de mon côté : partielle.** Le chapitre de Saussure sur le passage du Bonhomme existe (table des matières des *Voyages* ; étude de C. Reichler) ; je n'ai pas pu lire la phrase elle-même (pas de texte intégral accessible ici). Aucune trace dans la BD TOPO actuelle (seul « Rocher du Bonhomme », 45,73307 / 6,71295). Attestation plausible et précise, **à confirmer sur le texte** (page de Saussure).
+- Si elle est confirmée : deux rochers anthropomorphes, physiques, en paire, à 5,8 km du barrage de la Gittaz et visibles du col → la règle des pantins physiques est remplie (au sens large : rochers « personnages », pas des automates).
+- Restent faibles : « petite / grande » sous-entendu (retenue), 5,8 km pour « non loin de toi », colline (Rocher du Vent), strophe 3, énigme 5 (Beaufortain sans lien avec la Maison de Savoie).
+- Le désaccord sur la portée subsiste : l'« impossibilité » de Muse repose sur ses ancres (Sales = sol, Chambéry = do), que notre convention n'utilise pas.
+- Estimations (si l'attestation tient) : Gittaz ≈ 22 %, Modane ≈ 30 %, Saint-Jean ≈ 25 % ; pas 8 km ≈ 43 %, 10 km ≈ 30 %.
