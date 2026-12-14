@@ -7172,3 +7172,22 @@ Priorités suggérées : (1) la tour d'échecs, seul dessin commun aux deux chas
 - Résultat : aucune suite sensée (« suffrage | interminable », « dessécher | dérober | typographe », « tranquillité | Biarritz », « timide | antagoniste | amer »…). La table étant pleine, toute paire donne un mot ; aucune phrase n'apparaît.
 - Autres grilles possibles : aucun texte d'énigme ne compte 36, 49 ou 64 mots (totaux 42, 20, 77, 58, 61, 39, 51, 52, 58, 70, §196) ; le message décodé n'a que 18 mots. Rien à parcourir.
 - Conclusion : la tour d'énigme 5 ne signale pas une grille à parcourir. Elle désigne plus probablement une tour réelle (tour du Châtel, §538) ou le message lui-même. Méthode B3 : testée, négative.
+
+## §545 — Les longueurs de lignes du code de l'énigme 5 épellent PAS dans la grille 5 × 5 (idée de l'utilisateur, 14 déc.)
+
+**Fait**
+- Le code est imprimé sur six lignes de 4, 8, 4, 10, 4 et 6 nombres, soit **2, 4, 2, 5, 2 et 3 paires** (mots) : « Ici le premier » / « a laissé sa trace » / « [Tu] le trouveras » / « et ne le quitteras pas » / « lui et » / « son illustre maison ».
+- Lus deux par deux comme des coordonnées (ligne, colonne) dans la grille 5 × 5 de l'énigme 3 (NEBRU / LESPA / SENCO / RETES / AILES, seule grille du livre, validée par l'auteur avec 21.53 = L.L) : **24 = P, 25 = A, 23 = S → PAS**. Lu dans l'autre sens (colonne, ligne) : E I E.
+- La coupure « lui et / son illustre maison » est la seule qui ne suit pas la phrase ; c'est elle qui donne le « 2 » puis le « 3 » final.
+- Hasard (estimation grossière) : un triplet de cases de cette grille forme un mot de trois lettres dans ≈ 13 % des cas (grille riche en E, S, A) ; que ce soit « PAS », le mot-clé de la chasse (pas de géant, Pas à pas, demi-pas), est bien plus rare, de l'ordre de 1 %.
+- Rappel : la paire 27-03, lue « pas » dans « ne le quitteras pas », manque à la table numérisée (§14, §17).
+
+**Lecture possible (déduction)**
+- « Ici le premier [PAS] a laissé sa trace » : **le premier pas**. C'est l'expression exacte de la Haute-Savoie, où « Le premier pas que tu dois faire maintenant » désignait la distance entre deux lieux trouvés (Môle → château de Faucigny = 7,5 km) et CONFIRMAIT la valeur du pas (méthode D5).
+- Ici, depuis le départ (Grésy) sur la flèche, le premier pas tombe sur **Saint-François-de-Sales**, mesuré par l'utilisateur SUR la flèche à **6,7 cm = 10 km** (§190-191 ; calcul : 10,6 km, à 0,3-0,5 km du trait). Avec 8 km, le premier pas tomberait à 5,3 cm, avant le village.
+- « Tu le trouveras et ne le quitteras pas » : rester sur la flèche ; « lui et son illustre maison » : saint François de Sales et la maison de Sales, famille noble (né au château de Sales, à Thorens).
+- Cela confirmerait le pas de 10 km par une distance entre deux lieux, comme en Haute-Savoie, sans rien emprunter à la fin.
+
+**Réserves** : la FAQ fait de « elle » (énigme 8) l'oreille percée = Miolans, ce qui avait écarté Saint-François-de-Sales comme solution de Jeu (§194, §2970) ; ici il s'agit d'une autre énigme (5). Le dessin de l'énigme 5 (une tour) ne s'explique pas par Saint-François-de-Sales. « Ici » désignait jusqu'ici un lieu de Maurienne ou la tour du Châtel ; les deux lectures pourraient coexister (le message dit le lieu ET le premier pas). Lecture trouvée après coup sur une idée de l'utilisateur.
+
+**Estimations** : longueurs de lignes voulues (PAS) ≈ 35 % ; si oui, « le premier pas » = Saint-François-de-Sales, à un pas de 10 km de Grésy ≈ 55 %. Pas de 10 km ≈ 58 % ; 8 km ≈ 18 %.
