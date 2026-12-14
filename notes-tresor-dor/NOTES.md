@@ -6634,3 +6634,21 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - La mesure ne départage donc pas 8 km de 8,55 km (5,5 est entre 5,33 et 5,70) et reste compatible avec 4 km. Elle écarte seulement 10 km pour ce lieu.
 - À noter : la moitié, 2,75 cm, est la valeur que l'utilisateur avait mesurée pour le « demi-pas » sur l'ancienne portée (§178, §344).
 - Estimations inchangées (§511). Hautecombe ne compte comme appui que si l'on explique pourquoi elle serait « C ».
+
+## §513 — Hautecombe sur le trait (utilisateur) ; « De C » = « décès » ? (14 déc.)
+
+**Fait (utilisateur)** : le trait de la flèche prolongé vers l'arrière passe par le point de l'abbaye de Hautecombe, à moins de 2 mm. Déjà confirmé une première fois au §97.
+
+**FAQ relue (texte exact)** : « Les extrêmes mélangés se trouvent à un seul endroit » (à la fois à un pas et à mi-chemin) ; « C, la trière et les extrêmes mélangés sont alignés : oui » ; « la trière est perdue pour toujours ». Donc C est à DEUX pas de la trière, sur une droite.
+
+**Lecture nouvelle (grep : « décès » absent des notes)**
+- « De C » se lit « décès », comme « L.L » se lit « ailes » dans l'erratum officiel : même procédé, attesté chez l'auteur.
+- Le titre « En pleine terre » est le terme funéraire de l'inhumation directe dans le sol (« inhumation en pleine terre »).
+- Hautecombe est la nécropole de la Maison de Savoie, et l'énigme 5 finit sur « lui et son illustre maison ».
+- Hautecombe, la trière (Grésy) et le soleil sont alignés : en regardant de Hautecombe vers la trière, on fait face au soleil (« fais ta salutation au soleil »).
+- Si C = Hautecombe : deux pas = 7,93 km (calcul) à 8,25 km (règle) → **pas = 3,97 à 4,12 km**. Lecture indépendante de celle du Grand Arc (§510 : trois pas = 12,2 km → 4,07 km). Deux mesures séparées donnent la même valeur.
+- Les extrêmes mélangés seraient alors au milieu, vers la baie de Grésine (§511). Non expliqué. Non expliqués non plus : « les quatre victoires », « l'hymne retentissant ».
+
+**Réserves** : « décès » est une lecture trouvée après avoir posé Hautecombe ; les pantins réels de l'énigme 4 manquent toujours avec cette lecture ; Hautecombe avait déjà servi à d'autres lectures abandonnées (§96-97, Inventa).
+
+**Estimations** : C = Hautecombe ≈ 40 % ; pas de 4 km ≈ 35 % ; 10 km ≈ 25 % ; 8,55 km ≈ 15 % ; 8 km ≈ 15 % ; autre ≈ 10 %.
