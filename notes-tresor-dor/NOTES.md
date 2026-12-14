@@ -7133,3 +7133,16 @@ Bilan : rien de cohérent. La table est pleine, toute paire donne un mot. Seule 
 **Estimations** : lecture « Saint-Jean » ≈ 52 % ; « Modane » ≈ 23 %. Pas de 10 km ≈ 48 %.
 
 **Deux vérifications sur la carte** (non encore faites) : le symbole de ruines près du Châtel / Hermillon (distance à la flèche sur l'équerre du km 50 ; attendu ≈ 17,7 cm, à 1 cm environ au nord-est de Saint-Jean) ; et si « Télégraphe » ou « Pointe du Télégraphe » est imprimé au-dessus de Montdenis.
+
+## §541 — Correction : l'auteur n'a pas « déplacé la virgule » en Haute-Savoie (question de l'utilisateur, 14 déc.)
+
+**Texte exact de la solution officielle de Haute-Savoie** : le Môle « forme un cône quasi parfait de 7 km de longueur sur 5 km de largeur. Ce qui nous renvoie à la construction mathématique de l'énigme : 7 5 7 5 7 5… » ; « A retenir pour la suite : 7 et 5, utiles pour la mesure. » Puis, à l'énigme suivante : « la distance entre le Môle et le château est de 7,5 km (le premier pas) » ; « Le pas représente une mesure de 7,5 km. »
+
+**Ce qu'il faut corriger** : depuis le §509, j'ai écrit (et répété aux relecteurs) que le pas de 8 km imitait la Haute-Savoie « 75 → 7,5 » ou « 7 et 5 → 7,5 », comme si l'auteur y avait déplacé une virgule. C'est inexact. En Haute-Savoie :
+- deux nombres séparés (7 et 5), tirés d'une description du Môle et de la structure des vers, sont simplement accolés : 7,5 ; aucune virgule n'est « déplacée » et le mot n'apparaît pas ;
+- la valeur est ensuite **confirmée par une distance entre deux lieux trouvés** (Môle → château de Faucigny = 7,5 km), annoncée par « le premier pas ».
+
+**Conséquences**
+- L'argument « 80 → 8,0, comme en Haute-Savoie » perd son appui de précédent. « Déplace le séparateur » reste à lire dans le texte de Savoie seul.
+- Le vrai précédent est la méthode : nombres donnés, puis **contrôle par une distance entre deux lieux**. Les deux lectures ont leur contrôle : km 50 → Saint-Jean = 30 km = 3 × 10 (règle : 20,0 cm) ; soleil → Arc = 24,6 km ≈ 3 × 8 (règle : 16,5 cm, il faudrait 16,0). Le contrôle de la lecture « Saint-Jean » tombe juste à la règle ; celui de « Modane » est à 5 mm.
+- Estimations : pas de 10 km ≈ 52 % ; 8 km ≈ 22 %. Lecture « Saint-Jean » ≈ 55 %.
