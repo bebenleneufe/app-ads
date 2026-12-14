@@ -98,7 +98,7 @@ Colonne « Chez nous » : fait = déjà appliqué ; testé = essayé sans résul
 |---|---|---|---|
 | H1 | Choisir le sens d'un tracé parce que l'autre sort de la carte de référence | « Si nous partons à l'est, nous sortons de la carte de référence » (l. 468) | à faire (≈ 5 %) |
 | H2 | Un objet passe d'énigme en énigme par « A retenir » : cheval → fer à cheval → chemin de fer → crémaillère → Tramway du Mont-Blanc (« ta dernière monture ») | l. 247, 263-265, 307, 405-410 | à faire : nos « A retenir » implicites (flèche, pas, portée) |
-| H3 | Lieu désigné par un record (« la plus grande aiguille au monde », « tout premier train électrique à crémaillère », « le plus haut train à crémaillère de France ») | l. 148-150, 288, 411 | **à faire** : « Ici le premier a laissé sa trace » (≈ 10 %) |
+| H3 | Lieu désigné par un record (« la plus grande aiguille au monde », « tout premier train électrique à crémaillère », « le plus haut train à crémaillère de France ») | l. 148-150, 288, 411 | testé (§552) : Humbert (premier comte) reste le plus naturel ; Fréjus (premier tunnel ferroviaire sous les Alpes, air comprimé ↔ Antlia) ≈ 10 % |
 | H4 | Les dimensions réelles d'un lieu redonnent les nombres du texte (Môle : 7 × 5 km ↔ vers de 7 et 5 mots) | l. 167-168 | à faire |
 | H5 | Actualité touristique récente d'un site (« jeune et toute nouvelle remarquable singularité » = spectacles médiévaux) | l. 225-226 | à faire |
 | H6 | Un lieu sur une limite prend la valeur inférieure ; l'auteur accepte deux valeurs (« 14 ou 38 ») | l. 548, 571-573 | à garder en tête (portée : lieu sur une ligne) |

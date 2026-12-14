@@ -7314,3 +7314,24 @@ Fichiers de travail : scratchpad sceptiques/s5, inv5, sc5_tests (non versionnés
 
 **Estimations** : pas de 10 km ≈ 50 % ; 8 km ≈ 20 %. Tour de Conspectus ≈ 25 %. « Ici » (énigme 5) : tour du Châtel ≈ 40 %, Esseillon ≈ 28 %.
 **À faire en premier** : mesure à la règle, entre le km 50 et le km 59 de la flèche, du point d'où la perpendiculaire touche l'Arc à 20,0 cm ou 16,0 cm ; puis la méthode du record (« le premier »).
+
+## §552 — Méthode H3 (le record) ; La Bridoire reconsidérée à la demande de l'utilisateur (14 déc.)
+
+**H3, le record (Haute-Savoie : « la plus grande aiguille au monde », « le tout premier train électrique à crémaillère », « le plus haut train à crémaillère de France »).** Le texte y nommait l'objet par un mot que le record justifiait (« la grande aiguille »). Chez nous, les mots qui pourraient appeler un record : « le premier » (énigme 5), « la grande » (Pas à pas), « sommet ».
+- « Ici le premier a laissé sa trace », candidats « premiers » près de nos lieux :
+  | Candidat | Lieu | Appui |
+  |---|---|---|
+  | Humbert aux Blanches Mains, premier comte de la Maison de Savoie | Saint-Jean, Hermillon | « lui et son illustre maison » : le plus naturel (déjà §521, §538) |
+  | Tunnel ferroviaire du Fréjus (Mont-Cenis), **premier tunnel ferroviaire sous les Alpes** (ouvert le 17 sept. 1871), percé avec des perforatrices à air comprimé | Modane / Fourneaux | « a laissé sa trace » = le tracé ; l'air comprimé rejoint ANTLIA, la machine pneumatique de l'énigme 3 (lecture du §9, abandonnée avec l'ancienne flèche) ; mais « lui et son illustre maison » ne va pas à un tunnel |
+  | Plan de l'Ours, « 1er poste historique télégraphique réhabilité en Savoie » (formule touristique) | Saint-André, près de Modane | rejoint les pantins et le message télégraphique ; « illustre maison » ne va pas |
+  | La Bridoire, « la première commune de Savoie où flottait le drapeau rouge » (1912, Wikipédia) | La Bridoire | aucun rapport avec le texte |
+- Bilan H3 : la méthode n'apporte pas de lieu nouveau ; elle redonne un appui au Fréjus pour la lecture « Modane » (tunnel de l'énigme 3 ↔ premier tunnel des Alpes), sans résoudre « son illustre maison ». Humbert reste la meilleure lecture de « le premier » (≈ 60 %), Fréjus ≈ 10 %.
+
+**La Bridoire et le symbole 1 (l'utilisateur : « le blason n'est pas si arrondi, à considérer »)**
+- Blason de La Bridoire (armorialdefrance.fr ; texte du blasonnement non trouvé) : un pont maçonné d'une arche, rectangulaire, sur des ondes, sous le chef de Savoie (`blason_la_bridoire_symbole1.png`).
+- Rappel (§429-431) : le **pont de Téloncin**, pont de pierres sèches sur le Rondelet, à la limite Dullin / La Bridoire, est à **4,97 km de l'église de Rochefort (3,31 cm), cap 156°**, soit un demi-pas à 0,6 % près ; boucle balisée « du pont de Téloncin » (poteaux, vallon du Rondelet, cascade du Rondelet à dix minutes, lieu-dit « la pierre à Coppet » près de la cascade, point haut de Vergenucle) ; terrain privé autour du pont. L'utilisateur avait refusé la PHOTO du pont (voûte trop ronde), tout en gardant un pont possible si l'ouverture est moins ronde (§431).
+- Fait nouveau : sur la photo de la Michelin (`michelin_teloncin_cercle.jpg`), le point à 3,31 cm, cap 156°, tombe sur le cercle de 3,33 cm, juste au sud de Dullin, là où passe le tireté du **GR 9** et une petite route bordée de vert (parcours pittoresque) ; je ne vois pas nettement de bout de route imprimé.
+- Lecture possible (méthode C7 : le blason confirme le lieu, comme la feuille de La Vernaz pour les Gorges du Pont du Diable, autre pont) : symbole 1 = le pont (dessiné comme dans le blason de la commune), puis butte (Vergenucle ?), bloc (la pierre à Coppet ?), creux (cascade, vallon ?). Et « Pars de la petite ou de la grande [randonnée] » trouverait ici le GR 9 imprimé.
+- Contre : voûte réelle ronde (refusée en photo) ; terrain privé autour du pont ; pas de route qui s'arrête nettement sur la carte ; symboles 2-4 non vérifiés.
+- Estimation : secteur du pont de Téloncin ≈ 8 % (au lieu de 3-5).
+- À vérifier par l'utilisateur sur la carte : au sud de Dullin, là où le GR 9 croise le cercle, une route s'arrête-t-elle ?
