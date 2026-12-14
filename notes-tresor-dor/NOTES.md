@@ -6772,3 +6772,19 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Estimations : 8 km depuis le soleil ≈ 33 % ; 10 km depuis la cinquantaine ≈ 30 % ; 9 km (km 50 exact) ≈ 8 % ; 8,55 km ≈ 9 % ; autre ≈ 20 %.
 
 **Ce qui départagerait sans toucher à la fin** : l'énigme 5. « Ici le premier a laissé sa trace… lui et son illustre maison » désigne-t-il mieux Humbert (Saint-Jean, tour du Châtel) ou Victor-Emmanuel Ier (fort de l'Esseillon, sous les télégraphes) ? Et l'énigme 6, qui doit trouver quatre châteaux « à mi-parcours » en ne « quittant pas » cette maison.
+
+## §521 — L'énigme 5 comme arbitre des trois pas : Humbert ou Victor-Emmanuel Ier (14 déc.)
+
+**Faits**
+- Message de l'énigme 5 : « Ici le premier a laissé sa trace. Tu le trouveras et ne le quitteras pas, lui et son illustre maison. » Dessin : une tour d'échecs. Aucune réponse de la FAQ ne porte sur ce message.
+- Le titre de l'énigme suivante est « Du blanc au vert ». Humbert Ier, premier comte de la Maison de Savoie, est dit « aux Blanches Mains » ; Amédée VI est le « Comte Vert » (rapprochement déjà noté aux §86 et §134).
+- Humbert (sources en ligne, concordantes) : serait mort vers 1047-1048 à **Hermillon** ; son tombeau (ou cénotaphe) est sous le porche de la **cathédrale de Saint-Jean-de-Maurienne**, avec ceux de deux autres princes de la Maison de Savoie.
+- Hermillon et la tour du Châtel font partie de la commune de **La Tour-en-Maurienne** (créée en 2019). Tour du Châtel : km 50,6 de la flèche, 26,6 km à l'équerre. Cathédrale : km 51,0, 29,8 km. L'Arc au km 50 juste : 27,0 km.
+- Poste Chappe de Mont-Denis (poste n° 17, 1807-1814) : « pointe du Télégraphe », 1 719 m, km 53,8, 27,5 km à l'équerre ; un mur signalé puis disparu ; pas de restauration. Montvernier : poste attesté, emplacement inconnu. Rien trouvé sur des « pantins » d'une autre nature autour de Saint-Jean.
+- Victor-Emmanuel Ier : fort de l'Esseillon à son nom, les autres forts aux prénoms de sa famille ; trois télégraphes restaurés au-dessus. Aucun lien avec « blanc » ni « vert ».
+
+**Déductions**
+- L'énigme 5 désigne mieux Humbert : c'est LE premier de la maison, et son surnom ouvre le titre de l'énigme suivante. Cela ramène le bout des trois pas au droit de « la cinquantaine » (km 50-51), côté Maurienne, et non au soleil. ≈ 60 % (contre ≈ 20 % pour Victor-Emmanuel Ier).
+- À cet endroit, trois lieux d'Humbert s'offrent sur la même équerre : l'Arc (27,0 km), la tour du Châtel (26,6 km ; une tour, comme le dessin ; lieu de sa mort) et la cathédrale (29,8 km ; son tombeau). Le pas vaut donc 9,0 km si l'on s'arrête à la rivière ou à la tour, 10 km si l'on va au tombeau. « Retrouve ton arc » dit la rivière ; le calcul (80 − 50) / 3 dit 10.
+- La strophe 2 reste le trou de cette lecture : les pantins qui « existent physiquement » ne sont qu'à Modane. Sur place il n'y a que le nom « pointe du Télégraphe » (Mont-Denis), sommet d'une colline au-dessus de la vallée, à 4 km de Saint-Jean.
+- Estimations : pas de 10 km ≈ 35 % ; 9 km ≈ 12 % ; 8 km (depuis le soleil) ≈ 22 % ; 8,55 km ≈ 8 % ; autre ≈ 23 %.
