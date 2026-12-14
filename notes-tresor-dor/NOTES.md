@@ -7506,3 +7506,27 @@ Fichiers de travail : scratchpad sk7txt/ et sceptiques/s7/ (non versionnés).
 
 **Estimations** : lecture « Plan de l'Ours / 8,5 km » ≈ 10 % ; pas de 8,5 km ≈ 10 % ; lecture « Modane, 8 km depuis le soleil » ≈ 35 % ; pas de 10 km ≈ 38 % ; 8 km ≈ 25 %.
 **Mesures utiles** : sur la perpendiculaire des 50 cm, où coupe-t-on le tireté de randonnée et quel numéro (attendu GR 55 à 15,9 cm) ; position du point de vue de l'Orgère (attendu à 15,3 cm de la flèche, ≈ 0,9 cm à côté du trait, vers le soleil).
+
+## §563 — Lecture « Modane, 8 km » reprise : la strophe 2 par la Petite / Grande Ourse et le Mollard Fleury (14 déc.)
+
+**Strophe 1, profil exact de l'Arc près du bout de la flèche (géométrie OSM de la rivière, densifiée ; recalcul fiable, cf. §555)**
+| Départ sur la flèche | Arc à l'équerre | / 3 |
+|---|---|---|
+| km 77,5 (51,7 cm) | 25,0 km | 8,34 |
+| km 78,0 (52,0 cm, le PETIT pas de géant depuis le centre de Grésy) | 24,7 km | 8,23 |
+| km 78,22 (le soleil, fin de la flèche) | 24,6 km (règle : 16,5 cm) | 8,20 |
+| **km 78,5-78,75** (0,3-0,5 km après le sommet) | **24,0 km** | **8,00** |
+| km 80 (le pas de géant) | 22,7 km | 7,56 |
+- Avec 8 km, trois pas depuis le soleil s'arrêtent 0,6 km avant la rivière (au-dessus du Bourget, Rocher des Amoureux). La rivière n'est exactement à 24,0 km que pour un départ 0,3-0,5 km après le sommet. Écart supérieur à la précision de l'auteur pour une distance qui fixe le pas (0,1 km), comparable à sa tolérance « sur le trait » (0,4 km). « À la cinquantaine » reste sans rôle de position dans cette lecture.
+
+**Strophe 2, relue avec la règle des pantins physiques (déjà au §10 le 7 déc., laissée de côté depuis)**
+- « Non loin de toi / Les pantins t'attendent » : les télégraphes restaurés, Courberon à 2,9 km et le Plan de l'Ours à 3,6 km du point des trois pas.
+- « **Pars de la petite ou de la grande** » = **la Petite Ourse ou la Grande Ourse** : deux constellations (le livre s'appuie déjà sur la liste latine des constellations : Inventa, Antlia), au féminin, et l'une comme l'autre mène à « Ours » : le **Plan de l'Ours**, premier télégraphe de la ligne en Haute-Maurienne. Le « ou » s'explique : peu importe laquelle, les deux sont des Ourses. Précédent en Haute-Savoie : « Pars de la grande aiguille » désignait un lieu par un jeu de mots.
+- « **Et va au sommet de la colline** » : le **Mollard Fleury** (Sardières, 2 004 m) ; « mollard » veut dire butte, colline, en savoyard ; le poste Chappe est « perché sur un promontoire au lieu-dit le Mollard-Fleury » (source départementale). C'est le dernier des trois télégraphes de la ligne, à 10 km du Plan de l'Ours.
+- **Strophe 3** : « Admire la vue, profite du paysage » (le promontoire ; le Monolithe de Sardières ★ est imprimé tout près) ; « Mais garde le contrôle, sois le maître absolu » : entre le Plan de l'Ours et le Mollard Fleury, on passe la barrière de l'Esseillon, ouvrage de contrôle de la route du Mont-Cenis voulu par Victor-Emmanuel Ier, roi absolu ; « N'oublie pas ce que tu es venu faire là » : lire le message des pantins, c'est-à-dire l'énigme 5.
+- **Énigme 5** : « Ici le premier [Victor-Emmanuel Ier] a laissé sa trace [le fort qui porte son nom]. Tu le trouveras et ne le quitteras pas, lui et son illustre maison [les forts Marie-Thérèse, Charles-Félix, Marie-Christine, Charles-Albert] » (§533) ; la consigne « ne le quitteras pas, lui et son illustre maison » enchaîne avec l'énigme 6 et la Maison de Savoie.
+
+**Bilan** : les strophes 2 et 3 et l'énigme 5 forment une chaîne continue dans le secteur des trois télégraphes, sans rien d'ajusté (Ourse → Ours, mollard → colline, Esseillon → contrôle, fort Victor-Emmanuel → « le premier »), et cette chaîne ne dépend pas de la valeur du pas. Le point faible reste la strophe 1 : « à la cinquantaine » sans rôle, et l'Arc à 0,6 km du point des trois pas.
+
+**Estimations** : strophe 2 = Ourse / Plan de l'Ours → Mollard Fleury ≈ 40 % ; lecture « Modane, 8 km » ≈ 40 % ; pas de 8 km ≈ 30 % ; 10 km ≈ 33 %.
+**À vérifier sur la carte** : « Plan de l'Ours », « Mollard Fleury » ou un signe de télégraphe sont-ils imprimés près de Saint-André et de Sardières ?
