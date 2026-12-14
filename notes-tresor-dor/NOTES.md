@@ -6659,3 +6659,15 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Variante testée : les « extrêmes mélangés » seraient Hautecombe elle-même (HAUTE + COMBE : le haut et le creux dans un même nom), à UN pas de la trière (5,5 cm = 8,25 km, donc un pas d'environ 8 km), et C serait deux fois plus loin sur la même droite. Calcul : à 15,9-16,5 km de Grésy sur la droite on est dans l'Ain, à Pollieu / Saint-Champ, près du lac de Barterand (16,4 km, à 0,3 km de la droite) ; Cressin-Rochefort est à 14,7 km, à 0,6 km de la droite. Aucun lieu en « C » net à la bonne distance. Non concluant.
 - Ce qui reste acquis : Hautecombe est sur le trait, à 5,5 cm de Grésy (règle) ; le Grand Arc est sur le trait à 25,2 cm. La lecture « Grand Arc » de l'énigme 4 (§510) ne dépend pas de Hautecombe.
 - Estimations révisées : C = Hautecombe ≈ 20 % ; Hautecombe = les extrêmes mélangés ≈ 15 % ; pas de 4 km ≈ 25 % ; 10 km ≈ 30 % ; 8 km ≈ 17 % ; 8,55 km ≈ 18 % ; autre ≈ 10 %.
+
+## §515 — Le double de Grésy → Hautecombe tombe sur « L. de Barterand » (utilisateur, 14 déc.)
+
+**Fait (utilisateur, à la règle)** : sur le trait de la flèche prolongé vers l'arrière, à deux fois la distance Grésy → Hautecombe, on arrive exactement sur « L. de Barterand ». Calcul : lac de Barterand (45,7897 / 5,7447, commune de Pollieu, Ain ; marais de Saint-Champ à côté) à 16,4 km de Grésy, à 0,3 km de la droite ; abbatiale à 7,93 km. Rapport 2,06.
+
+**Ce que cela donne pour En pleine terre** : la FAQ exige trois points alignés (C, les extrêmes mélangés, la trière), les extrêmes étant à la fois à un pas et à mi-chemin. On a exactement cette figure sur le trait : lac de Barterand – Hautecombe – Grésy, à intervalles égaux de 5,5 cm (7,9 à 8,25 km), et de là on regarde vers la trière, donc vers le soleil (« salutation au soleil »).
+- Hautecombe comme « extrêmes mélangés » : HAUTE + COMBE (le haut et le creux). Trouvé au §514, avant cette mesure.
+- Pas correspondant : 7,9 à 8,25 km. Compatible avec **8 km** (« déplace le séparateur », 80 → 8,0, lecture la plus simple de l'IS 10) ; 8,55 km est à 4-7 % ; 10 km et 4 km ne conviennent pas.
+
+**Ce qui manque** : pourquoi le lac de Barterand serait « C ». Rien trouvé (pas de « do », pas d'initiale ; le marais voisin s'appelle Saint-Champ, et « en pleine terre » se dit aussi « en plein champ » : rapprochement faible, à ne pas compter). Le lac est dans l'Ain (la FAQ admet des éléments hors de Savoie). « Les quatre victoires » et « l'hymne retentissant » restent sans réponse.
+
+**Estimations** : figure Barterand – Hautecombe – Grésy voulue par l'auteur ≈ 35 % ; pas de 8 km ≈ 32 % ; 10 km ≈ 25 % ; 8,55 km ≈ 18 % ; 4 km ≈ 15 % ; autre ≈ 10 %.
