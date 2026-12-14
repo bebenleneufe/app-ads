@@ -6684,3 +6684,41 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - L'utilisateur s'était trompé : le symbole de point de vue est au-dessus de « L. de Barterand », pas dessus. Le §516 tombe : aucun appui par « regarde », ni forme, ni orientation.
 - La figure lac de Barterand – Hautecombe – Grésy (trois points alignés à 5,5 cm d'intervalle, mesurés à la règle) reste un fait. Elle revient à ≈ 30 % : rien n'explique que le lac soit « C », et un lac quelconque de l'Ain est un point de départ peu naturel.
 - Pas de 8 km ≈ 30 % ; 10 km ≈ 27 % ; 8,55 km ≈ 18 % ; 4 km ≈ 15 % ; autre ≈ 10 %.
+
+## §518 — Évaluation sceptique des §510-517 par quatre relecteurs (14 déc.)
+
+**Verdict commun** : les trouvailles du jour (Grand Arc à 3 × 4 km du km 50, Hautecombe à 7,94 km, lac de Barterand au double) sont des coïncidences ordinaires ; aucune ne fixe le pas. Fichiers de travail dans le scratchpad (stat_coinc/, sc_e4/, e7_sceptique/, sc_pas/), non versionnés.
+
+**Statistique (catalogues Geonames et Wikidata, 24 caps témoins et 20 parallèles)**
+- Le trait de la flèche porte 22 lieux notables à moins de 0,35 km ; les droites témoins en portent 11 à 34. Il n'est pas plus chargé qu'une droite quelconque.
+- Hasard : Barterand au double de Hautecombe 25-40 % (le milieu avait été essayé d'abord) ; Grand Arc à 3 × 4 km du km 50 : 30-50 % ; Hautecombe compatible avec l'un des pas candidats : ≈ 33 %.
+- Balayage du pas de 3 à 12 km : un pas quelconque obtient 2,25 « touches » en moyenne. 4 km : 3 touches ; 8 km : 5 (dont trois de remplissage) ; 8,55 km : 3 ; 10 km : 1. Rien de significatif.
+- Mes ajustements après coup relevés : seuil de 0,35 km calé sur le Grand Arc ; même distance de Hautecombe utilisée pour 4 km puis 8 km ; « quadra → 4,0 », « décès », « HAUTE + COMBE » venus après les mesures ; « exactement sur L. de Barterand » = une étiquette de ≈ 2 km de long.
+
+**Énigme 4, texte**
+- Contre le pas de 4 km : le 80 ne sert pas (IS 10) ; « file tout droit » n'est pas un demi-tour ; « retrouve » ne suppose pas une première rencontre (IS 3 : « retrouve le steamer perdu ») ; « la petite ou la grande » est au féminin ; pas de colline, pas de pantins ; Arc 1600 est à 24,2 km du km 50 (3 × 8,06) : on trouve un « arc » pour presque tout pas. Reste : le trait passe sur un sommet nommé « Arc » (≈ 1 chance sur 30), contrôle possible du tracé, pas une valeur du pas.
+- FAQ, mot pour mot : « Le pas est une mesure précise. » (contre 8,55, sans dérivation).
+- « Séparateur » : sens nouveaux, fragiles : le point des codes de l'auteur (29.92, 30.73 → 2,992 et 3,073 : « trois ») ; le trait d'union d'« ex-quadra » (sans lui : « exquadra », l'équerre).
+- Haute-Savoie : 7,5 km venait des chiffres 7 et 5 annoncés avant, ET d'une distance entre deux lieux : appuie 80 → 8,0.
+- Mesure qui trancherait : à la règle, du soleil à l'Arc à l'équerre de la flèche (16,0 cm → 8 km ; 16,5 cm → 8,27 km). Calcul : 24,8 km (16,5 cm).
+
+**Énigme 7**
+- (a) Mont Saint-Michel / Le Sire ≈ 30 % (seule à respecter toute la FAQ, mais dépend du pas de 10 km) ; (c) Hautecombe / Barterand ≈ 7 % ; (b) « décès » / Grésine ≈ 3 % ; aucune ≈ 60 %.
+- Intervalles Grésy – Hautecombe – Barterand : 7,94 et 8,47 km, inégaux de 7 %. La figure ne tient que depuis le centre de Grésy (depuis la cascade ou l'embarcadère du Sierroz, rapport 2,15-2,19).
+- « De C » = la note do : lecture la mieux appuyée (IS 11, gamme cachée du poème, dessin = note barrée d'une ligne supplémentaire, titre : Terre = gōng = do dans le tableau des cinq éléments). A et B du dessin 6 se lisent la et si. FAQ : chiffres romains « Non » (C n'est pas 100).
+- « Les quatre victoires » = les quatre châteaux de l'IS 12, « déjà là » : ne colle qu'à (a).
+- Critiques de (a) : les extrêmes de la gamme seraient do et si, pas si et ré ; « Sire = Roi-Soleil » ajoute un second soleil, contre la FAQ ; les 85-90 % étaient excessifs.
+- **Correction d'une erreur de ma part (§515)** : j'ai écrit que la FAQ admettait des lieux hors de Savoie. Texte exact : « Est-ce que tous les éléments de la chasse concernent la Savoie ? Non, il y a des références à la Savoie bien entendu mais aussi à d'autres éléments qu'il vous appartient de trouver. » Cela ne dit pas qu'un lieu du tracé est hors du département.
+
+**Cohérence d'ensemble (valeur du pas × contrôles)**
+- Aucune valeur ne passe tous les contrôles. 10 km : Miolans centré dans un interligne (0,52), Mont Saint-Michel = do, mais l'Arc à 26,8 km et pas de pantins. 8 km : seule dérivation simple depuis 80, mais rien sur la portée. 8,55 km : Modane, Saint-Jean, Rochefort sur la portée et les pantins, mais aucune dérivation. 4 km : presque tout raté.
+- L'IS 14 n'exclut rien en rigueur (tout point est sur une ligne ou dans un interligne).
+- Énigme 10 sur la photo de la Michelin : bout de la route de la Tour à 2,98-3,08 cm du rond de Rochefort et 2,74-2,81 cm du symbole « Chau » ; tête est du tunnel à 2,77-2,86 cm. Le choix du centre (rond ou château) absorbe l'écart entre un demi-pas de 5 km et de 4,28 km.
+- Erreurs relevées chez nous : dans `michelin_cercles_133_267.jpg`, mes cercles sont décentrés de ≈ 1,2 mm et à une échelle 3 % trop grande (le « 2,67 » vaut 2,75, le « 1,33 » vaut 1,38) ; « seule route qui s'arrête sur le cercle de 3,33 » : le bout imprimé est à ≈ 3,0 cm ; les mesures courtes à la règle dépassent le calcul de 2 à 4 mm et tombent sur les valeurs attendues (biais possible).
+
+**Estimations après relecture** : pas de 10 km ≈ 30 % ; 8 km ≈ 26 % ; 8,55 km ≈ 14 % ; 4 km ≈ 7 % ; autre ≈ 23 %. Énigme 7 : (a) ≈ 30 %, (c) ≈ 7 %, (b) ≈ 3 %.
+
+**Trois mesures à la règle qui départageraient** (demandées à l'utilisateur) :
+1. De la Grande Casse à la rivière Arc, à l'équerre de la flèche (16,0 cm → 8 km).
+2. Pointe sur le symbole « Chau » de Rochefort, puis sur le rond : distance au bout de la route de « Tour » et à la tête est du tunnel, au demi-millimètre (attendu 3,33 / 2,85 / 2,67).
+3. Miolans à l'équerre de la flèche, mesuré trois fois (3,33 → 10 km ; ≤ 2,9 → 8 ou 8,55).
