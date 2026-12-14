@@ -7830,3 +7830,11 @@ Méthode nouvelle : deux résolveurs n'avaient accès qu'au livre, aux dessins, 
 - **Droit au but** : Malbuisson déjà examiné (§451-453, ≈ 10 %), grotte de Mandrin écartée (§3, ETAT) ; « parking de Dullin à 4,00 km » non vérifié.
 - **Super solution** « 50 m à l'azimut 143° » : invérifiable sans repère.
 - Bilan : la seule nouveauté solide de Muse reste la Gittaz (§581-582) ; le reste de la chaîne repose sur sa portée, qui échoue à l'IS 14.
+
+## §584 — Relecture « hasard » de la Gittaz et synthèse (14 déc.)
+- **Correction du §581** : le « 0,13 km » vient du calcul sur sphère. Sur l'ellipsoïde WGS84 (flèche 78,38 km), le centre du barrage est au km 50,24, +23,89 km : **0,21-0,26 km** du point théorique (crête de 164 m). Dans la tolérance « sur le trait » (0,4 km), pas sûrement dans celle d'une distance qui fixe le pas (0,1 km). La règle de l'utilisateur tombe sur le barrage (16,0 cm).
+- Barrages voûte ou arqués de Savoie : 6 (Roselend, Gittaz, Girotte, Saint-Guérin, Tignes, Plan d'Aval), dont 4 dans le Beaufortain, justement du côté nord-est. Probabilité qu'un point construit tombe par hasard sur un barrage voûte : ≈ 3 % (1-10 % selon le nombre de constructions comptées) ; 10-20 % si l'on admet tout objet en « arc ».
+- Contrôle : d'autres constructions « tombent pile » aussi (km 50, pas de 9 km, côté SO : l'Arc à 0,03 km, sans justification du pas).
+- Paires féminines « Petite / Grande X » : 19 en Savoie ; une paire à moins de 4 km d'un point quelconque ≈ 8-13 % du territoire.
+- Verdict du relecteur : ≈ 30 % (avant d'apprendre que les Berges ne sont pas sur la Michelin et qu'aucun pantin n'existe, §582).
+**Synthèse des deux relectures** : la géométrie est une vraie trouvaille (hasard ≈ 3 %), mais les vers 5 à 12 de Pas à pas et l'énigme 5 ne trouvent rien dans le Beaufortain, les Berges ne sont pas imprimées, et les pantins physiques manquent (règle de l'utilisateur). **Lecture « Gittaz, 8 km » ≈ 15 %** ; Modane ≈ 33 % ; Saint-Jean ≈ 27 %. Pas : 8 km ≈ 40 %, 10 km ≈ 33 %. La Gittaz remonterait si l'on trouvait des pantins physiques dans le secteur ou un lien avec « Des paroles en l'air ».
