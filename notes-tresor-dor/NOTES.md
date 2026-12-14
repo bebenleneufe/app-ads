@@ -6857,3 +6857,16 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 - Hasard pour les Glières : une trentaine de couples sur ≈ 150 km de large ; qu'un couple soit à moins de 0,6 km du trait a ≈ 25 % de chances ; qu'il soit en plus au droit d'un télégraphe restauré, de l'ordre de 2 à 3 %. Estimation grossière.
 
 **Estimations** : Turra ≈ 20 % ; Glière ≈ 15 % ; Ourse (Plan de l'Ours) ≈ 20 % ; autre ou inconnu ≈ 45 %. Les trois premières mènent toutes au secteur de Modane.
+
+## §525 — « La petite ou la grande » sans lieu : lectures testées (14 déc.)
+
+- Utilisateur : ni « Turra » ni « Glière » sur la Michelin (écartés) ; « petite et grande ne font pas nécessairement référence à des lieux ».
+
+**Lectures sans lieu testées**
+1. **Altitudes** : les pantins codent 29.92 et 30.73 ; avec le séparateur déplacé, 2992 et 3073, « la petite ou la grande » cote, puis « le sommet ». Test : altitude (RGE ALTI) des 1 157 sommets nommés de la BD TOPO entre 5,9° et 7,2° E, 45,0° et 45,75° N. Autour de 2 992 m : l'Aiguille Noire (2 992, Isère), Grand Mont Coua (2 993), Roc de Valmeinier (2 995). Autour de 3 073 m : Mont de la Gurraz (3 073), Grand Rocher (3 075), Roche d'Étache (3 072), Pointe de l'Invernet (3 072). Aucun n'est sur la flèche, sur l'Arc ni près d'un télégraphe ; aucun couple voisin. **Négatif.**
+2. **Vocabulaire télégraphique de 1854** (fichier du dépôt) : il contient « cinquantaine » (77-13), « quarantaine » (50-87), « allure » (1-72), « modérer » (41-27), « tranquillement » (10-58), « arc » (9-73), « retrouver » (50-34), « trois » (54-54), « sommet » (64-77), « contrôle » (68-85), « maître » (47-11), « absolu » (27-7), « grande vitesse » (17-16). Il n'a ni « petite vitesse », ni « colline », ni « pantin », ni « paysage », ni « séparateur ». Aucune suite de nombres exploitable. **Négatif** (essai rapide, non exhaustif).
+3. **Les deux barres de chaque pantin** (lecture du forum, §133) : chaque pantin superpose deux signaux, un sur la grande barre (verticale), un sur la petite (horizontale). « Pars de la petite ou de la grande » = l'ordre de lecture : 29-92 « publier » ou 92-29 « charroi » ; 30-73 « général en chef » ou 73-30 « exemplaire ». Appuis : la FAQ dit que la longueur des traits verticaux « n'a aucune importance » (donc on les a bien regardés comme des barres) ; « sois le maître absolu » répond à « général en chef » ; « non loin de toi » peut désigner la page d'en face. Manque : « va au sommet de la colline ».
+
+**Conséquence si la lecture 3 est la bonne** : la strophe 2 parle du dessin, pas d'un lieu. L'objection principale contre Saint-Jean (« pas de pantins réels sur place ») tombe, puisque les pantins « existent physiquement » en tant que télégraphes Chappe, sans avoir à être au bout des trois pas. Il ne reste alors pour placer l'énigme 4 que la strophe 1 (cinquantaine, équerre, trois pas, arc) et l'énigme 5 (Humbert).
+
+**Estimations** : « la petite ou la grande » = les deux barres du pantin ≈ 40 % ; un lieu (Ourse, etc.) ≈ 25 % ; autre ≈ 35 %.
