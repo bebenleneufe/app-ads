@@ -6458,3 +6458,20 @@ Relecture de `sources/plaquette_cadrans_rochefort.txt` en regard des cinq dernie
 - Contre : zone inondable ; passage sous ou le long de l'autoroute ; rien de reconnu pour les quatre symboles ; lieu sans charme à l'arrivée en voiture (pylônes de 43 m, péage).
 
 **Estimation** : la lecture « coquille dorée / direction de Compostelle » pour la fin de l'énigme 9 ≈ 30 % (c'est la mieux ancrée dans un texte réel). Val Guiers et la rive du Guiers comme secteur de la fin : de 7 % à ≈ 12 %. À comparer : Tour ≈ 35 %, crête ≈ 30 %.
+
+## §505 — Cadastre de la rive du Guiers à l'ouest de l'aire de covoiturage (14 déc.)
+
+Relevé : 641 parcelles (apicarto) croisées avec le fichier des personnes morales 2024. Schéma : `cadastre_rive_guiers_schema.png`. Confirme et complète le §364.
+
+Faits :
+- Le Guiers est la limite du département : toute la rive ouest est en Isère (Romagnieu), hors jeu (« commence et finit en Savoie »).
+- Rive savoyarde, du sud au nord : sous le pont de l'A43, bande étroite entre la rivière et la route de Tramonet, parcelles de particuliers et de sociétés ; puis terrains de la communauté de communes « Les Grands Peupliers » (A 2118, A 2133 : abords d'un rond-point et d'un bâtiment, pas un lieu naturel) ; puis le **bois communal de Belmont-Tramonet « Aux Vorgers » (A 70, 71, 72, 73 : 2,4 ha)**, entre la route et la rivière, à 650-850 m à l'ouest-nord-ouest de l'aire ; au nord du bois, un étang et des parcelles privées.
+- Autour de l'aire elle-même : État (A 2156, 2163, 2166, 2167 : emprise de l'échangeur) et District du Guiers / communauté de communes (voiries de la zone d'activités). Rien de naturel.
+- La grande parcelle de la commune de Romagnieu (C 960, 3,2 ha, « Le Vorget Sud ») est cadastrée sur Saint-Genix mais se trouve au bord nord-ouest du cadre, à 1,4 km.
+- Trajet à pied de l'aire au bois communal (graphe OSM) : **1,12 km, dont ≈ 980 m sur du goudron** (allée Val Guiers, puis ≈ 640 m le long de la route de Tramonet, classée « primary »), puis 143 m de sentier. Un sentier traverse le bois communal le long de la rivière.
+- Terrain plat, lit majeur du Guiers (bancs de galets visibles sur l'orthophoto) : zone vraisemblablement inondable (non vérifié sur le PPRI).
+
+Déductions :
+- Le seul lieu public et naturel accessible est le bois « Aux Vorgers ». Il est légal et creusable.
+- Contre : aucun vers ne mène de l'aire à ce bois (ni direction, ni distance, ni repère) ; l'« aventure pédestre » commencerait par 640 m de route départementale ; pas de rocher, pas de butte, pas de point de vue pour les symboles ; « lieu sympa » douteux (zone d'activités, autoroute à 400 m) ; lit majeur d'une rivière pour un coffre enterré à 50 cm.
+- Val Guiers redescend de ≈ 12 % à **≈ 6 %**. Ce qui reste solide du §504 est la direction (coquille dorée, azimut de Compostelle), pas ce lieu.
