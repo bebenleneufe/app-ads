@@ -108,3 +108,4 @@ Ne jamais mélanger ces deux repères.
 - Miolans à l'équerre de la flèche : 3,8 cm (mesure précédente : 3,66 ; calcul : 3,4).
 - Navette, Naves et Grand-Naves : à environ 1, 2 et 3 cm du trait de la flèche (utilisateur, 14 déc.). Petit-Cœur et Grand-Cœur : à côté du trait.
 - Sur la Michelin, « GR 5 » est imprimé au-dessus (au nord) de Modane ; l'utilisateur n'en voit pas d'autre dans le secteur, sans certitude (caractères très petits) (14 déc.).
+- Grésy → Saint-Jean-d'Arvey : 10,5 cm (calcul 10,6). À 5,25 cm de Grésy sur ce trait : un trait vert en pointillé qui va du nord au sud (utilisateur, 14 déc.). Identifié par calcul : limite du Parc naturel régional du Massif des Bauges (à 90 m du milieu exact).

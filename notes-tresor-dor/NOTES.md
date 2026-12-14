@@ -6947,3 +6947,11 @@ Officiel : IS 10 (« en partant du pas de géant, détermine la mesure du pas »
 **Bilan** : sur ce trait, 8 km a le meilleur « C » (un Saint-Jean, dans le do, à deux pas juste) ; 10 km a le meilleur milieu (« Le Sire », imprimé). Le contrôle ne tranche pas. Hasard : sept couples de ce genre sur une soixantaine de lieux dans l'anneau, donc un couple aligné n'a rien de rare ; seul le sens (Saint-Jean, do) pèse.
 - Estimations inchangées : pas de 8 km ≈ 40 % ; 10 km ≈ 30 %.
 - À mesurer par l'utilisateur, sur le trait Grésy → Mont Saint-Michel déjà tracé : la distance de Grésy à Saint-Jean-d'Arvey (attendu 10,6 cm) et ce qui est imprimé à 5,3 cm de Grésy.
+
+## §530 — Le milieu Grésy – Saint-Jean-d'Arvey sur la Michelin : la limite du parc des Bauges (14 déc.)
+
+- Mesures de l'utilisateur : Grésy → Saint-Jean-d'Arvey 10,5 cm (calcul 10,6 ; 15,75 km, soit deux pas de 7,9 km). À 5,25 cm, un trait vert en pointillé, du nord au sud, qu'il n'identifie pas.
+- Identification (limites OSM autour du milieu 45,6535 / 5,9639) : la **limite du Parc naturel régional du Massif des Bauges** passe à 90 m du milieu exact. C'est aussi, au même endroit, la limite des communes de Drumettaz-Clarafond et des Déserts, et celle des agglomérations Grand Lac et Grand Chambéry : le rebord de la falaise du Revard. La Michelin dessine les limites de parc en tirets verts (on en voit une, celle de la Chartreuse, sur `michelin_cercles.jpg` vers Saint-Béron).
+- Lecture possible : « les extrêmes mélangés » = une limite, l'endroit où deux territoires se touchent par leurs bords (« les extrêmes se touchent »). Le trait coupe la limite en un seul point, ce qui convient à la FAQ (« un seul endroit »). Lecture trouvée après la mesure, à ne pas surévaluer : une limite verte traverse beaucoup de traits possibles.
+- État du contrôle avec un pas de 8 km : C = Saint-Jean-d'Arvey (un Saint-Jean, donc l'ut ; dans l'interligne du do ; 10,5 cm mesurés) ; milieu à 5,25 cm sur une limite imprimée. Avec 10 km : C = Mont Saint-Michel (13,3 cm), milieu = « Le Sire » imprimé (6,6 cm). Les deux tiennent sur le même trait ; aucune des deux n'explique nettement « extrêmes mélangés ».
+- Estimations : pas de 8 km ≈ 42 % ; 10 km ≈ 30 %.
