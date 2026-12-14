@@ -7036,3 +7036,24 @@ Fichiers de travail dans le scratchpad (sc_modane/, stj/, sk_e7_pas/), non versi
 - Utilisateur : entre Le Bourget, l'Orgère et l'Esseillon, il ne voit que la cascade Saint-Benoît avec un petit triangle bleu, et juge que « ça commence à être tiré par les cheveux ». D'accord : le triangle bleu est le signe « Autres curiosités » de la légende, pas un sommet, et une cascade n'est pas une colline.
 - Conséquence : dans la lecture « Modane », « va au sommet de la colline » n'a pas d'objet imprimé. Avec « à la cinquantaine » sans rôle net, deux vers sur douze restent inexpliqués. Ne plus chercher à forcer ces deux vers par des noms trouvés après coup.
 - Estimations inchangées : lecture « Modane » ≈ 38 % ; pas de 8 km ≈ 40 %.
+
+## §535 — La portée testée avec un pas de 8 km (et comparée à 8,55 et 10 km) (14 déc.)
+
+**Convention** (celle de l'IS 14 et du §407) : la flèche est la ligne du haut d'une portée en clé de sol (fa) ; interligne = le pas ; côté sud-ouest. Une note par demi-interligne : fa (ligne 1), mi, ré (ligne 2), do, si (ligne 3), la, sol (ligne 4), fa, mi (ligne 5). Écarts : mesures de l'utilisateur (MESURES.md) quand elles existent, sinon calcul. Seuls les lieux trouvés par les énigmes 4 à 9 sont pris (règle : pas d'élément de la fin).
+
+| Lieu | cm | pas 8 km (interligne 5,33) | pas 8,55 km (5,70) | pas 10 km (6,67) |
+|---|---|---|---|---|
+| Miolans (IS 14 : « une note ») | 3,8 | mi, bas de l'interligne (écart 0,43) | mi (0,33) | **mi, centré (0,14)** |
+| C de l'énigme 7 | — | Saint-Jean-d'Arvey 7,53 → do (0,18) | Saint-Jean-d'Arvey → do (0,36) | **Mont Saint-Michel 10,0 → do, centré (0,00)** |
+| Rochefort, château / rond | 14,0 / 14,15 | la (0,25-0,31) | la, centré (0,04-0,09) | **si, sur la ligne (0,20-0,25)** |
+| Arrivée des trois pas (Le Bourget ou Saint-Jean) | 16,0 / 20,0 | sol, ligne 4 | — | sol, ligne 4 |
+
+**Faits et remarques**
+- Toutes les valeurs passent l'IS 14 au sens strict : Miolans est dans le premier interligne (mi) quel que soit le pas. Seul le centrage distingue : 10 km le centre, 8 km le met en bas de l'interligne, près de la ligne du ré.
+- L'arrivée des trois pas tombe sur la ligne 4 (sol) pour toute valeur du pas : trois pas à l'équerre font trois interlignes par construction. Ce n'est pas un test (circulaire).
+- Énigme 7 : chaque valeur a son propre C ; 10 km le place exactement au centre du do, 8 km à 0,18 du centre.
+- Rochefort : 10 km → si. L'énigme 9 commence par « Si, rusé… caché hors de portée » ; 8 km → la. Réserve : Rochefort est la base de la fin (énigme 10) ; je le donne pour information, sans le compter dans le bilan, selon la règle de l'utilisateur.
+- 8,55 km a été ajusté autrefois sur nos lieux (§326-328) : ses bons centrages (Rochefort, Molard Noir) sont circulaires.
+
+**Bilan** : la portée ne fait pas tomber 8 km, mais elle range mieux les lieux avec 10 km (Miolans centré, Mont Saint-Michel exactement do), et le seul accord texte-note supplémentaire (« Si, rusé » / Rochefort = si) va aussi à 10 km. Avantage modéré à 10 km.
+- Estimations : pas de 10 km ≈ 37 % ; 8 km ≈ 33 % ; 8,55 km ≈ 10 % ; 9 km ≈ 8 % ; autre ≈ 12 %. Lecture « Modane » ≈ 33 % ; lecture « Saint-Jean » ≈ 35 %.
