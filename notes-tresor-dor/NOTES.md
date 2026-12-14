@@ -7368,3 +7368,31 @@ Fichiers de travail : scratchpad sceptiques/s5, inv5, sc5_tests (non versionnés
 
 **Estimations** : pas de 10 km ≈ 62 % ; 8 km ≈ 15 %. Lecture « Saint-Jean » (départ dans la cinquantaine, Arc à 30 km, pointe du Télégraphe) ≈ 55 %. Pointe du Télégraphe = « sommet de la colline » ≈ 40 %.
 **À vérifier sur la carte** : la pointe du Télégraphe (ou un triangle 1719, ou « Télégraphe ») est-elle imprimée près de ce trait, vers 18 cm ?
+
+## §555 — Hautecour vérifié par deux relecteurs sceptiques : construction très probablement fortuite (14 déc.)
+
+Fichiers de travail : scratchpad s6t/ et sk6/ (non versionnés).
+
+**Géométrie (recalculée, deux fois indépendamment)**
+- Cimetière de Hautecour : km 53,5-53,6 de la flèche, à 0,25 km du trait (côté nord-est). Pointe du Télégraphe (OSM 45,28448 / 6,39292) à 0,36 km de la perpendiculaire, à 27,3 km de la flèche ; le poste Chappe était très probablement au sommet.
+- **La perpendiculaire coupe l'Arc à 29,2-29,25 km (19,5 cm), pas à 30 km.** Le §554 avait lu le point à 30 km sans chercher où le trait coupe la rivière : à 30 km on est 0,7 km au-delà, rive sud. Pas correspondant : 9,74 km, hors de la précision de l'auteur (0,1 km). La pointe est à 1,9 km de l'Arc. Les 20,0 cm de l'utilisateur tombent sur la ville (Villargondran, cathédrale à 20,1 cm du cimetière), pas sur la rivière.
+- L'Arc est exactement à 30,0 km pour un départ au km 54,5 (Pomblière) ; cette perpendiculaire passe à 0,65 km de la pointe, hors tolérance.
+- **Correction du §520** : le profil de l'Arc y était faux aux km 54 (29,4 km et non 27,3) et 75 (27,8 km = 18,55 cm et non 25,5). L'utilisateur avait raison au §537 (18,6 cm au km 75) : le conflit disparaît, c'était mon calcul.
+- Une équerre déviée de 1,5 à 2° explique ensemble 19,35 cm (km 50) et 20,0 cm (Hautecour) contre 18,7 et 19,5 calculés. Les mesures longues à la règle sont fiables à ≈ ± 6 mm là où la rivière tourne.
+
+**Hasard**
+- Un départ quelconque entre les km 50 et 59 a en moyenne 5,7 repères nommés à moins de 0,4 km de sa perpendiculaire avant l'Arc ; toujours au moins un sommet. Seul « Télégraphe » est rare (8,9 % des départs).
+- Chaque valeur du pas trouve un départ imprimé et une « colline » : 9 km (Arc à 27,0 km au km 50 pile, Grand-Cœur) → Mollard des Bœufs (mollard = butte) à 0,24 km ; 10 km (km 54,5, Pomblière) → point de vue du Crêt des Faînes, « Demoiselles coiffées » ; 8 km depuis le soleil → Grand Châtelard, Rocher des Amoureux. Avec 8 ou 8,55 km depuis la cinquantaine, aucun départ ne convient (l'Arc n'y est jamais à moins de 27 km).
+- L'Arc courant parallèlement à la flèche à ≈ 30 km, « 20 cm » marche pour beaucoup de départs : le choix du départ reste libre.
+
+**Texte et pantins**
+- Rien de physique au sommet de la pointe du Télégraphe : deux bornes géodésiques IGN (site 7325002 « Mont-Denis II ») et un poteau ONF « Télégraphe » à 150-170 m ; pas de vestige, panneau, croix ni table d'orientation.
+- Sentiers : aucun GR ; seule la boucle locale B09 (cotée noire, 11,6-13,6 km), avec un détour facultatif de dix minutes jusqu'au sommet. Pas de « grande ».
+- Relief : bosse de 15-20 m sur une crête qui monte à 1 900 puis 2 390 m, 1 160 m au-dessus de l'Arc : un épaulement, pas une colline.
+- Aucun mot du texte n'appelle Hautecour ni un cimetière. La légende de la Michelin a bien un signe « Cimetière » (`sources/legende_michelin/legende_2.jpg`, « Église ou chapelle – Cimetière – Calvaire »).
+- Fait nouveau (grep : absent) : à 400 m du cimetière, au lac du Breuil, le sentier artistique « Les Éphémères alpines » (≈ 70 œuvres de land art depuis 2002, renouvelées chaque année ; une promenade de 0,6 km et une boucle de 4,3 km jusqu'à un point haut et une chapelle). Il montre surtout que la strophe 2 (sentier, sommet, vue) s'applique à beaucoup d'endroits.
+- Tableau vers par vers : la lecture Hautecour n'explique la strophe 1 qu'aussi bien que « Saint-Jean » et « Modane », et la strophe 2 plutôt moins bien (pas de pantins physiques, pas de « grande », pas de colline).
+
+**Estimations révisées** : construction « Hautecour → pointe du Télégraphe → Arc » voulue ≈ 5 % ; pointe du Télégraphe = « colline » ≈ 20 % ; pas de 10 km ≈ 47 % ; 8 km ≈ 18 % ; 9 km ≈ 12 %. Lecture « Saint-Jean » ≈ 45 %.
+
+**Mesures utiles (carte papier)** : refaire une perpendiculaire avec un contrôle d'équerre 3-4-5 (12 cm le long de la flèche, 16 cm sur le trait, 20 cm en diagonale) depuis Hautecour (Arc attendu à 19,5 cm) et depuis le km 50 (Arc attendu à 18,0 cm) ; dire ce qui est imprimé à Hautecour et si « Télégraphe » ou la cote 1719 l'est près du trait.
