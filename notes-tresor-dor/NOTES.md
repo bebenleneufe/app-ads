@@ -8080,3 +8080,9 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - Avec 10 km, la bande du mi contient exactement les deux châteaux « mi » du livre (Charbonnières pour MIEN, Miolans pour l'IS 14), plus la Roche du Roi. Avec 8 km, ni l'un ni l'autre.
 - Réserves : la BD TOPO ne nomme pas tous les châteaux (liste incomplète) ; le critère « centre de la note à ± 0,4 km » n'est pas imposé par l'auteur ; Charbonnières comme 2ᵉ château n'est pas démontré.
 - Point pour le pas de 10 km (portée) ; s'ajoute à En pleine terre (§607). Pas : 10 km ≈ 37 %, 8 km ≈ 37 %.
+
+## §618 — Rappel : la charade en descente fa – mi – ré – do (ligne ≈ 1066) et candidat pour le fa
+- Hypothèse ancienne (ligne ≈ 1066) : quatre châteaux en descente **fa – mi – ré – do** : 1ᵉʳ sur la flèche (fa) « a perdu sa dent » (à trouver) ; 2ᵉ « le MIEN » = Charbonnières (mi) ; 3ᵉ « un prénom » = Thomas II (ré) ; 4ᵉ « lui a donné sa voix » = Chambéry (do). Montmélian (forteresse) écarté par la FAQ.
+- Avec le pas de 10 km, les trois derniers tombent bien centrés (§616 : mi −0,03, ré −0,13, do +0,18 demi-interligne) ; avec 8 km, Chambéry passe sur si : la descente ne marche qu'avec 10 km.
+- Balayage des châteaux nommés (BD TOPO) à moins de 1 km de la flèche : **château de Petit-Cœur** (La Léchère, km 48,8, 0,41 km au SO) ; château de Pomboz (km −11,5, 0,9 km). Petit-Cœur, à la cinquantaine, sur la ligne du fa, est le seul candidat pour le 1ᵉʳ château ; « a perdu sa dent » sans explication pour l'instant.
+- Liste BD TOPO incomplète (ne nomme pas tous les châteaux ; ex. le château de Briançon à La Léchère n'est pas sorti).
