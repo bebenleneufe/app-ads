@@ -8160,3 +8160,10 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
   - pas 16 km : 3 pas = 48 km de la flèche (hors de la Maurienne utile) ; écarté.
 - Curiosité non retenue : 3 × 1,6 = 4,8 km = distance de Charbonnières à la flèche (4,84 km), au bord de l'Arc (Aiguebelle) ; mais le point de départ (km 35) n'est donné par aucun vers.
 - Conclusion : image juste (« allure », « tempo », barres de mesure), mais pas de calcul de distance qui tienne.
+
+## §631 — Barres de mesure sur toute la portée : pistes (15 déc.)
+1. **Mesure = un pas** (IS 10 : « détermine la mesure du pas »). La flèche de 80 km (pas de géant) devient une portée découpée en mesures égales. Avec 10 km : 8 mesures, **le km 50 tombe sur une barre** (fin de la 5ᵉ mesure : « à la cinquantaine, déplace le séparateur ») et il reste **trois mesures** jusqu'au km 80 (« en trois pas ») : c'est la dérivation 80 = 50 + 30 → 10 km, dite en musique. Avec 8 km : 10 mesures, le km 50 tombe au milieu de la 7ᵉ (50 / 8 = 6,25) : pas de barre à la cinquantaine. Argument de structure pour 10 km (déjà implicite dans la dérivation 80 − 50 = 30).
+2. **Lire les lieux dans l'ordre de la portée** (de gauche à droite = le long de la flèche, depuis Grésy), comme une mélodie. Pas 10 : Rochefort si, Thomas II ré (avant Grésy : « levée » / anacrouse) | Grésy fa, Le Sire mi, Chambéry do | Mont Saint-Michel do | Miolans mi | Charbonnières mi | … | Grande Casse fa (8ᵉ mesure). Aucun air reconnu pour l'instant.
+3. **Barres de reprise** (𝄆 𝄇) : « décrypter … dans un sens comme dans l'autre » (Droit au but) ↔ reprise = relire en sens inverse (comptage depuis la fin de la super solution).
+4. **Double barre finale** au km 80, juste après le soleil (km 78,2) : fin du « morceau » au pas de géant ; le PETIT pas de géant (78) s'arrête avant la barre.
+Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argument (faible) pour 10 km.
