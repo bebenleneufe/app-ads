@@ -8282,3 +8282,12 @@ Critère : expliquer « cinquantaine » ET « séparateur » dans une même cha�
 ## §651 — Cercles de `michelin_cercles.jpg` (remarque de ChatGPT, 15 déc.)
 - Rapport des rayons mesuré par ChatGPT : 1,17. Ce n'est pas une anomalie : sur cette ancienne photo, le cercle rouge vaut **2,85 cm** (demi-pas de l'ancien pas de 8,55 km) et le bleu **3,33 cm** (5 km) ; 3,33 / 2,85 = 1,17. Le cercle de **2,67 cm** (4 km) est celui tracé par l'utilisateur sur `michelin_rochefort_cercle_267.jpg` (§576).
 - Secteurs proposés : Chaffaron / Oncieux déjà examinés (§576 : mot « Mt Chaffaron » sur deux routes ; §579 : chemin de Chaffarou = cour de ferme privée) ; Grésin / la Tour = bout du chemin de la Tour (§650) ; Dullin / la Vavre (§576 : la route continue sous le mot).
+
+## §652 — À quoi servent les deux signaux des pantins ? (15 déc.)
+Rappel : 29-92 « publier / publication », 30-73 « général en chef » ; à l'envers 92-29 « charroi », 73-30 « exemplaire » (§127, §135, §525).
+Tests (anciens et nouveaux) :
+1. Les mots comme consigne : aucun emploi dans le livre (§135) ; « général en chef » ↔ « sois le maître absolu » seulement.
+2. Altitudes 2 992 / 3 073 m : aucun sommet utile (§525).
+3. Distances (nouveau) : à la cinquantaine, la perpendiculaire coupe l'Arc à 29,92 km au km 54,6 (45,2600 / 6,3850, entre Saint-Jean et Saint-Julien) et à 30,73 km au km 60,5 (hors cinquantaine). 29,92 et 30,73 ≈ 30 = trois pas de 10 km : faible.
+4. **Hauteurs de mercure** (§135) : 29,92 pouces = **760 mm** (pression atmosphérique normale, la valeur de référence la plus connue) ; 30,73 pouces = 780,5 mm ≈ **78 cm** = le PETIT pas de géant. Tirer au hasard un signal Chappe qui tombe sur 29.92 est très improbable (≈ 1 sur plusieurs milliers) : le choix paraît voulu. Lien avec l'IS 8 (« compte son argent liquide » = le mercure).
+Conclusion : les pantins ne donnent pas d'instruction de tracé ; ils **confirment** : (a) le thème Mercure et le 78 (PETIT pas de géant) ; (b) le télégraphe Chappe, donc l'énigme suivante. C'est un « élément présent pour vous conforter » (FAQ, ligne 50), comme les autovalidations de Haute-Savoie (Terrain de jeu). Inutile d'y chercher une position.
