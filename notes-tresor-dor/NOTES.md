@@ -8185,3 +8185,9 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Chaîne : QUATRETRACECHEMINARBRELIANESAUROCHERNUNMAITRE (avec « au »). Dictionnaire de 74 000 formes françaises : **≈ 100 millions** de découpages possibles. Les plus courts : « quatre trace chemin arbre lianes au rocher n un maître » (l'original) ou « … liane sau rocher nun maître » ; variantes avec « retrace » (« qu at retrace chemin… »). Aucun découpage n'est plus lisible que l'original.
 - Conclusion : avec autant de découpages possibles, ce test ne peut rien prouver ; le découpage d'origine (les mots tels qu'imprimés, comme en Haute-Savoie) reste le seul défendable.
 - « Cinquantaine = 50 cm de flèche (km 75) » : déjà écarté (§536-537 : FAQ, mesures en km ; l'Arc à 18,6 cm). Tempo 80 → 50 (rapport 5/8) : rien (d'accord).
+
+## §635 — Audit de ChatGPT (15 déc.) : points déjà acquis dans les notes
+- IS 6 « Pour trouver le soleil, fais confiance à Mercure et à Icare » : deux méthodes déjà identifiées (ligne ≈ 861 ; §506-547) : **Mercure → distance** (80, PETIT pas 78 km depuis Grésy) ; **Icare → altitude** (« prendre un maximum d'altitude », FAQ Q64 ; IS 16 « au zénith ») → point culminant = Grande Casse. Les deux convergent.
+- Les deux pantins = **deux signaux Chappe déjà décodés** (§… ligne ≈ 1748, confirmé par l'utilisateur le 8 déc.) : **29-92** (« publier / publication ») et **30-73** (« général en chef ») ; lus dans l'autre sens (« la petite ou la grande » traverse) : 92-29 « charroi », 73-30 « exemplaire » ; 29,92 et 30,73 sont aussi des hauteurs de mercure en pouces (760 mm et 780,5 mm, ≈ 78 cm de mercure, §… ligne ≈ 1810). Usage non trouvé.
+- Pentagramme comme rapporteur (36°, 72°, 108°, 144°) : aucun angle des constructions n'y correspond (d'accord).
+- A, B, X alignés (FAQ) : contrainte officielle, d'accord qu'elle prime sur le centrage musical (hypothèse).
