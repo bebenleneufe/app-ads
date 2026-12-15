@@ -8307,3 +8307,8 @@ Déjà notés (non nouveaux) : hymne et « Je te salue » ↔ « salutation » (
 ## §655 — Les Allobroges, marche militaire (ChatGPT, 15 déc.)
 - Fiche du ministère des Armées (citée) : marche à deux temps, cadence 120-136 pas par minute, pied de départ et syllabes posées sur le pied gauche. Écho de vocabulaire avec « Pas à pas », « allure », « trois pas », « aventure pédestre ».
 - Déjà noté et écarté comme source de distance (ligne ≈ 2436-2437 : « pas de distance tirée d'un tempo »). L'alternance gauche / droite n'est pas exploitée ; aucun nombre de mesures n'est donné : pas d'itinéraire à en tirer (d'accord avec ChatGPT).
+
+## §656 — Cadence 136 → 120 → 12 km ? (idée de l'utilisateur, 15 déc.)
+- Lecture : « modère ton allure » = passer de 136 à 120 pas/min (bornes de la cadence des Allobroges) ; « déplace le séparateur » = 120 → 12 → pas de 12 km.
+- Tests : 3 pas = 36 km. À l'équerre depuis le soleil, l'Arc est à 24,6 km ; depuis le km 50, à 26,8 km : 36 km dépasse l'Arc de 9 à 11 km. L'Arc n'est à ≈ 36-38 km de la flèche que vers le km 61-63 (pivot hors cinquantaine). IS 10 : le pas se détermine « en partant du pas de géant » (80), pas de la cadence de l'hymne (qui n'apparaît qu'à l'énigme 7). Portée : Miolans (5,1 km = 0,43 interligne) resterait mi. Variante 1,2 km : Miolans sur ré-do, contraire à l'IS 14.
+- Écarté.
