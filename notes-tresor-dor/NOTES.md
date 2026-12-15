@@ -8254,3 +8254,10 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - En musique, une note « dans l'interligne » occupe tout l'interligne : il n'y a pas de mi « mal centré ». Avec un interligne de 8 km, Miolans (5,1) et Charbonnières (4,8) sont dans le premier interligne → mi, comme avec 10 km (IS 14 satisfaite dans les deux cas). Le centrage (§616-617) était un critère ajouté par nous : l'argument « portée » en faveur de 10 km est donc faible.
 - Bilan des appuis : pour 10 km : Le Sire (En pleine terre, §607) et la barre de mesure tombant au km 50 (§631) ; pour 8 km : l'Arc à 0,28 km depuis le soleil et les télégraphes Chappe (§622-623). Pas : 8 km ≈ 43 %, 10 km ≈ 33 %.
 - Prochain verrou : « À la cinquantaine, déplace le séparateur » (premier dans l'ordre, indépendant des constructions suivantes). Lectures encore debout : km 50 + barre de mesure (→ 10 km) ; « cinquantaine » sans rôle (→ 8 km depuis le soleil).
+
+## §647 — Une chaîne qui utilise les quatre vers ? (critère de ChatGPT, 15 déc.)
+Critère : expliquer « cinquantaine » ET « séparateur » dans une même chaîne, sans opération ajoutée. Trois chaînes candidates :
+1. **8 km** : 80 → 8,0 (séparateur) ; du soleil, à l'équerre, 3 × 8 = 24 km → Arc à 0,28 km. Laisse « à la cinquantaine » sans rôle.
+2. **10 km** : km 50 (cinquantaine) ; reste 30 km ; « en trois pas » → 10 km. Le séparateur (30 → 3,0) ne sert qu'à répéter « trois » ; l'arrivée à 30 km tombe 1,3 km à côté de l'Arc (Saint-Jean).
+3. **Barre de mesure** (§629) : séparateur = barre posée au km 50 ; ex-quadra = le long de la barre (perpendiculaire) ; trois pas jusqu'à l'Arc. Calcul : la perpendiculaire du km 50 coupe l'Arc à **26,8-26,9 km** → pas = **≈ 8,95 km** (≈ 9 km). Explique cinquantaine, séparateur, ex-quadra et trois pas, mais le pas ne vient plus de 80 (IS 10 : « en partant du pas de géant ») et 9 km n'a pas de dérivation (§520 : ≈ 12 %). L'Arc croise les perpendiculaires des km 50-55 entre 26,8 et 30,2 km.
+- Aucune des trois ne satisfait tout : 1 néglige la cinquantaine, 2 rend le séparateur décoratif et manque l'Arc, 3 contredit l'IS 10.
