@@ -8001,3 +8001,16 @@ Bilan : la lecture Saint-Jean obtient un candidat de pantins physiques (demoisel
 - Résultats : **pas de 8 km : aucun** ; 6-8 km : aucun ; 10,5-12 km : aucun. Seuls deux milieux sortent : **le Sire** (ré + si) pour 9,5-10 km (C : Mont Saint-Michel, Montmerlet, Challes-les-Eaux, Rocher Rousset, au cap 163-166°) ; **Mont Laval** (mont + val) pour 8,5-9,5 km, au nord-ouest (cap 325-329°, C sans intérêt : la Loi, les Graviers…).
 - Réserves : la règle « anagramme de deux notes » a été formulée à partir du Sire (biais) ; Mont Laval montre que la liste produit aussi des faux positifs ; la BD TOPO n'est pas la Michelin.
 - Conclusion : avec 8 km, En pleine terre n'a pas de milieu « extrêmes mélangés » ; avec 10 km, Le Sire est le seul candidat de la région. **Point en faveur du pas de 10 km.** Pas : 10 km ≈ 35 %, 8 km ≈ 38 %.
+
+## §608 — Suite de la relecture de ChatGPT (15 déc.)
+**Ré et si, « extrêmes »** (hypothèse interprétative ajoutée au §607) : « De C » = de do ; si l'on part de do, la gamme restante ré-mi-fa-sol-la-si a pour extrêmes **ré et si** ; « les extrêmes mélangés » = ré + si → SIRE. Répond à l'objection du §572 (« si et ré ne sont pas les extrêmes de la gamme »). Non démontré : rien n'impose d'écarter do.
+**Lettres extrêmes** (premières/dernières lettres de deux noms) : non testé ; trop de libertés (quels noms, quel mélange).
+**Pantins : test à critères fixés (≥ 2 éléments anthropomorphes, attestés avant 2021), sur l'inventaire rupestre d'A. Bocquet (Savoie)** : fiches avec anthropomorphes / personnages par commune : Aussois 31, Lanslevillard 19, Termignon 11, Sollières-Sardières 9, Lanslebourg 6, Saint-André 5, Bessans 2, Orelle 2, Saint-Michel-de-Maurienne 2, Tignes 2, quelques isolés ailleurs ; **aucune** autour de Saint-Jean-de-Maurienne ni dans le Beaufortain.
+Distance du chef-lieu au point d'arrivée de chaque lecture :
+| Lecture | Aussois | Saint-André | Orelle | Saint-Michel |
+|---|---|---|---|---|
+| Modane | **4,4 km** | 5,7 km | 12,0 | 17,3 |
+| Saint-Jean | 32,5 | 24,1 | 17,7 | 12,4 |
+| Gittaz | 54 | 57 | 57 | 56 |
+→ Seule la lecture Modane a, en plus des télégraphes, le plus grand ensemble de gravures de personnages de Savoie à moins de 5 km (Aussois). Saint-Jean : rien dans 12 km (hors demoiselles coiffées d'Albiez, §600). Gittaz : rochers du Bonhomme seulement (§591).
+Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km ≈ 40 %, 10 km ≈ 33 % (En pleine terre pour 10 km, pantins pour 8 km).
