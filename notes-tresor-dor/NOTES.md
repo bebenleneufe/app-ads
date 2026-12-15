@@ -8454,3 +8454,11 @@ Méthode déjà appliquée : §217, §335 (cinq agents), §405, §463, §502-503
 - Seul candidat textuel : **Droit au but**, p. 13, 13 vers (le seul poème de 13 vers), qui contient l'instruction « tu auras pris soin / De décrypter entièrement les énigmes / Dans un sens comme dans l'autre » (sens de comptage). Il colle à la FAQ Q81 : « une énigme en particulier vous aide à trouver, entre autres, la super solution » (Droit au but donne aussi le demi-pas : le « entre autres »). Mais le nombre n'y est pas écrit : ≈ 35-55 % (§597).
 - Chronologie (§6529) : la Haute-Savoie (cache du 28/01/2022) est postérieure à la Savoie (27/02/2021). La clé explicite « vaudra 41 » peut être un procédé inventé ensuite : son absence ici n'est pas anormale, mais on ne peut pas exiger son équivalent.
 - Bilan : pas de clé explicite trouvée ; pas d'autre nombre encodé disponible. Le rang 13 reste justifié par Droit au but seulement.
+
+## §673 — Rang 13 juste, ordre faux ? Vérification des essais déjà faits (15 déc.)
+Choix indépendants de l'extraction, et ce qui a déjà été testé au rang 13 :
+- **sens du comptage** : depuis le début (§208, §218 : « Pas vers sa droite. Quitteras troisième chemin. Il s'arrête. ») et depuis la fin (ligne retenue) ; entrelacement 11 début / 13 fin et 13 / 13 (§230) : fragments ;
+- **ordre des énigmes** : livre (retenu ; FAQ : « l'ordre des énigmes dans le livre » est utile), ordre de résolution (§208, ligne 2525), les deux à rebours (ligne 2525, ligne 3686), extrêmes mélangés (§4182), un sur deux à la manière du pentagramme (ligne 2796), autre permutation (ligne 4577) : rien de mieux que l'ordre du livre ;
+- **découpage** : 21.53 = un mot (« toi ») ou deux (« au »), sans compter (« Réchauffe ») (§599) ; « Tu » du message en clair (§203) ; « n' » compté à part (précédent HS « l' ») ;
+- **reconstruction phonétique** : §670.
+Conclusion : la possibilité « bon rang, mauvais ordre » est couverte pour les ordres naturels. Rien de nouveau à tester sans critère extérieur. Super solution maintenue à ≈ 40-50 %, incertitude acceptée.
