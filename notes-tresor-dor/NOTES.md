@@ -8036,3 +8036,9 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - **« Retiède » n'est pas imprimé.** Sur le rebord du Revard sont imprimés : Le Revard 1537, cotes 1491, **1379**, 1523, 1413, 1558, 1547 ; Clarafond, Sérarges, Méry, La Féclaz, Passage du Croc, Pragondran, Les Mentens, Fresenex ; « Mont Revard » en grand.
 - La cote **1379** imprimée au SSE de Grésy, à droite de Sérarges, est à l'altitude du Bois de Retiède (IGN 1 379 m au point BD TOPO ; poteaux OSM « Retiède » 1 377 m, « Bois de Retiède » 1 383 m, à 7,4-7,7 km de Grésy, cap 147-149°). Identité non établie (la photo, prise en biais, ne permet pas de mesurer).
 - Erreur de méthode de ma part : avoir redemandé une vue de cette zone au lieu de relire la photo. Règle ajoutée dans ETAT.md.
+
+## §613 — Col des Prés comme C (ChatGPT, 15 déc.) : hors alignement
+- Col des Prés (BD TOPO 45,59528 / 6,06043) : 17,22 km de Grésy ; sur l'axe Grésy → Bois de Retiède, à 17,16 km le long de l'axe et **1,49 km de côté**. La FAQ exige l'alignement (tolérance de l'auteur ≈ 0,4 km) et une distance de 2 pas (16 km) : double échec. Écarté.
+- Ouvrage de B. Secret, *Le Mont Revard* (archives d'Aix) citant Retiède, Creux de la Cavale, Orionde, Le Sire : ancienneté du toponyme (cité par ChatGPT, non relu).
+- « C = une cote d'altitude » : idée non testable sans liste des cotes imprimées sur la Michelin.
+- « Salutation au soleil » comme tracé vers la Grande Casse : à garder (toutes les lectures).
