@@ -8014,3 +8014,8 @@ Distance du chef-lieu au point d'arrivée de chaque lecture :
 | Gittaz | 54 | 57 | 57 | 56 |
 → Seule la lecture Modane a, en plus des télégraphes, le plus grand ensemble de gravures de personnages de Savoie à moins de 5 km (Aussois). Saint-Jean : rien dans 12 km (hors demoiselles coiffées d'Albiez, §600). Gittaz : rochers du Bonhomme seulement (§591).
 Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km ≈ 40 %, 10 km ≈ 33 % (En pleine terre pour 10 km, pantins pour 8 km).
+
+## §609 — Position de l'utilisateur : les pantins sont les télégraphes Chappe (15 déc.)
+- Utilisateur : « je serais quand même choqué que les pantins ne soient pas ceux de Chappe ». Appuis : visuel p. 26 = deux télégraphes stylisés (régulateur, indicateurs ; relecture §582) ; énigme suivante en code Chappe ; signaux « petite / grande activité » et « signal d'attente » du poste du Plan de l'Ours (§604).
+- Conséquence logique : seuls trois télégraphes existent physiquement (Plan de l'Ours, Courberon, Mollard Fleury, tous près de Modane) → **la lecture Modane est la seule compatible** ; Gittaz et Saint-Jean tombent (pas de télégraphe debout à moins de 25 km) ; **le pas vaut alors 8 km** (80 → 8,0, du soleil à l'équerre, 3 pas = 24 km).
+- Prix à payer : En pleine terre avec 8 km n'a pas de milieu « extrêmes mélangés » (§607) → à reprendre en remettant en cause une hypothèse de base (la trière = Grésy ? le sens de « à un pas » ?) ; « à la cinquantaine » toujours sans rôle.
