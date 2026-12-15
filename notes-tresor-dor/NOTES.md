@@ -8089,3 +8089,9 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 
 ## §619 — Petit-Cœur : aucun château imprimé (utilisateur, 15 déc.)
 - Le château de Petit-Cœur (BD TOPO) n'est pas sur la Michelin → écarté comme 1ᵉʳ château (règle §615). Le 1ᵉʳ château (fa, « a perdu sa dent ») reste à trouver ; la descente mi – ré – do (Charbonnières, Thomas II, Chambéry) avec 10 km tient sans lui.
+
+## §620 — « Pas de 10 km + pantins Chappe » (proposition de ChatGPT, 15 déc.) : test géométrique
+- Les trois télégraphes debout sont à 17,8 km (Mollard Fleury, km 81,2), 21,3 km (Courberon, km 79,2) et 25,4 km (Plan de l'Ours, km 74,9) de la flèche, côté SO.
+- Avec 10 km et l'équerre, l'arrivée doit être à 30 km de la flèche. Point de l'Arc à 30 ± 0,4 km de la flèche le plus proche d'un télégraphe : vers Orelle (45,2067 / 6,5448), au droit du **km 68,4**, à 7,7 km du Plan de l'Ours (13,7 km de Courberon). Le pivot serait alors le km 68, pas « la cinquantaine ».
+- Conclusion : « 10 km + télégraphes debout » n'a pas de construction simple ; c'est la contradiction centrale. Pantins Chappe ⇒ 8 km depuis le soleil ; En pleine terre et la portée ⇒ 10 km.
+- Château de Chevron (Mercury) : déjà noté (ligne ≈ 628 ; §547 blasons) ; pas de lien avec « a perdu sa dent ».
