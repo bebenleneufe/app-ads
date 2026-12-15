@@ -7977,3 +7977,10 @@ Bilan : la lecture Saint-Jean obtient un candidat de pantins physiques (demoisel
 - « L'art d'écrire dans les airs » : programme JEP Savoie **2022** (correction de ChatGPT) → postérieur au livre ; valeur probante faible.
 - Mécanisme à cordes et poulies (notice ADLFI 2006, Plan de l'Ours d'en Bas) et apprentissage du codage (visites) : cités par ChatGPT, cohérents.
 - Bilan : la lecture Modane a deux familles de pantins physiques (télégraphes à 3,6 km, gravures anthropomorphes à 7,8 km). Les télégraphes restent les meilleurs (proches, et lien avec le code Chappe de l'énigme 5). Modane ≈ 33 %.
+
+## §604 — Signaux de service du télégraphe du Plan de l'Ours (brochure de l'association de Saint-André, vérifiée, 15 déc.)
+- Brochure (moulins-telegraphe-chappe-st-andre.fr, PDF « 1-6bbc51e76db09377 », p. 2, lue ici) : « Système de Milan […] C'est le système utilisé sur le poste du Plan de l'Ours. Le manipulateur placé à l'intérieur du "barracon" commande le régulateur et les 2 indicateurs. 98 positions sont possibles. » Tableau « Fonctionnement et codage » : **Petite activité ; Grande activité (« cette activité annule la petite ») ; Petite urgence ; Grande urgence** ; Signal de réception ; **Signal d'attente** ; signal final ; congés (¼ h, ½ h, 1 h, 2 h) ; suspensions. « Le poste est tenu par deux stationnaires. »
+- Échos : « Pars de **la petite ou de la grande** » ↔ petite / grande activité (féminin, couple attesté, propre au système Chappe) ; « Les pantins **t'attendent** » ↔ signal d'attente ; « modère ton allure » ↔ activité / congé.
+- Limites : (1) vocabulaire de service commun à tout le réseau Chappe, pas un lieu ; « pars de » demande un point de départ ; (2) aucun des signaux du tableau n'a la forme des bras des pantins du visuel (barre avec un bout vers le bas et l'autre en oblique vers le haut, en miroir) ; la lecture des deux figures comme signaux numérotés est au §525.
+- Lecture : renforce le thème Chappe pour la strophe 2 (Modane, et en partie Saint-Jean), sans localiser. Modane ≈ 35 %.
+- Écartés : « signal n° 50 » pour la cinquantaine (pas de mécanisme) ; « 50 % de 80 → 4 km » (pas de 4 km déjà écarté, §577).
