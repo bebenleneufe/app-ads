@@ -8119,3 +8119,9 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
 - Correction du §603 (qui datait l'intitulé de 2022) : il existe dès 2019-2020, avant la parution du livre (mai 2021). L'écho avec « Des paroles en l'air » redevient un vrai appui pour la piste Chappe / Modane.
 - Avec l'équerre depuis le soleil (Arc à 0,28 km, Courberon à 2,9 km, §622) : Modane ≈ 40 % ; pas de 8 km ≈ 42 %, 10 km ≈ 33 %. La contradiction avec Le Sire (En pleine terre) et la portée (§616-618) reste entière.
 - « La petite ou la grande [aiguille] » : idée notée, sans mécanisme.
+
+## §624 — « La petite ou la grande » : pistes ferroviaire, retenues d'Aussois, Petit Bonheur (ChatGPT, 15 déc.)
+- Petite / grande vitesse (SNCF, marchandises) : écartée par ChatGPT lui-même (aucun lien avec l'accès au télégraphe).
+- **Retenues de Plan d'Aval et de Plan d'Amont** (au-dessus d'Aussois, « route des barrages », accès au télégraphe de Courberon) : Geonames « Barrages de Plan d'Amont » à 2,4 km de Courberon (45,2546 / 6,7239) ; Plan d'Aval est un barrage voûte (§584, liste des barrages voûte de Savoie). Paire petite / grande plausible (Plan d'Aval plus petit). Objection : comme pour la Gittaz (§589), « retenue » est un mot sous-entendu ; la Michelin imprime probablement « Lac » ou « Bge » (masculins). À vérifier sur la carte.
+- Chemin du Petit Bonheur (Modane – l'Écot, 50 km) : sans « grand », ordre des vers non respecté ; écarté.
+- Coordonnées de Courberon selon les guides du patrimoine : 45,233402 / 6,722158 (≈ 0,5 km de nos coordonnées OSM).
