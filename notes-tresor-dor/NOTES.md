@@ -8152,3 +8152,11 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
 - En musique : ce sont les **barres de mesure** ; elles découpent la portée en mesures (groupes de temps), elles ne donnent pas le tempo. Le tempo s'écrit au début (♩ = 120, « Allegro ») ; le chiffrage (2/4 pour les Allobroges) dit combien de temps par mesure. Partition militaire des Allobroges : « cadence 120 à 136 **pas** par minute ».
 - Échos : IS 10 « détermine **la mesure** du pas » (double sens : longueur / mesure musicale) ; une barre de mesure est perpendiculaire à la portée = l'équerre (« ex-quadra ») ; « Déplace le séparateur » = placer la barre de mesure (séparateur de mesures) à « la cinquantaine » (km 50).
 - Déjà proposé par l'utilisateur le 8 déc. (§179) avec l'ancien pas de 5,7 cm. Avec les pas actuels, la barre au km 50 descendue de trois pas donne : 10 km → 30 km, l'Arc à 1,3 km (Saint-Jean) ; 8 km → 24 km, l'Arc à 2,6 km (§622). Cette lecture donne un sens à « cinquantaine », « séparateur » et « ex-quadra » ensemble, mais ne départage pas 8 et 10 km.
+
+## §630 — « À la cinquantaine, modère ton allure » = tempo 50 ? (idée de l'utilisateur, 15 déc.)
+- Fait musical : sur une partition, l'écart entre barres de mesure ne dépend pas du tempo (il dépend du nombre de notes) ; le tempo change la durée, pas la longueur. En marche (1 pas par temps, pas de longueur fixe), une mesure couvre toujours le même nombre de pas, quel que soit le tempo.
+- Pour qu'un tempo change une distance, il faut une vitesse : distance par temps = vitesse ÷ tempo. Lecture testée : ♩ = 50 (« à la cinquantaine », tempo lent = « modère ton allure ») et pas de géant 80 → 80 ÷ 50 = 1,6, puis séparateur → 16 ou 0,16 :
+  - pas 1,6 km : Miolans (5,1 km = 3,2 interlignes) tombe sur sol, contraire à l'IS 14 ; écarté ;
+  - pas 16 km : 3 pas = 48 km de la flèche (hors de la Maurienne utile) ; écarté.
+- Curiosité non retenue : 3 × 1,6 = 4,8 km = distance de Charbonnières à la flèche (4,84 km), au bord de l'Arc (Aiguebelle) ; mais le point de départ (km 35) n'est donné par aucun vers.
+- Conclusion : image juste (« allure », « tempo », barres de mesure), mais pas de calcul de distance qui tienne.
