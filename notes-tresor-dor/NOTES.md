@@ -8025,3 +8025,9 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - Inventaire de tous les noms BD TOPO à 8 ± 0,4 km de Grésy (165 noms, toutes directions) : un seul se lit comme un mélange d'extrêmes : **Bois de Retiède** (45,65986 / 5,98370), **7,94 km** de Grésy, cap 149,5°. *Tiède* = mélange du chaud et du froid. Voisins : Creux Froid (147°), Bois Brûlé (137°), Bois des Brûlants (131°) ; autre paire séparée : Laval dessus / Laval dessous (337-340°).
 - C, sur l'alignement Grésy → Retiède à 16 ± 1 km : Mangeard (ruines, 16,01 km), Combe de la Curiaz (16,15), Bonvillard (16,27), Thorméroz (15,63) — rien d'évident pour « C ».
 - Réserves : « tiède » ne figurait pas dans la liste fixée d'avance (§607) : trouvé en lisant les 165 noms, donc après coup ; un bois, probablement absent de la Michelin. À vérifier sur la carte.
+
+## §611 — Retiède : compléments (ChatGPT + calcul, 15 déc.)
+- Rivière souterraine **le Rétiède** (avec Larcoutier et la Cavale, elles forment la rivière souterraine de Lachat ; *Faune souterraine du massif des Bauges*, GEB, p. 60, cité par ChatGPT, non relu) ; toponyme présent dans un aménagement ONF antérieur à 2021. Écho possible avec le titre « En pleine terre ». Sur l'anneau des 8 km : « Creux de la Cavale » (144°) et « Creux de Lachat » (87°) existent aussi.
+- **Salutation au soleil** : visibilité de la Grande Casse depuis le Bois de Retiède (1 379 m, 71,7 km) calculée avec l'altimétrie IGN (201 points, réfraction 0,13) : **cachée** par la crête du Revard (1 753 m à 5 km), 226 m sous la ligne de visée.
+- Étymologie de « Retiède » : non établie (une eau « tiède », source karstique qui ne gèle pas, serait plausible, non vérifiée).
+- Statut : meilleur candidat pour 8 km (≈ 20 % qu'il soit voulu) ; C non identifié ; Michelin à vérifier.
