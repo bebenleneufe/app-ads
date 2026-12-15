@@ -8222,3 +8222,8 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Charbonnières (détruit) ; Pomboz (donjon diminué d'un étage).
 - Fait retenu : les premiers comtes ont délaissé **Charbonnières pour Montmélian puis Chambéry** (Département de la Savoie) → trois candidats dans une même succession des centres du pouvoir, indépendamment du pas.
 - « Dent » = croche : non retenu (la croche est une valeur de note, pas une dent).
+
+## §641 — « Mon quatrième lui a donné sa voix » : « lui » = le troisième (Thomas) ? (ChatGPT, 15 déc.)
+- Filtre historique (SSHA, cité) : résidences comtales majeures en Savoie : Montmélian (premier château « Pierre-Forte », XIᵉ s.), Chambéry, Le Bourget (Thomas II) ; + Charbonnières (premiers comtes). Montmélian château médiéval avant d'être citadelle : recevable malgré la FAQ sur les forts.
+- Contrainte grammaticale : « lui » renvoie probablement à « mon troisième » (le prénom, Thomas) ou à « mon tout ». À chercher : un château (ou lieu) qui a « donné sa voix » à un Thomas. Fait connu : Thomas Iᵉʳ achète Chambéry en 1232 et lui accorde une charte de franchises (sens inverse : le comte donne des droits à la ville). Ambiguïté Thomas Iᵉʳ / Thomas II non levée.
+- Pistes anciennes pour la « voix » : Chantemerle (La Bâthie, « le merle qui chante », ligne ≈ 615) — **château de Chantemerle** figure dans la liste Wikipédia des châteaux de Savoie ; « donner le la » ; Aigueblanche (« voix blanche »), Doucy, Aiton (ligne ≈ 1232) ; émetteurs (Mont Chaffaron, Signal du Mont du Chat).
