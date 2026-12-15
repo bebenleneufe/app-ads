@@ -8358,3 +8358,16 @@ Demi-couplets (4 vers) et énigme dont ils font écho (lecture qualitative) :
 - Positions (OSM) : fort Charles-Albert 45,22239 / 6,73995, à **4,1 km** du point d'arrivée Modane (soleil + 24 km), ≈ 1,8 km du télégraphe de Courberon ; les quatre autres ouvrages de l'Esseillon à 3,6-3,7 km.
 - Lecture de la strophe 2-3 (lecture Modane) : pantins (télégraphes Chappe et/ou personnages gravés) « non loin » ; « sommet de la colline » = le Molard-Chomont du fort Charles-Albert ; « garde le contrôle » = la barrière de l'Esseillon (point de contrôle de la route du Mont-Cenis) ; « sois le maître absolu » = le roi ; énigme 5 « Ici le premier [pas] a laissé sa trace » = Charles-Albert (Statut, 1ʳᵉ guerre d'indépendance, couplet 4) et son fort inachevé ; « lui et son illustre maison » = les ouvrages aux noms de la famille. « Quatre victoires » = les quatre ouvrages achevés ? (faible).
 - Réserves : « Pars de la petite ou de la grande » toujours sans lecture nette ; la Michelin n'imprime que « Fort L'Esseillon ★★ » ; trouvé en cherchant dans ce secteur. Lecture Modane ≈ 45 %.
+
+## §662 — Le nord (les deux Ourses) mène-t-il au fort Charles-Albert ? (test proposé par ChatGPT, 15 déc.)
+Caps vers le fort Charles-Albert (OSM 45,22239 / 6,73995) :
+| Depuis | Cap | Distance | Écart latéral au nord |
+|---|---|---|---|
+| télégraphe de Courberon | 131° | 1,86 km | — |
+| télégraphe du Plan de l'Ours | 83° | 7,6 km | — |
+| télégraphe du Mollard Fleury | 208° | 3,46 km | — |
+| point d'arrivée Modane | 74° | 4,09 km | — |
+| fort Victor-Emmanuel | **15°** | 1,2 km | ≈ 0,31 km |
+| redoute Marie-Thérèse | **12°** | 1,6 km | ≈ 0,33 km |
+- Depuis les pantins (télégraphes) : le nord ne mène pas au fort. Test négatif tel que formulé.
+- Depuis le bas de la barrière (fort Victor-Emmanuel, redoute Marie-Thérèse), le fort Charles-Albert est à peu près au nord (12-15°), à ≈ 0,3 km du méridien, dans la tolérance de l'auteur. Remarque trouvée après coup ; « la redoute » est féminine, mais il n'y en a qu'une (pas de « petite / grande »).
