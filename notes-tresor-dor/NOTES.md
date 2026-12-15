@@ -8203,3 +8203,9 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - L'utilisateur avait compté Victor-Emmanuel Iᵉʳ au 38ᵉ rang (§19) : l'écart d'un rang dépend des souverains inclus (successions contestées, Charles-Jean-Amédée, etc.). Non tranché.
 - Si 38 = Charles-Félix : il a restauré l'abbaye de Hautecombe (1824) et y est enterré, nécropole de la Maison de Savoie (ancienne lecture §18) ; Hautecombe est sur la flèche prolongée derrière Grésy. Si 38 = Victor-Emmanuel Iᵉʳ : Esseillon (lecture Modane, §636).
 - « Trente-huit » est un choix délibéré (le vocabulaire de 1854 contient les prénoms dynastiques, §19). Le rang est donc un indice précis, mais le décompte doit être fixé sur une source.
+
+## §638 — Rang 38 : origine de l'écart (ChatGPT, 15 déc.)
+- MuseoTorino (chronologie de la Maison de Savoie, cité) : souverains distincts : 37 Victor-Emmanuel Iᵉʳ, **38 Charles-Félix**, 39 Charles-Albert, 40 Victor-Emmanuel II.
+- Les Marmottes de Savoie (cité) : listes séparées des comtes et des ducs ; **Amédée VIII y figure deux fois** (dernier comte, premier duc, 1416). En comptant les entrées : Victor-Emmanuel Iᵉʳ = **38**, Charles-Félix = 39. Explique le décompte de l'utilisateur (§19).
+- Conclusion (d'accord) : « 38 » désigne Charles-Félix (personnes) ou Victor-Emmanuel Iᵉʳ (entrées) ; choisir le décompte selon la lecture voulue serait de l'autovalidation. Victor-Emmanuel Iᵉʳ reste le candidat de la lecture Modane pour sa cohérence (Esseillon, sa famille), sans que le rang serve de preuve. Si l'auteur a compté les personnes, 38 = Charles-Félix → Hautecombe.
+- Thomas II : branche latérale non numérotée (mémoire des Guides du patrimoine, 2012-2014, cité) : appartient à la dynastie sans être souverain de Savoie.
