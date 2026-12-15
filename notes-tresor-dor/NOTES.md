@@ -8113,3 +8113,9 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
 - **45° échoue partout** (Arc à plus de 5 km). Écarté.
 - Seule construction qui tombe sur l'Arc dans la tolérance : **soleil, pas de 8 km, équerre** (0,28 km avec ce tracé de l'Arc ; 0,6 km au §527 avec un autre point de référence), avec Courberon à 2,9 km.
 - « Pars de la petite ou de la grande » : candidats déjà examinés : Petite / Grande Ourse → Plan de l'Ours (§563) ; Petite / Grande Turra (poste Chappe de Termignon) et Glière, non imprimées (§524-525) ; petite / grande randonnée (§526) ; petite / grande activité du code Chappe (§604). Aucune paire imprimée près des télégraphes.
+
+## §623 — « L'Art d'écrire dans les airs » : attesté AVANT le livre (vérifié, 15 déc.)
+- Page ProXiti « Journées du patrimoine 2020 » autour de Modane (lue ici) : « Télégraphe Chappe […] Trois postes télégraphiques Chappe à découvrir : le Plan de l'Ours à Saint-André, le Courberon à Avrieux et le Mollard Fleury à Val-Cenis Sollières-Sardières. **"Écrire dans les airs"** : échanges de messages codés entre les trois postes le dimanche 22 septembre » (édition 2019) et « **L'Art d'écrire dans les airs**, dimanche 20 septembre [2020] […] les 3 postes historiques Chappe réhabilités entre 2010 et 2018 […] reprennent la transmission de messages codés » ; « port du masque obligatoire ».
+- Correction du §603 (qui datait l'intitulé de 2022) : il existe dès 2019-2020, avant la parution du livre (mai 2021). L'écho avec « Des paroles en l'air » redevient un vrai appui pour la piste Chappe / Modane.
+- Avec l'équerre depuis le soleil (Arc à 0,28 km, Courberon à 2,9 km, §622) : Modane ≈ 40 % ; pas de 8 km ≈ 42 %, 10 km ≈ 33 %. La contradiction avec Le Sire (En pleine terre) et la portée (§616-618) reste entière.
+- « La petite ou la grande [aiguille] » : idée notée, sans mécanisme.
