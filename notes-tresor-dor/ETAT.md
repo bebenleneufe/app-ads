@@ -1,4 +1,4 @@
-# Le Trésor d'or en Savoie — état au 12 décembre 2026 (soir)
+# Le Trésor d'or en Savoie — état au 15 décembre 2026
 
 Chasse Grimoire et Elixir (2021), toujours en cours d'après le site officiel. Carte Michelin 333, 1 cm = 1,5 km. Seul support : le PDF du livre (pas de livre papier), copié dans `sources/livre_savoie.pdf` (non versionné) ; la transcription `sources/livre_savoie.txt` a été vérifiée mot à mot. Les dix dessins sont dans `sources/visuels/` : ne plus les redemander.
 Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annoncer une « découverte », chercher dans NOTES.md si elle y est déjà.
@@ -110,6 +110,13 @@ Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à p
 - **Val Guiers / rive du Guiers (≈ 9 %, §504-506)** : direction de Compostelle justifiée par la plaquette des cadrans, aire de covoiturage = où on laisse la voiture ; seul lieu public naturel = bois communal « Aux Vorgers » (A 70-73), à 1,1 km à pied dont 980 m de goudron, plat, lit majeur ; aucun vers n'y mène. Schéma `cadastre_rive_guiers_schema.png`.
 - **Écartés après examen** : belvédère des Fils (falaise, fouillé), « la Montagne » au nord de Rochefort, Marcieux, source de la Lavanche, croix de Sasseigne, grotte de Mandrin, Val Guiers, tunnel de Dullin, croisements avec le GR 65. Le signal du Mont Tournier et la Pierre Chapautée sont écartés comme points où creuser (§351), pas comme repères.
 
+## 4 bis. Bilan du 15 décembre sur la super solution (§668-673)
+- **Extraction (rang 13, depuis la fin, ordre du livre) ≈ 40-50 %** : aucune clé numérique explicite dans le livre (inventaire complet des nombres, §672) ; seul pointeur textuel : Droit au but (p. 13, 13 vers, « dans un sens comme dans l'autre »). Ordres, sens et découpages naturels déjà tous testés (§673). Ne plus refaire ces balayages.
+- **Niveaux séparés** : maître = mètre fort (si l'extraction est bonne) ; n' = nord ≈ 40 % (seul mot réduit à une lettre ; HS n'abrège jamais) ; « un mètre au nord du rocher » faible. Lectures de la fin recensées au §670 (négation, « un maître » au sens propre, autre point de départ).
+- **FAQ** : boussole « nécessaire », outil de mesure seulement « préférable » → la direction pèse plus que la distance ; **« aucune mesure à réaliser sur les illustrations »** → pas de lecture du dessin comme plan à l'échelle (§668).
+- **Rocher** : le rocher voisin du transformateur est écarté (utilisateur, §665). Borne IGN 7326003-01 : présence en mai 2021 non attestée (dernière visite IGN 2003) ; chantier d'un pylône de 26,9 m mis en service le 30/09/2022 (ANFR), cause plausible d'une disparition postérieure, non prouvée (§669). Appeler « rocher » une borne reste un raccord fragile.
+- **Zone** : Conspectus repose sur la chaîne pas 8 km → demi-pas → Mauchamp (≈ 42-45 %), indépendamment de la fin de la super solution. Incertitude acceptée : ne pas multiplier les interprétations.
+
 ## 4. La super solution (≈ 50 %, §414, §416, §417, §459, §462, §502 : aucune règle établie ne donne le 13 ; ne plus avancer de justification « après coup » du type 143 = 11 × 13)
 
 - **Liste** (13e mot depuis la fin de chaque énigme, ordre du livre, règle fixée) :
@@ -141,7 +148,7 @@ Estimations à jour (13 déc., §453-455) : Tour de Conspectus ≈ 35 % ; Le Bor
 2. **Route qui s'arrête sur la Michelin** : seule celle de la Tour est confirmée..
 3. **Super solution** (≈ 50 %) : la source du 13 n'est pas établie ; meilleur pointeur : les deux titres de 13 lettres sont le 7e du parcours et le 9e du livre, soit le vers « tempo / heure » du Prélude, et leurs 13es mots depuis la fin sont les deux seuls nombres de la liste, « quatre » et « un » ; « De C » = mesure à quatre temps (≈ 25 %, sans effet sur la carte, §464), 13 h = une heure (§459, §462, §463 ; source du 13 ≈ 40 %) (clés « tempo » et « 73412 ⇄ 21437 » négatives, §456-457), et la liste des dix mots reste à « décrypter » (FAQ Q81).
 4. L'intérieur du four du Bornet (bouche non vue) ; la Pierre Historique de Mollard Rocher (aucune photo).
-5. La réponse des organisateurs aux quatre questions du 12 déc.
+5. ~~La réponse des organisateurs aux quatre questions du 12 déc.~~ Refus de répondre reçu le 14 déc.
 
 **Étude de toponymie locale (Vianey 2010, `sources/toponymie_saint_maurice_vianey_2010.pdf`, §447)** : Le Borgey s'appelait « Tête Dure » en 1730 ; Terrailler = remuer la terre, ancienne voie romaine ; « Puits sans Fond » au-dessus du Bornet ; « Pierre Historique » (amas en dolmen) au lieu-dit Mollard Rocher, à 400-550 m au nord-est du belvédère des Fils ; « la Tine » = dépression ; rigoles de la Pierre Vire naturelles (lapiaz), pas une carrière. Au Bornet, un chemin s'appelle « la Vi Borgne » = chemin en cul-de-sac (§448) : à rapprocher de « la route s'arrête ». À 310 m, « le Termin » = la borne, le terme. Relecture complète de l'étude : §450 ; aucun écho pour rusé, discret, astuce, sagacité, maître. L'utilisateur ne croit pas beaucoup à la Pierre qui Vire.
 
