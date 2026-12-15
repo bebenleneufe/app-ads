@@ -8180,3 +8180,8 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Réalité géographique : la ligne du do central à 50 km au SO passe vers Voiron (45,32 / 5,64), Belledonne côté Isère (45,16 / 6,10) et La Grave (45,00 / 6,54) : **hors de Savoie** sur toute sa longueur ; la ligne à 40 km aussi en grande partie. Inutilisable pour une chasse savoyarde (FAQ : tous les lieux en Savoie).
 - Les deux coïncidences (80 km de large avec 8 ; do central à 50 avec 10) se répondent et s'annulent : numérologie, non retenue.
 - « Petite / grande tierce » (tierces mineure / majeure ; « trière » ≈ « tierce ») : non retenu (la trière est le vapeur, FAQ « perdue pour toujours »).
+
+## §634 — Resegmenter la super solution sans changer les lettres (idée de ChatGPT, 15 déc.)
+- Chaîne : QUATRETRACECHEMINARBRELIANESAUROCHERNUNMAITRE (avec « au »). Dictionnaire de 74 000 formes françaises : **≈ 100 millions** de découpages possibles. Les plus courts : « quatre trace chemin arbre lianes au rocher n un maître » (l'original) ou « … liane sau rocher nun maître » ; variantes avec « retrace » (« qu at retrace chemin… »). Aucun découpage n'est plus lisible que l'original.
+- Conclusion : avec autant de découpages possibles, ce test ne peut rien prouver ; le découpage d'origine (les mots tels qu'imprimés, comme en Haute-Savoie) reste le seul défendable.
+- « Cinquantaine = 50 cm de flèche (km 75) » : déjà écarté (§536-537 : FAQ, mesures en km ; l'Arc à 18,6 cm). Tempo 80 → 50 (rapport 5/8) : rien (d'accord).
