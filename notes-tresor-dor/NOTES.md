@@ -8174,3 +8174,9 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - **« La grande portée »** (terme musical féminin : portée double clé de sol + clé de fa, le « grand staff ») ↔ « Pars de la petite ou de la grande » : le féminin sous-entendu serait « portée » (simple ou grande portée) ; « va au sommet de la colline » = la note la plus haute ? Lecture musicale cohérente avec l'IS 17 (la portée est en cours de tracé à Pas à pas), non testée.
 - Portée comme grille de coordonnées (note × mesure), à la manière de la grille 5 × 5 de Polybe : idée ; les notes donnent 9 positions (5 lignes + 4 interlignes), pas 5 : correspondance non immédiate.
 - Objection juste : la flèche mesure 78,2 km (PETIT pas de géant) ; 8 mesures de 10 km vont jusqu'à 80 km, 1,8 km au-delà du soleil.
+
+## §633 — Portée générale à 11 lignes, petite / grande tierce (ChatGPT, 15 déc.)
+- Calcul vérifié : portée générale (5 lignes clé de sol, do central, 5 lignes clé de fa) = 10 interlignes ; flèche = fa du haut ; do central à 5 interlignes : **40 km (pas 8)** ou **50 km (pas 10)** ; largeur totale 80 km (pas 8) ou 100 km (pas 10). « Petite portée » / « portée générale » : termes attestés au XIXᵉ s. (Wikisource, cité).
+- Réalité géographique : la ligne du do central à 50 km au SO passe vers Voiron (45,32 / 5,64), Belledonne côté Isère (45,16 / 6,10) et La Grave (45,00 / 6,54) : **hors de Savoie** sur toute sa longueur ; la ligne à 40 km aussi en grande partie. Inutilisable pour une chasse savoyarde (FAQ : tous les lieux en Savoie).
+- Les deux coïncidences (80 km de large avec 8 ; do central à 50 avec 10) se répondent et s'annulent : numérologie, non retenue.
+- « Petite / grande tierce » (tierces mineure / majeure ; « trière » ≈ « tierce ») : non retenu (la trière est le vapeur, FAQ « perdue pour toujours »).
