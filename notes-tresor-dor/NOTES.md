@@ -8137,3 +8137,8 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
 - « Maître absolu » : JEP 2018 (cité) : poste du Plan de l'Ours construit à la demande de Napoléon Iᵉʳ ; manipulateur commandant régulateur et indicateurs. Deux lectures : le manipulateur, ou Napoléon.
 - **Séparer le pas (8 km) et l'interligne (10 km)** : textes exacts : IS 17 « Dès la troisième énigme, commence à tracer la portée musicale » ; FAQ « la valeur du pas a une importance dans le tracé de la portée ? Oui ». Rien n'écrit « interligne = pas », mais un interligne de 10 km avec un pas de 8 km demanderait un facteur 1,25 sans justification ; « importance » suggère un rapport simple (1, 2 ou ½). Avec pas 8 : interligne 8 → mi à 4 km ; 16 → mi à 8 km ; 4 → mi à 2 km : Miolans (5,1) et Charbonnières (4,8) ne sont centrés dans aucun cas. Séparation non retenue.
 - (80 + 50) ÷ 10 = 13 : écarté (addition contraire à « modère ton allure »).
+
+## §627 — Suite (ChatGPT, 15 déc.)
+- Décalage de la portée (pas 8, origine décalée de ≈ 1 km) : écart moyen 0,54 km contre 0,78 km pour 10 km sans décalage, mais avec un paramètre ajusté sur les données → écarté (d'accord).
+- **Deux accès au Plan de l'Ours** (programmes JEP 2015-2020, cités) : par la route de l'Orgère et une piste forestière (parking à 200 m) ; à pied depuis le hameau du Col (450 m de dénivelé, ≈ 1 h 10). Deux départs vers le même sommet, un court et un long : forme compatible avec « Pars de la petite ou de la grande […] et va au sommet de la colline », sans appellation « petite / grande » attestée.
+- Largeur de la portée = 4 interlignes : 40 km = moitié de 80 avec 10 km (« cinquantaine » = 50 % ?) : constat après coup, non retenu.
