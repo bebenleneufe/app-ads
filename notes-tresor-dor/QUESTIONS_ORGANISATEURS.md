@@ -1,5 +1,7 @@
 # Questions possibles aux organisateurs (15 déc. 2026)
 
+**Résultat : envoyées par l'utilisateur, refus le 15 déc.** : « Nous vous remercions pour vos questions mais, malheureusement, nous ne pouvons pas y répondre. » Même les questions fermées sur le modèle de la FAQ ne passent plus.
+
 Calibrage d'après la FAQ officielle (116 questions) :
 - **Réponses obtenues** : questions fermées (oui / non) sur le sens ordinaire d'un mot, l'existence physique d'un élément (« les pantins existent-ils réellement ? »), le matériel (boussole, outil de mesure, carte), ce qui est visible sur la Michelin (« cette route est-elle visible sur la carte 333 ? »), les outils à exclure (« Faut-il, à un moment ou à un autre, utiliser le code Morse ? »), la ponctuation et les majuscules, les sondages.
 - **Refus (14 déc.)** : tout ce qui confirme le contenu de la solution (« phrase en français ? », « nombre de mètres ? », « un rocher parmi les repères ? », « route à un demi-pas de Rochefort ? ») et les méthodes de décryptage.

@@ -8471,3 +8471,7 @@ Conclusion : la possibilité « bon rang, mauvais ordre » est couverte pour les
 - Presse : Savoie News 10/08/2022 (« le trésor dort toujours », « moins d'un millier » de chercheurs pour les deux chasses) ; Ballad et vous 06/04/2023 (l'auteur : « La quête en Savoie est difficile… j'ai hâte de découvrir le premier gagnant ») ; Savoie News 13/04/2023 (titre « Savoie » mais article sur la Haute-Savoie) ; ChAT 12/03/2021 (annonce) ; BlackTiger (non daté, « plus de 2 ans après » : « la chasse semble définitivement au point mort »).
 - Page Avis du site officiel : commentaires non datés, sans contenu utile sur la Savoie.
 - Facebook : page officielle « Le Trésor d'or » (lien en pied de page du site), non lisible sans compte. Aucun groupe Facebook, Discord ou Reddit consacré à la chasse trouvé. Forum généraliste chasses-au-tresor.club : rien de confirmé.
+
+## §675 — Second refus des organisateurs (15 déc.)
+- Les huit questions fermées de `QUESTIONS_ORGANISATEURS.md` (repères toujours en place ? éléments du dessin de Droit au but physiques ? compter des mots ? 21.53 = un nombre ? déclinaison ? chemin visible sur la 333 ? demi-pas à vol d'oiseau ? sondage) ont été refusées : « Nous vous remercions pour vos questions mais, malheureusement, nous ne pouvons pas y répondre. »
+- Conséquence : la FAQ semble close, même pour les questions de forme. Plus de source officielle à attendre, hormis une éventuelle nouvelle IS ou newsletter.

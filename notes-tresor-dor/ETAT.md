@@ -31,7 +31,7 @@ Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annon
 - « Arbre à lianes » = poteau ou mât n'est PAS établi : ne pas trier les lieux sur la présence d'un poteau.
 - Une lecture qui marche à n'importe quel endroit (« une cinquantaine de pas », « deux objets face à face ») ne prouve rien.
 
-**Organisateurs** : ils ne donnent aucune indication de méthode. Quatre questions de nature et de terrain leur ont été envoyées le 12 déc. ; **refus de répondre reçu le 14 déc.** L'utilisateur ne peut pas se rendre souvent en Savoie : les décisions doivent venir du papier.
+**Organisateurs** : ils ne donnent aucune indication de méthode. Quatre questions de nature et de terrain leur ont été envoyées le 12 déc. ; **refus de répondre reçu le 14 déc.** Second envoi (8 questions fermées calqués sur la FAQ, `QUESTIONS_ORGANISATEURS.md`) : **nouveau refus le 15 déc.** (« nous ne pouvons pas y répondre »). Ne plus compter sur les questions aux organisateurs. L'utilisateur ne peut pas se rendre souvent en Savoie : les décisions doivent venir du papier.
 
 ## 1 bis. BASE DE TRAVAIL FIXÉE PAR L'UTILISATEUR (15 déc.) — ne plus la remettre en cause sans élément nouveau fort
 Principe : l'auteur ne cherche pas à tromper ; quand une première solution simple est bonne, on la garde.
