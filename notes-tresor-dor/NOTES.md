@@ -8142,3 +8142,8 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
 - Décalage de la portée (pas 8, origine décalée de ≈ 1 km) : écart moyen 0,54 km contre 0,78 km pour 10 km sans décalage, mais avec un paramètre ajusté sur les données → écarté (d'accord).
 - **Deux accès au Plan de l'Ours** (programmes JEP 2015-2020, cités) : par la route de l'Orgère et une piste forestière (parking à 200 m) ; à pied depuis le hameau du Col (450 m de dénivelé, ≈ 1 h 10). Deux départs vers le même sommet, un court et un long : forme compatible avec « Pars de la petite ou de la grande […] et va au sommet de la colline », sans appellation « petite / grande » attestée.
 - Largeur de la portée = 4 interlignes : 40 km = moitié de 80 avec 10 km (« cinquantaine » = 50 % ?) : constat après coup, non retenu.
+
+## §628 — « La petite ou la grande » = les deux Ourses → le nord ? (ChatGPT, 15 déc.) : test
+- Brochure de l'association (≈ 2015) et presse (citées) : accès au Plan de l'Ours par la route de l'Orgère (parking à 200 m) ou à pied depuis le hameau du Col par le « chemin des Pierres » ; aucune « petite / grande » boucle.
+- Lecture astronomique : Petite et Grande Ourse donnent toutes deux le nord (Polaire). Test depuis le point d'arrivée de la lecture Modane (45,21201 / 6,68995) : aucun télégraphe au nord. Caps : Plan de l'Ours 273° (plein ouest, 3,6 km) ; Courberon 47° (3,5 km) ; Mollard Fleury 53° (7,0 km) ; Modane 234° (2,3 km). Le nord ne mène à rien ; seul le Plan de l'Ours a un lien, par le nom (§563).
+- Statut : les deux lectures (accès, Ourses → Plan de l'Ours) restent possibles, sans preuve ; « nord » non confirmé.
