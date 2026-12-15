@@ -33,6 +33,14 @@ Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annon
 
 **Organisateurs** : ils ne donnent aucune indication de méthode. Quatre questions de nature et de terrain leur ont été envoyées le 12 déc. ; **refus de répondre reçu le 14 déc.** L'utilisateur ne peut pas se rendre souvent en Savoie : les décisions doivent venir du papier.
 
+## 1 bis. BASE DE TRAVAIL FIXÉE PAR L'UTILISATEUR (15 déc.) — ne plus la remettre en cause sans élément nouveau fort
+Principe : l'auteur ne cherche pas à tromper ; quand une première solution simple est bonne, on la garde.
+- Pantins = télégraphes Chappe de Haute-Maurienne (Modane) → pas de 8 km (80 → 8,0 ; du soleil, à l'équerre, 3 pas = 24 km, l'Arc à 0,28 km).
+- « Ici le premier a laissé sa trace… lui et son illustre maison » = le premier duc de Savoie (Amédée VIII) et la Maison de Savoie.
+- « Rusé, hors de portée » = Mandrin à Rochefort.
+- Les quatre châteaux = châteaux de la Maison de Savoie (identité exacte secondaire pour la suite).
+- Conséquence : demi-pas = 4 km. Depuis le château de Rochefort (lieu de l'arrestation), le point à 4,0 km est **le château de Mauchamp** (Saint-Maurice-de-Rotherens, 3,99 km), au bout de la seule route imprimée du secteur (« Tour » sur la Michelin) ; Conspectus est à 500 m. Restent : la marche (« Lève la tête », les quatre formes du visuel) et la super solution.
+
 ## 2. Le parcours sur la carte
 
 Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles en l'air, Du blanc au vert, En pleine terre, Jeu, Poursuis…, Droit au but.
