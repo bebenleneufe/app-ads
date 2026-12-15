@@ -8095,3 +8095,8 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - Avec 10 km et l'équerre, l'arrivée doit être à 30 km de la flèche. Point de l'Arc à 30 ± 0,4 km de la flèche le plus proche d'un télégraphe : vers Orelle (45,2067 / 6,5448), au droit du **km 68,4**, à 7,7 km du Plan de l'Ours (13,7 km de Courberon). Le pivot serait alors le km 68, pas « la cinquantaine ».
 - Conclusion : « 10 km + télégraphes debout » n'a pas de construction simple ; c'est la contradiction centrale. Pantins Chappe ⇒ 8 km depuis le soleil ; En pleine terre et la portée ⇒ 10 km.
 - Château de Chevron (Mercury) : déjà noté (ligne ≈ 628 ; §547 blasons) ; pas de lien avec « a perdu sa dent ».
+
+## §621 — Test inverse sans équerre (proposition de ChatGPT, 15 déc.) : non discriminant
+- Distance des télégraphes aux points de la cinquantaine (km 50 à 59,9 de la flèche) : Plan de l'Ours 35,6 → 29,6 km ; Courberon 36,2 → 28,8 km ; Mollard Fleury 36,0 → 27,8 km. Chacun est donc à exactement 30 km (3 pas de 10 km) d'un point de la cinquantaine : km 59,0 (Plan de l'Ours, angle 58° avec la flèche), km 58,1 (Courberon, 47°), km 57,1 (Mollard Fleury, 39°).
+- Cela ne prouve rien : tout lieu situé entre 28 et 36 km de la flèche dans ce secteur a « son » point de départ dans la cinquantaine ; et l'angle (39-58°) n'est expliqué par aucun vers. Sans contrainte indépendante sur l'angle, la construction est libre.
+- Rappel : l'IS 14 (Miolans = mi) est satisfaite par 8 km comme par 10 km dans notre convention ; seul le centrage (écart à la note) favorise 10 km (§616-617).
