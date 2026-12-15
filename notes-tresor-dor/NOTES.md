@@ -7990,3 +7990,8 @@ Bilan : la lecture Saint-Jean obtient un candidat de pantins physiques (demoisel
 - **FAQ** (ligne 237-238) : la mesure est en kilomètres ; un joueur avec une autre carte, à une autre échelle, doit trouver les mêmes mesures → une « cinquantaine de millimètres » propre à l'échelle 1/150 000 est exclue.
 - Géométrie : depuis le soleil, à l'équerre, l'Arc est à 24,6 km (calcul ; 24,75 km à la règle, 16,5 cm). 3 × 7,8 = 23,4 km tombe **1,2 km avant** l'Arc, contre 0,6 km avec 8 km : le résidu augmente.
 - Sans effet discriminant : Miolans reste dans l'interligne du mi pour tout pas > 5,1 km ; Saint-Jean-d'Arvey (15,8 km de Grésy) est à 2,02 pas de 7,8 km comme à 1,97 pas de 8 km.
+
+## §606 — « Cinquantaine » comme angle de 50° (ChatGPT, 15 déc.) : test
+- Azimut de la flèche Grésy → Grande Casse : 116,4°. Depuis le soleil, les trois télégraphes restaurés sont à : Plan de l'Ours 25,7 km, azimut 214,4° (98° de la flèche) ; Courberon 21,3 km, 204,2° (88°) ; Mollard Fleury 18,0 km, 197,3° (81°) ; Modane 26,1 km, 209,2° (93°).
+- Aucun n'est à 50° de la flèche ni à l'azimut 50° ; ils sont tous près de l'équerre (« ex-quadra »), ce qui conforte l'angle droit, pas un angle de 50°. Lecture angulaire écartée.
+- Remarque : Courberon est à 88° de la flèche et à 21,3 km du soleil (2,66 pas de 8 km) ; Plan de l'Ours à 25,7 km (3,2 pas). Aucun à exactement 3 pas.
