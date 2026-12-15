@@ -8071,3 +8071,12 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 | Miolans (contrôle IS 14) | 5,1 km | mi (+0,28) | **mi (+0,02)** |
 - Ordre de la charade (dent, MIEN, prénom, voix) : pas 10 → (si/do) – **mi** – ré – do ; pas 8 → (si/do) – mi – ré – si. Avec 10 km, les châteaux tombent nettement plus près du centre des notes (écarts 0,02-0,18 sauf Montmélian) ; « le MIEN » = Charbonnières, pile sur le mi, comme Miolans. Aucun air reconnu (Allobroges : début sol-mi en do, §2212).
 - Réserves : quadruplet non démontré ; Montmélian à la limite ; lecture trouvée en la cherchant. Point modeste pour le pas de 10 km (déjà vu au §535 : « 10 km range mieux »).
+
+## §617 — Bande du mi : quels châteaux ? (proposition de ChatGPT, 15 déc.)
+- « MIEN = MI EN » (le château qui est en mi) : déjà proposé au début (ligne ≈ 1070 : « 2ᵉ (mi) "est le MIEN" → Charbonnières ou Miolans, même interligne »).
+- Balayage (BD TOPO : noms contenant château, maison forte, tour, ruine ; + Geonames CSTL ; Savoie et bords) dans la bande du mi, côté SO, entre km −10 et km 90 de la flèche :
+  - **pas 10 km (4,6-5,4 km)** : château de Charbonnières (ruines, km 35,4, 4,84 km), château de Miolans (km 24,8, 5,08 km), château de la Roche du Roi (Aix-les-Bains, km 0,7, 4,71 km) ;
+  - **pas 8 km (3,6-4,4 km)** : château de Bornessant (km −8, derrière Grésy) et trois hameaux « la Tour » / « Chalet du Tour ».
+- Avec 10 km, la bande du mi contient exactement les deux châteaux « mi » du livre (Charbonnières pour MIEN, Miolans pour l'IS 14), plus la Roche du Roi. Avec 8 km, ni l'un ni l'autre.
+- Réserves : la BD TOPO ne nomme pas tous les châteaux (liste incomplète) ; le critère « centre de la note à ± 0,4 km » n'est pas imposé par l'auteur ; Charbonnières comme 2ᵉ château n'est pas démontré.
+- Point pour le pas de 10 km (portée) ; s'ajoute à En pleine terre (§607). Pas : 10 km ≈ 37 %, 8 km ≈ 37 %.
