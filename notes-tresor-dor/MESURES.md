@@ -126,3 +126,4 @@ Ne jamais mélanger ces deux repères.
 - Au milieu du trait Grésy → Saint-Jean-d'Arvey (5,25 cm) : les mots « Clarafond » et « Mont » (de « Mont Revard »).
 - (14 déc., suite) Triangle de sommet sous le mot « Sire » : 7,0 cm de Grésy ; pas de rond de hameau pour Le Sire. Même séance : Grésy → Mont Saint-Michel 13,2 cm ; Grésy → Saint-Jean-d'Arvey 10,45 cm. « Pas de symbole de panorama je crois » au Mont Saint-Michel (contredit la mesure du §32/ligne 5212 : « symbole de panorama du Mont Saint-Michel 13,3 cm »). La carte imprime « Clarafond » seul.
 - (14 déc.) Flèche à 33,3 cm de Grésy (km 50), perpendiculaire vers le nord-est, 16,0 cm : **tombe exactement sur le barrage de la Gittaz** (règle de l'utilisateur). Confirme le calcul du §581 (km 50,13, +24,01 km).
+- (15 déc.) Grésy → cote **1379** (rebord du Revard, SSE) : **5,5 cm** (8,25 km). Sur la droite Grésy → 1379 prolongée, à 10,7 cm : le « P » de « Pt des Callets ».

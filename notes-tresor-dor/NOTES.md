@@ -8042,3 +8042,10 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - Ouvrage de B. Secret, *Le Mont Revard* (archives d'Aix) citant Retiède, Creux de la Cavale, Orionde, Le Sire : ancienneté du toponyme (cité par ChatGPT, non relu).
 - « C = une cote d'altitude » : idée non testable sans liste des cotes imprimées sur la Michelin.
 - « Salutation au soleil » comme tracé vers la Grande Casse : à garder (toutes les lectures).
+
+## §614 — Mesures : cote 1379 à 5,5 cm ; à 10,7 cm, « Pt des Callets »
+- Cote 1379 à 5,5 cm de Grésy = 8,25 km (un pas de 8 km = 5,33 cm ; + 1,7 mm, le surplus habituel des mesures courtes à la règle).
+- Sur la même droite à 10,7 cm : **le Pont des Callets** (BD TOPO 45,59183 / 6,02206), à **16,02 km** de Grésy = **2 pas de 8 km à 0,02 km près** (cap 154°).
+- Contrôles : milieu exact Grésy – Pont des Callets = 45,65661 / 5,97692 (8,01 km), sur le domaine du Revard (route du Revard), aucun nom à 0,6 km ; altitudes IGN le long de la droite vers 8 km : 1 390-1 440 m (pas de 1 379 exact sur la droite). Le Bois de Retiède (point BD TOPO) est à 0,63 km de la droite Grésy – Callets (poteaux OSM : 0,62-0,84 km) : un peu au-delà de la tolérance « sur le trait » (0,4 km). La cote 1379 de la Michelin n'est pas identifiée avec certitude.
+- Lecture possible : trière = Grésy ; extrêmes mélangés = (Re)tiède / cote 1379 à un pas ; **C = Callets** (initiale C, comme « De C ») à deux pas, alignés sur la carte. Réserves : un lieu à 16,0 ± 0,1 km de Grésy n'est pas rare (≈ 80 noms BD TOPO sur ce cercle) ; « C = initiale » est une lecture facile ; Retiède à 0,6 km de la droite au calcul.
+- Estimation : En pleine terre avec 8 km (Callets – Retiède – Grésy) ≈ 20 %, contre ≈ 25 % pour Mont Saint-Michel – Le Sire avec 10 km.
