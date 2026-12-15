@@ -8267,3 +8267,8 @@ Critère : expliquer « cinquantaine » ET « séparateur » dans une même cha�
 - Séparateurs imprimés avant Pas à pas (ordre IS 15) : Inventa « 4.5.6. » ; Le feu sous la glace « −25.33.43.21.52.25 » et l'erratum « 21.53 » ; IS 4 « 12.10.1492 ». Déplacements possibles : 4.5.6 → 45.6 / 4.56 ; 21.53 → 2.153 / 215.3 ; aucun ne donne 8 ou 10 sans autre opération. Le seul nombre « à séparateur » lié au pas reste le pas de géant lui-même (80 → 8,0), où la virgule est implicite.
 - Les deux signaux des pantins (29.92 et 30.73, notés avec un point dans nos notes) ne sont pas imprimés en chiffres dans le livre (lecture du dessin) ; remarque seulement : ils encadrent 30 (= 3 pas de 10 km), lu « trois » en déplaçant le point (2,992 et 3,073, ligne ≈ 6701).
 - Séparateur sexagésimal (80′ = 1°20′, 0,8° = 48′) : rien (d'accord).
+
+## §649 — « Cinquantaine » compatible avec 8 km : la lecture « âge » (rappel, 15 déc.)
+- Lecture déjà notée (lignes ≈ 6974, 7071 ; ≈ 30 %) : « À la cinquantaine » prépare le jeu de mots d'« ex-quadra » : à cinquante ans on est un ex-quadragénaire ; *exquadra* = l'équerre. Le vers a un rôle (amener le double sens), pas une position. « Modère ton allure » / « tranquillement » (double ralentissement, remarque de ChatGPT) = passer du pas de géant au pas (Prélude : « mon quatrième ralentit le rythme »).
+- Chaîne complète pour 8 km : ralentir (80 → 8,0 par le séparateur) ; à l'équerre (ex-quadra, annoncé par « cinquantaine ») ; depuis le soleil ; 3 pas = 24 km → l'Arc à 0,28 km. Tous les vers ont un rôle, la cinquantaine en tant que jeu de mots.
+- Acrostiches et dernières lettres des vers (ChatGPT) : rien.
