@@ -1,6 +1,6 @@
 # Le Trésor d'or en Savoie — état au 15 décembre 2026
 
-Chasse Grimoire et Elixir (2021), toujours en cours d'après le site officiel. Carte Michelin 333, 1 cm = 1,5 km. Seul support : le PDF du livre (pas de livre papier), copié dans `sources/livre_savoie.pdf` (non versionné) ; la transcription `sources/livre_savoie.txt` a été vérifiée mot à mot. Les dix dessins sont dans `sources/visuels/` : ne plus les redemander.
+Chasse Grimoire et Elixir (2021), toujours en cours d'après le site officiel (vérifié le 15 déc. 2026 : accueil « Chasse en cours », boutique « non élucidée à ce jour » ; aucune solution publiée). Carte Michelin 333, 1 cm = 1,5 km. Seul support : le PDF du livre (pas de livre papier), copié dans `sources/livre_savoie.pdf` (non versionné) ; la transcription `sources/livre_savoie.txt` a été vérifiée mot à mot. Les dix dessins sont dans `sources/visuels/` : ne plus les redemander.
 Détail des recherches : `NOTES.md` (les numéros § y renvoient). Avant d'annoncer une « découverte », chercher dans NOTES.md si elle y est déjà.
 
 ## 1. Règles fixées (ne plus les remettre en cause)
