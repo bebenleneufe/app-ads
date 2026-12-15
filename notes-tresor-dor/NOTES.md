@@ -8232,3 +8232,8 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Château des archevêques-comtes de Tarentaise, bâti face au comte de Savoie (Conflans) : pas une résidence de la Maison de Savoie (Département ; office de tourisme d'Albertville ; Académie de la Val d'Isère 2012, cités). Candidat secondaire.
 - « Donner sa voix » = voter (élection) : aucune élection liée à un château et à Thomas II trouvée. Non résolu.
 - Rappel : l'appartenance des quatre châteaux à la Maison de Savoie est notre hypothèse, pas une exigence de la FAQ (qui dit seulement : même énigme, en Savoie, même nature, châteaux ou ruines).
+
+## §643 — « Dent » et « voix » = voisement d'une dentale (T → D) ? (ChatGPT, 15 déc.) : test
+- Idée : T (dentale sourde) + « voix » (vibration des cordes vocales) = D. « A perdu sa dent » / « lui a donné sa voix » relèveraient d'un même mécanisme phonétique.
+- Test à règle fixée sur les 89 noms de la liste Wikipédia : une seule consonne voisée ou dévoisée (t/d, p/b, c/g, k/g, f/v, s/z), résultat = mot français ou lieu de Savoie (Geonames). Sorties : Boigne → « poigne », la Bâtie → « badie », la Croix → « Groix », Marches → « marchez », Motz → « mots ». Aucune paire de châteaux, aucun sens ; « Thomas » voisé → « Domas » : rien.
+- Conclusion : règle propre et testable, résultat négatif.
