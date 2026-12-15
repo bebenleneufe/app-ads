@@ -7984,3 +7984,9 @@ Bilan : la lecture Saint-Jean obtient un candidat de pantins physiques (demoisel
 - Limites : (1) vocabulaire de service commun à tout le réseau Chappe, pas un lieu ; « pars de » demande un point de départ ; (2) aucun des signaux du tableau n'a la forme des bras des pantins du visuel (barre avec un bout vers le bas et l'autre en oblique vers le haut, en miroir) ; la lecture des deux figures comme signaux numérotés est au §525.
 - Lecture : renforce le thème Chappe pour la strophe 2 (Modane, et en partie Saint-Jean), sans localiser. Modane ≈ 35 %.
 - Écartés : « signal n° 50 » pour la cinquantaine (pas de mécanisme) ; « 50 % de 80 → 4 km » (pas de 4 km déjà écarté, §577).
+
+## §605 — Pas de 7,8 km (78 → 7,8) et « cinquantaine de millimètres » (ChatGPT, 15 déc.) : écartés
+- **IS 10** (texte exact) : « Dans la troisième, **en partant du pas de géant**, détermine la mesure du pas. » Le point de départ est le pas de géant (80), pas le PETIT pas de géant (78) ; l'IS distingue explicitement les deux.
+- **FAQ** (ligne 237-238) : la mesure est en kilomètres ; un joueur avec une autre carte, à une autre échelle, doit trouver les mêmes mesures → une « cinquantaine de millimètres » propre à l'échelle 1/150 000 est exclue.
+- Géométrie : depuis le soleil, à l'équerre, l'Arc est à 24,6 km (calcul ; 24,75 km à la règle, 16,5 cm). 3 × 7,8 = 23,4 km tombe **1,2 km avant** l'Arc, contre 0,6 km avec 8 km : le résidu augmente.
+- Sans effet discriminant : Miolans reste dans l'interligne du mi pour tout pas > 5,1 km ; Saint-Jean-d'Arvey (15,8 km de Grésy) est à 2,02 pas de 7,8 km comme à 1,97 pas de 8 km.
