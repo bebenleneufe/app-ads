@@ -8031,3 +8031,8 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - **Salutation au soleil** : visibilité de la Grande Casse depuis le Bois de Retiède (1 379 m, 71,7 km) calculée avec l'altimétrie IGN (201 points, réfraction 0,13) : **cachée** par la crête du Revard (1 753 m à 5 km), 226 m sous la ligne de visée.
 - Étymologie de « Retiède » : non établie (une eau « tiède », source karstique qui ne gèle pas, serait plausible, non vérifiée).
 - Statut : meilleur candidat pour 8 km (≈ 20 % qu'il soit voulu) ; C non identifié ; Michelin à vérifier.
+
+## §612 — Photo Michelin « Grésy – Aix – Revard » (déjà envoyée plusieurs fois ; enregistrée : michelin_gresy_aix_revard.jpg)
+- **« Retiède » n'est pas imprimé.** Sur le rebord du Revard sont imprimés : Le Revard 1537, cotes 1491, **1379**, 1523, 1413, 1558, 1547 ; Clarafond, Sérarges, Méry, La Féclaz, Passage du Croc, Pragondran, Les Mentens, Fresenex ; « Mont Revard » en grand.
+- La cote **1379** imprimée au SSE de Grésy, à droite de Sérarges, est à l'altitude du Bois de Retiède (IGN 1 379 m au point BD TOPO ; poteaux OSM « Retiède » 1 377 m, « Bois de Retiède » 1 383 m, à 7,4-7,7 km de Grésy, cap 147-149°). Identité non établie (la photo, prise en biais, ne permet pas de mesurer).
+- Erreur de méthode de ma part : avoir redemandé une vue de cette zone au lieu de relire la photo. Règle ajoutée dans ETAT.md.
