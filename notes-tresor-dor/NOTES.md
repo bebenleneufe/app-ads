@@ -8345,3 +8345,9 @@ Demi-couplets (4 vers) et énigme dont ils font écho (lecture qualitative) :
 | 5a « mon but unique… le tour du monde… triompher » | Droit au but / Inventa |
 | 5b « …la Terre doit être libre pour tous » | En pleine terre |
 - Ni l'ordre du livre (En pleine terre, Des paroles en l'air, Droit au but, Inventa…) ni l'ordre de résolution (Prélude, Inventa, Feu…) ne se retrouvent : seul le 1ᵉʳ demi-couplet tombe sur la 1ʳᵉ énigme du livre. Les échos sont dispersés ; En pleine terre reçoit trois demi-couplets. **Pas de correspondance ordonnée.** L'hymne reste une source d'inspiration, pas une clé de découpage démontrée.
+
+## §660 — « Le premier pas » (couplet 4) et Charles-Albert (ChatGPT, 15 déc.)
+- Faits historiques (connus) : Charles-Albert accorde le Statut (constitution) de 1848, que l'hymne célèbre (« La Liberté », créée le 11 mai 1856 à la fête du Statut) ; il engage en 1848 la **première guerre d'indépendance italienne** → « J'ai déjà fait pour ton indépendance / Le premier pas » (couplet 4).
+- **À l'Esseillon** (lecture Modane), un des cinq ouvrages s'appelle **fort Charles-Albert** (le seul jamais achevé : il n'en reste que des traces). Victor-Emmanuel Iᵉʳ et Charles-Albert sont donc tous deux « inscrits » à l'Esseillon, avec la famille (« son illustre maison » = Maison de Savoie). « Ici le premier [pas] a laissé sa trace » pourrait viser le fort inachevé de Charles-Albert ; « Tu le trouveras et ne le quitteras pas, lui et son illustre maison » = les forts aux noms de la famille.
+- Les trois lectures (Victor-Emmanuel Iᵉʳ, Charles-Albert, « PAS » codé) pointent toutes vers l'Esseillon dans la lecture Modane. Ne départage pas 8 / 10 km (l'Esseillon n'existe que dans la lecture Modane, 8 km).
+- À vérifier : le fort Charles-Albert est-il imprimé ou visible (Michelin : seul « Fort L'Esseillon ★★ ») ; date et état exact.
