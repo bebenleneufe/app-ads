@@ -8191,3 +8191,9 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Les deux pantins = **deux signaux Chappe déjà décodés** (§… ligne ≈ 1748, confirmé par l'utilisateur le 8 déc.) : **29-92** (« publier / publication ») et **30-73** (« général en chef ») ; lus dans l'autre sens (« la petite ou la grande » traverse) : 92-29 « charroi », 73-30 « exemplaire » ; 29,92 et 30,73 sont aussi des hauteurs de mercure en pouces (760 mm et 780,5 mm, ≈ 78 cm de mercure, §… ligne ≈ 1810). Usage non trouvé.
 - Pentagramme comme rapporteur (36°, 72°, 108°, 144°) : aucun angle des constructions n'y correspond (d'accord).
 - A, B, X alignés (FAQ) : contrainte officielle, d'accord qu'elle prime sur le centrage musical (hypothèse).
+
+## §636 — Énigme 5 dans la lecture Modane : Napoléon Iᵉʳ ou Victor-Emmanuel Iᵉʳ ? (ChatGPT, 15 déc.)
+- Proposition : « le premier » = **Napoléon Iᵉʳ** (ligne Chappe Lyon – Turin ordonnée en 1805, poste du Plan de l'Ours 1806 ; « général en chef » = un des deux signaux des pantins ; « maître absolu » = l'empereur ; « illustre maison » = les Bonaparte). Autre « trace » de Napoléon tout près : la route du Mont-Cenis (1803-1811).
+- Objection : l'énigme suivante (« Du blanc au vert ») et les quatre châteaux renvoient à la **Maison de Savoie** (Humbert aux Blanches-Mains → Amédée VI le Comte Vert), pas aux Bonaparte.
+- Candidat déjà noté qui réunit les deux (§532, §563) : **Victor-Emmanuel Iᵉʳ**, roi de Sardaigne (« le premier » = Iᵉʳ), qui a laissé sa trace à **l'Esseillon** (fort Victor-Emmanuel, 1817-1834, à ≈ 2 km de l'arrivée Modane, forts aux noms de sa famille : Marie-Thérèse, Charles-Félix, Charles-Albert, Marie-Christine) ; « son illustre maison » = la Maison de Savoie → enchaîne sur Du blanc au vert. Réserve : forts du XIXᵉ s. ; la FAQ exclut les forts pour les quatre châteaux de l'énigme 6, pas pour l'énigme 5.
+- BONAPARTE = 9 lettres = 9 positions de la portée : numérologie, non retenue.
