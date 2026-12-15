@@ -8058,3 +8058,16 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
   4. Retiède est à 0,6 km de la droite, hors tolérance.
 - Comparaison : Le Sire est imprimé, trouvé par un balayage à critères fixés, et répond à deux vers (extrêmes ré + si, « Sire » au soleil).
 - Estimation : Callets – Retiède ≈ 5 %. Pour 8 km, En pleine terre reste sans solution. Règle ajoutée : un lieu non imprimé sur la Michelin ne peut pas être une étape de la construction, sauf preuve forte.
+
+## §616 — Quatre châteaux projetés sur la portée (proposition de ChatGPT, 15 déc.)
+- « Note de départ : Do (C) » des Allobroges en fa majeur : déjà noté (§89, 7 déc.). Projection de châteaux sur la portée : déjà tentée (ligne ≈ 2781, aucun air reconnu). Refait ici pour le quadruplet de la charade.
+- Convention : flèche = ligne du haut (fa), une note par demi-interligne, côté SO. Distance à la flèche et note (écart au centre, en demi-interlignes) :
+| Château | Distance | Pas 8 km | Pas 10 km |
+|---|---|---|---|
+| Montmélian | 17,9 km | si (+0,47, limite do) | si (−0,43, limite do) |
+| Charbonnières (ruines) | 4,8 km | mi (+0,21) | **mi (−0,03)** |
+| Thomas II (Le Bourget) | 9,4 km | ré (+0,34) | ré (−0,13) |
+| Château des ducs (Chambéry) | 15,9 km | si (−0,02) | do (+0,18) |
+| Miolans (contrôle IS 14) | 5,1 km | mi (+0,28) | **mi (+0,02)** |
+- Ordre de la charade (dent, MIEN, prénom, voix) : pas 10 → (si/do) – **mi** – ré – do ; pas 8 → (si/do) – mi – ré – si. Avec 10 km, les châteaux tombent nettement plus près du centre des notes (écarts 0,02-0,18 sauf Montmélian) ; « le MIEN » = Charbonnières, pile sur le mi, comme Miolans. Aucun air reconnu (Allobroges : début sol-mi en do, §2212).
+- Réserves : quadruplet non démontré ; Montmélian à la limite ; lecture trouvée en la cherchant. Point modeste pour le pas de 10 km (déjà vu au §535 : « 10 km range mieux »).
