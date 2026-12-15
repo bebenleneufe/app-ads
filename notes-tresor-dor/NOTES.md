@@ -8298,3 +8298,8 @@ Vérifié dans NOTES.md avant de proposer (grep). Pistes nouvelles :
 2. **Les séparateurs imprimés sur la Michelin elle-même** : les distances partielles rouges entre repères (« 8,5 », « 4,5 », « 3,5 », « 7,5 »…) ont une virgule. « Déplace le séparateur » pourrait viser ces nombres (cumul de 50 km de route ?). Jamais testé ; contraire à la logique de traits droits entre points (FAQ) ; faible.
 3. **Résolution à l'aveugle de Droit au but et de la super solution** (méthode du §577, jamais appliquée à la fin). Seule méthode non encore employée sur cette partie.
 Déjà notés (non nouveaux) : hymne et « Je te salue » ↔ « salutation » (§90, §2312), palindrome sol-mi-sol-do-si-do-sol-mi-sol (ligne ≈ 4517), symbole ‿ = liaison musicale (ligne ≈ 3427), « pas » romain (gradus = demi-passus, ligne ≈ 6290).
+
+## §654 — « De C » = « Dessaix » ? (idée de l'utilisateur, 15 déc.)
+- « De C » se prononce presque comme **Dessaix** (Joseph Dessaix, auteur des paroles du Chant des Allobroges ; partition « J. Desaix », §92). L'énigme commence par « De C » et finit par « jusqu'à l'hymne retentissant » : l'auteur de l'hymne au début, l'hymne à la fin. S'ajoute aux autres sens de C (do, « note de départ : Do (C) » de la partition, §89).
+- Aucun lieu « Dessaix / Desaix » en Savoie (Geonames, BD TOPO). Or la FAQ fait de C un lieu (aligné avec la trière et les extrêmes). Lieu lié à Dessaix en Savoie : le théâtre de Chambéry, où l'hymne fut chanté pour la première fois (11 mai 1856) → Chambéry (initiale C) ; mais Chambéry – Grésy = 17,3 km et son milieu (Méry) est à 0,77 km (§586).
+- Statut : jeu de mots plausible qui renforce « hymne = Allobroges » ; ne localise pas C.
