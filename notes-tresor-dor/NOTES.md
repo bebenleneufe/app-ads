@@ -8100,3 +8100,16 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - Distance des télégraphes aux points de la cinquantaine (km 50 à 59,9 de la flèche) : Plan de l'Ours 35,6 → 29,6 km ; Courberon 36,2 → 28,8 km ; Mollard Fleury 36,0 → 27,8 km. Chacun est donc à exactement 30 km (3 pas de 10 km) d'un point de la cinquantaine : km 59,0 (Plan de l'Ours, angle 58° avec la flèche), km 58,1 (Courberon, 47°), km 57,1 (Mollard Fleury, 39°).
 - Cela ne prouve rien : tout lieu situé entre 28 et 36 km de la flèche dans ce secteur a « son » point de départ dans la cinquantaine ; et l'angle (39-58°) n'est expliqué par aucun vers. Sans contrainte indépendante sur l'angle, la construction est libre.
 - Rappel : l'IS 14 (Miolans = mi) est satisfaite par 8 km comme par 10 km dans notre convention ; seul le centrage (écart à la note) favorise 10 km (§616-617).
+
+## §622 — Test de l'angle de 45° (fixé avant calcul, proposition de ChatGPT, 15 déc.)
+Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (vers l'avant ou l'arrière) ou 90°. Distance du point d'arrivée à l'Arc (tracé OSM) et au télégraphe le plus proche :
+| Départ | Pas | Angle | Arc | Télégraphe |
+|---|---|---|---|---|
+| soleil | 8 | 45° avant / arrière | 9,8 / 13,4 km | 14-16 km |
+| soleil | 8 | **90°** | **0,28 km** | Courberon 2,9 km |
+| soleil | 10 | 45° / 90° | 15,8 / 8,6 / 3,2 km | ≥ 5,7 km |
+| km 50 | 8 | 45° / 90° | 11,6 / 5,6 / 2,6 km | — |
+| km 50 | 10 | 45° avant / arrière / 90° | 5,6 / 10,4 / 1,3 km | Plan de l'Ours 5,6 km (45° avant) |
+- **45° échoue partout** (Arc à plus de 5 km). Écarté.
+- Seule construction qui tombe sur l'Arc dans la tolérance : **soleil, pas de 8 km, équerre** (0,28 km avec ce tracé de l'Arc ; 0,6 km au §527 avec un autre point de référence), avec Courberon à 2,9 km.
+- « Pars de la petite ou de la grande » : candidats déjà examinés : Petite / Grande Ourse → Plan de l'Ours (§563) ; Petite / Grande Turra (poste Chappe de Termignon) et Glière, non imprimées (§524-525) ; petite / grande randonnée (§526) ; petite / grande activité du code Chappe (§604). Aucune paire imprimée près des télégraphes.
