@@ -8215,3 +8215,10 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Résultats : aucun nom ne contient « dent ». Retrait d'une dentale : **la Bâtie → « baie »** (château de la Bâtie, dit Bâtie d'Arvey, à Barby, 45,5794 / 5,9841, MH 1972, privé) ; le Bourget → « bourge », la Forest → « fores », Villard → « villar », Montfort → « monfort » (pas des mots usuels). Seul « baie » est un vrai mot.
 - La Bâtie (Barby) : km 10,7 de la flèche, 12,3 km au SO → ré avec 10 km, do avec 8 km. Pas sur la flèche (le fa de la descente supposée). « Baie » ↔ baie de Grésine (près de Grésy) ? rapprochement libre.
 - Statut : rien de probant (≈ 5 %). Dents associées par voisinage (Dent de l'Arclusaz / Miolans ; Dent du Chat / Thomas II) : ne justifient pas « perdu ».
+
+## §640 — Premier château : châteaux ayant perdu leur donjon (ChatGPT, 15 déc.)
+- Briançon (La Léchère : démantelé 1600, détruit 1690 ; acquis par Charles Iᵉʳ en 1486) — c'est le château **sur la flèche, à la cinquantaine** (voisin de Petit-Cœur) ; mais l'utilisateur ne voit aucun château imprimé près de Petit-Cœur (§619) → probablement absent de la Michelin.
+- Montmélian (démantelé 1705, grand donjon disparu ; résidence des comtes) : bonne lecture de « a perdu sa dent » (citadelle rasée par Louis XIV) ; objection : forteresse (FAQ : pas de forts parmi les quatre châteaux ?) et position si/do.
+- Charbonnières (détruit) ; Pomboz (donjon diminué d'un étage).
+- Fait retenu : les premiers comtes ont délaissé **Charbonnières pour Montmélian puis Chambéry** (Département de la Savoie) → trois candidats dans une même succession des centres du pouvoir, indépendamment du pas.
+- « Dent » = croche : non retenu (la croche est une valeur de note, pas une dent).
