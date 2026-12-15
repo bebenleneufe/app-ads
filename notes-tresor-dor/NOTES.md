@@ -8227,3 +8227,8 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Filtre historique (SSHA, cité) : résidences comtales majeures en Savoie : Montmélian (premier château « Pierre-Forte », XIᵉ s.), Chambéry, Le Bourget (Thomas II) ; + Charbonnières (premiers comtes). Montmélian château médiéval avant d'être citadelle : recevable malgré la FAQ sur les forts.
 - Contrainte grammaticale : « lui » renvoie probablement à « mon troisième » (le prénom, Thomas) ou à « mon tout ». À chercher : un château (ou lieu) qui a « donné sa voix » à un Thomas. Fait connu : Thomas Iᵉʳ achète Chambéry en 1232 et lui accorde une charte de franchises (sens inverse : le comte donne des droits à la ville). Ambiguïté Thomas Iᵉʳ / Thomas II non levée.
 - Pistes anciennes pour la « voix » : Chantemerle (La Bâthie, « le merle qui chante », ligne ≈ 615) — **château de Chantemerle** figure dans la liste Wikipédia des châteaux de Savoie ; « donner le la » ; Aigueblanche (« voix blanche »), Doucy, Aiton (ligne ≈ 1232) ; émetteurs (Mont Chaffaron, Signal du Mont du Chat).
+
+## §642 — Chantemerle (ChatGPT, 15 déc.)
+- Château des archevêques-comtes de Tarentaise, bâti face au comte de Savoie (Conflans) : pas une résidence de la Maison de Savoie (Département ; office de tourisme d'Albertville ; Académie de la Val d'Isère 2012, cités). Candidat secondaire.
+- « Donner sa voix » = voter (élection) : aucune élection liée à un château et à Thomas II trouvée. Non résolu.
+- Rappel : l'appartenance des quatre châteaux à la Maison de Savoie est notre hypothèse, pas une exigence de la FAQ (qui dit seulement : même énigme, en Savoie, même nature, châteaux ou ruines).
