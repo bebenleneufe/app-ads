@@ -8209,3 +8209,9 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Les Marmottes de Savoie (cité) : listes séparées des comtes et des ducs ; **Amédée VIII y figure deux fois** (dernier comte, premier duc, 1416). En comptant les entrées : Victor-Emmanuel Iᵉʳ = **38**, Charles-Félix = 39. Explique le décompte de l'utilisateur (§19).
 - Conclusion (d'accord) : « 38 » désigne Charles-Félix (personnes) ou Victor-Emmanuel Iᵉʳ (entrées) ; choisir le décompte selon la lecture voulue serait de l'autovalidation. Victor-Emmanuel Iᵉʳ reste le candidat de la lecture Modane pour sa cohérence (Esseillon, sa famille), sans que le rang serve de preuve. Si l'auteur a compté les personnes, 38 = Charles-Félix → Hautecombe.
 - Thomas II : branche latérale non numérotée (mémoire des Guides du patrimoine, 2012-2014, cité) : appartient à la dynastie sans être souverain de Savoie.
+
+## §639 — « Mon premier a perdu sa dent » : test à règle fixée sur la liste Wikipédia des châteaux de Savoie (15 déc.)
+- Liste « Châteaux de la Savoie » (Wikipédia, 89 châteaux, maisons fortes et tours). Règle fixée avant : le nom contient « dent », ou devient un mot français en retirant une seule consonne dentale (D ou T).
+- Résultats : aucun nom ne contient « dent ». Retrait d'une dentale : **la Bâtie → « baie »** (château de la Bâtie, dit Bâtie d'Arvey, à Barby, 45,5794 / 5,9841, MH 1972, privé) ; le Bourget → « bourge », la Forest → « fores », Villard → « villar », Montfort → « monfort » (pas des mots usuels). Seul « baie » est un vrai mot.
+- La Bâtie (Barby) : km 10,7 de la flèche, 12,3 km au SO → ré avec 10 km, do avec 8 km. Pas sur la flèche (le fa de la descente supposée). « Baie » ↔ baie de Grésine (près de Grésy) ? rapprochement libre.
+- Statut : rien de probant (≈ 5 %). Dents associées par voisinage (Dent de l'Arclusaz / Miolans ; Dent du Chat / Thomas II) : ne justifient pas « perdu ».
