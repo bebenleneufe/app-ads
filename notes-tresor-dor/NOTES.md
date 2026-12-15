@@ -8417,3 +8417,25 @@ Nouveau :
 - **ANFR (observatoire 2G-5G)** : un **nouveau support de 26,9 m** (sup_id 2681262, ≈ 45,6189 / 5,6875, coordonnées arrondies à ≈ 30 m) est mis en service le 30/09/2022 (SFR y migre depuis l'ancien support de 9 m n° 38339, puis Orange et Bouygues fin 2022). Il y a donc eu un **chantier sur le site entre mai 2021 et septembre 2022**, après l'enfouissement. Avant 2021, seuls des ajouts d'émetteurs sur des supports existants (2013-2019 ; Free 5G 05/2021).
 - Conclusion : **impossible d'attester la présence de la borne en 2021** avec les sources publiques ; le chantier de 2021-2022 donne une cause plausible à une disparition postérieure à la publication, sans la prouver (la borne est à ≈ 40-50 m du pied des pylônes). Probabilité « présente en mai 2021 » ≈ 60 % (inchangée).
 - Rappel : l'autre hypothèse « rocher voisin du transformateur » a déjà été écartée par l'observation de l'utilisateur (pas de rocher à l'entrée du bosquet, §665) ; les deux hypothèses ne sont pas à égalité.
+
+## §670 — Remise à l'épreuve de la fin « n' – un – maître » (15 déc.)
+Origine des trois mots (13ᵉ depuis la fin, recomptés) :
+- **n'** ← Poursuis : « Mais **n'**abandonne pas / Des indices tu trouveras / Qui te montreront la bonne voie. »
+- **un** ← Du blanc au vert : « Trace **un** rai vers l'ombre / Et, un jour viendra, / Où tout s'éclaircira. »
+- **maître** ← Pas à pas : « Mais garde le contrôle, sois le **maître** absolu / Et n'oublie pas / Ce que tu es venu faire là. »
+
+Précédent de Haute-Savoie (41ᵉ mot) : la = là, Part = pars, **mettre = mètres** (singulier → pluriel), À, **l'** (élision gardée telle quelle et soudée au mot suivant : « à l'est »). L'auteur prend des libertés d'orthographe et de nombre, mais il n'abrège jamais en une lettre.
+FAQ : boussole « nécessaire à l'étape ultime » ; outil de mesure « préférable » seulement ; **« il n'y a aucune mesure à réaliser sur les illustrations des énigmes »** (ce qui condamne aussi la lecture « plan schématique » du §668).
+
+Lectures possibles de la fin :
+| lecture | pour | contre | ≈ |
+|---|---|---|---|
+| « N(ord), un mètre » | une boussole est graduée « N » ; donne direction + distance, ce que la FAQ annonce | seul mot lu comme une lettre ; HS n'abrège jamais | 40 % |
+| élision gardée comme « l'est » : « n'un » = un mot sonore (« nain », « nun ») | même procédé qu'en HS | aucun sens | 3 % |
+| « n' » = négation : « (…) n'(est qu'à) un mètre » | français, sans lettre isolée | pas de direction : la boussole « nécessaire » doit alors servir avant (« quatre tracent le chemin » = une visée ?) | 15 % |
+| « un maître » au sens propre (arbre, poteau, repère « maître ») | lecture directe | plus aucune distance dans la ligne, alors que l'outil de mesure est « préférable » | 10 % |
+| distance « un mètre » comptée depuis un autre point que le rocher (fin du chemin tracé par les quatre) | « rocher » n'est pas forcément le point de départ | invérifiable sans repère | 10 % |
+| la ligne n'est pas la super solution (rang 13 non prouvé) | §6420 : un balayage produit une ligne comparable une fois sur trois | « un maître » est la seule paire qui pèse | reste |
+
+Remarque sur la FAQ : boussole « nécessaire » mais mesure seulement « préférable ». Pour un décalage d'un mètre, la boussole serait presque superflue. Cela suggère que la direction pèse plus que la distance : une visée plus longue (vers un repère, ou entre deux repères) suivie d'une petite distance. C'est la seule contrainte objective pour départager les lectures ; elle ne désigne aucun objet.
+Déjà fait : lecture à l'aveugle (§2786 : un relecteur sans notre phrase retrouve « N, un mètre ») ; objection « n' » (§229 : nord 45 %, est 25 %, autre 30 %).
