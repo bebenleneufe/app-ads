@@ -8197,3 +8197,9 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Objection : l'énigme suivante (« Du blanc au vert ») et les quatre châteaux renvoient à la **Maison de Savoie** (Humbert aux Blanches-Mains → Amédée VI le Comte Vert), pas aux Bonaparte.
 - Candidat déjà noté qui réunit les deux (§532, §563) : **Victor-Emmanuel Iᵉʳ**, roi de Sardaigne (« le premier » = Iᵉʳ), qui a laissé sa trace à **l'Esseillon** (fort Victor-Emmanuel, 1817-1834, à ≈ 2 km de l'arrivée Modane, forts aux noms de sa famille : Marie-Thérèse, Charles-Félix, Charles-Albert, Marie-Christine) ; « son illustre maison » = la Maison de Savoie → enchaîne sur Du blanc au vert. Réserve : forts du XIXᵉ s. ; la FAQ exclut les forts pour les quatre châteaux de l'énigme 6, pas pour l'énigme 5.
 - BONAPARTE = 9 lettres = 9 positions de la portée : numérologie, non retenue.
+
+## §637 — Le rang 38 dans la Maison de Savoie : ambigu
+- Décompte classique (comtes, ducs, rois de Sardaigne, depuis Humbert Iᵉʳ) : 1 Humbert Iᵉʳ … 17 Amédée VI le Comte Vert … 33 Victor-Amédée II, 34 Charles-Emmanuel III, 35 Victor-Amédée III, 36 Charles-Emmanuel IV, **37 Victor-Emmanuel Iᵉʳ, 38 Charles-Félix** (§18).
+- L'utilisateur avait compté Victor-Emmanuel Iᵉʳ au 38ᵉ rang (§19) : l'écart d'un rang dépend des souverains inclus (successions contestées, Charles-Jean-Amédée, etc.). Non tranché.
+- Si 38 = Charles-Félix : il a restauré l'abbaye de Hautecombe (1824) et y est enterré, nécropole de la Maison de Savoie (ancienne lecture §18) ; Hautecombe est sur la flèche prolongée derrière Grésy. Si 38 = Victor-Emmanuel Iᵉʳ : Esseillon (lecture Modane, §636).
+- « Trente-huit » est un choix délibéré (le vocabulaire de 1854 contient les prénoms dynastiques, §19). Le rang est donc un indice précis, mais le décompte doit être fixé sur une source.
