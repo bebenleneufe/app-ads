@@ -8261,3 +8261,9 @@ Critère : expliquer « cinquantaine » ET « séparateur » dans une même cha�
 2. **10 km** : km 50 (cinquantaine) ; reste 30 km ; « en trois pas » → 10 km. Le séparateur (30 → 3,0) ne sert qu'à répéter « trois » ; l'arrivée à 30 km tombe 1,3 km à côté de l'Arc (Saint-Jean).
 3. **Barre de mesure** (§629) : séparateur = barre posée au km 50 ; ex-quadra = le long de la barre (perpendiculaire) ; trois pas jusqu'à l'Arc. Calcul : la perpendiculaire du km 50 coupe l'Arc à **26,8-26,9 km** → pas = **≈ 8,95 km** (≈ 9 km). Explique cinquantaine, séparateur, ex-quadra et trois pas, mais le pas ne vient plus de 80 (IS 10 : « en partant du pas de géant ») et 9 km n'a pas de dérivation (§520 : ≈ 12 %). L'Arc croise les perpendiculaires des km 50-55 entre 26,8 et 30,2 km.
 - Aucune des trois ne satisfait tout : 1 néglige la cinquantaine, 2 rend le séparateur décoratif et manque l'Arc, 3 contredit l'IS 10.
+
+## §648 — « Déplace le séparateur » : un séparateur déjà présent avant Pas à pas ? (ChatGPT, 15 déc.)
+- Remarque juste : « déplace » suppose un séparateur existant ; poser une barre au km 50 (§629, §647) l'introduit au lieu de le déplacer.
+- Séparateurs imprimés avant Pas à pas (ordre IS 15) : Inventa « 4.5.6. » ; Le feu sous la glace « −25.33.43.21.52.25 » et l'erratum « 21.53 » ; IS 4 « 12.10.1492 ». Déplacements possibles : 4.5.6 → 45.6 / 4.56 ; 21.53 → 2.153 / 215.3 ; aucun ne donne 8 ou 10 sans autre opération. Le seul nombre « à séparateur » lié au pas reste le pas de géant lui-même (80 → 8,0), où la virgule est implicite.
+- Les deux signaux des pantins (29.92 et 30.73, notés avec un point dans nos notes) ne sont pas imprimés en chiffres dans le livre (lecture du dessin) ; remarque seulement : ils encadrent 30 (= 3 pas de 10 km), lu « trois » en déplaçant le point (2,992 et 3,073, ligne ≈ 6701).
+- Séparateur sexagésimal (80′ = 1°20′, 0,8° = 48′) : rien (d'accord).
