@@ -8462,3 +8462,11 @@ Choix indépendants de l'extraction, et ce qui a déjà été testé au rang 13 
 - **découpage** : 21.53 = un mot (« toi ») ou deux (« au »), sans compter (« Réchauffe ») (§599) ; « Tu » du message en clair (§203) ; « n' » compté à part (précédent HS « l' ») ;
 - **reconstruction phonétique** : §670.
 Conclusion : la possibilité « bon rang, mauvais ordre » est couverte pour les ordres naturels. Rien de nouveau à tester sans critère extérieur. Super solution maintenue à ≈ 40-50 %, incertitude acceptée.
+
+## §674 — Autres lieux de discussion de la chasse (15 déc.)
+- Site officiel (15/12/2026) : Savoie « Chasse en cours », « non élucidée à ce jour » ; aucune solution publiée.
+- Ultima Forsan (zarquos.net) : seul forum actif connu ; déjà exploité via les archives Wayback fournies par l'utilisateur (§119-133). Aujourd'hui, la rubrique « Trésor d'Or » (forumdisplay fid=179) répond « Forum invalide » et les fils sont fermés aux visiteurs (« Le sujet demandé n'existe pas »).
+- Fils repérés par la recherche web et absents de nos notes : « Les Tracés sur La Carte » (tid 2312 ; Wayback 12/09/2024, archive 07/10/2024), « IS #5 » (tid 2339 ; Wayback 08/05/2026), « Les solutions de Zarquos » (tid 2446) et « Les solutions de Ripeer » (tid 2449 ; titres liés à la Haute-Savoie d'après l'extrait). web.archive.org injoignable depuis ce conteneur (tunnel fermé) : non lus.
+- Presse : Savoie News 10/08/2022 (« le trésor dort toujours », « moins d'un millier » de chercheurs pour les deux chasses) ; Ballad et vous 06/04/2023 (l'auteur : « La quête en Savoie est difficile… j'ai hâte de découvrir le premier gagnant ») ; Savoie News 13/04/2023 (titre « Savoie » mais article sur la Haute-Savoie) ; ChAT 12/03/2021 (annonce) ; BlackTiger (non daté, « plus de 2 ans après » : « la chasse semble définitivement au point mort »).
+- Page Avis du site officiel : commentaires non datés, sans contenu utile sur la Savoie.
+- Facebook : page officielle « Le Trésor d'or » (lien en pied de page du site), non lisible sans compte. Aucun groupe Facebook, Discord ou Reddit consacré à la chasse trouvé. Forum généraliste chasses-au-tresor.club : rien de confirmé.
