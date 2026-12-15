@@ -8329,3 +8329,19 @@ Déjà notés (non nouveaux) : hymne et « Je te salue » ↔ « salutation » (
   - 5 : « Chez les humains, toujours, je fais ma ronde / **Mon but unique** est de tous les unir. / J'espère bien faire **le tour du monde** / Et triompher dans un prompt avenir. / Je veux raser ces murailles altières… / **La Terre** doit être libre pour tous. »
 - Échos nouveaux : « le premier pas » ↔ énigme 5 « Ici le premier a laissé sa trace » (et les longueurs de lignes du code qui épellent **PAS**, §545 : « Ici le premier PAS ») ; « arc-en-ciel » ↔ « retrouve ton arc » ; « mon but unique » ↔ « Droit au but » ; « le tour du monde » ↔ Inventa (« Pour un tour du monde ») ; « la Terre » ↔ « En pleine terre » ; « je triompherai / triompher » ↔ « les quatre victoires ». Accumulation notable : l'hymne (version Desaix, 5 couplets) paraît être un texte source de l'auteur.
 - Test mélodique (ChatGPT) : fa-mi-ré-do présent 4 fois, fa-mi-ré-si jamais. Non discriminant : une descente de quatre notes conjointes est banale dans une mélodie en do, alors que fa-mi-ré-si saute une note ; le test favorise d'avance la séquence conjointe.
+
+## §659 — Correspondance ordonnée entre les 10 demi-couplets des Allobroges (version Desaix) et les 10 énigmes ? (ChatGPT, 15 déc.)
+Demi-couplets (4 vers) et énigme dont ils font écho (lecture qualitative) :
+| Demi-couplet | Écho principal |
+|---|---|
+| 1a « Je te salue, ô terre… » | En pleine terre (salutation, terre) |
+| 1b « …j'ai laissé l'espérance / …je m'arrête chez vous » | Jeu (espoir) / Droit au but (« s'arrête ») |
+| 2a « cri d'appel… Sourds à ma voix » | Des paroles en l'air / Du blanc au vert (voix) |
+| 2b « je m'avance à grands pas » | Pas à pas / Inventa (pas de géant) |
+| 3a « je triompherai » | En pleine terre (victoires) |
+| 3b « jour de délivrance… rayon d'espérance » | Du blanc au vert (« un jour viendra », rai) |
+| 4a « mon arc-en-ciel… le premier pas » | Pas à pas (arc) / Des paroles en l'air (le premier) |
+| 4b « Écoute bien… grands mots de tes pères » | Jeu (l'oreille) |
+| 5a « mon but unique… le tour du monde… triompher » | Droit au but / Inventa |
+| 5b « …la Terre doit être libre pour tous » | En pleine terre |
+- Ni l'ordre du livre (En pleine terre, Des paroles en l'air, Droit au but, Inventa…) ni l'ordre de résolution (Prélude, Inventa, Feu…) ne se retrouvent : seul le 1ᵉʳ demi-couplet tombe sur la 1ʳᵉ énigme du livre. Les échos sont dispersés ; En pleine terre reçoit trois demi-couplets. **Pas de correspondance ordonnée.** L'hymne reste une source d'inspiration, pas une clé de découpage démontrée.
