@@ -8131,3 +8131,9 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
 - Objection topographique : parking des barrages ≈ 2 030 m, télégraphe de Courberon 2 002 m → « va au sommet de la colline » depuis les retenues ferait descendre ; l'accès balisé au télégraphe quitte la route des barrages vers le Clotte.
 - Carrières numérotées sur la route des barrages : pas de paire petite / grande.
 - Statut : hypothèse secondaire (≈ 10 %), à vérifier sur une photo de la Michelin (Aussois, Avrieux, barrages).
+
+## §626 — Suite (ChatGPT, 15 déc.)
+- Altitudes (PLU d'Aussois, 2020, cité) : Plan d'Aval 1 947,46 m, Plan d'Amont 2 077,5 m ; Courberon 2 002 m entre les deux → l'objection « descendre » ne vaut que pour Plan d'Amont.
+- « Maître absolu » : JEP 2018 (cité) : poste du Plan de l'Ours construit à la demande de Napoléon Iᵉʳ ; manipulateur commandant régulateur et indicateurs. Deux lectures : le manipulateur, ou Napoléon.
+- **Séparer le pas (8 km) et l'interligne (10 km)** : textes exacts : IS 17 « Dès la troisième énigme, commence à tracer la portée musicale » ; FAQ « la valeur du pas a une importance dans le tracé de la portée ? Oui ». Rien n'écrit « interligne = pas », mais un interligne de 10 km avec un pas de 8 km demanderait un facteur 1,25 sans justification ; « importance » suggère un rapport simple (1, 2 ou ½). Avec pas 8 : interligne 8 → mi à 4 km ; 16 → mi à 8 km ; 4 → mi à 2 km : Miolans (5,1) et Charbonnières (4,8) ne sont centrés dans aucun cas. Séparation non retenue.
+- (80 + 50) ÷ 10 = 13 : écarté (addition contraire à « modère ton allure »).
