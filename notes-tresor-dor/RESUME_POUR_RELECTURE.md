@@ -1,54 +1,66 @@
-# Le Trésor d'or en Savoie — résumé pour relecture extérieure (14 décembre 2026)
+# Le Trésor d'or en Savoie — résumé pour relecture extérieure (mis à jour le 15 décembre 2026)
 
 ## Cadre
-- Chasse au trésor de Grimoire et Elixir (livre de 2021, toujours non résolue). Dix énigmes, puis une « super solution » cachée dans les textes. Coffret enterré à 50 cm, en Savoie, sur un terrain public.
-- Support : carte Michelin 333 (1 cm = 1,5 km). Les mesures se font en km. La FAQ et des indices officiels (IS 1 à 17) existent ; les organisateurs refusent de répondre aux questions.
-- La chasse jumelle du même auteur (Haute-Savoie, 2022) a une solution officielle publiée : elle sert de modèle pour les méthodes de l'auteur (pas fixé par un calcul puis confirmé par une distance, tolérance ≈ 0,1 km sur une distance, ≈ 0,4 km « sur un trait », phrase finale tirée d'un même rang de mot dans chaque énigme).
+- Chasse au trésor de Grimoire et Elixir (livre de mai 2021, toujours non résolue). Dix énigmes, puis une « super solution » cachée dans les textes. Coffret enterré à 50 cm, en Savoie, sur un terrain public.
+- Support : carte Michelin 333 (1 cm = 1,5 km). Mesures en kilomètres (FAQ : un joueur avec une autre carte doit trouver les mêmes mesures). La FAQ et 17 indices officiels (IS) existent ; les organisateurs refusent de répondre aux questions.
+- La chasse jumelle du même auteur (Haute-Savoie, 2022) a une solution officielle publiée. Méthodes de l'auteur : pas fixé par un calcul puis confirmé par une distance entre deux lieux ; tolérance ≈ 0,1 km sur une distance, ≈ 0,4 km « sur un trait » ; rang du mot de la super solution annoncé par une phrase en trop (« Diaphane vaudra 41 ») ; phrase finale = le 41ᵉ mot de chaque énigme, ordre du livre, mots tels qu'imprimés (« l' » compté comme un mot ; une énigme trop courte est simplement sautée).
 - Ordre de résolution (IS 15) : Prélude, Inventa, Le feu sous la glace, Pas à pas, Des paroles en l'air, Du blanc au vert, En pleine terre, Jeu, Poursuis…, Droit au but.
 
-## Ce dont on est sûr (ou presque)
+## Acquis
 | Énigme | Solution | Confiance |
 |---|---|---|
 | Prélude | donne l'ordre des énigmes (L'ÉPERDU = anagramme de PRÉLUDE) | acquis |
-| Inventa | départ à **Grésy-sur-Aix** (premier vapeur des gorges du Sierroz, le *Christophe Collomb*) ; **pas de géant = 80 km** (Mercure : planète, élément, numéro 80 ; IS 5, 8, 10) | solide |
-| Le feu sous la glace | code de l'erratum dans une grille 5 × 5 (NEBRU / LESPA / SENCO / RETES / AILES) : 25.33.43.21.52.25 = **ANTLIA**, 2ᵉ constellation de la liste latine → 80 − 2 = **78 km** (« PETIT pas de géant ») ; **flèche Grésy → Grande Casse** (« le soleil », point culminant de la Savoie), 78,2 km | solide |
-| Jeu | **château de Miolans** : le marquis de Sade y fut enfermé 143 jours (1772-1773) ; l'« oreille percée » est à la fois un château et une note (IS 14) : **Mi**-olans | solide |
-| Poursuis… | **Rochefort** (Avant-Pays savoyard), où Mandrin fut arrêté en 1755 ; hommage = l'étoile à 17 h 55 sur le cadran solaire de l'église Saint-Blaise | solide |
-| Portée (IS 17) | cinq lignes parallèles à la flèche, écart = un pas. Convention retenue : la flèche est la ligne du haut (fa) ; Miolans (≈ 5,1 km de la flèche) tombe dans le premier interligne = **mi**, ce que demande l'IS 14 | assez solide |
+| Inventa | départ à **Grésy-sur-Aix** (premier vapeur des gorges du Sierroz, le *Christophe Collomb* ; « l'embarcation perdue pour toujours ») ; **pas de géant = 80 km** (Mercure : planète, élément, numéro 80 ; IS 5, 8, 10) | solide |
+| Le feu sous la glace | code de l'erratum dans une grille 5 × 5 (NEBRU / LESPA / SENCO / RETES / AILES) : 25.33.43.21.52.25 = **ANTLIA**, 2ᵉ constellation de la liste latine → 80 − 2 = **78 km** (« PETIT pas de géant ») ; **flèche Grésy → Grande Casse** (« le soleil »), 78,2 km. IS 6 « Pour trouver le soleil, fais confiance à Mercure et à Icare » : Mercure donne la distance (78 km), Icare l'altitude (point culminant de la Savoie, IS 16 « au zénith ») : deux méthodes, même sommet | solide |
+| Jeu | **château de Miolans** (Sade enfermé 143 jours, 1772-1773 ; cellules « Petite » et « Grande Espérance ») ; l'« oreille percée » est à la fois un château et une note (IS 14) : **Mi**-olans | solide |
+| Poursuis… | **Rochefort** (Mandrin arrêté au château, nuit du 11 mai 1755) ; l'étoile placée à 17 h 55 sur le cadran solaire de l'église Saint-Blaise, « clin d'œil à l'enlèvement » de Mandrin (plaquette de la communauté de communes, 2012) | solide |
 | Des paroles en l'air | code (vocabulaire Chappe de 1854) décodé : « **Ici le premier a laissé sa trace. Tu le trouveras et ne le quitteras pas, lui et son illustre maison.** » | texte sûr, sens ouvert |
+| Visuel de Pas à pas | deux **télégraphes Chappe** stylisés qui forment deux signaux : **29-92** (« publier ») et **30-73** (« général en chef ») ; lus à l'envers : « charroi », « exemplaire ». Usage inconnu | lecture sûre, sens ouvert |
+| Portée (IS 17 « Dès la troisième énigme, commence à tracer la portée » ; FAQ : « la valeur du pas a une importance dans le tracé ») | lignes parallèles à la flèche ; convention retenue : la flèche est la ligne du haut (fa), une note par demi-interligne ; Miolans (5,1 km de la flèche) tombe dans le 1ᵉʳ interligne = **mi** (IS 14), avec 8 comme avec 10 km | assez solide |
 
-## Le nœud : la valeur du pas et l'énigme 4 « Pas à pas »
+## Le nœud : la valeur du pas (8 ou 10 km) et l'énigme 4 « Pas à pas »
 Texte : « À la cinquantaine, modère ton allure / Déplace le séparateur tranquillement. / File tout droit ex-quadra / Et en trois pas, retrouve ton arc. // Non loin de toi / Les pantins t'attendent. / Pars de la petite ou de la grande / Et va au sommet de la colline. // Admire la vue, profite du paysage / Mais garde le contrôle, sois le maître absolu / Et n'oublie pas / Ce que tu es venu faire là. »
-FAQ : l'arc et les pantins existent physiquement ; la valeur du pas compte pour la portée ; le pas est plus petit que le PETIT pas de géant.
+IS 10 : « Dans la troisième, en partant du pas de géant, détermine la mesure du pas. » FAQ : l'arc et les pantins existent physiquement ; le pas est plus petit que le PETIT pas de géant.
 
-- **Pas de 8 km** (80 → 8,0 en « déplaçant le séparateur », IS 10 « en partant du pas de géant ») ≈ 45 % ; **10 km** ≈ 28 % ; autres (8,5, 9, 4 km) faibles.
-- « ex-quadra » = *exquadra*, latin populaire d'« équerre » : on tourne à angle droit de la flèche.
+Deux calculs du pas :
+- **8 km** : 80 → 8,0 (« déplace le séparateur ») ; simple, mais « à la cinquantaine » ne sert à rien.
+- **10 km** : « à la cinquantaine » = km 50 de la flèche ; il reste 30 km ; 30 → 3,0 = « trois » pas → 10 km. Tout le quatrain sert. Variante musicale : si une mesure musicale vaut un pas (IS 10 : « la mesure du pas »), avec 10 km le km 50 tombe sur une barre de mesure et il reste trois mesures jusqu'au km 80 ; avec 8 km, non.
+- « ex-quadra » = *exquadra*, latin populaire d'« équerre » : à angle droit de la flèche (une barre de mesure est d'ailleurs perpendiculaire à la portée).
 
-Trois lectures concurrentes, aucune complète :
-| Lecture | Construction | Pour | Contre | Confiance |
-|---|---|---|---|---|
-| **Modane** (8 km) | du soleil, à l'équerre côté sud-ouest, 3 × 8 = 24 km → au-dessus de l'Arc, à Modane | **pantins = télégraphes Chappe restaurés** (Plan de l'Ours, Courberon, Mollard Fleury), relais naturel vers le code Chappe de l'énigme 5 ; « petite ou grande [Ourse] » → Plan de l'Ours ; mollard = colline ; Esseillon | « à la cinquantaine » sans rôle ; point d'arrivée 0,6 km avant l'Arc | ≈ 30 % |
-| **Gittaz** (8 km) | km 50 de la flèche, à l'équerre côté **nord-est**, 24 km → **barrage arqué de la Gittaz** à 0,2-0,26 km (mesuré à la règle : exactement 16,0 cm) | meilleure géométrie ; arc physique ; **pantins = rochers « le Bonhomme » et « la femme du Bon-Homme »** au col du Bonhomme, à 5,7 km (Saussure, *Voyages dans les Alpes*, t. II, § 758, 1778 ; *Bains de la Suisse*, 1830) | quatre barrages arqués alignés au même endroit (hasard ≈ 3 %) ; « petite / grande » sans nom imprimé ; colline ? ; énigme 5 faible dans le Beaufortain (château de Beaufort ≈ 15 %) | ≈ 25 % |
-| **Saint-Jean** (10 km) | km 50, à l'équerre côté sud-ouest, 3 × 10 = 30 km → Saint-Jean-de-Maurienne (mesuré 20,0 cm) | énigme 5 : Humbert aux Blanches-Mains (mort à Hermillon, tour du Châtel, cénotaphe à la cathédrale), « illustre maison » = Maison de Savoie ; « Du blanc au vert » = Blanches-Mains → Comte Vert | pas de 10 km mal dérivé ; aucun pantin physique ; résidu ≈ 1 km | ≈ 23 % |
+### Ce qui soutient 8 km : les pantins Chappe (lecture « Modane »)
+- Trois pas de 8 km à l'équerre **depuis le soleil** → au-dessus de l'Arc (0,28 km de la rivière), à Modane. C'est la seule construction testée qui tombe sur l'Arc (45° et autres angles : échec, Arc à plus de 5 km).
+- **Les trois seuls télégraphes Chappe encore debout en Savoie** (restaurés 2010-2018) sont là : Courberon à 2,9 km, Plan de l'Ours à 3,6 km, Mollard Fleury à 7 km. Avant le livre, ils faisaient l'animation « **Écrire dans les airs** » (2019) puis « **L'Art d'écrire dans les airs** » (2020), échanges de messages codés entre les trois postes (programmes des Journées du patrimoine) ↔ titre « Des paroles en l'air » (énigme suivante, en code Chappe).
+- Le tableau des signaux du poste du Plan de l'Ours contient « petite activité / grande activité », « signal d'attente » (« les pantins t'attendent ») ; Aussois (4,4 km) a le plus grand ensemble de gravures rupestres de personnages de Savoie.
+- Faiblesses : « à la cinquantaine » inutilisé ; « la petite ou la grande » non résolu (candidats : Petite / Grande Ourse → Plan de l'Ours ; deux accès au Plan de l'Ours, court par la route de l'Orgère, long par le chemin des Pierres ; retenues de Plan d'Aval / Plan d'Amont ; rien d'imprimé sur la carte).
+
+### Ce qui soutient 10 km
+- **En pleine terre** (voir plus bas) : balayage systématique de tous les pas de 6 à 12 km ; seul le pas de ≈ 10 km donne un milieu « extrêmes mélangés » : Le Sire.
+- **Portée et charade** : avec 10 km, Miolans et Charbonnières tombent pile au centre du mi (100-200 m), Thomas II sur le ré, Chambéry sur le do ; la bande du mi contient exactement les deux châteaux « mi » du livre. Avec 8 km, ils sont décalés de 0,8 à 1,1 km.
+- Faiblesse majeure : **aucun télégraphe debout** à la bonne distance (les télégraphes sont à 18-25 km de la flèche ; 3 pas de 10 km font 30 km ; le point de l'Arc à 30 km le plus proche d'un télégraphe est vers Orelle, au km 68 de la flèche, à 7,7 km du Plan de l'Ours). Lecture « Saint-Jean » (km 50, 30 km à l'équerre → Saint-Jean-de-Maurienne, Humbert aux Blanches-Mains) sans pantins convaincants.
+
+### Troisième lecture, moins probable : la Gittaz
+km 50, à l'équerre côté **nord-est**, 24 km (pas de 8) → barrage arqué de la Gittaz (0,2-0,26 km ; mesuré à la règle). Pantins = rochers « le Bonhomme » et « la femme du Bon-Homme » au col du Bonhomme (Saussure, *Voyages dans les Alpes*, t. II, § 758, 1778). Mais : quatre barrages arqués alignés au même endroit, « petite / grande » sans appui, rien pour l'énigme 5.
+
+Estimations (subjectives) : Modane ≈ 40 % ; 10 km (Saint-Jean / autre) ≈ 30 % ; Gittaz ≈ 15 %. Pas de 8 km ≈ 42 %, 10 km ≈ 35 %.
 
 ## Ce qui reste ouvert
-1. **Du blanc au vert** (charade : « Mon premier a perdu sa dent. / Mon deuxième est le MIEN. / Mon troisième est un prénom. / Mon quatrième lui a donné sa voix. » ; « Trace un rai vers l'ombre ») : les quatre éléments seraient **quatre châteaux ou ruines** (IS 12, FAQ : même nature, pas de forts ni d'abbayes). Candidats : Montmélian, Charbonnières (MIEN → MINE → charbon), château Thomas II au Bourget-du-Lac (prénom), Chambéry. Le rai part du soleil (Grande Casse) : Grande Casse → ruines de Charbonnières passe à 0,37 km du château Thomas II. Non résolu.
-2. **En pleine terre** (« De C… à un pas et à mi-chemin… extrêmes mélangés… salutation au soleil… quatre victoires… hymne ») : meilleure lecture C = **Mont Saint-Michel** (note do, à deux pas de 10 km de Grésy), extrêmes mélangés = **Le Sire** (si + ré, salut au Roi-Soleil) ≈ 30 %. Avec 8 km, rien de bon (Saint-Jean-d'Arvey ≈ 10 %).
-3. **Droit au but** (« De là, compte un demi-pas / Lève la tête, la route s'arrête. / Ce n'est que le commencement / De ton aventure pédestre… ») : depuis l'église de Rochefort, un demi-pas (4 ou 5 km) jusqu'à une route qui s'arrête, visible sur la Michelin (FAQ). À 5 km : bout du chemin de la Tour de Conspectus (visité, rien vu). À 4 km : aucun candidat convaincant. Le visuel montre quatre symboles (le premier : une bosse à flancs droits et sommet arrondi, dans un rectangle) non identifiés.
-4. **Super solution** : 13ᵉ mot en partant de la fin de chaque énigme, ordre du livre → « quatre – trace – chemin – arbre – lianes – toi (ou au) – rocher – n' – un – maître » → lu à voix haute : « **Quatre tracent le chemin : arbre à lianes, au rocher. Nord, un mètre.** » (« maître » = mètre, comme « mettre » en Haute-Savoie). Pourquoi 13 : Droit au but est page 13 et compte 13 lignes ; « décrypter dans un sens comme dans l'autre ». Extraction voulue ≈ 40 %, lecture exacte ≈ 30 %.
+1. **Du blanc au vert** (« Mon premier a perdu sa dent. / Mon deuxième est le MIEN. / Mon troisième est un prénom. / Mon quatrième lui a donné sa voix. » ; « Trace un rai vers l'ombre ») : **quatre châteaux ou ruines** (IS 12 ; FAQ : même nature, en Savoie, pas de forts ni d'abbayes ; A, B et X du visuel alignés). Hypothèse : une descente fa – mi – ré – do sur la portée : ? (fa, sur la flèche, « a perdu sa dent », non trouvé ; Petit-Cœur écarté car non imprimé) – **Charbonnières** (mi ; MIEN = MI EN, ou MINE → charbon) – château **Thomas II** au Bourget-du-Lac (ré ; prénom) – **Chambéry** (do ; voix ?). Le rai Grande Casse → ruines de Charbonnières passe à 0,37 km du château Thomas II. Non résolu.
+2. **En pleine terre** (« De C… à un pas et à mi-chemin… les extrêmes mélangés… salutation au soleil… quatre victoires… hymne ») ; FAQ : extrêmes mélangés à un seul endroit, C, trière et extrêmes alignés, la trière est perdue pour toujours (= le vapeur de Grésy). Donc C à 2 pas de Grésy, extrêmes au milieu. Meilleure lecture : C = **Mont Saint-Michel** (note do), milieu = **Le Sire** (ré + si : les extrêmes de la gamme une fois le do écarté ; « Sire » = salut au Roi-Soleil) → pas ≈ 10 km. Pour 8 km : rien d'imprimé (Retiède / Pont des Callets écarté : lieux absents de la carte, trouvés après coup). Grande Casse invisible depuis ces points (calcul).
+3. **Droit au but** (« De là, compte un demi-pas / Lève la tête, la route s'arrête. / Ce n'est que le commencement / De ton aventure pédestre… dans un sens comme dans l'autre ») : depuis Rochefort (église ou château ?), un demi-pas (4 ou 5 km) jusqu'à une route qui s'arrête, **visible sur la Michelin** (FAQ). 5 km : bout du chemin de la Tour de Conspectus (visité, rien vu). 4 km : rien de convaincant. Les quatre symboles du visuel (le 1ᵉʳ : une bosse à flancs droits et sommet arrondi, dans un rectangle) ne sont pas identifiés.
+4. **Super solution** : 13ᵉ mot en partant de la fin de chaque énigme, ordre du livre → « quatre – trace – chemin – arbre – lianes – toi (ou au, selon que 21.53 compte pour 1 ou 2 mots) – rocher – n' – un – maître » → lu à voix haute : « **Quatre tracent le chemin : arbre à lianes, au rocher. Nord, un mètre.** » Pourquoi 13 : Droit au but est page 13 et compte 13 lignes (le maximum des dix énigmes) ; « dans un sens comme dans l'autre » → compter depuis la fin. Extraction voulue ≈ 40 %, lecture exacte ≈ 30 %. Resegmenter les lettres : ≈ 100 millions de découpages, non discriminant.
 
 ## Écarté (ne pas reproposer)
-Pas de 4 km par racine carrée (« ex-quadra » = √) ; portée avec le sol sur la flèche (Miolans tomberait sur fa, contraire à l'IS 14) ; pantins = Sade et son valet ; Petite / Grande Espérance (cachots de Miolans) pour Pas à pas ; Petite / Grande Berge (non imprimées) ; Hautecour / pointe du Télégraphe (pas de pantins) ; Hautecombe / Barterand ; Méry ; Mont + Clarafond ; chemin de Chaffarou (cour de ferme privée) ; Val Guiers, tunnel de Dullin, grotte de Mandrin, belvédère des Fils, Malbuisson (≈ 10 %).
+Pas de 4 km par racine carrée ; pas de 7,8 km (78 → 7,8 : l'IS 10 dit « en partant du pas de géant ») ; « cinquantaine » en millimètres, en pourcentage, en angle de 50°, comme tempo 50, comme 50 cm de flèche ; portée avec le sol sur la flèche (Miolans tomberait sur fa) ; portée générale à 11 lignes (lignes hors de Savoie) ; décalage arbitraire de la portée ; pantins = Sade et son valet ; Petite / Grande Espérance, Petite / Grande Berge (non imprimées), petite / grande tierce, vitesse ferroviaire ; Hautecour / pointe du Télégraphe ; Hautecombe / Barterand ; Méry ; Mont + Clarafond ; col des Prés ; Retiède / Pont des Callets ; chemin de Chaffarou (cour de ferme privée) ; Val Guiers, tunnel de Dullin, grotte de Mandrin, belvédère des Fils, Malbuisson ; 534 stations Chappe, signal n° 50.
 
 ## Règles de travail
-- Pas de lecture qui marcherait n'importe où ; séparer faits et interprétations ; chiffrer la part du hasard.
+- Pas de lecture qui marcherait n'importe où ; séparer faits et interprétations ; tester la part du hasard quand c'est possible ; fixer les critères avant le calcul.
+- Un lieu absent de la Michelin ne peut pas être une étape de construction, sauf preuve forte ; se méfier des noms « de niche » trouvés en parcourant des listes.
 - Les pantins doivent exister physiquement là où mène le texte.
 - Ne pas confirmer le pas avec des éléments de la fin (demi-pas, bout de route).
-- La cache : terrain public, plat, pas d'église, de ruine ni de bord de falaise ; le demi-pas fixe le DÉBUT de la marche, pas la cache.
-- On ne mesure pas sur les illustrations (FAQ).
+- La cache : terrain public, plat, pas d'église, de ruine ni de bord de falaise ; le demi-pas fixe le DÉBUT de la marche, pas la cache. On ne mesure pas sur les illustrations.
 
 ## Ce qu'il faudrait trouver
-1. Un argument qui départage **8 et 10 km** (ou Modane / Gittaz / Saint-Jean) sans utiliser la fin.
-2. Le « tout » de la charade et les **quatre châteaux**.
-3. Le sens de « **à la cinquantaine** » dans la lecture Modane, ou de « petite / grande » et de la « colline » dans la lecture Gittaz.
-4. Un **bout de route unique** à un demi-pas de Rochefort, et le lien avec les quatre symboles du visuel de Droit au but.
+1. Ce qui départage **8 km (pantins Chappe)** et **10 km (Le Sire, portée)** : une lecture d'En pleine terre convaincante avec 8 km, ou des pantins physiques et une construction propre avec 10 km. Une des deux familles d'indices est mal interprétée.
+2. « **Pars de la petite ou de la grande** » (le féminin sous-entendu) et « **à la cinquantaine** » dans la lecture Modane.
+3. Le 1ᵉʳ château de la charade (« a perdu sa dent ») et le rôle des deux signaux des pantins (publier / général en chef).
+4. Un **bout de route unique** à un demi-pas de Rochefort, et le lien avec les quatre symboles de Droit au but.
