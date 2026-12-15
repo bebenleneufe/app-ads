@@ -8167,3 +8167,10 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
 3. **Barres de reprise** (𝄆 𝄇) : « décrypter … dans un sens comme dans l'autre » (Droit au but) ↔ reprise = relire en sens inverse (comptage depuis la fin de la super solution).
 4. **Double barre finale** au km 80, juste après le soleil (km 78,2) : fin du « morceau » au pas de géant ; le PETIT pas de géant (78) s'arrête avant la barre.
 Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argument (faible) pour 10 km.
+
+## §632 — Le « séparateur » comme principe général (ChatGPT, 15 déc.)
+- Idée : un séparateur change le sens d'une information sans changer ses caractères : 80 → 8,0 ; MIEN → MI EN ; SIRE → SI RÉ ; 21.53 → 21 / 53 (cases de la grille) ; 1755 → 17 h 55. Cohérent avec la Haute-Savoie (7 et 5 juxtaposés → 7,5). Réserves : 17 h 55 est le jeu de mots de la commune (plaquette), pas de l'auteur ; « maître → mètre » est une homophonie, pas un séparateur ; « n' » n'est pas séparé.
+- Segmentations d'« ex-quadra » et de « cinquantaine » : rien (d'accord).
+- **« La grande portée »** (terme musical féminin : portée double clé de sol + clé de fa, le « grand staff ») ↔ « Pars de la petite ou de la grande » : le féminin sous-entendu serait « portée » (simple ou grande portée) ; « va au sommet de la colline » = la note la plus haute ? Lecture musicale cohérente avec l'IS 17 (la portée est en cours de tracé à Pas à pas), non testée.
+- Portée comme grille de coordonnées (note × mesure), à la manière de la grille 5 × 5 de Polybe : idée ; les notes donnent 9 positions (5 lignes + 4 interlignes), pas 5 : correspondance non immédiate.
+- Objection juste : la flèche mesure 78,2 km (PETIT pas de géant) ; 8 mesures de 10 km vont jusqu'à 80 km, 1,8 km au-delà du soleil.
