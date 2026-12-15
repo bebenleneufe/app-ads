@@ -8049,3 +8049,12 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - Contrôles : milieu exact Grésy – Pont des Callets = 45,65661 / 5,97692 (8,01 km), sur le domaine du Revard (route du Revard), aucun nom à 0,6 km ; altitudes IGN le long de la droite vers 8 km : 1 390-1 440 m (pas de 1 379 exact sur la droite). Le Bois de Retiède (point BD TOPO) est à 0,63 km de la droite Grésy – Callets (poteaux OSM : 0,62-0,84 km) : un peu au-delà de la tolérance « sur le trait » (0,4 km). La cote 1379 de la Michelin n'est pas identifiée avec certitude.
 - Lecture possible : trière = Grésy ; extrêmes mélangés = (Re)tiède / cote 1379 à un pas ; **C = Callets** (initiale C, comme « De C ») à deux pas, alignés sur la carte. Réserves : un lieu à 16,0 ± 0,1 km de Grésy n'est pas rare (≈ 80 noms BD TOPO sur ce cercle) ; « C = initiale » est une lecture facile ; Retiède à 0,6 km de la droite au calcul.
 - Estimation : En pleine terre avec 8 km (Callets – Retiède – Grésy) ≈ 20 %, contre ≈ 25 % pour Mont Saint-Michel – Le Sire avec 10 km.
+
+## §615 — Retiède / Callets : déclassé (avis de l'utilisateur, 15 déc.)
+- Utilisateur : « ça paraît vraiment de l'autovalidation sur des lieux très niches ». D'accord :
+  1. « tiède » ne figurait pas dans la liste fixée avant le balayage (§607) ; trouvé en lisant 165 noms → choix après coup ;
+  2. « Retiède » n'est pas imprimé sur la Michelin (l'auteur travaille sur la 333) ; la cote 1379 n'est qu'une altitude, son lien avec Retiède est supposé ;
+  3. la droite a été tracée vers cette cote puis prolongée : le Pont des Callets est sorti de notre propre construction, et « C = initiale » valide n'importe quel nom en C ;
+  4. Retiède est à 0,6 km de la droite, hors tolérance.
+- Comparaison : Le Sire est imprimé, trouvé par un balayage à critères fixés, et répond à deux vers (extrêmes ré + si, « Sire » au soleil).
+- Estimation : Callets – Retiède ≈ 5 %. Pour 8 km, En pleine terre reste sans solution. Règle ajoutée : un lieu non imprimé sur la Michelin ne peut pas être une étape de la construction, sauf preuve forte.
