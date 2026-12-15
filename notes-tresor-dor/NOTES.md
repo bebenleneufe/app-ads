@@ -8244,3 +8244,8 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - **78 km** : FAQ (exacte) : « Pour Le feu sous la glace, est-ce un signe moins ou un tiret devant le crypto ? — Il s'agit du signe moins. » → 80 − 2 (ANTLIA, 2ᵉ de la liste latine) = 78 : la soustraction est écrite dans le livre.
 - **Grande Casse** : trois appuis indépendants : altitude (Icare : « prendre un maximum d'altitude », FAQ ; IS 16 « au zénith ») = point culminant de la Savoie ; distance (78,2 km de Grésy, à 0,2 km de 78) ; FAQ : le soleil est l'arrivée de la traversée du département. Pas d'autre sommet à 78 ± 1 km qui soit le point culminant.
 - Conclusion : Grésy (la commune) et la Grande Casse sont les fondations les plus solides de la chasse ; le seul jeu possible est le point exact dans Grésy (centre de la commune, pas les gorges).
+
+## §645 — Pas de déplacement ≠ unité de la portée ? (ChatGPT, 15 déc.)
+- Déjà examiné (§626) : pas 8 avec interligne 8, 16 ou 4 km ne centre ni Miolans ni Charbonnières ; il faudrait un interligne ≈ 10 km.
+- Une opération tirée des nombres du livre donne 10 avec un pas de 8 : **80 ÷ 8 = 10** (nombre de pas dans le pas de géant). Mais c'est une règle trouvée en cherchant la valeur voulue (comme le facteur 1,25) : le livre ne la donne pas. Non retenue ; illustre le risque d'ajustement.
+- Statut : l'hypothèse structurelle est légitime, mais tant qu'aucune règle écrite (IS, FAQ, texte) ne fixe l'interligne autrement qu'« égal au pas », la contradiction 8 / 10 reste.
