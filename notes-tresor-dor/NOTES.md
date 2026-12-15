@@ -8249,3 +8249,8 @@ Statut : pistes d'interprétation ; le point 1 est le seul qui apporte un argume
 - Déjà examiné (§626) : pas 8 avec interligne 8, 16 ou 4 km ne centre ni Miolans ni Charbonnières ; il faudrait un interligne ≈ 10 km.
 - Une opération tirée des nombres du livre donne 10 avec un pas de 8 : **80 ÷ 8 = 10** (nombre de pas dans le pas de géant). Mais c'est une règle trouvée en cherchant la valeur voulue (comme le facteur 1,25) : le livre ne la donne pas. Non retenue ; illustre le risque d'ajustement.
 - Statut : l'hypothèse structurelle est légitime, mais tant qu'aucune règle écrite (IS, FAQ, texte) ne fixe l'interligne autrement qu'« égal au pas », la contradiction 8 / 10 reste.
+
+## §646 — Le centrage sur le mi n'est pas un critère musical (15 déc.)
+- En musique, une note « dans l'interligne » occupe tout l'interligne : il n'y a pas de mi « mal centré ». Avec un interligne de 8 km, Miolans (5,1) et Charbonnières (4,8) sont dans le premier interligne → mi, comme avec 10 km (IS 14 satisfaite dans les deux cas). Le centrage (§616-617) était un critère ajouté par nous : l'argument « portée » en faveur de 10 km est donc faible.
+- Bilan des appuis : pour 10 km : Le Sire (En pleine terre, §607) et la barre de mesure tombant au km 50 (§631) ; pour 8 km : l'Arc à 0,28 km depuis le soleil et les télégraphes Chappe (§622-623). Pas : 8 km ≈ 43 %, 10 km ≈ 33 %.
+- Prochain verrou : « À la cinquantaine, déplace le séparateur » (premier dans l'ordre, indépendant des constructions suivantes). Lectures encore debout : km 50 + barre de mesure (→ 10 km) ; « cinquantaine » sans rôle (→ 8 km depuis le soleil).
