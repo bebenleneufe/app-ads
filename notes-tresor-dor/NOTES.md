@@ -8303,3 +8303,7 @@ Déjà notés (non nouveaux) : hymne et « Je te salue » ↔ « salutation » (
 - « De C » se prononce presque comme **Dessaix** (Joseph Dessaix, auteur des paroles du Chant des Allobroges ; partition « J. Desaix », §92). L'énigme commence par « De C » et finit par « jusqu'à l'hymne retentissant » : l'auteur de l'hymne au début, l'hymne à la fin. S'ajoute aux autres sens de C (do, « note de départ : Do (C) » de la partition, §89).
 - Aucun lieu « Dessaix / Desaix » en Savoie (Geonames, BD TOPO). Or la FAQ fait de C un lieu (aligné avec la trière et les extrêmes). Lieu lié à Dessaix en Savoie : le théâtre de Chambéry, où l'hymne fut chanté pour la première fois (11 mai 1856) → Chambéry (initiale C) ; mais Chambéry – Grésy = 17,3 km et son milieu (Méry) est à 0,77 km (§586).
 - Statut : jeu de mots plausible qui renforce « hymne = Allobroges » ; ne localise pas C.
+
+## §655 — Les Allobroges, marche militaire (ChatGPT, 15 déc.)
+- Fiche du ministère des Armées (citée) : marche à deux temps, cadence 120-136 pas par minute, pied de départ et syllabes posées sur le pied gauche. Écho de vocabulaire avec « Pas à pas », « allure », « trois pas », « aventure pédestre ».
+- Déjà noté et écarté comme source de distance (ligne ≈ 2436-2437 : « pas de distance tirée d'un tempo »). L'alternance gauche / droite n'est pas exploitée ; aucun nombre de mesures n'est donné : pas d'itinéraire à en tirer (d'accord avec ChatGPT).
