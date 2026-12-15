@@ -8086,3 +8086,6 @@ Estimations : Modane ≈ 37 %, Gittaz ≈ 22 %, Saint-Jean ≈ 20 % ; pas 8 km �
 - Avec le pas de 10 km, les trois derniers tombent bien centrés (§616 : mi −0,03, ré −0,13, do +0,18 demi-interligne) ; avec 8 km, Chambéry passe sur si : la descente ne marche qu'avec 10 km.
 - Balayage des châteaux nommés (BD TOPO) à moins de 1 km de la flèche : **château de Petit-Cœur** (La Léchère, km 48,8, 0,41 km au SO) ; château de Pomboz (km −11,5, 0,9 km). Petit-Cœur, à la cinquantaine, sur la ligne du fa, est le seul candidat pour le 1ᵉʳ château ; « a perdu sa dent » sans explication pour l'instant.
 - Liste BD TOPO incomplète (ne nomme pas tous les châteaux ; ex. le château de Briançon à La Léchère n'est pas sorti).
+
+## §619 — Petit-Cœur : aucun château imprimé (utilisateur, 15 déc.)
+- Le château de Petit-Cœur (BD TOPO) n'est pas sur la Michelin → écarté comme 1ᵉʳ château (règle §615). Le 1ᵉʳ château (fa, « a perdu sa dent ») reste à trouver ; la descente mi – ré – do (Charbonnières, Thomas II, Chambéry) avec 10 km tient sans lui.
