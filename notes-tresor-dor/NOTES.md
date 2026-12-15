@@ -8125,3 +8125,9 @@ Départs : soleil ou km 50 ; pas 8 ou 10 km ; 3 pas ; côté SO ; angle 45° (ve
 - **Retenues de Plan d'Aval et de Plan d'Amont** (au-dessus d'Aussois, « route des barrages », accès au télégraphe de Courberon) : Geonames « Barrages de Plan d'Amont » à 2,4 km de Courberon (45,2546 / 6,7239) ; Plan d'Aval est un barrage voûte (§584, liste des barrages voûte de Savoie). Paire petite / grande plausible (Plan d'Aval plus petit). Objection : comme pour la Gittaz (§589), « retenue » est un mot sous-entendu ; la Michelin imprime probablement « Lac » ou « Bge » (masculins). À vérifier sur la carte.
 - Chemin du Petit Bonheur (Modane – l'Écot, 50 km) : sans « grand », ordre des vers non respecté ; écarté.
 - Coordonnées de Courberon selon les guides du patrimoine : 45,233402 / 6,722158 (≈ 0,5 km de nos coordonnées OSM).
+
+## §625 — Retenues d'Aussois : suite (ChatGPT, 15 déc.)
+- Capacités (citées par ChatGPT) : Plan d'Aval 3,9 Mm³ (1951, voûte-poids), Plan d'Amont 8 Mm³ (1956, poids) → petite / grande par la taille ; aucune appellation « petite / grande retenue » attestée.
+- Objection topographique : parking des barrages ≈ 2 030 m, télégraphe de Courberon 2 002 m → « va au sommet de la colline » depuis les retenues ferait descendre ; l'accès balisé au télégraphe quitte la route des barrages vers le Clotte.
+- Carrières numérotées sur la route des barrages : pas de paire petite / grande.
+- Statut : hypothèse secondaire (≈ 10 %), à vérifier sur une photo de la Michelin (Aussois, Avrieux, barrages).
