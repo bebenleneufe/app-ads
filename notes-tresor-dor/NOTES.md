@@ -8439,3 +8439,10 @@ Lectures possibles de la fin :
 
 Remarque sur la FAQ : boussole « nécessaire » mais mesure seulement « préférable ». Pour un décalage d'un mètre, la boussole serait presque superflue. Cela suggère que la direction pèse plus que la distance : une visée plus longue (vers un repère, ou entre deux repères) suivie d'une petite distance. C'est la seule contrainte objective pour départager les lectures ; elle ne désigne aucun objet.
 Déjà fait : lecture à l'aveugle (§2786 : un relecteur sans notre phrase retrouve « N, un mètre ») ; objection « n' » (§229 : nord 45 %, est 25 %, autre 30 %).
+
+## §671 — « N » = orientation générale du parcours, puis « un mètre » (15 déc.)
+- Proposition : deux consignes distinctes, suivre les repères vers le nord, puis une dernière mesure d'un mètre ; expliquerait boussole « nécessaire » / mesure « préférable ».
+- **Déjà testée sous cette forme** : §310 et §345 (quatre objets visibles alignés plein nord au bout du chemin de la Tour : table des Crozets → pylône → petit bâtiment → emplacement de la borne ; « se tourner plein nord à la table et viser »). C'est précisément cette lecture qui a mené à la borne. Elle reste ouverte, mais n'est pas nouvelle ; son point faible est le même : on ignore d'où part le dernier mètre.
+- « mètre » musical (mètre poétique ou rythmique) : aucune consigne géographique, d'accord pour l'écarter.
+- Niveaux de confiance, corrigés d'après nos propres mesures : extraction du rang 13 ≈ 40-50 % (pas « forte » : aucune source pour le 13, et un balayage de 76 lignes en produit une comparable une fois sur trois, §6420, §6546) ; maître = mètre forte **si** l'extraction est bonne (précédent « mettre » de HS) ; n' = nord ≈ 40 % ; « un mètre au nord du rocher » faible.
+- Conspectus comme zone : dépend de la chaîne pas 8 km / demi-pas / Mauchamp (≈ 42-45 %), indépendamment de la fin de la super solution.
