@@ -8475,3 +8475,15 @@ Conclusion : la possibilité « bon rang, mauvais ordre » est couverte pour les
 ## §675 — Second refus des organisateurs (15 déc.)
 - Les huit questions fermées de `QUESTIONS_ORGANISATEURS.md` (repères toujours en place ? éléments du dessin de Droit au but physiques ? compter des mots ? 21.53 = un nombre ? déclinaison ? chemin visible sur la 333 ? demi-pas à vol d'oiseau ? sondage) ont été refusées : « Nous vous remercions pour vos questions mais, malheureusement, nous ne pouvons pas y répondre. »
 - Conséquence : la FAQ semble close, même pour les questions de forme. Plus de source officielle à attendre, hormis une éventuelle nouvelle IS ou newsletter.
+
+## §676 — « Lève la tête » = regarde vers le soleil (idée de l'utilisateur, 16 déc.)
+Le soleil de la chasse est un lieu, la Grande Casse (FAQ : « un seul soleil », « toujours au même endroit »). Cap de la Grande Casse : 102,5° depuis l'église de Rochefort, 102,6° depuis le château.
+**1. Comme direction du demi-pas (4 km, base de travail)** — script `scratchpad/soleil_demipas/cap.py`, bouts de route OSM :
+- depuis le château : aucun bout de route à 4 km ± 0,4 à moins de 0,5 km de l'axe ; dans un secteur de ± 15°, sept petites dessertes de la campagne de Novalaise / Les Bellemins (chemins du Freney, du Forchet, du Pinod, de Mazarin, de Pierre-Grosse, de la Pallud, une sans nom), aucune ne se détache ;
+- depuis l'église : chemin du Passage à 4,33 km exactement sur l'axe (7 m), mais 0,33 km trop loin ;
+- photo Michelin (`michelin_rochefort_cercle_267.jpg`, zoom à l'est) : pas de route imprimée qui s'arrête sur le cercle de 2,67 cm dans cette direction ;
+- direction opposée (vrai soleil le 11 mai à 17 h 55, 282°, §4848) : chemin de la Grosbettaz à 4,03 km de l'église, à 38 m de l'axe, mais rien d'imprimé sur la Michelin à cet endroit (zoom à l'ouest : seulement des routes qui traversent, vers Bauge et Urice) ;
+- déjà fait avec 5 km (§4848 : Le Terreau, rien).
+- Contre, par le texte : en Haute-Savoie la direction précède le comptage (« Et prends la tangente par la grande lucarne. / De là, compte 6,36 pas »). Ici « Lève la tête » vient après « compte un demi-pas » : c'est ce qu'on voit en arrivant, pas la direction du demi-pas.
+**2. Comme geste à l'arrivée** : cohérent avec le §281. Le rai tracé depuis le soleil (Du blanc au vert) aboutit entre Le Borgey et Conspectus (Conspectus à 0,64 km du rai ; azimut Grande Casse → Conspectus 284,9°). Depuis la zone d'arrivée, se tourner vers le soleil = regarder le long du rai (≈ 105°). Appui de plus pour la zone, mais aucune information nouvelle sur le point final.
+Bilan : direction du demi-pas vers le soleil ≈ 3 % ; lecture « à l'arrivée, face au soleil » compatible avec la base, non discriminante.
