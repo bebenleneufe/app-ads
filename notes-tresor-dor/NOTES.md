@@ -8501,3 +8501,10 @@ Bilan : direction du demi-pas vers le soleil ≈ 3 % ; lecture « à l'arrivée,
 - Hypothèse 2 (ouvrage hydraulique : ponceau, remblai, bloc, chenal) : aucun ouvrage de ce type relevé sur place ni dans OSM ; non testable à distance.
 - Hypothèse 3 (quatre traits d'un même ensemble rocheux) : affaiblie par l'observation de l'utilisateur (pas de rocher à l'entrée du bosquet).
 Probabilités de ChatGPT (12 %, 7 %, 5 %, autre 76 %) : prudentes et cohérentes avec les nôtres. Aucune ne déplace la base de travail.
+
+## §678 — ChatGPT : la table des Crozets = symbole 1 ; parcelles communales du PV de 2018 (16 déc.)
+- Table des Crozets = symbole 1 : déjà proposée (§345 : « cadre avec un profil ∩ = table d'orientation »). L'utilisateur l'a vue et photographiée le 11 déc. (`table_crozets_utilisateur.png` : socle maçonné, plateau « en forme d'arc-en-ciel », pas le symbole 3, §473). La question « ce plateau en arc correspond-il au symbole 1 ? » est restée sans réponse depuis le 13 déc. ChatGPT reconnaît lui-même que le contour extérieur n'est pas rectangulaire ; l'utilisateur a déjà refusé les demi-cercles pour le symbole 1.
+- Symboles 2 et 3 entre la table et la racine : ≈ 55 m de sentier en bord de falaise, sur les parcelles privées A 875 et A 876 ; parcouru par l'utilisateur le 11 déc. sans rien de noté.
+- PV du conseil municipal du 27/09/2018 (selon ChatGPT, non relu) : parcelles communales A 880, A 888, A 1120, A 1686, A 1811. Recoupé avec le cadastre et le fichier des personnes morales : A 880 (4 910 m²), A 888 (4 365 m²) et **A 1686 (2 586 m², pré en face du haut de l'escalier, de l'autre côté de la route)** sont bien communales ; A 1120 et A 1811 ne sont pas dans le secteur Mauchamp – Tour (absentes des 179 parcelles de la zone).
+- Son hypothèse B (racine → escalier → route → rocher sur le communal → un mètre au nord) est notre lecture du §474 (A 1686 / A 881). Prés et taillis communaux parcourus le 11 déc. (§436) : pas de rocher retenu.
+- Vandalisme de la table signalé en avril 2020 (Le Dauphiné, selon ChatGPT) : non vérifié ; sans effet tant que la table n'est pas un repère établi.
