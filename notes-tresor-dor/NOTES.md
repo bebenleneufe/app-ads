@@ -8487,3 +8487,17 @@ Le soleil de la chasse est un lieu, la Grande Casse (FAQ : « un seul soleil »,
 - Contre, par le texte : en Haute-Savoie la direction précède le comptage (« Et prends la tangente par la grande lucarne. / De là, compte 6,36 pas »). Ici « Lève la tête » vient après « compte un demi-pas » : c'est ce qu'on voit en arrivant, pas la direction du demi-pas.
 **2. Comme geste à l'arrivée** : cohérent avec le §281. Le rai tracé depuis le soleil (Du blanc au vert) aboutit entre Le Borgey et Conspectus (Conspectus à 0,64 km du rai ; azimut Grande Casse → Conspectus 284,9°). Depuis la zone d'arrivée, se tourner vers le soleil = regarder le long du rai (≈ 105°). Appui de plus pour la zone, mais aucune information nouvelle sur le point final.
 Bilan : direction du demi-pas vers le soleil ≈ 3 % ; lecture « à l'arrivée, face au soleil » compatible avec la base, non discriminante.
+
+## §677 — Réponse de ChatGPT au résumé du 16 déc. : vérifications
+**Vérifié et utile**
+- FAQ : « Le chemin (après l'arrêt de la route), menant à la cache, a-t-il été balisé par l'équipe du Trésor d'Or ? Non. » Cela n'exclut pas un sentier balisé préexistant. Notre règle « pas sur un sentier fréquenté » (ETAT §1) est notre propre critère de vraisemblance, pas la FAQ.
+- « trace » = 13ᵉ des 18 groupes Chappe en partant de la fin = 6ᵉ groupe, 33-58 = « tracer, trace » (vocabulaire 1854, vérifié dans `sources/vocabulaire_1854_paires.json`). Cela confirme notre règle de comptage (message compté décodé, sans « Tu », qui n'est pas codé) ; rien ne change dans la liste.
+- 21.53 : l'analogie « une paire = une unité » favorise « toi », mais dans la grille 5 × 5 chaque nombre est une lettre (L.L) : argument dans les deux sens. Léger avantage à « toi », au plus.
+- Haute-Savoie : boussole posée au centre de la borne 213, mesure prise « au pied de la borne en son milieu » (solution officielle, lignes 754-759). Déjà dans nos règles (« on mesure depuis le centre d'un repère de petite taille »).
+- Visuel : 1 et 4 sont des creux (ouverture, dépression), 2 et 3 des pleins (butte, bloc). Remarque juste, non testable à distance.
+- Bulletin « La Rubrique » n° 14 (patrimoines.savoie.fr, 2020), p. 18 : « Un fossé de drainage sera par la suite creusé à l'Ouest de la tour pour parer au ruissellement des eaux de pluie » : fossé médiéval, dans l'emprise des fouilles. Sans emploi pour une cache.
+**Déjà couvert**
+- Son hypothèse 1 (quatre objets successifs sur le chemin Vieille Cure – Crozets – Conspectus) est notre §473. Son « embranchement 2009 » (45,618344 / 5,687283) est le bas de l'escalier de 69 m (45,61835 / 5,68720), à 7 m. L'utilisateur l'a parcouru le 11 déc. : racine en forme de symbole 4 dans l'escalier ; rien qui ressemble au symbole 1 (§429). Escalier sur la parcelle privée A 876. Sa « portelle » (45,618917 / 5,688568) est à ≈ 7 m de la Tour : site archéologique, exclu.
+- Hypothèse 2 (ouvrage hydraulique : ponceau, remblai, bloc, chenal) : aucun ouvrage de ce type relevé sur place ni dans OSM ; non testable à distance.
+- Hypothèse 3 (quatre traits d'un même ensemble rocheux) : affaiblie par l'observation de l'utilisateur (pas de rocher à l'entrée du bosquet).
+Probabilités de ChatGPT (12 %, 7 %, 5 %, autre 76 %) : prudentes et cohérentes avec les nôtres. Aucune ne déplace la base de travail.
