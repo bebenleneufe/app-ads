@@ -573,7 +573,7 @@ class WeeklyPlannerApp {
   #startNextWeek(confirmedStock) {
     this.#previousWeek = this.#createCurrentWeekSnapshot();
     this.#pantryStock = normalizeStock(confirmedStock);
-    this.#preferences = rememberWeek(this.#preferences, this.#plan.mainRecipeIds);
+    this.#preferences = rememberWeek(this.#preferences, this.#plan);
     this.#extraItems = keepUnboughtExtraItems(this.#extraItems, this.#checkedProductIds);
     this.#cookedMeals = {};
     this.#checkedProductIds = new Set();

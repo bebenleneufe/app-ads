@@ -15,7 +15,7 @@ import {
   getPortionProtein,
 } from './nutrition.js';
 import { CATEGORIES, fitsTimeLimit, MEAL_TYPES, RECIPES, RECIPES_BY_ID } from './recipes.js';
-import { EMPTY_PREFERENCES } from './preferences.js';
+import { EMPTY_PREFERENCES, RECENT_HISTORY_LENGTHS } from './preferences.js';
 import { buildShoppingList, computePortionCost, createPurchaseTracker } from './shopping-list.js';
 import { getStoreSetup, listMissingIngredients } from './store-setup.js';
 
@@ -52,26 +52,61 @@ export const PRIORITIES = Object.freeze({
   VARIETY: 'variete',
 });
 
-// Pondérations mesurées sur 200 semaines générées (1 pers., 3 repas + collation, 20 min, 88 plats) :
-// prix ≈ 38 € médian, 38 plats différents vus ; équilibre ≈ 40 €, 46 plats ; variété ≈ 45 €, 52 plats.
-// Le surcoût réel au ticket pousse à finir les paquets entamés, l'aléa apporte la variété.
+// Pondérations mesurées sur 12 semaines d'affilée, 40 fois (1 pers., 3 repas + collation, 20 min,
+// restes reportés) : prix ≈ 42 € par semaine et 75 plats différents sur 84 ; équilibre ≈ 44 €, 78 plats ;
+// variété ≈ 45 €, 81 plats. Avant la mémoire longue, « prix » ne sortait que 40 plats différents.
+// Le surcoût réel au ticket pousse à finir les paquets entamés, l'aléa et l'historique apportent la variété.
 // Le bonus protéines suit la priorité : quand le prix compte peu, un bonus fort pousserait
 // toujours vers les mêmes viandes et poissons chers, au détriment du prix et de la variété.
 const SCORING_WEIGHTS_BY_PRIORITY = Object.freeze({
-  [PRIORITIES.PRICE]: { marginalCost: 1.0, randomness: 3.5, protein: 6 },
-  [PRIORITIES.BALANCED]: { marginalCost: 0.6, randomness: 4, protein: 3 },
-  [PRIORITIES.VARIETY]: { marginalCost: 0.3, randomness: 4.5, protein: 1.5 },
+  [PRIORITIES.PRICE]: { marginalCost: 2.2, randomness: 3, protein: 8 },
+  [PRIORITIES.BALANCED]: { marginalCost: 1.7, randomness: 4, protein: 6 },
+  [PRIORITIES.VARIETY]: { marginalCost: 1.3, randomness: 4.5, protein: 3 },
 });
 const REPEATED_RECIPE_PENALTY = 10;
 const CATEGORY_BALANCE_WEIGHT = 2;
 const CHEAPNESS_WEIGHT = 1.5;
 const CALORIE_GAP_WEIGHT = 6;
-// Un plat aimé doit revenir plus souvent sans écraser le prix ni les calories ;
-// un plat des deux dernières semaines est évité mais reste possible si le choix manque.
-const LIKED_RECIPE_BONUS = 2.5;
+// Un plat aimé doit revenir plus souvent sans écraser le prix ni les calories.
+const LIKED_RECIPE_BONUS = 5;
 // Au-delà de 1,5 fois la cible d'un repas, plus de protéines n'apporte rien de plus.
 const PROTEIN_SCORE_CAP = 1.5;
-const RECENT_RECIPE_PENALTY = 3;
+// Un plat déjà servi est très pénalisé, puis de moins en moins à mesure qu'il recule dans
+// l'historique : sans cette mémoire dégressive, les mêmes plats bon marché gagnent chaque semaine.
+const RECENT_RECIPE_PENALTY = 12;
+// Un plat aimé peut revenir plus tôt que les autres.
+const LIKED_RECENT_PENALTY_SHARE = 0.5;
+// Coup de pouce aux dernières recettes ajoutées tant qu'elles n'ont pas été servies : sinon les
+// anciens plats, souvent moins chers, repoussent les nouveautés de plusieurs semaines.
+const UNSERVED_NEW_RECIPE_BONUS = 3;
+// Sans ce frein, le prix remplit la semaine de pâtes.
+const REPEATED_STARCH_PENALTY = 2.5;
+
+const STARCH_BASE_BY_PRODUCT_ID = Object.freeze({
+  spaghetti: 'pates',
+  penne: 'pates',
+  coquillettes: 'pates',
+  tagliatelle: 'pates',
+  gnocchi: 'gnocchi',
+  nouilles: 'nouilles',
+  riz: 'riz',
+  semoule: 'cereales',
+  boulgour: 'cereales',
+  quinoa: 'cereales',
+  'pomme-de-terre': 'pommes-de-terre',
+  'pommes-rissolees': 'pommes-de-terre',
+  'patate-douce': 'pommes-de-terre',
+  tortilla: 'galettes',
+  'pain-pita': 'galettes',
+  'pain-burger': 'pain',
+  'pain-complet': 'pain',
+});
+
+const HISTORY_KEY_BY_MEAL_TYPE = Object.freeze({
+  [MEAL_TYPES.MAIN]: 'recent',
+  [MEAL_TYPES.BREAKFAST]: 'recentBreakfasts',
+  [MEAL_TYPES.SNACK]: 'recentSnacks',
+});
 
 function getPreferences(settings) {
   return settings.preferences ?? EMPTY_PREFERENCES;
@@ -153,6 +188,37 @@ function computeProteinBonus(candidate, settings, proteinWeight) {
   return Math.min(PROTEIN_SCORE_CAP, getPortionProtein(candidate.id, settings) / mealProteinTarget) * proteinWeight;
 }
 
+function findHistoryIndex(candidate, preferences) {
+  return (preferences[HISTORY_KEY_BY_MEAL_TYPE[candidate.mealType]] ?? []).indexOf(candidate.id);
+}
+
+function computeNoveltyBonus(candidate, preferences) {
+  return candidate.isNew && findHistoryIndex(candidate, preferences) === -1 ? UNSERVED_NEW_RECIPE_BONUS : 0;
+}
+
+function computeRecentPenalty(candidate, preferences) {
+  const historyIndex = findHistoryIndex(candidate, preferences);
+  if (historyIndex === -1) {
+    return 0;
+  }
+  const freshness = 1 - historyIndex / RECENT_HISTORY_LENGTHS[HISTORY_KEY_BY_MEAL_TYPE[candidate.mealType]];
+  const likedShare = preferences.liked.includes(candidate.id) ? LIKED_RECENT_PENALTY_SHARE : 1;
+  return RECENT_RECIPE_PENALTY * freshness * likedShare;
+}
+
+function findStarchBase(recipe) {
+  const starchProductId = Object.keys(STARCH_BASE_BY_PRODUCT_ID).find((productId) => productId in recipe.ingredients);
+  return STARCH_BASE_BY_PRODUCT_ID[starchProductId] ?? null;
+}
+
+function computeStarchPenalty(candidate, chosenRecipes) {
+  const candidateBase = findStarchBase(candidate);
+  if (candidateBase === null) {
+    return 0;
+  }
+  return chosenRecipes.filter((recipe) => findStarchBase(recipe) === candidateBase).length * REPEATED_STARCH_PENALTY;
+}
+
 function scoreCandidate({ candidate, chosenRecipes, random, settings, preferCheap, purchaseTracker, servingCount }) {
   const marginalCost = purchaseTracker.computeMarginalCost(candidate.id, servingCount);
   const weights = SCORING_WEIGHTS_BY_PRIORITY[settings.priority] ?? SCORING_WEIGHTS_BY_PRIORITY[PRIORITIES.PRICE];
@@ -163,7 +229,8 @@ function scoreCandidate({ candidate, chosenRecipes, random, settings, preferChea
   const cheapnessPenalty = preferCheap ? computePortionCost(candidate.id, settings) * CHEAPNESS_WEIGHT : 0;
   const preferences = getPreferences(settings);
   const preferenceScore = (preferences.liked.includes(candidate.id) ? LIKED_RECIPE_BONUS : 0)
-    - (preferences.recent.includes(candidate.id) ? RECENT_RECIPE_PENALTY : 0);
+    + computeNoveltyBonus(candidate, preferences)
+    - computeRecentPenalty(candidate, preferences);
 
   return random() * weights.randomness
     + preferenceScore
@@ -171,6 +238,7 @@ function scoreCandidate({ candidate, chosenRecipes, random, settings, preferChea
     - marginalCost * weights.marginalCost
     - repetitionCount * REPEATED_RECIPE_PENALTY
     - sameCategoryShare * CATEGORY_BALANCE_WEIGHT
+    - computeStarchPenalty(candidate, chosenRecipes)
     - cheapnessPenalty
     - computeCalorieGapPenalty(candidate, settings);
 }
@@ -201,8 +269,8 @@ function pickBestRecipe({
 
 // « Changer » tire au sort parmi les meilleurs candidats au lieu de prendre toujours le premier :
 // les mieux notés restent favoris (prix, calories, protéines), mais le choix tourne vraiment.
-const SWAP_POOL_SIZE = 8;
-const SWAP_SCORE_TEMPERATURE = 1.0;
+const SWAP_POOL_SIZE = 16;
+const SWAP_SCORE_TEMPERATURE = 2;
 
 function pickVariedRecipe({ allowedRecipes, chosenRecipes, random, settings, preferCheap, purchaseTracker, servingCount }) {
   const rankedCandidates = allowedRecipes

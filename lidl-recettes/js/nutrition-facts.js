@@ -121,6 +121,28 @@ export const KCAL_BY_PRODUCT_ID = Object.freeze({
   miel: 320,
   compote: 55,
   'pommes-rissolees': 135,
+
+  // Poids brut : avec l'os, le trognon ou la peau.
+  'cote-porc': 160,
+  gyros: 130,
+  knacks: 280,
+  'chou-blanc': 25,
+  'chou-fleur': 20,
+  kiwi: 45,
+  orange: 34,
+  poire: 52,
+  mangue: 150,
+  coquillettes: 355,
+  tagliatelle: 360,
+  olives: 150,
+  comte: 415,
+  bleu: 340,
+  skyr: 62,
+  'galettes-vegetales': 215,
+  noix: 690,
+  cajou: 600,
+  'chocolat-noir': 540,
+  'champignons-surgeles': 22,
 });
 
 // Protéines moyennes (Ciqual), mêmes unités que les calories : g pour 100 g / 100 ml, ou g par pièce.
@@ -152,4 +174,9 @@ export const PROTEIN_BY_PRODUCT_ID = Object.freeze({
   mache: 2, endives: 1, 'blanc-poulet': 22, 'yaourt-grec': 3.8, bifidus: 4.5, 'fromage-frais': 7, quenelles: 6.5,
   ravioles: 11, tortelloni: 9, betteraves: 1.4, 'champignons-boite': 2, artichauts: 2, 'pousses-soja': 2.5,
   'galettes-mais': 8, 'beurre-cacahuete': 25, miel: 0.4, compote: 0.3, 'pommes-rissolees': 2.5,
+
+  'cote-porc': 15, gyros: 20, knacks: 13, 'chou-blanc': 1.3, 'chou-fleur': 1.5, kiwi: 0.8,
+  orange: 0.7, poire: 0.4, mangue: 1.8, coquillettes: 12.5, tagliatelle: 13, olives: 1,
+  comte: 27, bleu: 20, skyr: 11, 'galettes-vegetales': 9, noix: 15, cajou: 18,
+  'chocolat-noir': 7, 'champignons-surgeles': 2.5,
 });
