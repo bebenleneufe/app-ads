@@ -1,10 +1,21 @@
-// Deux semaines de plats suffisent pour éviter la lassitude sans vider le choix de recettes.
-const RECENT_HISTORY_LENGTH = 14;
+// Longueur de l'historique, du plus récent au plus ancien : douze semaines de plats, et assez de
+// petits-déjeuners et de collations pour qu'ils tournent sans épuiser le choix compatible.
+export const RECENT_HISTORY_LENGTHS = Object.freeze({ recent: 84, recentBreakfasts: 10, recentSnacks: 12 });
 
-export const EMPTY_PREFERENCES = Object.freeze({ liked: Object.freeze([]), disliked: Object.freeze([]), recent: Object.freeze([]) });
+export const EMPTY_PREFERENCES = Object.freeze({
+  liked: Object.freeze([]),
+  disliked: Object.freeze([]),
+  recent: Object.freeze([]),
+  recentBreakfasts: Object.freeze([]),
+  recentSnacks: Object.freeze([]),
+});
 
 function keepKnownIds(rawIds, knownRecipeIds) {
   return Array.isArray(rawIds) ? [...new Set(rawIds.filter((recipeId) => knownRecipeIds.has(recipeId)))] : [];
+}
+
+function keepKnownHistory(rawPreferences, historyKey, knownRecipeIds) {
+  return keepKnownIds(rawPreferences[historyKey], knownRecipeIds).slice(0, RECENT_HISTORY_LENGTHS[historyKey]);
 }
 
 export function normalizePreferences(savedPreferences, knownRecipeIds) {
@@ -12,7 +23,9 @@ export function normalizePreferences(savedPreferences, knownRecipeIds) {
   return {
     liked: keepKnownIds(rawPreferences.liked, knownRecipeIds),
     disliked: keepKnownIds(rawPreferences.disliked, knownRecipeIds),
-    recent: keepKnownIds(rawPreferences.recent, knownRecipeIds).slice(0, RECENT_HISTORY_LENGTH),
+    recent: keepKnownHistory(rawPreferences, 'recent', knownRecipeIds),
+    recentBreakfasts: keepKnownHistory(rawPreferences, 'recentBreakfasts', knownRecipeIds),
+    recentSnacks: keepKnownHistory(rawPreferences, 'recentSnacks', knownRecipeIds),
   };
 }
 
@@ -37,7 +50,16 @@ export function clearDisliked(preferences) {
   return { ...preferences, disliked: [] };
 }
 
-export function rememberWeek(preferences, mainRecipeIds) {
-  const recentIds = [...new Set([...mainRecipeIds.filter(Boolean), ...preferences.recent])];
-  return { ...preferences, recent: recentIds.slice(0, RECENT_HISTORY_LENGTH) };
+function prependToHistory(preferences, historyKey, servedRecipeIds) {
+  const recipeIds = [...new Set([...(servedRecipeIds ?? []).filter(Boolean), ...(preferences[historyKey] ?? [])])];
+  return recipeIds.slice(0, RECENT_HISTORY_LENGTHS[historyKey]);
+}
+
+export function rememberWeek(preferences, plan) {
+  return {
+    ...preferences,
+    recent: prependToHistory(preferences, 'recent', plan.mainRecipeIds),
+    recentBreakfasts: prependToHistory(preferences, 'recentBreakfasts', plan.breakfastRecipeIds),
+    recentSnacks: prependToHistory(preferences, 'recentSnacks', plan.snackRecipeIds),
+  };
 }

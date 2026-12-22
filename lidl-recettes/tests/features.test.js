@@ -13,6 +13,7 @@ import {
   EMPTY_PREFERENCES,
   markDisliked,
   normalizePreferences,
+  RECENT_HISTORY_LENGTHS,
   rememberWeek,
   toggleLiked,
 } from '../js/preferences.js';
@@ -62,7 +63,7 @@ describe('préférences de plats', () => {
 
   it('évite les plats des semaines précédentes', () => {
     const lastWeek = generatePlan(defaultSettings, createSeededRandom(3));
-    const settings = { ...defaultSettings, preferences: rememberWeek(EMPTY_PREFERENCES, lastWeek.mainRecipeIds) };
+    const settings = { ...defaultSettings, preferences: rememberWeek(EMPTY_PREFERENCES, lastWeek) };
     let repeatedWithHistory = 0;
     let repeatedWithoutHistory = 0;
     for (let seed = 0; seed < 30; seed += 1) {
@@ -86,16 +87,49 @@ describe('préférences de plats', () => {
 
   it('nettoie des préférences enregistrées abîmées ou obsolètes', () => {
     const preferences = normalizePreferences({ liked: ['carbonara', 'recette-supprimee', 'carbonara'], disliked: 'x' }, RECIPES_BY_ID);
-    assert.deepEqual(preferences, { liked: ['carbonara'], disliked: [], recent: [] });
-    assert.deepEqual(normalizePreferences(null, RECIPES_BY_ID), { liked: [], disliked: [], recent: [] });
+    assert.deepEqual(preferences, { ...EMPTY_PREFERENCES, liked: ['carbonara'] });
+    assert.deepEqual(normalizePreferences(null, RECIPES_BY_ID), { ...EMPTY_PREFERENCES });
   });
 
-  it('ne garde que les deux dernières semaines dans l’historique', () => {
+  it('borne la longueur de chaque historique', () => {
     let preferences = EMPTY_PREFERENCES;
-    for (let seed = 0; seed < 4; seed += 1) {
-      preferences = rememberWeek(preferences, generatePlan(defaultSettings, createSeededRandom(seed + 500)).mainRecipeIds);
+    for (let seed = 0; seed < 30; seed += 1) {
+      preferences = rememberWeek(preferences, generatePlan(defaultSettings, createSeededRandom(seed + 500)));
     }
-    assert.ok(preferences.recent.length <= 14);
+    for (const [historyKey, maxLength] of Object.entries(RECENT_HISTORY_LENGTHS)) {
+      assert.ok(preferences[historyKey].length <= maxLength, historyKey);
+    }
+  });
+
+  it('ne tourne pas en rond pendant deux mois', () => {
+    let preferences = EMPTY_PREFERENCES;
+    const weeks = [];
+    for (let weekIndex = 0; weekIndex < 8; weekIndex += 1) {
+      const plan = generatePlan({ ...defaultSettings, preferences }, createSeededRandom(weekIndex + 900));
+      weeks.push(plan);
+      preferences = rememberWeek(preferences, plan);
+    }
+    const countDistinct = (planKey) => new Set(weeks.flatMap((plan) => plan[planKey])).size;
+    assert.ok(countDistinct('mainRecipeIds') >= 50, `${countDistinct('mainRecipeIds')} plats sur 56`);
+    assert.ok(countDistinct('breakfastRecipeIds') >= 6, `${countDistinct('breakfastRecipeIds')} petits-déjeuners sur 8`);
+    assert.ok(countDistinct('snackRecipeIds') >= 6, `${countDistinct('snackRecipeIds')} collations sur 8`);
+  });
+
+  it('sert des nouveautés dès les premières semaines', () => {
+    let preferences = EMPTY_PREFERENCES;
+    let newMainCount = 0;
+    for (let weekIndex = 0; weekIndex < 4; weekIndex += 1) {
+      const plan = generatePlan({ ...defaultSettings, preferences }, createSeededRandom(weekIndex + 1500));
+      newMainCount += plan.mainRecipeIds.filter((recipeId) => RECIPES_BY_ID.get(recipeId).isNew).length;
+      preferences = rememberWeek(preferences, plan);
+    }
+    assert.ok(newMainCount >= 6, `${newMainCount} nouveautés sur 28 plats`);
+  });
+
+  it('reprend les préférences enregistrées avant l’historique des petits-déjeuners', () => {
+    const preferences = normalizePreferences({ liked: [], disliked: [], recent: ['carbonara'] }, RECIPES_BY_ID);
+    assert.deepEqual(preferences.recentBreakfasts, []);
+    assert.equal(generatePlan({ ...defaultSettings, preferences }, createSeededRandom(5)).mainRecipeIds.length, 7);
   });
 });
 
